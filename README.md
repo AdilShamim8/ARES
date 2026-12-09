@@ -44,7 +44,7 @@
 | Layer | What it does | Example |
 |:---|:---|:---|
 | **1 Master Prompt** | Installs the "ARIA" cognitive engine | `MASTER_PROMPT.md` |
-| **10 Skills** | Executed one at a time, on command | Ideation, Writing, Quality Fortress… |
+| **11 Skills** | Executed one at a time, on command | Ideation, Writing, Quality Fortress, Interview Excellence… |
 | **4 Evaluators** | Score your manuscript 0–100 | Novelty, Rigor, Clarity, Impact |
 | **4 Workflows** | End-to-end pipelines with timetables | 28-week full paper, 30-day rapid |
 | **7 Templates** | Venue-exact formatting blueprints | Nature, Science, NeurIPS, IEEE… |
