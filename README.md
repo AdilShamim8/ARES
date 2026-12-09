@@ -238,7 +238,7 @@ ARES/
 
 ---
 
-## The 10 Research Skills
+## The 11 Research Skills
 
 Each skill directory contains an authoritative `SKILL.md` plus specialized modular prompts and actionable checklists:
 
