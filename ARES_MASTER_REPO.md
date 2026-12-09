@@ -71,8 +71,24 @@ ARES/
 │   │
 │   ├── 10_impact_amplifier/
 │   │   ├── SKILL.md                       ← Post-publication acceleration
-│       ├── dissemination_plan.md
-│       └── follow_up_research_engine.md
+│   │   ├── dissemination_plan.md
+│   │   └── follow_up_research_engine.md
+│   │
+│   └── 11_interview_excellence/          ← Skill 11 (v3.3): guides, saturation,
+│       ├── SKILL.md                       ←   TA, COREQ/SRQR, trustworthiness
+│       ├── interview_guide_architect.md
+│       ├── sampling_and_saturation.md
+│       ├── conducting_masterclass.md
+│       ├── focus_group_engine.md
+│       ├── thematic_analysis_engine.md
+│       ├── other_qualitative_designs.md
+│       ├── ai_assisted_analysis.md
+│       ├── reporting_coreq.md
+│       ├── reporting_srqr.md
+│       ├── trustworthiness_audit.md
+│       ├── qualitative_data_sharing.md
+│       ├── ethics_and_consent.md
+│       └── mixed_methods_integration.md
 │
 ## 🎙️ SKILL 11: INTERVIEW EXCELLENCE (QUALITATIVE & MIXED METHODS)
 ### `skills/11_interview_excellence/SKILL.md` — added in v3.3
