@@ -27,7 +27,7 @@ institution holds a Masterclasses subscription.
 ## Pair it with
 
 - Nature's on-demand line: *Focus on Peer Review* (free) and *Publishing a Research Paper* ( [`13_nature_publishing_a_research_paper.md`](13_nature_publishing_a_research_paper.md) )
-- Nature template ( [`../templates/Nature_Family.md`](../../templates/Nature_Family.md) )
+- Nature template ( [`../../templates/Nature_Family.md`](../../templates/Nature_Family.md) )
 
 ## Sources (checked 5 Nov 2026)
 
