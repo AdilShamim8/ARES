@@ -1159,4 +1159,12 @@ For many researchers, the optimal strategy is a **hybrid**:
 
 *The rapid publication workflow is a tool, not a shortcut. It accelerates the process through strategic compression, not through cutting corners on rigor. When in doubt, slow down. A delayed publication is recoverable; a retracted publication is not.*
 
+## v3.3 note — rapid qualitative studies
+
+Rapid qualitative work (the 30-day compression applied to interviews) is legitimate in policy
+and health-services contexts, but the compression must never touch four things: ethics approval
+*before* recruiting, the piloted guide, the typed saturation claim, and the COREQ table. The
+compressed-interview protocol is
+[`QUALITATIVE_INTERVIEW_STUDY.md`](QUALITATIVE_INTERVIEW_STUDY.md) §fieldwork-log — read it
+before cutting any stage, and disclose the compression in the manuscript's limitations.
 **ARES Rapid Publication Workflow v1.0** | Part of the AI Research Excellence System
