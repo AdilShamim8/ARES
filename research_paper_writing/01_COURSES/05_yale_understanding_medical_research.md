@@ -31,7 +31,7 @@ write it up.
 ## Pair it with
 
 - CDC/TEPHINET course ( [`15_cdc_tephinet_scientific_writing.md`](15_cdc_tephinet_scientific_writing.md) )
-- The biomedical example ( [`../examples/biomedical.md`](../../examples/biomedical.md) ) for a full worked paper
+- The biomedical example ( [`../../examples/biomedical.md`](../../examples/biomedical.md) ) for a full worked paper
 
 ## Sources (checked 5 Nov 2026)
 
