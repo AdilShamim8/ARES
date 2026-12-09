@@ -31,3 +31,4 @@
 | 23 | Live workshops & abstract review | Nature Masterclasses | varies | 1–2 days |
 | 24 | GWC Science Writing workshops | UCLA | free | recorded |
 | 25 | Navigating Clinical Research | Imperial College / edX | free audit | self-paced |
+| 26 | Qualitative Research Methods | U. Amsterdam / Coursera | free audit | 8 modules · ≈29 h |
