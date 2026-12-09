@@ -1,7 +1,7 @@
 # 09 · Source verification — the library's audit trail
 
 This folder is what makes the library trustworthy rather than merely useful: every number in the
-140 files traces back to a URL read on a specific date, and the method, the URLs, the limits,
+141 files traces back to a URL read on a specific date, and the method, the URLs, the limits,
 and the upkeep rules are all written down.
 
 | # | File | What it holds |
