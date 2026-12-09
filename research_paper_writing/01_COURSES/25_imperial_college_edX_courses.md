@@ -22,7 +22,7 @@ the free-audit route on edX.
 
 ## How to use it with ARES
 
-- Pair with the biomedical example ( [`../examples/biomedical.md`](../../examples/biomedical.md) ) to see the downstream product
+- Pair with the biomedical example ( [`../../examples/biomedical.md`](../../examples/biomedical.md) ) to see the downstream product
 - Then CDC/TEPHINET ( [`15_cdc_tephinet_scientific_writing.md`](15_cdc_tephinet_scientific_writing.md) ) for drafting, and Yale ( [`05_yale_understanding_medical_research.md`](05_yale_understanding_medical_research.md) ) for evidence literacy
 
 ## Pair it with
