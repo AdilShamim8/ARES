@@ -16,5 +16,7 @@ plus, from the v3.3 release, the interview-method pair: craft (Kvale & Brinkmann
 | 07 | Style: Lessons in Clarity and Grace | Williams & Bizup | Pearson, 11th ed. | Theory of clarity |
 | 08 | Academic Writing for Graduate Students | Swales & Feak | U. Michigan Press, 3rd ed. | Genre & moves |
 
+| 09 | InterViews (2nd ed.) | Kvale & Brinkmann | SAGE, 2015 | Interview craft — the seven stages |
+| 10 | Thematic Analysis: A Practical Guide | Braun & Clarke | SAGE, 2021 (BPS Book Award) | The analysis manual — six phases as craft |
 Buy in this order: **01 → 02 or 04 → 06**. Everything else is library-loan or specialty.
 *All bibliographic facts verified 5 November 2026.*
