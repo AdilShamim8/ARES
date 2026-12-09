@@ -76,7 +76,7 @@ The steps point here on demand — you never browse these cold:
 | [`05_MENTORSHIP/`](05_MENTORSHIP/) | 5 | Humans who read your work — AuthorAID (free, LMIC), Grad Coach, The Page Doctor, Nature editor workshops, Editage Insights |
 | [`06_TOOLS/`](06_TOOLS/) | 14 | Ref-n-Write, Paperpal, SciSpace, Overleaf, Zotero + comparison matrix and a $0 stack |
 | [`07_SECTION_GUIDES/`](07_SECTION_GUIDES/) | 13 | One written guide per manuscript section, each paired to its video + ARES skill |
-| [`08_LEARNING_PATHS/`](08_LEARNING_PATHS/) | 7 | Career-stage sequences: undergraduate → master's → PhD/ECR + ESL, clinical, engineering/CS paths |
+| [`08_LEARNING_PATHS/`](08_LEARNING_PATHS/) | 8 | Career-stage sequences: undergraduate → master's → PhD/ECR + ESL, clinical, engineering/CS paths |
 | [`09_SOURCE_VERIFICATION/`](09_SOURCE_VERIFICATION/) | 4 | The audit trail: method, URL master list, limitations, update policy |
 
 ## How this library pairs with ARES
