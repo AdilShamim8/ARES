@@ -48,7 +48,7 @@
 | **5 Evaluators** | Score your manuscript 0–100 | Novelty, Rigor, Clarity, Impact, Qualitative Rigor |
 | **5 Workflows** | End-to-end pipelines with timetables | 28-week full paper, 30-day rapid, interview study |
 | **7 Templates** | Venue-exact formatting blueprints | Nature, Science, NeurIPS, IEEE… |
-| **4 Examples** | Full worked papers with real datasets | CS, biomedical, social science, interdisciplinary |
+| **5 Examples** | Full worked papers with real datasets | CS, biomedical, social science, interdisciplinary, qualitative |
 
 **In one sentence:** *you paste the master prompt into your AI assistant once, then walk through skills and evaluators like stations on an assembly line until your paper is ready for submission.*
 
