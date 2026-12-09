@@ -16,4 +16,4 @@ and the upkeep rules are all written down.
 > No claim about an external resource enters this library without having been read from the
 > live web during verification — and every profile tells you where to re-check it yourself.
 
-*Compiled 5 November 2026.*
+*Compiled 5 November 2026; wave 2 (the v3.3 interview-methods additions) verified 9 December 2026 — see the appendix in [02_url_master_list.md](02_url_master_list.md).*
