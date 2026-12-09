@@ -64,6 +64,10 @@ from. Open it whenever a step says "write" and you want the how.
 
 ## Start now
 
+*(Interview or mixed-methods study? Your route is the same 12 steps — pair them with the
+[qualitative learning path](../08_LEARNING_PATHS/08_qualitative_researchers.md) and skill 11's
+[workflow](../../workflows/QUALITATIVE_INTERVIEW_STUDY.md).)*
+
 Open [Step 1 — Set up your toolkit](step_01_set_up_your_toolkit.md). It takes one hour, and
 by the end your tools are installed and your first three papers are saved.
 
