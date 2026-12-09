@@ -77,6 +77,15 @@ MY VERDICT:        pillar
 (Practice example — this paper is invented to show the craft of note-taking, not to report a
 real study. Your five notes will be about *real* papers in *your* field.)
 
+## If your paper is qualitative
+
+Reading interview studies needs one extra habit: track the *sample logic* and the
+*trustworthiness evidence* the way you track statistics in quantitative papers. Ask of every
+qualitative paper you read: how many interviews, justified how (saturation typed as code or
+meaning? information power?), and which trustworthiness techniques carry named artifacts. The
+full toolkit is `skills/11_interview_excellence/sampling_and_saturation.md` and the
+[qualitative section guide](../07_SECTION_GUIDES/14_interviews_and_qualitative_methods.md).
+
 ## Exit test
 
 - [ ] Five notes complete, each with DESIGN, KEY FINDING (with a number), and LIMITATION
