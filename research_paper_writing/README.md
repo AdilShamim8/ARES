@@ -71,7 +71,7 @@ The steps point here on demand — you never browse these cold:
 | [`00_GETTING_STARTED/`](00_GETTING_STARTED/) | 18 | The 12 steps + orientation, quick start, glossary |
 | [`01_COURSES/`](01_COURSES/) | 25 | Structured courses & MOOCs — Stanford, École Polytechnique, UC Irvine, Lund, TUM, Yale, MIT OCW, Nature Masterclasses, Elsevier, Wiley, CDC/TEPHINET, AuthorAID, ACS, Springer Nature… |
 | [`02_VIDEO_COURSES/`](02_VIDEO_COURSES/) | 19 | The anchor **Ref-n-Write 9-video playlist** (≈195,450 views) with one study-note file per video, plus eight expert channels (and now the Gibbs interview-lecture series — see row 11) |
-| [`03_BOOKS/`](03_BOOKS/) | 8 | The canonical bookshelf — Gastel & Day 9th ed., Schimel, Alley, Wallwork, Glasman-Deal, Heard, Williams & Bizup, Swales & Feak |
+| [`03_BOOKS/`](03_BOOKS/) | 10 | The canonical bookshelf — Gastel & Day 9th ed., Schimel, Alley, Wallwork, Glasman-Deal, Heard, Williams & Bizup, Swales & Feak |
 | [`04_FREE_GUIDES/`](04_FREE_GUIDES/) | 8 | Purdue OWL, Duke, Manchester Academic Phrasebank, IEEE Author Center, Harvard, UCI, Ref-n-Write blog, Lund |
 | [`05_MENTORSHIP/`](05_MENTORSHIP/) | 5 | Humans who read your work — AuthorAID (free, LMIC), Grad Coach, The Page Doctor, Nature editor workshops, Editage Insights |
 | [`06_TOOLS/`](06_TOOLS/) | 6 | Ref-n-Write, Paperpal, SciSpace, Overleaf, Zotero + comparison matrix and a $0 stack |
