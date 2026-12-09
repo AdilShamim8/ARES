@@ -1,7 +1,9 @@
 # 03 · Books — the canonical bookshelf
 
-Eight books, one per tradition: system (Gastel & Day), story (Schimel), mechanics (Alley),
-ESL-English (Wallwork, Glasman-Deal), process (Heard), theory (Williams & Bizup, Swales & Feak).
+Ten books, one per tradition: system (Gastel & Day), story (Schimel), mechanics (Alley),
+ESL-English (Wallwork, Glasman-Deal), process (Heard), theory (Williams & Bizup, Swales & Feak) —
+plus, from the v3.3 release, the interview-method pair: craft (Kvale & Brinkmann) and analysis
+(Braun & Clarke).
 
 | # | Book | Author | Publisher / Edition | Best for |
 |:---|:---|:---|:---|:---|
