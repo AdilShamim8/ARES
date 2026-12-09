@@ -350,6 +350,7 @@ Four battle-tested end-to-end pipelines in [`workflows/`](workflows/):
 | **[Rapid Publication](workflows/RAPID_PUBLICATION.md)** | 30 days | A breakthrough result needs a priority claim without sacrificing rigor |
 | **[Interdisciplinary Innovation](workflows/INTERDISCIPLINARY.md)** | Stage-gated | Your work bridges two fields and must satisfy reviewers from both |
 | **[Replication & Extension](workflows/REPLICATION_STUDY.md)** | Stage-gated | You are replicating prior work and need pre-registration + equivalence testing |
+| **[Qualitative Interview Study](workflows/QUALITATIVE_INTERVIEW_STUDY.md)** | 10 weeks, 10 gates | Your study collects interview or focus-group data — the full pipeline from guide to COREQ |
 
 ```
 FULL PAPER (28 weeks):   Idea ──▶ Review ──▶ Design ──▶ Pre-reg ──▶ Draft ──▶ Audit ──▶ Submit
