@@ -13,4 +13,4 @@
 
 The free-first recommended stack and pairing rules are in
 [`06_tool_comparison_matrix.md`](06_tool_comparison_matrix.md).
-*Verified 5 Nov 2026.*
+*Verified 5 Nov 2026; QDA additions verified 9 Dec 2026.*
