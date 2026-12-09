@@ -20,7 +20,7 @@
 3. [The System Map (Visual Overview)](#the-system-map-visual-overview)
 4. [Beginner's Step-by-Step Guide](#beginners-step-by-step-guide)
 5. [Repository Architecture](#repository-architecture)
-6. [The 10 Research Skills](#the-10-research-skills)
+6. [The 11 Research Skills](#the-11-research-skills)
 7. [Quantitative Evaluator Suite (0–100 Rubrics)](#quantitative-evaluator-suite-0100-rubrics)
 8. [Conference-Grade Expert Paper Review (Skill 06)](#conference-grade-expert-paper-review-skill-06)
 9. [Production Workflows](#production-workflows)
