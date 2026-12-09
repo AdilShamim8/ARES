@@ -7,7 +7,7 @@ and the upkeep rules are all written down.
 | # | File | What it holds |
 |:---|:---|:---|
 | 01 | [Verification method](01_verification_method.md) | The exact procedure used on 5 Nov 2026 — platform reads, third-party corroboration, and how blocked fetches were handled |
-| 02 | [URL master list](02_url_master_list.md) | Every URL consulted, grouped by resource type — the re-checking checklist |
+| 02 | [URL master list](02_url_master_list.md) | Every URL consulted, grouped by resource type — the re-checking checklist (wave-2 appendix: the v3.3 interview-methods sources, 9 Dec 2026) |
 | 03 | [Known limitations](03_known_limitations.md) | What drifts, what was not verifiable, and the re-check schedule |
 | 04 | [Update policy](04_update_policy.md) | Quarterly maintenance pass, commit conventions, and the new-resource checklist |
 
