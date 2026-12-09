@@ -19,6 +19,7 @@ methods) joins the v3.3 release.
 | 11 | Figures & Tables | #1 | visualization_master |
 | 12 | Cover Letter | #1 | cover_letter_engine |
 | 13 | Authorship & Ethics | #1 | ethics/compliance |
+| 14 | Interviews & Qualitative Methods | — | 11_interview_excellence |
 
 Write in this order: 05 → 06 → 07 → 03 → 04 → 08 → 09 → 02 → 01 → 10/11/12/13 (question
 first, abstract and title last — the classic production order).
