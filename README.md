@@ -201,7 +201,8 @@ ARES/
 │   ├── NOVELTY_SCORE_RUBRIC.md            ← 5-axis 0–100 novelty rubric   (gate: ≥70)
 │   ├── RIGOR_RUBRIC.md                    ← 5-axis 0–100 rigor rubric     (gate: ≥75)
 │   ├── CLARITY_ANALYZER.md                ← 6-axis 0–100 clarity rubric   (gate: ≥80)
-│   └── IMPACT_PREDICTOR.md                ← 5-axis 0–100 impact predictor (gate: ≥75)
+│   ├── IMPACT_PREDICTOR.md
+│   └── QUALITATIVE_RIGOR_RUBRIC.md       ← (v3.3) Gate ≥75 for qual strands                ← 5-axis 0–100 impact predictor (gate: ≥75)
 │
 ├── workflows/                             ← End-to-end execution pipelines
 │   ├── FULL_PAPER_WORKFLOW.md             ← 28-week A-to-Z manuscript lifecycle
