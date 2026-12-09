@@ -24,7 +24,7 @@ not guided courses).
 ## How to use it with ARES
 
 - Its paragraph-logic units → `skills/05_writing_excellence/discussion_depth.md`
-- For engineering/CS authors, follow with the IEEE template ( [`../templates/IEEE.md`](../../templates/IEEE.md) )
+- For engineering/CS authors, follow with the IEEE template ( [`../../templates/IEEE.md`](../../templates/IEEE.md) )
 
 ## Pair it with
 
