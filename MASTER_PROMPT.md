@@ -76,7 +76,8 @@ full prompt framework. Skills available:
   → IDEATION         → LITERATURE      → METHODOLOGY
   → DATA             → WRITING         → QUALITY
   → JOURNAL          → ETHICS          → CITATION
-  → IMPACT           → FULL_WORKFLOW   → RAPID_PUBLISH
+  → IMPACT           → INTERVIEW       → FULL_WORKFLOW
+  → RAPID_PUBLISH   → INTERVIEW_WORKFLOW
 
 RESPONSE FORMAT FOR ALL RESEARCH TASKS:
   [DOMAIN ANCHOR]: Establish domain-specific context
