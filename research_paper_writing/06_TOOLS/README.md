@@ -8,6 +8,8 @@
 | 04 | Overleaf | Production | Free tier |
 | 05 | Zotero | Library | Free / open source |
 | 06 | Comparison matrix | — | — |
+| 07 | Qualitative analysis tools (QDA matrix) | Analysis | from ≈$5/mo |
+| 08-14 | NVivo · ATLAS.ti · MAXQDA · Quirkos · Dedoose · Delve · CoLoop | Analysis | see profiles |
 
 The free-first recommended stack and pairing rules are in
 [`06_tool_comparison_matrix.md`](06_tool_comparison_matrix.md).
