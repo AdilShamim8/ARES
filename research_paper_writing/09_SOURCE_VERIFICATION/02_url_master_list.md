@@ -73,3 +73,43 @@ each profile's Sources section; this is the union.)
 
 *(URLs abbreviated to their paths where the host is unambiguous; all were resolved over HTTPS
 on 5 November 2026.)*
+
+## Wave 2 — v3.3 additions (9 December 2026)
+
+URLs read during the v3.3 interview-excellence verification wave. DOIs were resolved via
+doi.org (HTTP status checked); pricing and course facts were read from the live pages.
+
+| Resource | URL(s) / DOIs |
+|:---|:---|
+| U. Amsterdam, Qualitative Research Methods | coursera.org/learn/qualitative-methods (module list, ratings, enrollment read via fetch) |
+| Gibbs, The Research Interview | youtube.com/user/GrahamRGibbs · playlist pages (channel + series located via search) |
+| Kvale & Brinkmann, InterViews (2nd ed.) | sagepub.com/shop/buy-a-book/interviews-3-239402 · amazon.com/dp/0761925422 |
+| Braun & Clarke, Thematic Analysis (2021) | sagepub.com/shop/buy-a-book/thematic-analysis-1-248481 · thematicanalysis.net/resources-for-ta |
+| EQUATOR Network | equator-network.org · equator-network.org/reporting-guidelines/srqr |
+| QDA pricing survey 2026 | quirkos.com/blog/post/comparing-costs-of-qualitative-analysis-software-in-2026 |
+| NVivo / Lumivero | lumivero.com/resources/blog/best-ai-tools-for-qualitative-data-analysis |
+| ATLAS.ti | atlasti.com |
+| Quirkos | quirkos.com |
+| Delve | delvetool.com (homepage pricing; /pricing 404s — priced on the homepage) |
+| CoLoop | coloop.ai · doreveal.com/blog/best-coloop-alternatives-competitors · flowres.io/coloop-alternative |
+| Dedoose | dedoose.com (price via the Quirkos survey) |
+| Guest, Bunce & Johnson 2006 | doi.org/10.1177/1525822X05279903 (302 → journals.sagepub.com) |
+| Hennink, Kaiser & Marconi 2017 | doi.org/10.1177/1049732316665344 (302) · pmc.ncbi.nlm.nih.gov/articles/PMC9359070 (abstract numbers read) |
+| Malterud, Siersma & Guassora 2016 | doi.org/10.1177/1049732315617444 (302) |
+| Saunders et al. 2018 | doi.org/10.1007/s11135-017-0574-8 (302) · pmc.ncbi.nlm.nih.gov/articles/PMC5993836 (DOI confirmed from the article itself) |
+| Kallio et al. 2016 | doi.org/10.1111/jan.13031 (302) · pubmed.ncbi.nlm.nih.gov/27221824 |
+| Braun & Clarke 2006 | doi.org/10.1191/1478088706qp063oa (302 → tandfonline.com) |
+| Nowell et al. 2017 | doi.org/10.1177/1609406917733847 (SAGE page title confirmed; direct fetch 403s to bots) |
+| Tong, Sainsbury & Craig 2007 (COREQ) | doi.org/10.1093/intqhc/mzm042 (302) · pubmed.ncbi.nlm.nih.gov/17872937 |
+| O'Brien et al. 2014 (SRQR) | doi.org/10.1097/ACM.0000000000000388 (302 → academic.oup.com) · equator-network.org/reporting-guidelines/srqr |
+| Palinkas et al. 2014 | doi.org/10.1007/s10488-013-0528-y (302) · pmc.ncbi.nlm.nih.gov/articles/PMC4012002 |
+| Charmaz 2014 / Patton 2015 / Kvale & Brinkmann 2015 / Krueger & Casey 2015 / Guba & Lincoln 1985 | SAGE + Amazon + author-site listings (richardakrueger.com/focus-group-interviewing for Krueger & Casey ISBN 978-1-4833-6524-4) |
+| UKDS Mothers Alone (SN 5072) | datacatalogue.ukdataservice.ac.uk/studies/study/5072 · DOI 10.5255/UKDA-SN-5072-1 · the 116-interview count per the secondary-analysis abstract (researchgate.net/publication/269803824) · en.wikipedia.org/wiki/Mothers_Alone |
+| UKDS qualitative hub | ukdataservice.ac.uk/learning-hub/qualitative-data · reshare.ukdataservice.ac.uk |
+| Timescapes Archive | timescapes-archive.leeds.ac.uk (data-management guidance: the 1,082-transcript corpus) |
+| Publisher AI policies | elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals · springernature.com/gp/group/ai/ai-guidance-for-researchers-editors-reviewers · wiley.com AI-use pages · ieee.org and acm.org publication-policy pages |
+| Third-party corroboration | skimle.com/blog/delve-review-2026-features-pricing-alternatives · lumivero.com 2026 AI-tools guide · pmc.ncbi.nlm.nih.gov/articles/PMC5953419 (Antes, repository guidelines) |
+
+*(Two catalogues — datacatalogue.ukdataservice.ac.uk and journals.sagepub.com — render via
+JavaScript or bot-walls; their facts were corroborated through search-indexed snippets of the
+same pages plus secondary sources, per the method in 01_verification_method.md.)*
