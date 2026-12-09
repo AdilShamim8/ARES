@@ -39,3 +39,5 @@ majority of the world's authors. **Total: ≈6 weeks flexible. All core resource
 
 ☐ Conventions course done ☐ Phrasebank used in real drafting ☐ Your top-5 recurring clarity
 flags identified and eliminated ☐ One section published-quality in English
+
+*Path resources verified against the live web 9 Dec 2026; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
