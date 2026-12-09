@@ -8,7 +8,7 @@ weeks of part-time work. Everything else in these 124 files is reference materia
 steps call on when needed. The parent repository gives you an AI operating
 system that drafts, scores, and stress-tests manuscripts; this library gives *you* the education
 to drive it well. It is a curated catalog of the world's best research-paper-writing resources —
-**25 structured courses, 19 video resources, 8 books, 8 free guides, 5 mentorship programs, and
+**27 structured courses, 19 video resources, 8 books, 8 free guides, 5 mentorship programs, and
 6 software tools** — each profiled in its own file with verified facts and a source log.
 
 ## Design principles
