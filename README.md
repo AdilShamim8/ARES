@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Compatibility-Claude%203.5%20%7C%203.7%20%7C%204-D97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Compatibility" />
   <img src="https://img.shields.io/badge/Agent%20Install-AGENT__INSTALL__PROTOCOL-7C3AED?style=for-the-badge&logo=robloxstudio&logoColor=white" alt="Agent Install Protocol" />
   <img src="https://img.shields.io/badge/Provenance-Empirical%20DOIs%20%26%20Real%20Data-10B981?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Empirical Data Provenance" />
-  <img src="https://img.shields.io/badge/Evaluators-4%20Quantitative%20Engines-7C3AED?style=for-the-badge&logo=speedtest&logoColor=white" alt="4 Evaluators" />
+  <img src="https://img.shields.io/badge/Evaluators-5%20Engines%20(4%20Quant%20%2B%201%20Qual)-7C3AED?style=for-the-badge&logo=speedtest&logoColor=white" alt="5 Evaluators" />
 </p>
 
 > **ARES is a complete AI-powered operating system for research papers** — a set of battle-tested prompts, skills, evaluators, templates, and workflows that take you from a raw idea to a submission-ready manuscript for *Nature*, *Science*, *Cell*, *NEJM*, *NeurIPS*, *ICML*, *ICLR*, *IEEE*, and *ACM*. No plugins. No setup scripts. Just Markdown files that work with any capable LLM.
