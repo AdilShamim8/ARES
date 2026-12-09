@@ -1,7 +1,7 @@
 # AI Research Excellence System (ARES)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Release-v3.0%20(October%202026)-0052CC?style=for-the-badge&logo=git&logoColor=white" alt="Release Version" />
+  <img src="https://img.shields.io/badge/Release-v3.3%20(December%202026)-0052CC?style=for-the-badge&logo=git&logoColor=white" alt="Release Version" />
   <img src="https://img.shields.io/badge/Engine-ARIA%20v3.1-4B0082?style=for-the-badge&logo=openai&logoColor=white" alt="ARIA v3.1" />
   <img src="https://img.shields.io/badge/License-MIT-28A745?style=for-the-badge&logo=open-source-initiative&logoColor=white" alt="MIT License" />
   <img src="https://img.shields.io/badge/Compatibility-Claude%203.5%20%7C%203.7%20%7C%204-D97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Compatibility" />
