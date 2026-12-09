@@ -901,4 +901,12 @@ For each strategy, verify:
 
 *Interdisciplinary research is not for the faint of heart. It requires intellectual humility (acknowledging what you don't know about the other field), methodological pluralism (respecting different standards of evidence), and persistent translation work (making your ideas accessible across boundaries). The reward is the opportunity to see connections that no single-discipline researcher can see — and to create knowledge that no single discipline could produce alone.*
 
+## v3.3 note — interdisciplinary work with a qualitative strand
+
+When one of the two fields contributes interview, ethnographic, or focus-group evidence, the
+dual-audit phase must run *both* standards: the quantitative venue's rigor rubric and the
+`evaluators/QUALITATIVE_RIGOR_RUBRIC.md` gate (≥ 75) for the qualitative strand — each strand
+keeps its own standards, and the integration is a designed join (joint display), never a merge
+by juxtaposition. The full method layer is `skills/11_interview_excellence/`, module 13 in
+particular.
 **ARES Interdisciplinary Workflow v1.0** | Part of the AI Research Excellence System
