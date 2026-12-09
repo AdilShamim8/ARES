@@ -39,3 +39,5 @@ a *repeatable personal system* — craft, reviewer instincts, publishing strateg
 ☐ Stanford certificate ☐ Peer-review certificate ☐ Two published-paper reviews written
 ☐ Mentor relationship active ☐ One manuscript through all four evaluator gates ☐ Personal
 revision checklist written in your own words
+
+*Path resources verified against the live web 9 Dec 2026; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
