@@ -53,6 +53,7 @@ Open [`AGENT_INSTALL_PROTOCOL.md`](AGENT_INSTALL_PROTOCOL.md) — the five-step 
 | Rapid publication needed | IDEATION → LITERATURE → METHODOLOGY → DATA → WRITING → QUALITY (compressed timeline) |
 | Interdisciplinary project | IDEATION (with adjacency scan focus) → LITERATURE → METHODOLOGY (cross-domain design) |
 | Replication study | IDEATION → LITERATURE → METHODOLOGY (with pre-registration emphasis) → ETHICS |
+| Interview / focus-group study | INTERVIEW (modules 1-3) → ETHICS → INTERVIEW (5, 10) → QUALITY + QUALITATIVE_RIGOR gate |
 
 ## Workflow Timelines
 
