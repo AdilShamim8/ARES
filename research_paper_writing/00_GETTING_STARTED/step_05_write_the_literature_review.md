@@ -78,6 +78,14 @@ findings* sections — that is exactly what they are for.
 Paste your two paragraphs and run `skills/02_literature_command/synthesis_engine.md`. It will
 flag summary-sentences (single-source, no comparison) that slipped through. Fix what it finds.
 
+## If your sources are qualitative studies
+
+A synthesis matrix still works — but the columns change: tradition (TA? GT? IPA?), sample and
+its justification, trustworthiness techniques, and the analytic claim. Two columns from skill 11
+make this concrete: `sampling_and_saturation.md` (what a justified N looks like) and
+`trustworthiness_audit.md` (what earned criteria look like). Reviewers of qualitative papers read
+the literature review for exactly this kind of discrimination.
+
 ## Exit test
 
 - [ ] Matrix complete for 8–10 papers, every cell filled or marked n/r
