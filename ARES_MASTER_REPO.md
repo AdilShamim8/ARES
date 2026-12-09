@@ -69,8 +69,8 @@ ARES/
 │   │   ├── bibliography_builder.md
 │   │   └── multi_format_citations.md
 │   │
-│   └── 10_impact_amplifier/
-│       ├── SKILL.md                       ← Post-publication acceleration
+│   ├── 10_impact_amplifier/
+│   │   ├── SKILL.md                       ← Post-publication acceleration
 │       ├── dissemination_plan.md
 │       └── follow_up_research_engine.md
 │
