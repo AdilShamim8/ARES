@@ -218,6 +218,13 @@ When you input `ACTIVATE: ETHICS`, the system executes a comprehensive ethics au
 
 Use the appropriate reporting checklist based on study design. These are not optional — most top journals require a completed checklist at submission.
 
+> **v3.3 — qualitative designs:** interviews and focus groups report against **COREQ** (32
+> items, Tong et al. 2007, DOI: 10.1093/intqhc/mzm042); other qualitative designs against
+> **SRQR** (21 items, O'Brien et al. 2014, DOI: 10.1097/ACM.0000000000000388). The item-location
+> tables and the choice rule are `../11_interview_excellence/reporting_coreq.md` and
+> `reporting_srqr.md`; the publisher AI-disclosure policy table is in that skill's
+> `ethics_and_consent.md`.
+
 ### E1. CONSORT — Randomized Controlled Trials
 
 **Key items (37-item checklist):**
