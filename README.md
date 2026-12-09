@@ -223,7 +223,8 @@ ARES/
 │   ├── computer_science.md                ← CS/AI: MENTOR LLM Reasoning (GSM8K, SVAMP, StrategyQA)
 │   ├── biomedical.md                      ← Biomed: CRISPR HSC Off-Target (NCT03745287, BCL11A)
 │   ├── social_science.md                  ← SocSci: Social Media Deliberation (N=1,500, DCI, DQI)
-│   └── interdisciplinary.md               ← Interdisc.: BioPhysiFold AI Drug Design (ChEMBL, PDB)
+│   ├── interdisciplinary.md               ← Interdisc.: BioPhysiFold AI Drug Design (ChEMBL, PDB)
+│   └── qualitative_interviews.md          ← (v3.3) Qualitative: Mothers Alone (UKDS SN 5072)
 │
 └── research_paper_writing/                ← Learning library: worldwide courses, videos, books,
     ├── 00_GETTING_STARTED/                ←   mentors & tools for research paper writing
