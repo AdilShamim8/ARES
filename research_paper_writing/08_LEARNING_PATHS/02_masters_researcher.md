@@ -38,3 +38,5 @@ and now needs to produce thesis-grade work or a first journal/conference submiss
 
 ☐ Stanford course finished ☐ Project-course artifacts (outline, journal choice, checklist)
 ☐ Full ARES evaluator pass (all four gates) ☐ Ethics/compliance sweep done
+
+*Path resources verified against the live web 9 Dec 2026; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
