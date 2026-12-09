@@ -57,6 +57,11 @@ Examine the manuscript across the 11 conference-caliber dimensions. **Every clai
 
 ## The Adversarial Reviewer Panel (5 Personas)
 
+> **v3.3 — qualitative strands:** when the manuscript (or a strand of it) is interview- or
+> focus-group-based, run `../../evaluators/QUALITATIVE_RIGOR_RUBRIC.md` (gate ≥ 75) *alongside*
+> this panel — the panel reviews the integrated paper; the rubric holds the qualitative strand
+> to its own standards (typed saturation, codebook, COREQ/SRQR, trustworthiness).
+
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 REVIEWER 1: THE METHODOLOGIST (Rigor, Validity & Statistical Power)
