@@ -51,6 +51,16 @@ Check your draft against the audit — mark each row pass/fail and repair every 
 | Statistics | Effect size + test assumptions? | p-values with no effect sizes anywhere |
 | Ethics | Numbers and IDs present? | "approval was obtained" with no IRB number |
 
+### Work 6.2b — If your methods are interviews or focus groups (≈20 min extra)
+
+The audit table above is quantitative; interview studies answer a parallel one: tradition and
+version named? sample justified by saturation (typed) or information power? guide piloted and
+iterated, with changes listed? transcription convention and AI use stated? codebook and
+coder-interrogation described? All six answers live in
+[guide 14](../07_SECTION_GUIDES/14_interviews_and_qualitative_methods.md) and
+`skills/11_interview_excellence/` — run the full checklist there, then the
+`evaluators/QUALITATIVE_RIGOR_RUBRIC.md` gate (≥ 75) before drafting.
+
 ### Work 6.3 — The stranger-rerun test (≈30 min)
 
 Hand the draft to a colleague (or paste it to your AI assistant with the ARES prompt loaded and
