@@ -112,7 +112,8 @@ mixed-methods integration (joint displays).
 │   ├── FULL_PAPER_WORKFLOW.md             ← Complete A→Z paper creation guide
 │   ├── RAPID_PUBLICATION.md              ← Fast-track 30-day protocol
 │   ├── INTERDISCIPLINARY.md              ← Cross-domain innovation framework
-│   └── REPLICATION_STUDY.md             ← Replication & extension protocol
+│   ├── REPLICATION_STUDY.md             ← Replication & extension protocol
+│   └── QUALITATIVE_INTERVIEW_STUDY.md    ← (v3.3) Interview study: 10 weeks, 10 gates
 │
 ├── 📝 templates/
 │   ├── Nature_Family.md                  ← Nature, Nature Medicine, etc.
