@@ -1,6 +1,6 @@
 # 01 · Courses — structured courses and MOOCs
 
-27 profiles, ordered roughly by how early you should take them. All facts verified 9 Dec 2026 (26 added this release).
+28 profiles, ordered roughly by how early you should take them. All facts verified 9 Dec 2026 (26 added this release).
 
 | # | Course | Provider | Cost | Commitment |
 |:---|:---|:---|:---|:---|
