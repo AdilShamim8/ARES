@@ -260,7 +260,7 @@ Each skill directory contains an authoritative `SKILL.md` plus specialized modul
 
 ## Quantitative Evaluator Suite (0–100 Rubrics)
 
-ARES ships a dedicated quantitative evaluation suite in [`evaluators/`](evaluators/) to audit manuscripts before submission. Every evaluator computes a weighted score out of 100 with explicit go/no-go acceptance gates:
+ARES ships a dedicated evaluation suite in [`evaluators/`](evaluators/) to audit manuscripts before submission — four quantitative rubrics plus the qualitative-rigor rubric for interview and mixed-methods work. Every evaluator computes a weighted score out of 100 with explicit go/no-go acceptance gates:
 
 ```
                   ┌───────────────────────────────┐
