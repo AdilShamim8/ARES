@@ -63,6 +63,14 @@ Make the single figure that answers your RQ at a glance, then audit it:
 Search your draft for every bare number. Attach, or note why not attachable, one of: ± spread
 (SD/CI), n, or the test statistic. "74.9" alone is a rumor; "74.9 ± 6.3, n = 32" is a result.
 
+## If your results are themes, not numbers
+
+The finding→evidence→pointer pattern still rules, but the evidence is *extracts*: every theme
+carries participant quotes with IDs, one extract per claim minimum, negative cases reported.
+Do not clean quotes into prose — elide with ellipses, never reword. The extract-to-claim rule and
+theme-naming craft are in `skills/11_interview_excellence/thematic_analysis_engine.md`; the
+reporting contract is COREQ (32 items) in `reporting_coreq.md`.
+
 ## Exit test
 
 - [ ] Three paragraphs, each following finding → evidence → pointer
