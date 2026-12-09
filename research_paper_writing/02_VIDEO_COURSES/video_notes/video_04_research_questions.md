@@ -20,7 +20,7 @@ The RQ as an engineering artifact: focused, answerable, falsifiable, and sized t
 
 ## ARES pairing
 
-- Skill prompt: `skills/05_writing_excellence/hypothesis_forge.md` — run it on the section after viewing.
+- Skill prompt: `skills/01_ideation/hypothesis_forge.md` — run it on the section after viewing.
 - Score with: `evaluators/CLARITY_ANALYZER.md` (target ≥80).
 - Deeper written guide: matching file in [`../../07_SECTION_GUIDES/`](../../07_SECTION_GUIDES/).
 
