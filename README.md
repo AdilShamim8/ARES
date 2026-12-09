@@ -254,6 +254,7 @@ Each skill directory contains an authoritative `SKILL.md` plus specialized modul
 | **08** | [Ethics & Compliance](skills/08_ethics_compliance/SKILL.md) | Guarantee integrity, transparency, IRB, and dual-use safety | `ACTIVATE: ETHICS` | Compliance Checklist, Data Management Plan (FAIR) |
 | **09** | [Citation Mastery](skills/09_citation_mastery/SKILL.md) | Engineer comprehensive, balanced, and strategic citations | `ACTIVATE: CITATION` | Citation Balance Audit, Recency & Lineage Mapping |
 | **10** | [Impact Amplifier](skills/10_impact_amplifier/SKILL.md) | Drive post-publication citations, policy translation & media | `ACTIVATE: IMPACT` | Science Communication Brief, Policy Translation Memo |
+| **11** | [Interview Excellence](skills/11_interview_excellence/SKILL.md) | Qualitative & mixed-methods studies: guides, sampling & saturation, thematic analysis, COREQ/SRQR, trustworthiness | `ACTIVATE: INTERVIEW` | Interview Guide, Saturation Plan, Codebook, COREQ Table |
 
 ---
 
