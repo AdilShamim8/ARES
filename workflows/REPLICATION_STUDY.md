@@ -1184,4 +1184,12 @@ Prediction interval: [X.XX, X.XX]
 
 *Replication is not the enemy of originality — it is its foundation. A science that cannot verify its own findings is a science built on sand. By conducting rigorous, transparent replications, you are performing one of the most important services a researcher can provide: ensuring that the knowledge we build upon is solid enough to support the structures we place on top of it.*
 
+## v3.3 note — qualitative secondary analysis
+
+The qualitative cousin of replication is secondary analysis of a deposited interview archive:
+re-analyze a real collection (e.g., UK Data Service SN 5072 — Marsden's *Mothers Alone*, 116
+interviews, count per the published secondary-analysis abstract) under a new question. The
+rules — cite the study number, read the original consent terms, justify what the collection can
+carry — are `skills/11_interview_excellence/qualitative_data_sharing.md`, and the worked model
+is `examples/qualitative_interviews.md`.
 **ARES Replication Study Workflow v1.0** | Part of the AI Research Excellence System
