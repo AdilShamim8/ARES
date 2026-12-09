@@ -68,6 +68,9 @@ reviews taught you.
 ## Exit test
 
 - [ ] Every packet checklist item confirmed against the venue's own submission page
+- [ ] Qualitative or mixed strand: the completed COREQ (or SRQR) item-location table is in the
+      packet — venues increasingly ask, and the table converts the reporting audit into routine
+      (`skills/11_interview_excellence/reporting_coreq.md`)
 - [ ] One reviewer response written in the quote → agree/contest → what-changed format
 - [ ] The waiting-period plan exists in writing, including the next paper
 
