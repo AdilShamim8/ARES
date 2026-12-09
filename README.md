@@ -207,7 +207,8 @@ ARES/
 │   ├── FULL_PAPER_WORKFLOW.md             ← 28-week A-to-Z manuscript lifecycle
 │   ├── RAPID_PUBLICATION.md               ← 30-day fast-track protocol
 │   ├── INTERDISCIPLINARY.md               ← Cross-domain translation framework
-│   └── REPLICATION_STUDY.md               ← Pre-registered replication protocol
+│   ├── REPLICATION_STUDY.md               ← Pre-registered replication protocol
+│   └── QUALITATIVE_INTERVIEW_STUDY.md     ← (v3.3) Interview study: 10 weeks, 10 gates
 │
 ├── templates/                             ← Production manuscript templates by venue
 │   ├── Nature_Family.md                   ← Nature & Nature Portfolio (2,500–4,300 words, 6–8 pages)
