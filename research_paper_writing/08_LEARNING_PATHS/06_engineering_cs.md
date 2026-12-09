@@ -38,3 +38,5 @@ conference family. **Total: ≈4 weeks. Core free.**
 
 ☐ Overleaf project running the target template ☐ Technical-English rules applied ☐ All
 evaluator gates passed ☐ Artifact availability statement drafted
+
+*Path resources verified against the live web 9 Dec 2026; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
