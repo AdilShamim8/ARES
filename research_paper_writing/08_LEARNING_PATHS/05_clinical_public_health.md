@@ -35,3 +35,5 @@ next) paper reports a clinical study, survey, or field investigation. **Total: �
 
 ☐ Evidence-literacy course done ☐ 8 CDC modules done ☐ Reporting-standard checklist applied
 ☐ Ethics sweep clean ☐ Mentor engaged
+
+*Path resources verified against the live web 9 Dec 2026; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
