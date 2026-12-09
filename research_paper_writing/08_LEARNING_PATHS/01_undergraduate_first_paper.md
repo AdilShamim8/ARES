@@ -41,3 +41,5 @@ time: ≈6 weeks part-time. All resources free.**
 
 ☐ First paper drafted with all nine parts ☐ Zotero library established ☐ Clarity ≥80 ☐ One
 course enrolled for the next level (Stanford — path 03) ☐ Phrasebank is muscle memory
+
+*Path resources verified against the live web 9 Dec 2026; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
