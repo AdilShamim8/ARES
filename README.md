@@ -294,6 +294,10 @@ ARES ships a dedicated evaluation suite in [`evaluators/`](evaluators/) to audit
 - **5 dimensions**: Theoretical Influence (25%), Method & Tool Adoption (25%), Cross-Disciplinary Diffusion (20%), Translational & Policy Utility (15%), Field-Shaping Longevity (15%).
 - **High-impact trajectory**: **≥ 75/100**.
 
+### 5. [Qualitative Rigor Rubric](evaluators/QUALITATIVE_RIGOR_RUBRIC.md)
+- **5 weighted dimensions**: Sampling & Saturation (25%), Instrument & Conduct (20%), Analytic Process & Audit Trail (25%), Trustworthiness Evidence (15%), Reporting & Provenance (15%).
+- **Gate for qualitative/mixed strands**: **≥ 75/100** — anchors: Guest 2006, Hennink 2017, Malterud 2016, Braun & Clarke 2006/2021, Tong 2007 (COREQ), O'Brien 2014 (SRQR), Nowell 2017, Guba & Lincoln 1985.
+
 ---
 
 ## Conference-Grade Expert Paper Review (Skill 06)
