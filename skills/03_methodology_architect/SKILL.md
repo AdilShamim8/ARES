@@ -34,11 +34,6 @@ When the user invokes the Methodology Architect, execute the following four-phas
 > [`../11_interview_excellence/SKILL.md`](../11_interview_excellence/SKILL.md); this skill
 > still owns the overall design logic and threat modeling.
 
-> **v3.3 — qualitative designs:** when the design is interview- or focus-group-based, the
-> detailed craft (guides, sampling by saturation/information power, trustworthiness) lives in
-> [`../11_interview_excellence/SKILL.md`](../11_interview_excellence/SKILL.md); this skill
-> still owns the overall design logic and threat modeling.
-
 **Critical Rule:** The research design must match or exceed the causal claim level. A Level 2 claim (conditional prediction) with a Level 1 design (cross-sectional survey) is unjustified. Either upgrade the design or downgrade the claim.
 
 #### 1.2 Identification Threats Assessment
