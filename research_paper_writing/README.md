@@ -68,7 +68,7 @@ The steps point here on demand — you never browse these cold:
 | Shelf | Files | What it holds |
 |:---|:---:|:---|
 | [`THE_WRITING_ROADMAP.md`](THE_WRITING_ROADMAP.md) | 1 | **The end-to-end manual** — how to write every part, sourced from the courses |
-| [`00_GETTING_STARTED/`](00_GETTING_STARTED/) | 18 | The 12 steps + orientation, quick start, glossary |
+| [`00_GETTING_STARTED/`](00_GETTING_STARTED/) | 17 | The 12 steps + orientation, quick start, glossary |
 | [`01_COURSES/`](01_COURSES/) | 28 | Structured courses & MOOCs — Stanford, École Polytechnique, UC Irvine, Lund, TUM, Yale, MIT OCW, Nature Masterclasses, Elsevier, Wiley, CDC/TEPHINET, AuthorAID, ACS, Springer Nature… |
 | [`02_VIDEO_COURSES/`](02_VIDEO_COURSES/) | 20 | The anchor **Ref-n-Write 9-video playlist** (≈195,450 views) with one study-note file per video, plus eight expert channels (and now the Gibbs interview-lecture series — see row 11) |
 | [`03_BOOKS/`](03_BOOKS/) | 10 | The canonical bookshelf — Gastel & Day 9th ed., Schimel, Alley, Wallwork, Glasman-Deal, Heard, Williams & Bizup, Swales & Feak, Kvale & Brinkmann, Braun & Clarke |
