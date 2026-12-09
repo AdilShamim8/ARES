@@ -7,6 +7,10 @@
 3. **Activate your needed skill**: "ACTIVATE: IDEATION"
 4. **Follow the structured output** → iterate from there
 
+## For AI agents (any platform)
+
+Open [`AGENT_INSTALL_PROTOCOL.md`](AGENT_INSTALL_PROTOCOL.md) — the five-step install for Claude, ChatGPT, Gemini, Cursor, or API agents, with the 11-skill activation index and the discipline rules that override defaults.
+
 ## Integration with Claude Projects
 
 1. Create a new Claude Project
