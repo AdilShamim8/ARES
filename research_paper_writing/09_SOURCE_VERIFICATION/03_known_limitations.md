@@ -44,3 +44,26 @@ Honesty about what this library cannot promise, so users know where to re-verify
 
 To re-verify a profile: open its **Sources** URLs, confirm each header-table fact, update the
 **last-verified** date, and commit with a `verify(rpw):` message.
+
+## v3.3 wave-2 limitations (9 December 2026)
+
+- **QDA pricing moves fast.** The 2026 figures (NVivo $130 student / AI $270 add-on; ATLAS.ti
+  $142; MAXQDA $114 / AI $132; Quirkos $5/mo & $69 lifetime; Delve $18/mo entry; Dedoose
+  $13/mo; CoLoop $1,500-2,700/yr) are from the August 2026 Quirkos survey plus vendor pages
+  re-read December 2026 — re-verify before any budget statement in a manuscript.
+- **Citation counts are live numbers.** Guest 44,700+; Braun & Clarke 2006 373,000+;
+  Malterud 21,697; COREQ 52,826; O'Brien 15,702; Hennink 8,571 — read from Google Scholar
+  counters via PubMed/publisher pages, December 2026. They will be stale on arrival; cite the
+  paper, not the count, in manuscripts.
+- **JS-rendered catalogues.** The UKDS data catalogue and SAGE journal pages block plain
+  fetches; SN 5072 facts were corroborated via the catalogue's search-indexed text, the
+  Wikipedia article, and the secondary-analysis abstract (the 116-interview count comes from
+  the abstract, not the catalogue page). The Nowell 2017 page title was confirmed; full-text
+  fetch was 403.
+- **The IPA anchor is deliberately unpinned.** Skill 11 module 6 anchors IPA to the repo's
+  design table rather than a specific Smith et al. edition; verify the current edition before
+  citing (the repo carries no IPA book profile yet — a known gap, not an error).
+- **CoLoop tiers are volatile.** Tier names and prices in this segment changed twice in 2026;
+  the profile carries the last verified figures with an explicit re-verify note.
+- **Publisher AI policies evolve.** The module-12 table is a routing map verified 9 Dec 2026;
+  the policy page itself is authoritative at submission time.
