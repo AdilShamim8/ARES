@@ -194,7 +194,8 @@ ARES/
 │   ├── 07_journal_strategy/               ← Venue selection & cover letter strategy
 │   ├── 08_ethics_compliance/              ← Research integrity, IRB & compliance
 │   ├── 09_citation_mastery/              ← Citation cartography & balance
-│   └── 10_impact_amplifier/               ← Post-publication dissemination & policy
+│   ├── 10_impact_amplifier/
+│   └── 11_interview_excellence/         ← Skill 11 (v3.3): qualitative & mixed methods               ← Post-publication dissemination & policy
 │
 ├── evaluators/                            ← 4 quantitative manuscript assessment engines
 │   ├── NOVELTY_SCORE_RUBRIC.md            ← 5-axis 0–100 novelty rubric   (gate: ≥70)
