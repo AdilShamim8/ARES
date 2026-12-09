@@ -40,7 +40,7 @@
 
 ## What Is ARES?
 
-**ARES = AI Research Excellence System.** It is a repository of **195+ modular Markdown documents** that turn a general-purpose AI assistant (Claude, or any capable LLM) into a disciplined research partner. Each file is a *prompt engine* with a precise job:
+**ARES = AI Research Excellence System.** It is a repository of **220+ modular Markdown documents** that turn a general-purpose AI assistant (Claude, or any capable LLM) into a disciplined research partner. Each file is a *prompt engine* with a precise job:
 
 | Layer | What it does | Example |
 |:---|:---|:---|
