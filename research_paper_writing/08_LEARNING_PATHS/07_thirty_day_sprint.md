@@ -38,3 +38,5 @@ all free.**
 ## Completion checklist
 
 ☐ All four gates green ☐ Citation audit done ☐ Compliance sweep clean ☐ Submitted on day 30
+
+*Path resources verified against the live web 9 Dec 2026; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
