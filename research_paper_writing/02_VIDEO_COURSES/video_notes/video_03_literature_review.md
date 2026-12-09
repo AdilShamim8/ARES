@@ -20,7 +20,7 @@ From reading list to argument: organizing prior work thematically, not chronolog
 
 ## ARES pairing
 
-- Skill prompt: `skills/05_writing_excellence/synthesis_engine.md` — run it on the section after viewing.
+- Skill prompt: `skills/02_literature_command/synthesis_engine.md` — run it on the section after viewing.
 - Score with: `evaluators/CLARITY_ANALYZER.md` (target ≥80).
 - Deeper written guide: matching file in [`../../07_SECTION_GUIDES/`](../../07_SECTION_GUIDES/).
 
