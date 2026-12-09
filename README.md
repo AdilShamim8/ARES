@@ -46,7 +46,7 @@
 | **1 Master Prompt** | Installs the "ARIA" cognitive engine | `MASTER_PROMPT.md` |
 | **11 Skills** | Executed one at a time, on command | Ideation, Writing, Quality Fortress, Interview Excellence… |
 | **5 Evaluators** | Score your manuscript 0–100 | Novelty, Rigor, Clarity, Impact, Qualitative Rigor |
-| **4 Workflows** | End-to-end pipelines with timetables | 28-week full paper, 30-day rapid |
+| **5 Workflows** | End-to-end pipelines with timetables | 28-week full paper, 30-day rapid, interview study |
 | **7 Templates** | Venue-exact formatting blueprints | Nature, Science, NeurIPS, IEEE… |
 | **4 Examples** | Full worked papers with real datasets | CS, biomedical, social science, interdisciplinary |
 
