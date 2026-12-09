@@ -886,4 +886,13 @@ RATIONALE: [why this change improves the paper]
 
 *This workflow is designed to be adapted, not followed rigidly. Adjust timelines, add phases, or compress steps based on your specific research context. The key principle: quality gates must be respected even if timelines shift.*
 
+## v3.3 note — qualitative and mixed-methods papers
+
+If the study collects interview or focus-group data, do not run this workflow's quantitative
+phases unchanged. The dedicated pipeline is
+[`QUALITATIVE_INTERVIEW_STUDY.md`](QUALITATIVE_INTERVIEW_STUDY.md): same stage-gate philosophy,
+qualitative standards — guides piloted before fieldwork (Kallio), sampling justified by typed
+saturation or information power, reflexive TA with a codebook, COREQ/SRQR tables in the packet,
+and the `evaluators/QUALITATIVE_RIGOR_RUBRIC.md` gate (≥ 75) replacing the quantitative rigor
+gate for the qualitative strand. Mixed designs run both rubrics and gate on the lower score.
 **ARES Full Paper Workflow v1.0** | Part of the AI Research Excellence System
