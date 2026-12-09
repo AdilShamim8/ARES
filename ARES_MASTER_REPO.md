@@ -74,6 +74,24 @@ ARES/
 │       ├── dissemination_plan.md
 │       └── follow_up_research_engine.md
 │
+## 🎙️ SKILL 11: INTERVIEW EXCELLENCE (QUALITATIVE & MIXED METHODS)
+### `skills/11_interview_excellence/SKILL.md` — added in v3.3
+
+**PURPOSE:** The complete qualitative pipeline — from "we should interview some people" to a
+COREQ-complete, gate-passing manuscript. 13 modules: interview guide architect (Kallio),
+sampling & saturation (Guest 12; Hennink 9/16-24; Malterud information power), conducting
+masterclass (Kvale & Brinkmann), focus groups (Krueger & Casey), reflexive thematic analysis
+(Braun & Clarke six phases + codebook), design routing (GT/IPA/DA/ethnography, Charmaz),
+AI-assisted analysis with the 2026 tool landscape and disclosure rules, COREQ (32 items),
+SRQR (21 items), trustworthiness (Guba & Lincoln four criteria), data sharing (Timescapes;
+UKDS SN 5072), ethics & consent (the eight interview-specific items + publisher AI policies),
+mixed-methods integration (joint displays).
+
+**ACTIVATION:** `ACTIVATE: INTERVIEW` · **GATE:** `evaluators/QUALITATIVE_RIGOR_RUBRIC.md` ≥ 75
+**WORKFLOW:** `workflows/QUALITATIVE_INTERVIEW_STUDY.md` — 10 weeks, 10 stage-gates
+**EXEMPLAR:** `examples/qualitative_interviews.md` — real archive data (UKDS SN 5072,
+116 Marsden interviews, count per the published secondary-analysis abstract)
+
 ├── 🔄 workflows/
 │   ├── FULL_PAPER_WORKFLOW.md             ← Complete A→Z paper creation guide
 │   ├── RAPID_PUBLICATION.md              ← Fast-track 30-day protocol
