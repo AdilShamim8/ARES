@@ -26,7 +26,7 @@ publisher-taught free mini-course on that route, from the house that runs LNCS a
 ## Pair it with
 
 - Springer author tutorials ( [`18_springer_nature_author_tutorials.md`](18_springer_nature_author_tutorials.md) )
-- Springer template ( [`../templates/Springer.md`](../../templates/Springer.md) ) for the article track
+- Springer template ( [`../../templates/Springer.md`](../../templates/Springer.md) ) for the article track
 
 ## Sources (checked 5 Nov 2026)
 
