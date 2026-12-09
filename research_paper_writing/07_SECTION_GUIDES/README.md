@@ -1,7 +1,8 @@
 # 07 · Section guides — one per manuscript part
 
-Thirteen mini-guides in manuscript order, each pairing a Ref-n-Write video, the matching Wiley
-course module, and the ARES skill that enforces the standard.
+Fourteen mini-guides in manuscript order, each pairing a Ref-n-Write video, the matching Wiley
+course module, and the ARES skill that enforces the standard. Guide 14 (interviews & qualitative
+methods) joins the v3.3 release.
 
 | # | Section | Video | ARES skill |
 |:---|:---|:---|:---|
