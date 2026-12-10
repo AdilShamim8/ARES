@@ -31,6 +31,11 @@ majority of the world's authors. **Total: ≈6 weeks flexible. All core resource
   (or **Glasman-Deal** for section anatomy —
   [`../03_BOOKS/05_glasman_deal_science_research_writing.md`](../03_BOOKS/05_glasman_deal_science_research_writing.md))
 - **Paperpal** free tier as the last-pass polish — [`../06_TOOLS/02_paperpal.md`](../06_TOOLS/02_paperpal.md)
+- **Writefull** — the polish tool whose models are trained on journal articles (so the register
+  corrections are academic, not generic), with an Overleaf channel if you write LaTeX —
+  [`../06_TOOLS/26_writefull.md`](../06_TOOLS/26_writefull.md)
+- **Jenni** if you want autocomplete help while drafting — but every sentence it suggests is
+  yours to accept or reject — [`../06_TOOLS/25_jenni.md`](../06_TOOLS/25_jenni.md)
 - ARES pairing: every drafted section → `evaluators/CLARITY_ANALYZER.md`; treat its flags as
   your personal ESL error pattern list — they converge, and that convergence *is* your
   individual study plan

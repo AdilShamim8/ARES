@@ -42,6 +42,12 @@ strand. **Total: ≈4 weeks. All free.**
   then the Quality Fortress panel
 - Worked example on a real deposited dataset (UKDS SN 5072, 116 interviews):
   [`../../examples/qualitative_interviews.md`](../../examples/qualitative_interviews.md)
+- Tools when you need them: the QDA shelf (NVivo → Quirkos by budget) in
+  [`../06_TOOLS/07_qualitative_analysis_tools.md`](../06_TOOLS/07_qualitative_analysis_tools.md);
+  for the AI-first repositories, start with the free tiers — Marvin and Powerdrill
+  ([`../06_TOOLS/28_marvin.md`](../06_TOOLS/28_marvin.md),
+  [`../06_TOOLS/29_powerdrill.md`](../06_TOOLS/29_powerdrill.md)) — and obey the permission
+  table in `ai_assisted_analysis.md` (module 7): AI suggests, you decide, the manuscript says so
 
 ## Completion checklist
 
