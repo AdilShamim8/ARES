@@ -498,4 +498,4 @@ BIAS IDENTIFIED IN YOUR STUDY
 
 ---
 
-*Last updated: October 2026 | ARES v3.0 | Skill 08: Ethics & Compliance*
+*Last updated: December 2026 | ARES v3.3 | Skill 08: Ethics & Compliance*
