@@ -4,7 +4,7 @@
 |:---|:---|
 | **Developer** | Cactus Communications (Editage family) |
 | **URL** | <https://paperpal.com> (researcher plans: <https://paperpal.com/paperpal-for-researchers>) |
-| **Cost** | Freemium — free tier with usage limits; paid plans for heavier use (site lists current pricing) |
+| **Cost (Dec 2026)** | Freemium — Free (200 language edits/month, 5 daily uses of paraphrase/trim/translate/AI review, PDF chat 5 files/mo); Prime $25/mo or $12/mo billed annually ($144/yr; 20,000 grammar/consistency edits, 10,000-word plagiarism checks, 25,000-word AI detection, 500 monthly tool uses); Pro $59/mo or $29/mo billed annually ($348/yr; unlimited editing and AI detection, 30,000-word plagiarism, submission-readiness checks for journals/theses/clinical documents). Prices verified Sept–Dec 2026 |
 | **Platform** | Web app; Word add-in; submission-readiness checks |
 
 ## What it covers
@@ -31,7 +31,8 @@ journal compliance) rather than generic prose. Its AI-text-detection feature als
 - Researcher.Life Upskill ( [`../01_COURSES/19_researcher_life_upskill.md`](../01_COURSES/19_researcher_life_upskill.md) ) — same family
 - SciSpace ( [`03_scispace.md`](03_scispace.md) ) — literature-side counterpart
 
-## Sources (checked 5 Nov 2026)
+## Sources (checked 10 Dec 2026)
 
 - <https://paperpal.com> — feature suite
 - <https://paperpal.com/paperpal-for-researchers> — researcher positioning
+- Third-party tier breakdowns (Sept 2026 reviews; re-checked 10 Dec 2026) — Free 200 edits/mo, Prime $12/mo annual, Pro $29/mo annual with exact word allowances
