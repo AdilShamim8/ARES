@@ -21,6 +21,11 @@ Beginner papers fail in two predictable places long before a reviewer judges the
    bank (**University of Manchester Academic Phrasebank**, free) that hands you the sanctioned
    phrasing for every rhetorical move.
 
+Two optional free tiers from the December 2026 tools wave extend the toolkit later —
+**Consensus** for question-level literature checks (free tier) and **Connected Papers** for a
+visual map of a field around one paper (5 free graphs/month), both profiled in
+[`../06_TOOLS/`](../06_TOOLS/) — see the tools README's "which layer do you need" table.
+
 Setting these up *first* means every later step produces clean artifacts automatically.
 
 ## What you will do
