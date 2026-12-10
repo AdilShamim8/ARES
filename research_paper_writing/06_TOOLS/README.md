@@ -37,7 +37,7 @@ the corpus for you — plus the **AI-first interview platforms**.
 - **Doing a literature review**: discovery with 18/19/20 → screening with 16 or 21 → claims-checking with 17/22
 - **Systematic review with an audit trail**: 21 (free) → 23 (Cochrane-grade) → 24 (regulatory)
 - **Interview study**: QDA from 08-14, repository/first-pass from 27-29 — the permission table in
-  [`../../../skills/11_interview_excellence/ai_assisted_analysis.md`](../../../skills/11_interview_excellence/ai_assisted_analysis.md) governs every AI use
+  [`../../skills/11_interview_excellence/ai_assisted_analysis.md`](../../skills/11_interview_excellence/ai_assisted_analysis.md) governs every AI use
 
 The free-first recommended stack and pairing rules are in
 [`06_tool_comparison_matrix.md`](06_tool_comparison_matrix.md).
