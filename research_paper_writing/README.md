@@ -94,4 +94,4 @@ procedure and full URL list live in
 [`09_SOURCE_VERIFICATION/`](09_SOURCE_VERIFICATION/). Practice examples inside the step files
 are hypothetical and labeled as such — they demonstrate craft, never report findings.
 
-*Part of the [AI Research Excellence System (ARES)](../README.md) v3.2.*
+*Part of the [AI Research Excellence System (ARES)](../README.md) v3.3.*

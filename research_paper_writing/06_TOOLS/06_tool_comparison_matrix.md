@@ -7,7 +7,7 @@
 | [SciSpace](03_scispace.md) | Literature | Freemium | Search & comprehension over 280M+ papers; write-with-citations | Final polish |
 | [Overleaf](04_overleaf.md) | Production | Free tier | Collaborative LaTeX with venue templates | Reference management |
 | [Zotero](05_zotero.md) | Library | Free/OSS | Collect → organize → cite → share; BibTeX export | Drafting prose |
-| ARES (parent repo) | Pipeline | Free (MIT) | 10 skills, 4 evaluators, 7 templates, 4 workflows — discipline end-to-end | Surface grammar fixes |
+| ARES (parent repo) | Pipeline | Free (MIT) | 11 skills, 5 evaluators, 7 templates, 5 workflows — discipline end-to-end | Surface grammar fixes |
 
 ## The recommended stack (free-first)
 
