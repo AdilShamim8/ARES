@@ -31,6 +31,12 @@ strand. **Total: ≈4 weeks. All free.**
   `sampling_and_saturation.md` (Guest 2006; Hennink 2017; Malterud 2016)
 - Ethics: `ethics_and_consent.md` — the eight interview-specific consent
   items, filed **before** recruiting
+- Recruit through the sampling module's tooling section: Prolific for a
+  panel sample (33.3% academic fee, $12/hr pay floor —
+  [`../06_TOOLS/32_prolific.md`](../06_TOOLS/32_prolific.md)) or your own
+  channels for fieldwork; and plan transcription now — local Whisper keeps
+  consent-sensitive audio on your machine
+  ([`../06_TOOLS/33_whisper.md`](../06_TOOLS/33_whisper.md))
 
 ## Week 4 — Analysis, reporting, gate (≈6 h)
 
