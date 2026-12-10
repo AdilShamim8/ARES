@@ -139,6 +139,8 @@ Not all citations are equal. Each reference in your bibliography serves a specif
 
 10. **Ensure citation accuracy**. Verify author names, year, journal, volume, pages. Incorrect citations erode credibility.
 
+11. **Check how the field cites what you cite**. Before submission, run load-bearing references through a Smart-Citation service (Scite) and read the supporting/contrasting split — a claim resting on a contradicted citation is a rejection opening. `research_paper_writing/06_TOOLS/22_scite.md` profiles the tool.
+
 ### What NOT to Do
 
 1. **❌ Don't over-cite yourself**. Self-citation rates above 15–20% raise red flags. Most fields consider 5–10% self-citation normal.

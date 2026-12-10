@@ -359,7 +359,7 @@ Use when the review aims to map evidence onto a theoretical or conceptual framew
 |----------|---------|
 | Personnel | 1 lead reviewer, 1 second reviewer, 1 information specialist (optional), 1 statistician (if meta-analysis) |
 | Database access | Institutional subscriptions required |
-| Software | Covidence or Rayyan (screening), RevMan or R (meta-analysis), GRADEpro (certainty) |
+| Software | Rayyan (free screening) or Covidence (Cochrane-grade) or Elicit (AI screening at scale), RevMan or R (meta-analysis), GRADEpro (certainty) |
 | Studies to screen | Expect 500–10,000 initial results; 50–200 full-text reviews; 10–50 included studies |
 | Budget (if applicable) | $0 (if all personnel are salaried) to $15,000+ (if hiring dedicated reviewers) |
 
