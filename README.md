@@ -230,14 +230,14 @@ ARES/
 │
 └── research_paper_writing/                ← Learning library: worldwide courses, videos, books,
     ├── 00_GETTING_STARTED/                ←   mentors & tools for research paper writing
-    ├── 01_COURSES/                        ←   25 verified course profiles (Stanford, École
+    ├── 01_COURSES/                        ←   28 verified course profiles (Stanford, École
     ├── 02_VIDEO_COURSES/                  ←   Polytechnique, Nature, Elsevier, Wiley, CDC…)
-    ├── 03_BOOKS/                          ←   8 canonical books (Gastel & Day, Schimel…)
-    ├── 04_FREE_GUIDES/                    ←   8 free guides (Purdue OWL, Phrasebank…)
+    ├── 03_BOOKS/                          ←   10 canonical books (Gastel & Day, Schimel…)
+    ├── 04_FREE_GUIDES/                    ←   9 free guides (Purdue OWL, Phrasebank…)
     ├── 05_MENTORSHIP/                     ←   5 mentorship programs (AuthorAID…)
-    ├── 06_TOOLS/                          ←   6 software tools + comparison matrix
-    ├── 07_SECTION_GUIDES/                 ←   13 manuscript-section guides
-    ├── 08_LEARNING_PATHS/                 ←   7 career-stage learning paths
+    ├── 06_TOOLS/                          ←   14 software tools + comparison matrix
+    ├── 07_SECTION_GUIDES/                 ←   14 manuscript-section guides
+    ├── 08_LEARNING_PATHS/                 ←   8 career-stage learning paths
     └── 09_SOURCE_VERIFICATION/            ←   audit trail: how every fact was verified
 ```
 
@@ -419,14 +419,14 @@ ARES automates the production of papers; the [`research_paper_writing/`](researc
 
 | Folder | Files | Highlights |
 |:---|:---:|:---|
-| [`01_COURSES/`](research_paper_writing/01_COURSES/) | 25 | Stanford *Writing in the Sciences* (4.9★, 9,859 reviews), École Polytechnique project course, UC Irvine specialization, Nature Masterclasses, Elsevier/Wiley academies, CDC/TEPHINET, MIT OCW, AuthorAID/Rising Scholars |
-| [`02_VIDEO_COURSES/`](research_paper_writing/02_VIDEO_COURSES/) | 19 | The **Ref-n-Write 9-video playlist** (the library's anchor, with one study-note file per video) + 6 expert channels recommended by university writing centers |
-| [`03_BOOKS/`](research_paper_writing/03_BOOKS/) | 8 | Gastel & Day 9th ed., Schimel, Alley, Wallwork, Glasman-Deal, Heard, Williams & Bizup, Swales & Feak |
-| [`04_FREE_GUIDES/`](research_paper_writing/04_FREE_GUIDES/) | 8 | Purdue OWL, Duke Graduate School, Manchester Academic Phrasebank, IEEE Author Center |
+| [`01_COURSES/`](research_paper_writing/01_COURSES/) | 28 | Stanford *Writing in the Sciences* (4.9★, 9,859 reviews), École Polytechnique project course, UC Irvine specialization, Nature Masterclasses, Elsevier/Wiley academies, CDC/TEPHINET, MIT OCW, AuthorAID/Rising Scholars |
+| [`02_VIDEO_COURSES/`](research_paper_writing/02_VIDEO_COURSES/) | 20 | The **Ref-n-Write 9-video playlist** (the library's anchor, with one study-note file per video) + expert channels recommended by university writing centers, incl. the Gibbs interview-lecture series |
+| [`03_BOOKS/`](research_paper_writing/03_BOOKS/) | 10 | Gastel & Day 9th ed., Schimel, Alley, Wallwork, Glasman-Deal, Heard, Williams & Bizup, Swales & Feak, Kvale & Brinkmann, Braun & Clarke |
+| [`04_FREE_GUIDES/`](research_paper_writing/04_FREE_GUIDES/) | 9 | Purdue OWL, Duke Graduate School, Manchester Academic Phrasebank, IEEE Author Center, EQUATOR Network |
 | [`05_MENTORSHIP/`](research_paper_writing/05_MENTORSHIP/) | 5 | AuthorAID (free, LMIC), Grad Coach, The Page Doctor, Nature editor workshops, Editage Insights |
-| [`06_TOOLS/`](research_paper_writing/06_TOOLS/) | 6 | Ref-n-Write, Paperpal, SciSpace, Overleaf, Zotero + comparison matrix |
-| [`07_SECTION_GUIDES/`](research_paper_writing/07_SECTION_GUIDES/) | 13 | One guide per manuscript section, each paired to its video + ARES skill |
-| [`08_LEARNING_PATHS/`](research_paper_writing/08_LEARNING_PATHS/) | 7 | Undergraduate → PhD/ECR → specialist paths (ESL, clinical, engineering) + 30-day sprint |
+| [`06_TOOLS/`](research_paper_writing/06_TOOLS/) | 14 | Ref-n-Write, Paperpal, SciSpace, Overleaf, Zotero + comparison matrix, and the 2026 QDA shelf (NVivo, ATLAS.ti, MAXQDA, Quirkos, Dedoose, Delve, CoLoop) |
+| [`07_SECTION_GUIDES/`](research_paper_writing/07_SECTION_GUIDES/) | 14 | One guide per manuscript section, each paired to its video + ARES skill, incl. interviews & qualitative methods |
+| [`08_LEARNING_PATHS/`](research_paper_writing/08_LEARNING_PATHS/) | 8 | Undergraduate → PhD/ECR → specialist paths (ESL, clinical, engineering, qualitative) + 30-day sprint |
 
 Start with [`research_paper_writing/README.md`](research_paper_writing/README.md) — its "ten fastest picks" gets you moving in under an hour.
 
