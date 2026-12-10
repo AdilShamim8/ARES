@@ -184,6 +184,12 @@ For the most complete picture, run both co-citation and bibliographic coupling a
 | **Gephi** | General network analysis; highly customizable visualizations; supports various layout algorithms; open-source | Not bibliometric-specific; requires manual data preparation; large networks can be slow |
 | **Bibliometrix (R)** | Fully programmable; integrates with R ecosystem; reproducible analyses; comprehensive bibliometric functions | Requires R programming knowledge; visualization quality depends on user skill |
 | **Python (NetworkX + Matplotlib/Plotly)** | Maximum flexibility; integrates with data science workflows; supports custom analyses | Requires significant programming; no built-in bibliometric functions |
+| **Connected Papers** | Zero-setup similarity graph from one seed paper; Prior/Derivative Works views (free tier: 5 graphs/month) | Similarity-sampled, not citation-complete; no export into analytic pipelines |
+| **Inciteful** | Free network analysis from seeds or BibTeX/Zotero; two-seed Literature Connector finds bridge papers between fields | Plain interface; small-project pace of development |
+| **ResearchRabbit** | Multi-seed collection mapping (up to 50 seeds free); discovery around a whole corpus | Discovery only — no analytic metrics like burst or centrality |
+
+Profiles with verified pricing for the last three rows live in the library:
+`research_paper_writing/06_TOOLS/18_connected_papers.md`, `19_inciteful.md`, `20_researchrabbit.md`.
 
 ### 4.3 Visualization Design Principles
 
