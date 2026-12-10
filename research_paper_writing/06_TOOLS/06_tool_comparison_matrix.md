@@ -35,8 +35,9 @@
 For a systematic review, insert between steps 1–2: Elicit or Rayyan for screening,
 Scite for the contradiction check before gate-checking.
 
-For an interview study, step 3 becomes: QDA tool from 08-14 + a repository/first-pass
-tool from 27-29, all governed by the skill-11 permission table and disclosure paragraph.
+For an interview study, step 3 becomes: recruit with Prolific (32) → transcribe with local
+Whisper (33) or a QDA add-on → QDA tool from 08-14 + a repository/first-pass tool from
+27-29, all governed by the skill-11 permission table and disclosure paragraph.
 
 Total cost of the recommended stack: **$0**. Every paid upgrade is optional throughput, not
 capability.
