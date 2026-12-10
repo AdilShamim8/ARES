@@ -24,7 +24,7 @@ Of the AI writing assistants, Jenni's design philosophy matches ARES's: autocomp
 ## Pair it with
 
 - Paperpal ([`02_paperpal.md`](02_paperpal.md)) — submission-readiness checks on the other side of drafting
-- Writefull ([`25_writefull.md`](25_writefull.md)) — language feedback trained on journal articles
+- Writefull ([`26_writefull.md`](26_writefull.md)) — language feedback trained on journal articles
 - The writing-excellence skill (`../../../skills/05_writing_excellence/SKILL.md`)
 
 ## Sources (checked 10 Dec 2026)
