@@ -74,7 +74,7 @@ The steps point here on demand — you never browse these cold:
 | [`03_BOOKS/`](03_BOOKS/) | 10 | The canonical bookshelf — Gastel & Day 9th ed., Schimel, Alley, Wallwork, Glasman-Deal, Heard, Williams & Bizup, Swales & Feak, Kvale & Brinkmann, Braun & Clarke |
 | [`04_FREE_GUIDES/`](04_FREE_GUIDES/) | 9 | Purdue OWL, Duke, Manchester Academic Phrasebank, IEEE Author Center, Harvard, UCI, Ref-n-Write blog, Lund, EQUATOR Network |
 | [`05_MENTORSHIP/`](05_MENTORSHIP/) | 5 | Humans who read your work — AuthorAID (free, LMIC), Grad Coach, The Page Doctor, Nature editor workshops, Editage Insights |
-| [`06_TOOLS/`](06_TOOLS/) | 14 | Ref-n-Write, Paperpal, SciSpace, Overleaf, Zotero + comparison matrix and a $0 stack |
+| [`06_TOOLS/`](06_TOOLS/) | 28 | Ref-n-Write, Paperpal, SciSpace, Overleaf, Zotero + comparison matrix and a $0 stack |
 | [`07_SECTION_GUIDES/`](07_SECTION_GUIDES/) | 14 | One written guide per manuscript section, each paired to its video + ARES skill |
 | [`08_LEARNING_PATHS/`](08_LEARNING_PATHS/) | 8 | Career-stage sequences: undergraduate → master's → PhD/ECR + ESL, clinical, engineering/CS paths |
 | [`09_SOURCE_VERIFICATION/`](09_SOURCE_VERIFICATION/) | 4 | The audit trail: method, URL master list, limitations, update policy |

@@ -40,7 +40,7 @@
 
 ## What Is ARES?
 
-**ARES = AI Research Excellence System.** It is a repository of **220+ modular Markdown documents** that turn a general-purpose AI assistant (Claude, or any capable LLM) into a disciplined research partner. Each file is a *prompt engine* with a precise job:
+**ARES = AI Research Excellence System.** It is a repository of **230+ modular Markdown documents** that turn a general-purpose AI assistant (Claude, or any capable LLM) into a disciplined research partner. Each file is a *prompt engine* with a precise job:
 
 | Layer | What it does | Example |
 |:---|:---|:---|
@@ -415,7 +415,7 @@ Every empirical number in ARES is traceable to a public dataset, registry, or pu
 
 ## The Research Paper Writing Learning Library
 
-ARES automates the production of papers; the [`research_paper_writing/`](research_paper_writing/) folder educates the person driving it — **beginner-first, built around two documents**: [`THE_WRITING_ROADMAP.md`](research_paper_writing/THE_WRITING_ROADMAP.md), the end-to-end manual for how to write every part of a paper (every rule taken from the verified courses, videos, and books, with sources named), and the [12-step program](research_paper_writing/00_GETTING_STARTED/00_START_HERE.md) — twelve steps across three phases (Foundations → Write the paper → Finish and submit), eight weeks part-time, each step with hands-on exercises, fill-in templates, and an exit test that gates the next step. Behind them sits a worldwide reference library of **141 files** — every course rating, module count, price, and subscriber figure read from the live web on **5 November 2026** and documented in a full verification audit trail ([`research_paper_writing/09_SOURCE_VERIFICATION/`](research_paper_writing/09_SOURCE_VERIFICATION/)).
+ARES automates the production of papers; the [`research_paper_writing/`](research_paper_writing/) folder educates the person driving it — **beginner-first, built around two documents**: [`THE_WRITING_ROADMAP.md`](research_paper_writing/THE_WRITING_ROADMAP.md), the end-to-end manual for how to write every part of a paper (every rule taken from the verified courses, videos, and books, with sources named), and the [12-step program](research_paper_writing/00_GETTING_STARTED/00_START_HERE.md) — twelve steps across three phases (Foundations → Write the paper → Finish and submit), eight weeks part-time, each step with hands-on exercises, fill-in templates, and an exit test that gates the next step. Behind them sits a worldwide reference library of **144 files** — every course rating, module count, price, and subscriber figure read from the live web on **5 November 2026** and documented in a full verification audit trail ([`research_paper_writing/09_SOURCE_VERIFICATION/`](research_paper_writing/09_SOURCE_VERIFICATION/)).
 
 | Folder | Files | Highlights |
 |:---|:---:|:---|
@@ -424,7 +424,7 @@ ARES automates the production of papers; the [`research_paper_writing/`](researc
 | [`03_BOOKS/`](research_paper_writing/03_BOOKS/) | 10 | Gastel & Day 9th ed., Schimel, Alley, Wallwork, Glasman-Deal, Heard, Williams & Bizup, Swales & Feak, Kvale & Brinkmann, Braun & Clarke |
 | [`04_FREE_GUIDES/`](research_paper_writing/04_FREE_GUIDES/) | 9 | Purdue OWL, Duke Graduate School, Manchester Academic Phrasebank, IEEE Author Center, EQUATOR Network |
 | [`05_MENTORSHIP/`](research_paper_writing/05_MENTORSHIP/) | 5 | AuthorAID (free, LMIC), Grad Coach, The Page Doctor, Nature editor workshops, Editage Insights |
-| [`06_TOOLS/`](research_paper_writing/06_TOOLS/) | 14 | Ref-n-Write, Paperpal, SciSpace, Overleaf, Zotero + comparison matrix, and the 2026 QDA shelf (NVivo, ATLAS.ti, MAXQDA, Quirkos, Dedoose, Delve, CoLoop) |
+| [`06_TOOLS/`](research_paper_writing/06_TOOLS/) | 28 | Ref-n-Write, Paperpal, SciSpace, Overleaf, Zotero + comparison matrix, the 2026 QDA shelf (NVivo, ATLAS.ti, MAXQDA, Quirkos, Dedoose, Delve, CoLoop), and the Dec 2026 AI additions (Elicit, Consensus, Connected Papers, Inciteful, ResearchRabbit, Rayyan, Scite, Covidence, DistillerSR, Jenni, Writefull, Looppanel, Marvin, Powerdrill) |
 | [`07_SECTION_GUIDES/`](research_paper_writing/07_SECTION_GUIDES/) | 14 | One guide per manuscript section, each paired to its video + ARES skill, incl. interviews & qualitative methods |
 | [`08_LEARNING_PATHS/`](research_paper_writing/08_LEARNING_PATHS/) | 8 | Undergraduate → PhD/ECR → specialist paths (ESL, clinical, engineering, qualitative) + 30-day sprint |
 
