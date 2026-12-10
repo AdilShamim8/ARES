@@ -113,3 +113,28 @@ doi.org (HTTP status checked); pricing and course facts were read from the live 
 *(Two catalogues — datacatalogue.ukdataservice.ac.uk and journals.sagepub.com — render via
 JavaScript or bot-walls; their facts were corroborated through search-indexed snippets of the
 same pages plus secondary sources, per the method in 01_verification_method.md.)*
+
+## Wave 3 — v3.4 tools additions (10 December 2026)
+
+| Source | URL (read 10 Dec 2026) |
+|:---|:---|
+| Elicit pricing | elicit.com/pricing (tier cards read directly: Free / Pro $49 user/mo annual / Scale $229 / Enterprise; 138M+ corpus) |
+| Consensus plans | help.consensus.app/en/articles/10087865-subscription-plans (five-tier table); consensus.app/pricing renders client-side — noted as a limitation |
+| Scite API plans | docs.scite.ai/pricing-and-plans (Basic $20/mo $144/yr 250 MCP credits; Pro $50/mo $480/yr 2,500 credits; scite.ai/pricing renders client-side) |
+| Connected Papers pricing | connectedpapers.com/pricing (JS-rendered; prices corroborated via thephdplace.com/tools/compare/connected-papers-vs-inciteful, checked Nov 2026: free 5 graphs/mo, Academic $6/mo, Business $20/mo annually billed) |
+| Inciteful | thephdplace.com compare page (free, BibTeX/Zotero import, Literature Connector) · academianote.site/en/connected-papers (Prior/Derivative Works mechanics) |
+| ResearchRabbit | researchrabbit.ai/pricing (Free 320M+ articles, 50 seeds; RR+ $10/mo annual US/UK/CA, $12.50 monthly; Institution custom) |
+| Rayyan / Covidence / DistillerSR | casrai.org/compare/covidence-vs-rayyan-vs-distillersr (free core / Cochrane recommendation / 21 CFR Part 11 audit alignment) |
+| Jenni | jenni.ai/pricing (Free 10 autocompletes/day; Plus $12/mo; Pro $29/mo — full tier limits read directly) |
+| Writefull | writefull.com + writefull.com/for-publishers (product line; individual prices render client-side) |
+| Paperpal | paperpal.com/pricing (JS-rendered; tiers corroborated via hyperwriteai.com/articles/paperpal-pricing, Sept 2026 re-check: Free 200 edits/mo, Prime $12/mo annual, Pro $29/mo annual) |
+| SciSpace | zemith.com/en/learn/scispace-pricing (Basic free 100 credits; Premium $20/mo $144/yr; Advanced $90/mo; Max $200/mo; checked 18 Nov 2026) · scispace.com/guides/credits-pricing-guide (reset rules) |
+| AI-first interview platforms | powerdrill.ai/blog/best-ai-tools-for-qualitative-data-analysis (10-tool comparison, Dec 2026: Looppanel Solo $49/mo Team $395/mo; Dovetail Bronze $4,800/yr + 15¢ credits; Marvin free tier, paid unpublished; Condens Lite $15/mo Business $500/mo; Powerdrill Bloom free 1,000 daily credits, Pro ~$13/mo) · heymarvin.com/resources/qualitative-insights-platform (Marvin corroboration) |
+| Otio | otio.ai/pricing (read 24 Nov 2026: Free 10 files; Go $18/mo annual / $24 monthly; Pro $45 annual / $90 monthly; Team custom; competitor-limit table checked) |
+| Scholarcy | scholarcy.com/pricing + /faq (Free 10 summaries, 1/day; monthly ~$9-10 per casrai.org/guides/scholarcy; annual 25% discount; exact card prices render client-side — noted) |
+| Prolific | prolific.com/pricing (read 10 Dec 2026: academic fee 33.3%, corporate 42.8%; floor £6/$8; recommended £9/$12; 300K+ participants, 300+ filters) |
+| Whisper & transcription rates | openai.com/index/whisper (model card) · diyai.io/ai-tools/speech-to-text/openai-whisper-api- (checked 9 Dec 2026: whisper-1 $0.006/min with 26 Feb 2027 shutdown notice; gpt-transcribe $0.0045/min; gpt-live-transcribe $0.017/min) |
+
+*(The casrai.org compare and the powerdrill/heymarvin 2026 comparison articles are
+third-party corroboration pages for tools whose own pricing pages render client-side;
+they are cited as the reading source, per the method in 01_verification_method.md.)*
