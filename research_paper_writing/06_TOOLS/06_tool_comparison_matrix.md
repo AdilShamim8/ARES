@@ -21,6 +21,10 @@
 | [Looppanel](27_looppanel.md) | Interview AI | Solo $49/mo | Transcription + per-question Auto-Analysis + evidence-linked repository | Theme decisions — candidate codes only |
 | [Marvin](28_marvin.md) | Interview AI | Free tier | Ask-AI across uploaded research data; AI notetaker | Findings — navigation only |
 | [Powerdrill Bloom](29_powerdrill.md) | Interview AI | Free 1,000 credits/day | Multi-source synthesis; themes with representative quotes; deck export | Codebook/memo work |
+| [Otio](30_otio.md) | Reading queue AI | Freemium (Go $18/mo annual) | Multi-file chat across the whole reading queue; structured extraction; citations back to sources | Screening — Elicit's job |
+| [Scholarcy](31_scholarcy.md) | Paper extraction | Freemium (~$9-10/mo) | Structured summary cards, flashcards, Literature Matrix grid | Verifying claims — the full text is still the source |
+| [Prolific](32_prolific.md) | Recruitment | Pay-as-you-go (+33.3% academic) | Vetted participants, 300+ filters, representative/quota sampling, $12/hr recommended pay floor | Convenience sampling dressed as purposive |
+| [Whisper (local)](33_whisper.md) | Transcription | Free / open source | Privacy-first local ASR (~96 languages); audio never leaves the machine; diarization via add-ons | Skipping the human correction pass |
 | ARES (parent repo) | Pipeline | Free (MIT) | 11 skills, 5 evaluators, 7 templates, 5 workflows — discipline end-to-end | Surface grammar fixes |
 
 ## The recommended stack (free-first)
@@ -43,4 +47,5 @@ Total cost of the recommended stack: **$0**. Every paid upgrade is optional thro
 capability.
 
 *Core verified 5 November 2026; QDA rows verified 9 December 2026; literature-AI,
-interview-AI, and refreshed pricing verified 10 December 2026.*
+interview-AI, refreshed pricing, and the pipeline rows (Otio, Scholarcy, Prolific,
+local Whisper) verified 10 December 2026.*
