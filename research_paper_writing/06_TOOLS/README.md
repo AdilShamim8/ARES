@@ -1,8 +1,10 @@
 # 06 · Tools — software that helps while you write
 
-The shelf in three layers: the writing/LaTeX stack, the QDA analysis stack,
-and (new, December 2026) the **AI literature stack** — the tools that read
-the corpus for you — plus the **AI-first interview platforms**.
+The shelf in five layers: the writing/LaTeX stack, the QDA analysis stack,
+the **AI literature stack** (the tools that read the corpus for you), the
+**AI-first interview platforms**, and (new, 10 December 2026) the
+**pipeline tools** — recruitment, transcription, and the reading-queue
+workspaces that sit around the analysis tools.
 
 ## The index
 
@@ -30,16 +32,21 @@ the corpus for you — plus the **AI-first interview platforms**.
 | 27 | Looppanel | Interview AI | Freemium trial (Solo $49/mo) |
 | 28 | Marvin | Interview AI | Free tier |
 | 29 | Powerdrill Bloom | Interview AI | Free (1,000 credits/day) |
+| 30 | Otio | Reading queue AI | Freemium (Go $18/mo annual) |
+| 31 | Scholarcy | Paper extraction | Freemium (~$9-10/mo) |
+| 32 | Prolific | Recruitment | Pay-as-you-go (+33.3% academic) |
+| 33 | Whisper (local) | Transcription | Free / open source |
 
 ## Which layer do you need?
 
 - **Writing a first paper**: 04 + 05 + 01 or 25, polish with 02 or 26
-- **Doing a literature review**: discovery with 18/19/20 → screening with 16 or 21 → claims-checking with 17/22
+- **Doing a literature review**: discovery with 18/19/20 → screening with 16 or 21 → claims-checking with 17/22 → queue comprehension with 30/31
 - **Systematic review with an audit trail**: 21 (free) → 23 (Cochrane-grade) → 24 (regulatory)
-- **Interview study**: QDA from 08-14, repository/first-pass from 27-29 — the permission table in
+- **Interview study**: recruit with 32 → transcribe with 33 (local, privacy-first) or a QDA add-on → QDA from 08-14, repository/first-pass from 27-29 — the permission table in
   [`../../skills/11_interview_excellence/ai_assisted_analysis.md`](../../skills/11_interview_excellence/ai_assisted_analysis.md) governs every AI use
 
 The free-first recommended stack and pairing rules are in
 [`06_tool_comparison_matrix.md`](06_tool_comparison_matrix.md).
 *Verified 5 Nov 2026; QDA additions verified 9 Dec 2026; literature-AI and
-interview-AI additions verified 10 Dec 2026.*
+interview-AI additions verified 10 Dec 2026; pipeline tools
+(recruitment, transcription, queue workspaces) verified 10 Dec 2026.*
