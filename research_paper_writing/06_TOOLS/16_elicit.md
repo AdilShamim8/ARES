@@ -23,7 +23,7 @@ Elicit is the strongest tool for the exact job ARES's `02_literature_command` sk
 
 ## Pair it with
 
-- Consensus ([`16_consensus.md`](16_consensus.md)) — answer-seeking where Elicit is extraction-seeking
+- Consensus ([`17_consensus.md`](17_consensus.md)) — answer-seeking where Elicit is extraction-seeking
 - Rayyan ([`21_rayyan.md`](21_rayyan.md)) — the dedicated systematic-review screener, when you need dual-reviewer workflows Elicit doesn't model
 - Zotero ([`05_zotero.md`](05_zotero.md)) — Elicit imports its library
 
