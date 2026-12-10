@@ -24,7 +24,7 @@ Consensus answers the question ARES's ideation phase always asks first: *what do
 ## Pair it with
 
 - Elicit ([`16_elicit.md`](16_elicit.md)) — the extraction-heavy counterpart
-- Scite ([`18_scite.md`](18_scite.md)) — Smart Citations show *how* papers cite each other, where Consensus shows *whether* they agree
+- Scite ([`22_scite.md`](22_scite.md)) — Smart Citations show *how* papers cite each other, where Consensus shows *whether* they agree
 
 ## Sources (checked 10 Dec 2026)
 
