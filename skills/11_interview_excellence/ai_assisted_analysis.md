@@ -39,6 +39,32 @@ Transcription add-ons at 2026 rates: NVivo $560/50h ($11.20/h); MAXQDA
 $150/20h ($7.50/h); human services and Whisper-class local pipelines are
 cheaper per hour but bill differently — cite the *rate*, not the sticker.
 
+### AI-first interview platforms (the 2026 second wave)
+
+These are not CAQDAS with an AI add-on; they are AI-analysis platforms
+born with the AI inside — built for UX-research and insights teams, and
+increasingly adopted by academic interview studies for speed. For a
+methods section they are *repository + first-pass analysis* tools; the
+same permission table governs them, but two cautions apply: their defaults
+are business-speed (shallow thematic buckets), and their pricing is
+team-priced, not student-priced.
+
+| Tool | 2026 status (verified Dec 2026) | What it actually does | Academic fit |
+|:---|:---|:---|:---|
+| **Looppanel** | Solo $49/mo ($540/yr); Team $395/mo; 15-day trial | Transcription (~95% claim, 96+ languages), Auto-Analysis organizing insights by question or theme, searchable repository, MCP support, Zoom/Meet/Zendesk integrations | Best transcription-to-insight pipeline for UX-style interview studies; the AI organizer never replaces your codebook |
+| **Dovetail** | Bronze $4,800/yr + 15¢/credit (5 users); Silver/Gold via sales; 30-day Gold trial | Customer-research repository: chat across all data, automatic analysis of calls/recordings/docs/surveys, feedback classification, Digital Twins on higher tiers | Team repository scale; overkill and overpriced for a solo thesis — use it only if your lab already licenses it |
+| **Marvin (HeyMarvin)** | Free plan available; Starter/Pro unpublished (demo required) | Ask-AI across research data, AI notetaker, AI-assisted analysis and translation, thematic + sentiment analysis (Pro) | The free tier is genuinely usable for a small study; verify what the free plan exports before relying on it |
+| **Condens** | Lite from $15/mo ($165/yr); Business from $500/mo; 15-day trial | Condens AI for analysis busywork, pattern-finding tools, searchable repository with evidence links, transcription, whiteboard, stakeholder sharing | The repository-with-evidence-links model maps well onto audit-trail requirements (every insight links to source) |
+| **Powerdrill Bloom** | Free (1,000 daily-refreshed credits); Pro ~$13/mo | Multi-source synthesis (interviews + surveys), groups transcripts into themes with representative quotes, meta-analysis table, stakeholder deck export | The cheapest entry into AI-first analysis; the 1,000 daily credits reset — good for burst work, not archives |
+
+Reading order for an academic study: try the free tiers first (Marvin,
+Powerdrill), the low-cost repository (Condens Lite) second, and the
+UX-team platforms (Looppanel, Dovetail) only when a team and a shared
+repository already exist. Whatever the choice, the permission table and
+the disclosure paragraph below apply unchanged — repository AI that
+"auto-analyzes" is still a first-pass suggestion machine, and the themes
+in your manuscript are yours.
+
 ### What AI may do in your study (the permission table)
 
 | Stage | AI may | AI must not | Disclosure |
@@ -98,6 +124,14 @@ findings. [Tool] use is disclosed in the manuscript per [publisher] policy.
 - Delve homepage (delvetool.com, Dec 2026): 14-day free trial; 4.9/5
   independent-review claim on site; Standard ~$50/mo per 2026 review sites
   (skimle.com review, Jul 2026).
+- AI-first platform pricing (re-checked 10 Dec 2026): Looppanel Solo
+  $49/mo / Team $395/mo (looppanel.com pricing + 2026 reviews);
+  Dovetail Bronze $4,800/yr + 15¢ credits (2026 comparison articles);
+  Marvin free plan with unpublished paid tiers (heymarvin.com); Condens
+  Lite $15/mo, Business $500/mo (condens.io + 2026 reviews);
+  Powerdrill Bloom free with 1,000 daily credits, Pro ~$13/mo
+  (powerdrill.ai). Source: the 2026 qualitative-software comparison
+  roundups (powerdrill.ai, heymarvin.com, getperspective.ai).
 - CoLoop (coloop.ai, Dec 2026): AI analysis for qualitative research;
   $1,500-$2,700/yr tiers per doreveal.com comparison (Jun 2026); $29/mo
   annual consumer tier per Talkful comparison (Jul 2026). Tier names and
