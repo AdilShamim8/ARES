@@ -67,3 +67,26 @@ To re-verify a profile: open its **Sources** URLs, confirm each header-table fac
   the profile carries the last verified figures with an explicit re-verify note.
 - **Publisher AI policies evolve.** The module-12 table is a routing map verified 9 Dec 2026;
   the policy page itself is authoritative at submission time.
+
+## v3.4 wave-3 limitations (10 December 2026)
+
+- **Five vendor pricing pages render client-side.** scite.ai/pricing,
+  consensus.app/pricing, connectedpapers.com/pricing, paperpal.com/pricing,
+  and scholarcy.com's plan cards build with JavaScript: a plain fetch
+  returns the skeleton, not the numbers. Their tiers were verified through
+  official documentation (docs.scite.ai; the Consensus help-center plan
+  table), official FAQ limits (scholarcy.com/faq: 10 free summaries, 1/day),
+  or dated third-party reviews explicitly named in the profile's Sources
+  block. Each profile says which channel it used.
+- **Third-party price corroboration carries a date.** thePhDPlace (Connected
+  Papers, checked Nov 2026), hyperwriteai (Paperpal, Sept 2026, re-checked
+  Dec 2026), zemith (SciSpace, 18 Nov 2026), and the powerdrill/heymarvin
+  2026 comparison roundups (interview platforms) are reviews, not vendor
+  pages — re-verify before citing a price in a manuscript.
+- **Prolific fees verified, but wallet flows were not exercised.** The 33.3%
+  academic / 42.8% corporate split and the pay floors are from the pricing
+  page (10 Dec 2026); we did not run a paid study through the platform.
+- **OpenAI transcription rates carry a shutdown notice.** whisper-1 at
+  $0.006/min is scheduled for shutdown on 26 Feb 2027 per the December 2026
+  pricing guides; gpt-transcribe ($0.0045/min) is the successor rate. Local
+  open-source Whisper is unaffected by that retirement.
