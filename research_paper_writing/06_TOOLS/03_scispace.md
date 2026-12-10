@@ -3,8 +3,8 @@
 | | |
 |:---|:---|
 | **Developer** | SciSpace (formerly Typeset) |
-| **URL** | <https://scispace.com> (AI writer: <https://scispace.com/ai-writer>) |
-| **Cost** | Freemium — free tier; paid plans for premium features |
+| **URL** | <https://scispace.com> (pricing: <https://scispace.com/pricing>) |
+| **Cost (Dec 2026)** | Freemium — Basic free (100 agent credits/month, 4 parallel tasks); Premium $20/mo or $144/yr (≈$12/mo billed yearly; unlimited usage on the Lite model, deep research, literature reviews, PDF chat); Advanced $90/mo or $840/yr (Pro/Expert models, citation-verified reports, Word/slides/poster outputs); Max $200/mo or $1,920/yr (Max Thinking model, 16 parallel agent chats). Credits reset monthly and don't roll over |
 | **Platform** | Web platform + browser extension |
 
 ## What it covers
@@ -31,7 +31,8 @@ comprehension aid while reading for a review.
 - Zotero ( [`05_zotero.md`](05_zotero.md) ) — the permanent library under the discovery layer
 - Paperpal ( [`02_paperpal.md`](02_paperpal.md) ) — the polish layer
 
-## Sources (checked 5 Nov 2026)
+## Sources (checked 10 Dec 2026)
 
 - <https://scispace.com> — corpus size and mission
-- <https://scispace.com/ai-writer> — writer feature
+- <https://scispace.com/pricing> — plan tiers (verified via the third-party tier breakdowns, 18 Nov 2026 / 10 Dec 2026)
+- <https://scispace.com/guides/credits-pricing-guide> — credit reset rules
