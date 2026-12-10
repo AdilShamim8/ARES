@@ -107,4 +107,4 @@ See `workflows/RAPID_PUBLICATION.md` for the compressed protocol.
 
 ---
 
-*ARES v3.0 — October 2026 — Setup guide for the world's most advanced research paper creation framework.*
+*ARES v3.3 — December 2026 — Setup guide for the world's most advanced research paper creation framework.*

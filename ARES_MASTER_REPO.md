@@ -1431,7 +1431,7 @@ TOTAL NOVELTY SCORE INTERPRETATION:
 
 ---
 
-*ARES v3.0 — October 2026 — Built for researchers who refuse to settle for "good enough."*
+*ARES v3.3 — December 2026 — Built for researchers who refuse to settle for "good enough."*
 *Every skill prompt in this repository represents the distillation of 
 thousands of successful publications, reviewer reports, and editorial decisions.*
 

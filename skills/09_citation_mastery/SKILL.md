@@ -295,4 +295,4 @@ This skill integrates with:
 
 ---
 
-*Last updated: October 2026 | ARES v3.0*
+*Last updated: December 2026 | ARES v3.3*
