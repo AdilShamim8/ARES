@@ -85,6 +85,27 @@ specificity, strong theory, rich dialogue), we judged [N] sufficient"].
 Interviews were 45-90 minutes, [recorded with consent], transcribed [how].
 ```
 
+## Recruitment tooling (the execution side of sampling)
+
+Strategy is your decision; *recruitment* is an operation — and the platform
+you run it on can quietly decide your sample's shape. The verified 2026
+option (full profile: `../../research_paper_writing/06_TOOLS/32_prolific.md`):
+
+- **Prolific** — academic platform fee 33.3% (corporate 42.8%), pay-as-you-go
+  on top of the participant reward; platform floor £6/$8 per hour, recommended
+  minimum £9/$12 per hour; 300+ audience filters with representative and quota
+  sampling over 300,000+ vetted participants from 40+ countries. Two rules
+  when you use it (or any panel): (1) the screening questions must operationalize
+  *this module's* inclusion criteria verbatim — the panel does not redefine your
+  strategy; (2) the methods paragraph states the platform, the filters, and the
+  compensation at or above the floor, because reviewers increasingly ask both.
+
+Transcription (the operation after selection): local open-source Whisper
+(`../../research_paper_writing/06_TOOLS/33_whisper.md`) keeps consent-sensitive
+audio on your own hardware — the IRB-friendly answer — while hosted QDA
+transcription bills $0.30-$11.20/hour (2026 rates in module 7's table). Whichever
+you choose, module 7's correction protocol still applies to every transcript.
+
 ## Your work (module 2 exit test)
 
 - [ ] Sampling strategy named and matched to the study's logic
