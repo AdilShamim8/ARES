@@ -6,3 +6,8 @@ On 7 January 2025 the FDA issued a draft guidance, 'Considerations for the Use o
 ## In your paper
 
 If AI contributed to data generation, analysis, or drafting in your study, the disclosure question is live — describe the contribution and the human verification step explicitly.
+## Sources & where to verify
+
+- [AI draft guidance notice](https://www.federalregister.gov/documents/2025/01/07/2024-31542/considerations-for-the-use-of-artificial-intelligence-to-support-regulatory-decision-making-for-drug)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
