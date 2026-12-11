@@ -6,3 +6,8 @@ Breakthrough Therapy designation is for drugs treating serious conditions where 
 ## In your paper
 
 A Breakthrough Therapy designation is news, but the manuscript still owes the reader the effect size and its uncertainty — designation language belongs in the regulatory paragraph, not the claims.
+## Sources & where to verify
+
+- [Breakthrough Therapy](https://www.fda.gov/patients/fast-track-breakthrough-therapy-accelerated-approval-and-priority-review/breakthrough-therapy)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
