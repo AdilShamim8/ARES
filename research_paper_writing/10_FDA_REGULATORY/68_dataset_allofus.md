@@ -6,3 +6,8 @@ The All of Us Research Program (NIH) pairs diverse-participant cohort data — E
 ## In your paper
 
 Workbench-based analyses should state the workspace tier (controlled or registered) and data-release version — both determine which variables your paper could legally use.
+## Sources & where to verify
+
+- [All of Us Researcher Workbench](https://www.researchallofus.org/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
