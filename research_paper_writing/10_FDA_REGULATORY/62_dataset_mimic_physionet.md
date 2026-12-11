@@ -6,3 +6,9 @@ PhysioNet hosts physiologic and clinical datasets under a two-tier model: open a
 ## In your paper
 
 MIMIC papers must state the version (MIMIC-IV v2.x differs from v1.x in tables and coverage) and acknowledge the source per the DUA's required wording.
+## Sources & where to verify
+
+- [MIMIC (MIT LCP)](https://mimic.mit.edu/)
+- [PhysioNet](https://physionet.org/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
