@@ -6,3 +6,8 @@ Priority Review commits the FDA to reviewing an application within six months in
 ## In your paper
 
 Review speed is administrative, not scientific; never let 'granted Priority Review' drift into implying the evidence was special.
+## Sources & where to verify
+
+- [Priority Review](https://www.fda.gov/patients/fast-track-breakthrough-therapy-accelerated-approval-and-priority-review/priority-review)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
