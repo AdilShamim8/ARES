@@ -6,3 +6,8 @@ The Biosimilar User Fee Amendments funds review of biosimilar and interchangeabl
 ## In your paper
 
 Biosimilar comparison papers live or die on the interchangeability standard stated correctly; check the BsUFA hub and the product's approval letter before writing the claim.
+## Sources & where to verify
+
+- [BsUFA](https://www.fda.gov/industry/biosimilar-user-fee-amendments)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
