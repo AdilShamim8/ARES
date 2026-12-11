@@ -430,6 +430,8 @@ Every empirical number in ARES is traceable to a public dataset, registry, or pu
 
 ## The Research Paper Writing Learning Library
 
+New in v3.5, the [FDA & real-world-data library](research_paper_writing/10_FDA_REGULATORY/README.md) adds the regulatory layer: 100 short lessons from *what the FDA is* through the RWD/RWE guidance set to verified datasets and learning resources, each with the primary source one click away.
+
 ARES automates the production of papers; the [`research_paper_writing/`](research_paper_writing/) folder educates the person driving it — **beginner-first, built around two documents**: [`THE_WRITING_ROADMAP.md`](research_paper_writing/THE_WRITING_ROADMAP.md), the end-to-end manual for how to write every part of a paper (every rule taken from the verified courses, videos, and books, with sources named), and the [12-step program](research_paper_writing/00_GETTING_STARTED/00_START_HERE.md) — twelve steps across three phases (Foundations → Write the paper → Finish and submit), eight weeks part-time, each step with hands-on exercises, fill-in templates, and an exit test that gates the next step. Behind them sits a worldwide reference library of **148 files** — every course rating, module count, price, and subscriber figure read from the live web on **5 November 2026** and documented in a full verification audit trail ([`research_paper_writing/09_SOURCE_VERIFICATION/`](research_paper_writing/09_SOURCE_VERIFICATION/)).
 
 | Folder | Files | Highlights |
