@@ -12,7 +12,7 @@
 
 > **ARES is a complete AI-powered operating system for research papers** — a set of battle-tested prompts, skills, evaluators, templates, and workflows that take you from a raw idea to a submission-ready manuscript for *Nature*, *Science*, *Cell*, *NEJM*, *NeurIPS*, *ICML*, *ICLR*, *IEEE*, and *ACM*. No plugins. No setup scripts. Just Markdown files that work with any capable LLM.
 
-> **New (v3.5):** a beginner-first [FDA & real-world-data library](research_paper_writing/10_FDA_REGULATORY/README.md) — 100 short lessons on the FDA's rules for clinical research and real-world data, every fact verified against primary sources on 11 December 2026, with the learning resources (FDA's own videos, verified courses) linked lesson by lesson.
+> **New (v3.5):** a beginner-first [FDA & real-world-data library](research_paper_writing/10_FDA_REGULATORY/README.md) — 100 short lessons on the FDA's rules for clinical research and real-world data, every fact verified against primary sources on 11 December 2026, with the learning resources (FDA's own videos, verified courses) linked lesson by lesson. A scheduled [link checker](tools/check_links.py) keeps every link in the repo verified weekly.
 
 ---
 
