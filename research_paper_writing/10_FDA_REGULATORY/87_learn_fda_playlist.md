@@ -6,3 +6,10 @@ The clearest official starting point: the FDA's short playlist on its role in re
 ## In your paper
 
 Watch before drafting your first regulatory-context paragraph; the correct terms (reviewed vs approved vs cleared) come straight from these.
+## Sources & where to verify
+
+- [FDA's Role in Regulating and Approving Drugs (playlist)](https://www.youtube.com/playlist?list=PLey4Qe-UxcxZGoR2Ii6wGbub64U2Lku_V)
+- [What is FDA's role in regulating drugs?](https://www.youtube.com/watch?v=zfnhrEWuRME)
+- [How does the FDA approve new drugs?](https://www.youtube.com/watch?v=fZ-Msidi7EE)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
