@@ -3,3 +3,6 @@
 *Lesson 01 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
 
 The U.S. Food and Drug Administration is the federal agency responsible for protecting public health. It regulates a huge range of products: human and veterinary drugs, vaccines and other biologics, medical devices, radiation-emitting products, foods, cosmetics, and tobacco products. Its own mission statement also includes advancing public health by helping speed innovations that make medical products more effective, safer, and more affordable.
+## In your paper
+
+If your study involves any product the FDA regulates, name the review pathway in your methods or ethics paragraph — clinical and public-health reviewers read that sentence first.
