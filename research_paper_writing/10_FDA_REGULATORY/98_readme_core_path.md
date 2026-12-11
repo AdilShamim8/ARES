@@ -3,3 +3,6 @@
 *Lesson 98 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
 
 If you read nothing else in this library: (1) the five-step drug-development page; (2) the IND application page; (3) 21 CFR Part 50 on informed consent; (4) the RWD-vs-RWE lesson and the Cures Act section; (5) the 2018 RWE framework notice; (6) the final Considerations guidance (2023); (7) the EHR/claims guidance (2024); (8) one dataset lesson matching your data; (9) the FDA drug-approval playlist; (10) the Federal Register anatomy lesson. Ten documents, one weekend, and the FDA layer of any paper you are likely to write is covered.
+## In your paper
+
+Build your reading list around what your paper actually touches — regulatory literacy is deep where you need it and shallow everywhere else, and that is fine.
