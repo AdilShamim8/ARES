@@ -6,3 +6,9 @@ ClinicalTrials.gov is the registry of clinical studies, run by NIH's National Li
 ## In your paper
 
 Search the registry before claiming no prior trial exists; a registry search with stated terms and date is the methods paragraph that backs your novelty claim.
+## Sources & where to verify
+
+- [ClinicalTrials.gov](https://clinicaltrials.gov/)
+- [Classic site](https://classic.clinicaltrials.gov/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
