@@ -6,3 +6,8 @@ Phase 1 tests an experimental drug in roughly 20 to 100 healthy volunteers or pe
 ## In your paper
 
 Describe Phase 1 endpoints as safety and pharmacokinetics; the moment a Phase 1 abstract claims clinical benefit, reviewers reach for the trial registry.
+## Sources & where to verify
+
+- [Step 3: Clinical research](https://www.fda.gov/patients/drug-development-process/step-3-clinical-research)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
