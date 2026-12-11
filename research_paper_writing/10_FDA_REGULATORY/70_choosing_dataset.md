@@ -6,3 +6,9 @@ Choose by fitness, not fame. Ask four questions in order: does it contain the cl
 ## In your paper
 
 One methods paragraph should name the dataset, version, access tier, window, population, and the known limitation that most threatens your conclusion — six items, six sentences.
+## Sources & where to verify
+
+- [FDA RWE program](https://www.fda.gov/science-research/science-and-research-special-topics/real-world-evidence)
+- [EHR/claims guidance notice](https://www.federalregister.gov/documents/2024/07/25/2024-16338/real-world-data-assessing-electronic-health-records-and-medical-claims-data-to-support-regulatory)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
