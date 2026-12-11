@@ -6,3 +6,8 @@ SEER (Surveillance, Epidemiology, and End Results, from the National Cancer Inst
 ## In your paper
 
 State the SEER release you used (registry coverage and coding change between releases) — a methods paragraph that names the release is verifiable.
+## Sources & where to verify
+
+- [SEER](https://seer.cancer.gov/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
