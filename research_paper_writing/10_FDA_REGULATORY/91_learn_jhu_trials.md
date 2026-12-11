@@ -6,3 +6,8 @@ Johns Hopkins' 'Design and Interpretation of Clinical Trials' is the verified tr
 ## In your paper
 
 Take this before writing your first trial report; CONSORT compliance questions in review become answerable rather than mysterious.
+## Sources & where to verify
+
+- [Design and Interpretation of Clinical Trials](https://www.coursera.org/learn/clinical-trials)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
