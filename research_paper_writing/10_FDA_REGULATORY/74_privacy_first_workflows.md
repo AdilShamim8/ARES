@@ -6,3 +6,9 @@ If your data is covered by HIPAA or an equivalent, the rule is structural: no pr
 ## In your paper
 
 Add one sentence to your methods naming the de-identification or local-processing step that kept AI assistance compliant — it is increasingly a reviewer question with a one-line answer.
+## Sources & where to verify
+
+- [HHS de-identification](https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html)
+- [Local Whisper profile (this repo)](https://github.com/AdilShamim8/ARES/blob/main/research_paper_writing/06_TOOLS/33_whisper.md)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
