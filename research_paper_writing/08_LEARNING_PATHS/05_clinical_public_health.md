@@ -19,6 +19,10 @@ next) paper reports a clinical study, survey, or field investigation. **Total: �
 
 ## Week 4 — Reporting standards (≈4 h)
 
+- **FDA & real-world-data library** — the regulatory layer in 100 short lessons: consent and IRB rules
+  (21 CFR 50/56), the IND-to-approval pipeline, and real-world-data rules if your study uses registry,
+  claims, or EHR data — [`../10_FDA_REGULATORY/README.md`](../10_FDA_REGULATORY/README.md)
+
 - Trial/reporting guidelines for your design (CONSORT, PRISMA, STROBE families are the venue
   requirement layer); ARES's biomedical exemplar shows the finished product —
   [`../../examples/biomedical.md`](../../examples/biomedical.md)
