@@ -6,3 +6,9 @@ Two verified examples show RWE at work: a JAMA Network Open 2025 study found tha
 ## In your paper
 
 Cite these two papers when arguing what RWE can and cannot support — one is a caution about external controls, the other a proof that claims-plus-registry can carry a mandated study.
+## Sources & where to verify
+
+- [Mooghali et al., JAMA Netw Open 2025](https://doi.org/10.1001/jamanetworkopen.2025.6230)
+- [Mullane et al., Pragmat Obs Res 2024](https://doi.org/10.2147/POR.S499248)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
