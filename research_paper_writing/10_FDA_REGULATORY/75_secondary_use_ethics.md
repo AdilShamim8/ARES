@@ -6,3 +6,9 @@ Research on data collected for care, not for research, still needs governance: I
 ## In your paper
 
 State the IRB determination (approved/exempt) and the legal basis for data use in your ethics paragraph; 'publicly available so no ethics needed' is the sentence that ends reviews.
+## Sources & where to verify
+
+- [21 CFR Part 56 (IRBs)](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-56)
+- [HHS de-identification](https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
