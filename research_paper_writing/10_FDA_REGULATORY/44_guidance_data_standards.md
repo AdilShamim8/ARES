@@ -6,3 +6,8 @@
 ## In your paper
 
 A data-availability statement that names the standard (CDISC and friends) signals the dataset can actually be reused, which reviewers increasingly ask.
+## Sources & where to verify
+
+- [Data standards notice (2023)](https://www.federalregister.gov/documents/2023/12/22/2023-28291/data-standards-for-drug-and-biological-product-submissions-containing-real-world-data-guidance-for)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
