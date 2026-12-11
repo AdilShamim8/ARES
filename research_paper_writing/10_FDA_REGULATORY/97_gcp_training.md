@@ -1,0 +1,5 @@
+# Good Clinical Practice — the training layer
+
+*Lesson 97 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
+
+GCP is the international quality standard for running trials (ICH E6). Everyone on a FDA-regulated trial must be GCP-trained, and the training is free from several verified providers — check your institution's CITI Program subscription first (the standard academic route), and the NIH Clinical Center's GCP course otherwise. Certificate on file, renewed per policy: this is table stakes for trial work.
