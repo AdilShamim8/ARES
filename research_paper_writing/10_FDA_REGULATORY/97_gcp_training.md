@@ -6,3 +6,9 @@ GCP is the international quality standard for running trials (ICH E6). Everyone 
 ## In your paper
 
 GCP training certificates are auditable — keep them with your trial's essential documents; the methods paragraph saying 'all staff were GCP-certified' has a binder behind it.
+## Sources & where to verify
+
+- [CITI Program](https://about.citiprogram.org/)
+- [NIH Clinical Center GCP training](https://www.cc.nih.gov/training/gcp/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
