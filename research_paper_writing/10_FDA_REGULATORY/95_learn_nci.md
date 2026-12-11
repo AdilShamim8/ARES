@@ -6,3 +6,8 @@ The National Cancer Institute's patient-facing clinical-trials pages are the gen
 ## In your paper
 
 Recommend them to patient co-authors and community partners on your study; plain-language framing improves your consent and dissemination materials.
+## Sources & where to verify
+
+- [NCI clinical trials for patients](https://www.cancer.gov/research/participate/clinical-trials)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
