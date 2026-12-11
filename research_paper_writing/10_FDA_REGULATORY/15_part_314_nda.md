@@ -6,3 +6,10 @@ Part 314 governs the applications to market a new drug: the NDA for new drugs an
 ## In your paper
 
 When you cite a drug's approval basis, say which application type it was — a generic's evidence story is categorically different from the originator's.
+## Sources & where to verify
+
+- [21 CFR Part 314](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-314)
+- [NDA](https://www.fda.gov/drugs/types-applications/new-drug-application-nda)
+- [ANDA](https://www.fda.gov/drugs/types-applications/abbreviated-new-drug-application-anda)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
