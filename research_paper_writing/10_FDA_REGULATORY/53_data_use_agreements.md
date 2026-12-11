@@ -6,3 +6,9 @@ Controlled datasets are governed by a data use agreement (DUA): a signed contrac
 ## In your paper
 
 Acknowledge the DUA terms that shaped your design (approved cohorts, forbidden cells, embargo windows) — silence here is what triggers post-acceptance disputes.
+## Sources & where to verify
+
+- [BioLINCC (DUA process)](https://biolincc.nhlbi.nih.gov/)
+- [MIMIC access](https://mimic.mit.edu/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
