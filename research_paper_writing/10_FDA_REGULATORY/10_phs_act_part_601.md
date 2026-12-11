@@ -6,3 +6,9 @@ Biologics are licensed under section 351 of the Public Health Service Act, and t
 ## In your paper
 
 State the license route in one sentence of your regulatory paragraph — it orients reviewers from both clinical and regulatory backgrounds.
+## Sources & where to verify
+
+- [21 CFR Part 601](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-F/part-601)
+- [Therapeutic biologics applications (BLA)](https://www.fda.gov/drugs/types-applications/therapeutic-biologics-applications-bla)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
