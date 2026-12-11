@@ -6,3 +6,9 @@ Two more centers complete the map: the Center for Veterinary Medicine regulates 
 ## In your paper
 
 One Health, antimicrobial-resistance, and tobacco-control studies cite these centers' data systems; name the center when you name the dataset.
+## Sources & where to verify
+
+- [CVM](https://www.fda.gov/about-fda/fda-organization/center-veterinary-medicine)
+- [CTP](https://www.fda.gov/about-fda/fda-organization/center-tobacco-products)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
