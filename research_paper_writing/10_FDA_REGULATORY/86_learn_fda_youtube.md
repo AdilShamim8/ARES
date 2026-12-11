@@ -6,3 +6,8 @@ The FDA's official channel is at youtube.com/@US_FDA (note the underscore — th
 ## In your paper
 
 Videos are context, not citations — cite the FDA page or guidance the video explains; watch the video to understand what to cite.
+## Sources & where to verify
+
+- [FDA YouTube channel](https://www.youtube.com/@US_FDA)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
