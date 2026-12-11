@@ -3,3 +3,6 @@
 *Lesson 06 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
 
 In 2025 the FDA completed a major reorganization: foods, dietary supplements, and cosmetics moved into a unified Human Foods Program, and field operations moved to a new Office of Inspections and Investigations. If you learned the old center acronyms (CFSAN, ORA), those structures no longer exist in that form — the FDA's modernization page is the reference to cite.
+## In your paper
+
+Nutrition, supplement, and food-safety papers should use the current program names; older terminology in a 2026 manuscript signals a stale literature review.
