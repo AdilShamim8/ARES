@@ -6,3 +6,8 @@ Phase 4 studies run after approval, enrolling several thousand people during pos
 ## In your paper
 
 Post-market surveillance commitments are citable facts about a drug's evidence life; a discussion that mentions pending Phase 4 obligations reads as regulation-literate.
+## Sources & where to verify
+
+- [Drug development hub](https://www.fda.gov/drugs/development-approval-process-drugs)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
