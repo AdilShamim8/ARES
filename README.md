@@ -594,6 +594,6 @@ If ARES enhances your research, methodology design, or publication workflow, ple
 
 ⭐ **If this repository helped you, consider giving it a star!** ⭐
 
-<sub>ARES v3.3 • Engineered for researchers who refuse to settle for "good enough." • Current as of December 10, 2026</sub>
+<sub>ARES v3.5 • Engineered for researchers who refuse to settle for "good enough." • Current as of December 11, 2026</sub>
 
 </div>
