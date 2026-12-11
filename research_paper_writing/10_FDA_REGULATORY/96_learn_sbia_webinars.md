@@ -6,3 +6,9 @@ Two recurring FDA series are verified and beginner-accessible: 'FDA Drug Topics'
 ## In your paper
 
 SBIA sessions on IND meetings and application types are excellent background when your manuscript describes a first-in-human program.
+## Sources & where to verify
+
+- [FDA Drug Topics (playlist)](https://www.youtube.com/playlist?list=PLey4Qe-UxcxYUPR5MMU3aotS01UvuYMRO)
+- [2025 SBIA webinars (playlist)](https://www.youtube.com/playlist?list=PLey4Qe-Uxcxa5NzgN2UeQcHqklugEvBje)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
