@@ -3,3 +3,6 @@
 *Lesson 37 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
 
 Real-world data (RWD) is data on patient health or care delivery generated outside conventional trials: EHRs, insurance claims, registries, wearable readings. Real-world evidence (RWE) is the evidence derived from analyzing RWD. The 21st Century Cures Act defines RWE as data on a drug's use or potential benefits and risks 'derived from sources other than randomized clinical trials.' The distinction matters because the FDA judges both — the data's fitness and the evidence's strength.
+## In your paper
+
+Use RWD and RWE precisely in your methods; a paper that says 'RWE was collected' has already told reviewers it was written loosely.
