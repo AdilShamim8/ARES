@@ -6,3 +6,10 @@ Everything in this library converges on a short paragraph in your methods or int
 ## In your paper
 
 Write this paragraph even for a non-clinical paper — it generalizes to 'regulatory and ethical context': dataset provenance, approval statuses of tools you benchmark against, and the standards you report against.
+## Sources & where to verify
+
+- [FDA RWE program](https://www.fda.gov/science-research/science-and-research-special-topics/real-world-evidence)
+- [21 CFR Part 50](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-50)
+- [ClinicalTrials.gov](https://clinicaltrials.gov/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
