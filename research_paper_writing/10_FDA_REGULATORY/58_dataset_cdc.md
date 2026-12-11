@@ -1,0 +1,5 @@
+# CDC data portal and CDC WONDER
+
+*Lesson 58 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
+
+Two complementary CDC services: data.cdc.gov is the open catalog of downloadable datasets (Socrata-based), and CDC WONDER is an online query system where you build tables from mortality, natality, cancer, and other vital-statistics collections without downloading anything. WONDER is the classic tool for population denominators — the 'per 100,000' half of a rate that gives case-count datasets their meaning.
