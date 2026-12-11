@@ -6,3 +6,9 @@ Fast Track is one of the FDA's four expedited programs, for drugs that treat ser
 ## In your paper
 
 If your trial drug had Fast Track, say so in the regulatory-paragraph and note that it is a development aid, not a lower evidence bar — reviewers see that distinction conflated in press coverage constantly.
+## Sources & where to verify
+
+- [Fast Track](https://www.fda.gov/patients/fast-track-breakthrough-therapy-accelerated-approval-and-priority-review/fast-track)
+- [Expedited programs hub](https://www.fda.gov/patients/fast-track-breakthrough-therapy-accelerated-approval-and-priority-review)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
