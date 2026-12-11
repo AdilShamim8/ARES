@@ -3,3 +3,6 @@
 *Lesson 42 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
 
 'Real-World Data: Assessing Electronic Health Records and Medical Claims Data' went final on 25 July 2024 (docket FDA-2020-D-2307). EHRs capture clinical care but are messy; claims capture billing and are complete for what they cover but clinically coarse. The guidance tells you what the FDA checks in each — provenance, missingness, and whether the recorded element means what you claim it means.
+## In your paper
+
+If your study uses EHR or claims data, name the guidance and then show the checks: linkage method, missing-data handling, and validation of the key outcome code against a gold standard.
