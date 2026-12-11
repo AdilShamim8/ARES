@@ -6,3 +6,9 @@ On 29 April 2026 the FDA announced a request for information on an 'AI-Enabled O
 ## In your paper
 
 Track this docket if your methods depend on early-phase design conventions; pilot outcomes will be citable when published.
+## Sources & where to verify
+
+- [AI pilot RFI](https://www.federalregister.gov/documents/2026/04/29/2026-08281/ai-enabled-optimization-of-early-phase-clinical-trials-pilot-program-request-for-information)
+- [Extension notice](https://www.federalregister.gov/documents/2026/05/28/2026-10602/ai-enabled-optimization-of-early-phase-clinical-trials-pilot-program-request-for-information)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
