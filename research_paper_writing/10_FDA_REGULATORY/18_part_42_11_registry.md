@@ -6,3 +6,9 @@ The FDAAA 2007 law requires most US clinical trials to register at ClinicalTrial
 ## In your paper
 
 Report your NCT number in the abstract of a trial paper, and make sure the registry outcomes match the paper's — mismatches are a documented cause of publication delays.
+## Sources & where to verify
+
+- [42 CFR Part 11](https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-11)
+- [ClinicalTrials.gov](https://clinicaltrials.gov/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
