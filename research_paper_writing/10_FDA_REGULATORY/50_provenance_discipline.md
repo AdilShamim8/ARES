@@ -6,3 +6,9 @@ This repo's verification rule — no external claim without a source read on a s
 ## In your paper
 
 Attach or cite a data dictionary with extraction dates; a results table whose cells cannot be traced to a named variable is where methodological reviews begin and end.
+## Sources & where to verify
+
+- [Verification method (this library)](https://github.com/AdilShamim8/ARES/blob/main/research_paper_writing/09_SOURCE_VERIFICATION/01_verification_method.md)
+- [2018 framework notice](https://www.federalregister.gov/documents/2018/12/07/2018-26546/framework-for-a-real-world-evidence-program-availability)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
