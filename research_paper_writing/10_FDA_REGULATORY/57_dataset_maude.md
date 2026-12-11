@@ -1,0 +1,5 @@
+# MAUDE — device adverse events
+
+*Lesson 57 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
+
+MAUDE is the FDA's Manufacturer and User Facility Device Experience database: adverse-event reports involving medical devices, queryable through openFDA like FAERS. The same caveats apply with device-specific accents — reports name device and event, not causation, and mandatory reporter compliance is uneven. Device-safety researchers use it as the signal layer, then validate against registries.
