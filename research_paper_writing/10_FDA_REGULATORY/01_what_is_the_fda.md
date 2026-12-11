@@ -6,3 +6,9 @@ The U.S. Food and Drug Administration is the federal agency responsible for prot
 ## In your paper
 
 If your study involves any product the FDA regulates, name the review pathway in your methods or ethics paragraph — clinical and public-health reviewers read that sentence first.
+## Sources & where to verify
+
+- [FDA — What We Do](https://www.fda.gov/about-fda/what-we-do)
+- [FDA organization](https://www.fda.gov/about-fda/fda-organization)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
