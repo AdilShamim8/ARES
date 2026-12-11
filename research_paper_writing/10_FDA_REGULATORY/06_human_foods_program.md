@@ -6,3 +6,9 @@ In 2025 the FDA completed a major reorganization: foods, dietary supplements, an
 ## In your paper
 
 Nutrition, supplement, and food-safety papers should use the current program names; older terminology in a 2026 manuscript signals a stale literature review.
+## Sources & where to verify
+
+- [Human Foods Program](https://www.fda.gov/about-fda/fda-organization/human-foods-program)
+- [FDA modernization](https://www.fda.gov/about-fda/fda-organization/fda-modernization-efforts-establishing-unified-human-foods-program-new-model-field-operations-and)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
