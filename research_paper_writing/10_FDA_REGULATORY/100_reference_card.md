@@ -6,3 +6,10 @@ Print this and keep it beside you. Agency: FDA (CDER drugs, CBER biologics, CDRH
 ## In your paper
 
 The card is the skeleton of your regulatory paragraph — every clause has a home in one of its lines.
+## Sources & where to verify
+
+- [FDA organization](https://www.fda.gov/about-fda/fda-organization)
+- [eCFR Title 21](https://www.ecfr.gov/current/title-21)
+- [FDA RWE program](https://www.fda.gov/science-research/science-and-research-special-topics/real-world-evidence)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
