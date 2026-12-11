@@ -6,3 +6,8 @@ The second HIPAA method: a qualified statistician documents that the risk of re-
 ## In your paper
 
 If your dataset kept dates or finer geography under Expert Determination, say so — it explains both the dataset's richness and its access restrictions in one clause.
+## Sources & where to verify
+
+- [HHS de-identification guidance](https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
