@@ -3,3 +3,6 @@
 *Lesson 52 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
 
 The second HIPAA method: a qualified statistician documents that the risk of re-identification is very small, even if some identifiers remain. Expert Determination trades Safe Harbor's rigidity for retention — dates shifted rather than stripped, three-digit ZIPs kept — which is why research-grade datasets with usable temporal detail often use it, and why they stay credentialed rather than open.
+## In your paper
+
+If your dataset kept dates or finer geography under Expert Determination, say so — it explains both the dataset's richness and its access restrictions in one clause.
