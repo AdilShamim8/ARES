@@ -6,3 +6,8 @@ Part 50 sets the requirements for informed consent in FDA-regulated research: th
 ## In your paper
 
 Your ethics paragraph should state that consent followed 21 CFR Part 50 (or the local equivalent outside the US); ICH-GCP countries have parallel requirements.
+## Sources & where to verify
+
+- [21 CFR Part 50](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-50)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
