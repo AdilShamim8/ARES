@@ -6,3 +6,9 @@ The Global Health Observatory is the WHO's open repository of health indicators 
 ## In your paper
 
 GHO-sourced figures should name the indicator code and retrieval date; the API makes 'as retrieved on' a reproducible statement rather than a formality.
+## Sources & where to verify
+
+- [WHO GHO](https://www.who.int/data/gho)
+- [GHO OData API](https://ghoapi.azureedge.net/api/Indicator)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
