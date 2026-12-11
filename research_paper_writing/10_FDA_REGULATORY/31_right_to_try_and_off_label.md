@@ -6,3 +6,8 @@ Two neighbors of expanded access: the Right to Try law created a separate route 
 ## In your paper
 
 Off-label prescribing in your study's baseline data is worth reporting explicitly; it changes how readers interpret the standard-of-care comparator.
+## Sources & where to verify
+
+- [Expanded access hub (Right to Try, off-label sections)](https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
