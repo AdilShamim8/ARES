@@ -1,0 +1,5 @@
+# All of Us — the workbench tier
+
+*Lesson 68 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
+
+The All of Us Research Program (NIH) pairs diverse-participant cohort data — EHR, surveys, genomics, wearables — with a cloud Researcher Workbench: institutional sign-off, human-subjects training, and a DUA gate access, and analysis happens on the platform. Its explicit diversity goals make it the dataset of choice for research asking who is missing from other cohorts.
