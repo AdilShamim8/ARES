@@ -6,3 +6,9 @@ The 2018 framework's two questions translate into a checklist. Relevance: does t
 ## In your paper
 
 Publish the variable-definition table: source field, code list, transformation. It is the single artifact that converts a dataset claim into a verifiable method.
+## Sources & where to verify
+
+- [2018 framework notice](https://www.federalregister.gov/documents/2018/12/07/2018-26546/framework-for-a-real-world-evidence-program-availability)
+- [Registries guidance notice](https://www.federalregister.gov/documents/2023/12/22/2023-28289/real-world-data-assessing-registries-to-support-regulatory-decision-making-for-drug-and-biological)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
