@@ -6,3 +6,10 @@ The Federal Food, Drug, and Cosmetic Act, enacted in 1938, is the statute that g
 ## In your paper
 
 Statutory citations (505(k), 505(b)(1), 351 of the PHS Act) in your regulatory-context paragraph should be exact; paraphrased statute numbers are a classic reviewer catch.
+## Sources & where to verify
+
+- [FD&C Act](https://www.fda.gov/regulatory-information/federal-food-drug-and-cosmetic-act-fdc-act)
+- [FD&C Act Chapter V](https://www.fda.gov/regulatory-information/federal-food-drug-and-cosmetic-act-fdc-act/fdc-act-chapter-v-drugs-and-devices)
+- [Laws enforced by FDA](https://www.fda.gov/regulatory-information/laws-enforced-fda)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
