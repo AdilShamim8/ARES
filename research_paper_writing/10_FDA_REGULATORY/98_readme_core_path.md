@@ -6,3 +6,9 @@ If you read nothing else in this library: (1) the five-step drug-development pag
 ## In your paper
 
 Build your reading list around what your paper actually touches — regulatory literacy is deep where you need it and shallow everywhere else, and that is fine.
+## Sources & where to verify
+
+- [Drug development hub](https://www.fda.gov/drugs/development-approval-process-drugs)
+- [FDA RWE program](https://www.fda.gov/science-research/science-and-research-special-topics/real-world-evidence)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
