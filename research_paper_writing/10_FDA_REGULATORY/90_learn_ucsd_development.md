@@ -6,3 +6,9 @@ The companion course is the most FDA-focused verified MOOC: clinical development
 ## In your paper
 
 If your paper sits in the clinical-development world and you have never read 21 CFR 312, this course is the gentlest on-ramp — then read the regulation itself.
+## Sources & where to verify
+
+- [Drug Development (Coursera)](https://www.coursera.org/learn/drug-development)
+- [The specialization](https://www.coursera.org/specializations/drug-development-product-management)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
