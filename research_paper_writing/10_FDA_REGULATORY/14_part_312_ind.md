@@ -6,3 +6,9 @@ Before an unapproved drug can legally cross state lines for testing, the sponsor
 ## In your paper
 
 Give the IND number in your trial-reporting paragraph; the 30-day safety review is the regulatory moment your timeline figure usually abstracts away.
+## Sources & where to verify
+
+- [21 CFR Part 312](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-312)
+- [IND application](https://www.fda.gov/drugs/types-applications/investigational-new-drug-ind-application)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
