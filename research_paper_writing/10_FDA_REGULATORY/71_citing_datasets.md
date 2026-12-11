@@ -6,3 +6,9 @@ Datasets are citeable scholarly objects: use the persistent identifier (UKDS stu
 ## In your paper
 
 A dataset citation with version and identifier in the reference list, plus a data-availability statement naming the access tier — that combination is the modern reproducibility floor for RWD papers.
+## Sources & where to verify
+
+- [UKDS SN 5072 (example study citation)](https://beta.ukdataservice.ac.uk/datacatalogue/studies/5072)
+- [dbGaP (accession-style identifiers)](https://dbgap.ncbi.nlm.nih.gov/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
