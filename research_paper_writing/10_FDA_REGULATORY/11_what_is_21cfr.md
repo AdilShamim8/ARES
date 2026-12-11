@@ -6,3 +6,8 @@ The Code of Federal Regulations Title 21 (Food and Drugs) is where the FDA's bin
 ## In your paper
 
 Cite regulations by part and section (21 CFR 50.20, not just 21 CFR 50) — exact citations distinguish a methods section that was written from one that was remembered.
+## Sources & where to verify
+
+- [eCFR Title 21](https://www.ecfr.gov/current/title-21)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
