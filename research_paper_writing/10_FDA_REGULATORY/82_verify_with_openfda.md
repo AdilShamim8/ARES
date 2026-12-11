@@ -6,3 +6,9 @@ openFDA's Drugs@FDA endpoint returns the authoritative record for any US drug: a
 ## In your paper
 
 Run your paper's every drug-approval claim through openFDA before submission; a mismatched approval year or application number is the kind of error a single API call prevents.
+## Sources & where to verify
+
+- [openFDA APIs](https://open.fda.gov/apis/)
+- [Drugs@FDA endpoint](https://api.fda.gov/drug/drugsfda.json)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
