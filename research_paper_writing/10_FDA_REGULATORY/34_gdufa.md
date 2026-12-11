@@ -6,3 +6,8 @@ The Generic Drug User Fee Amendments funds the review of ANDAs — the abbreviat
 ## In your paper
 
 When comparing a generic to its originator, describe the bioequivalence basis rather than implying independent trial evidence.
+## Sources & where to verify
+
+- [GDUFA III](https://www.fda.gov/industry/generic-drug-user-fee-amendments/gdufa-iii)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
