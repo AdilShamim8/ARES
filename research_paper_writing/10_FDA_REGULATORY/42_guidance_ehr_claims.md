@@ -6,3 +6,8 @@
 ## In your paper
 
 If your study uses EHR or claims data, name the guidance and then show the checks: linkage method, missing-data handling, and validation of the key outcome code against a gold standard.
+## Sources & where to verify
+
+- [EHR/claims final notice (2024)](https://www.federalregister.gov/documents/2024/07/25/2024-16338/real-world-data-assessing-electronic-health-records-and-medical-claims-data-to-support-regulatory)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
