@@ -1,0 +1,5 @@
+# Data use agreements — the paperwork that precedes analysis
+
+*Lesson 53 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
+
+Controlled datasets are governed by a data use agreement (DUA): a signed contract covering who may use the data, for what purpose, who may access it, publication and re-disclosure rules, and destruction obligations. BioLINCC, dbGaP, CMS/ResDAC, UK Biobank, N3C, All of Us, and MIMIC all require one. Reading the DUA before designing the study prevents the classic failure: an analysis you are not permitted to publish.
