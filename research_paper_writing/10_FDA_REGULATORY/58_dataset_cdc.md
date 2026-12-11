@@ -6,3 +6,9 @@ Two complementary CDC services: data.cdc.gov is the open catalog of downloadable
 ## In your paper
 
 Cite the query parameters and retrieval date for any WONDER table; a WONDER result is reproducible only when the reader can rebuild the query.
+## Sources & where to verify
+
+- [CDC data portal](https://data.cdc.gov/)
+- [CDC WONDER](https://wonder.cdc.gov/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
