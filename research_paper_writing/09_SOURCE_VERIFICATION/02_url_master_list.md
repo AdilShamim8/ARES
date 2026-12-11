@@ -138,3 +138,28 @@ same pages plus secondary sources, per the method in 01_verification_method.md.)
 *(The casrai.org compare and the powerdrill/heymarvin 2026 comparison articles are
 third-party corroboration pages for tools whose own pricing pages render client-side;
 they are cited as the reading source, per the method in 01_verification_method.md.)*
+## Wave-4 appendix — the FDA & real-world-data library (10 Dec 2026 addition verified 11 December 2026)
+
+| Resource | URL(s) |
+|:---|:---|
+| FDA mission & organization | fda.gov/about-fda/what-we-do · fda.gov/about-fda/fda-organization (+ center pages: cder, cber, cdrh, human-foods-program, cvm, ctp, oce, oii) |
+| FD&C Act & laws | fda.gov/regulatory-information/federal-food-drug-and-cosmetic-act-fdc-act · /laws-enforced-fda |
+| 21 CFR (live eCFR) | ecfr.gov/current/title-21 · Parts 50, 56, 58 (subchapter-A) · 312, 314 (subchapter-D) · 601 (subchapter-F) · 812 (subchapter-H) · ecfr.gov/current/title-42 ... part-11 |
+| IND/NDA/BLA/ANDA | fda.gov/drugs/types-applications/investigational-new-drug-ind-application · new-drug-application-nda · abbreviated-new-drug-application-anda · therapeutic-biologics-applications-bla |
+| Development steps | fda.gov/patients/drug-development-process/step-3-clinical-research · fda.gov/drugs/development-approval-process-drugs (+ /how-drugs-are-developed-and-approved) |
+| Expedited programs | fda.gov/patients/fast-track-breakthrough-therapy-accelerated-approval-and-priority-review (+ /fast-track, /breakthrough-therapy, /accelerated-approval, /priority-review) |
+| Expanded access | fda.gov/patients/learn-about-expanded-access-and-other-treatment-options |
+| User fees | fda.gov/industry/fda-user-fee-programs · /fda-user-fees-explained · prescription-drug-user-fee-amendments (PDUFA VII/VIII) · medical-device-user-fee-amendments-mdufa · generic-drug-user-fee-amendments/gdufa-iii · biosimilar-user-fee-amendments |
+| RWE program | fda.gov/science-research/science-and-research-special-topics/real-world-evidence · Cures Act §3022: govinfo.gov/content/pkg/PLAW-114publ255/html/PLAW-114publ255.htm |
+| RWD/RWE guidances (Federal Register notices) | 2018 framework: 2018-26546 · Considerations final 2023: 2023-18841 · EHR/claims final 2024: 2024-16338 · registries 2023: 2023-28289 · data standards 2023: 2023-28291 · device RWE final 2025: 2025-23252 · ICH M14 2026: 2026-04253 · patient-level-data RFI 2026: 2026-22996 |
+| 2025-26 developments | AI draft guidance: 2024-31542 · AI devices: 2024-31543 · AI pilot RFI: 2026-08281 (+ 2026-10602) · CGT post-approval draft: 2025-18650 · CGT FAQ final: 2026-16959 · withdrawals: Oxbryta 2026-24166, Tazverik 2026-12367, Ocaliva 2025-20767 · voucher: fda.gov press 2025 + 2026-18464 · Dec 2025 approvals: fda.gov press announcements (WAS, MZL CAR-T, aplastic anemia) |
+| Real-world datasets | clinicaltrials.gov · classic.clinicaltrials.gov · open.fda.gov (+ /apis, api.fda.gov/drug/drugsfda.json) · fda.gov FAERS quarterly files · data.cdc.gov · wonder.cdc.gov · resdac.org · hcup-us.ahrq.gov · seer.cancer.gov · mimic.mit.edu · physionet.org · ukbiobank.ac.uk (+ /apply-for-access) · ukdataservice.ac.uk (+ beta.ukdataservice.ac.uk/datacatalogue/studies/5072) · dbgap.ncbi.nlm.nih.gov · biolincc.nhlbi.nih.gov · ncats.nih.gov/n3c (+ n3c.ncats.nih.gov/clinical-cohort) · researchallofus.org · who.int/data/gho (+ ghoapi.azureedge.net/api/Indicator) |
+| Access rules | hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html |
+| Learning resources | youtube.com/@US_FDA (+ approval playlist PLey4Qe-UxcxZGoR2Ii6wGbub64U2Lku_V, videos zfnhrEWuRME / fZ-Msidi7EE / BW3nqkIqQOE; Grand Rounds PLey4Qe-UxcxbCwqH5nYVgHhc67LIG9DEH) · coursera.org/learn/drug-discovery · coursera.org/learn/drug-development · coursera.org/learn/clinical-trials · youtube.com/@GCPMindset (playlist PLj0ZCArv7ngFCC9-jXfmUlPNdyPpL7lxC) · NPTEL playlist PLyqSpQzTE6M84uhv2xVd-sF0I1VZU9XVO · raps.org (+ /news-insights/regulatory-focus.html) · youtube.com/@RegulatoryPros · cancer.gov/research/participate/clinical-trials · about.citiprogram.org · cc.nih.gov/training/gcp/ |
+| RWE practice papers | doi.org/10.1001/jamanetworkopen.2025.6230 (Mooghali 2025) · doi.org/10.2147/POR.S499248 (Mullane 2024) |
+
+*(fda.gov and hhs.gov reject automated clients (HTTP 401/403 bot protection); those URLs were
+verified against archived captures of the exact pages dated December 2025-June 2026, plus
+verbatim citations in PMC full texts and FDA's own Federal Register notices. eCFR, Federal
+Register, openFDA, ClinicalTrials.gov, govinfo.gov, and dataset portals were fetched live on
+11 December 2026. YouTube entries verified via the playlist pages and the oEmbed API.)*
