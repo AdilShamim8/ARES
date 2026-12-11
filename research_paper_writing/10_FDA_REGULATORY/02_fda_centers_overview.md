@@ -6,3 +6,9 @@ The FDA is organized into product centers, each with its own review staff. The m
 ## In your paper
 
 Cite the right center when you describe regulatory context — an oncology cell-therapy paper answers to CBER and the Oncology Center of Excellence, not CDER.
+## Sources & where to verify
+
+- [FDA organization](https://www.fda.gov/about-fda/fda-organization)
+- [FDA organization charts](https://www.fda.gov/about-fda/fda-organization/fda-organization-charts)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
