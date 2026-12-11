@@ -6,3 +6,9 @@ The Center for Devices and Radiological Health regulates medical devices and rad
 ## In your paper
 
 Device papers report the IDE pathway and the evidence class (pivotal vs registry vs claims) in the methods; reviewers check whether the claimed performance matches the study design.
+## Sources & where to verify
+
+- [CDRH](https://www.fda.gov/about-fda/fda-organization/center-devices-and-radiological-health)
+- [21 CFR Part 812 — IDE](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-812)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
