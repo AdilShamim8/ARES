@@ -1,0 +1,5 @@
+# Verifying drug facts with openFDA
+
+*Lesson 82 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
+
+openFDA's Drugs@FDA endpoint returns the authoritative record for any US drug: application number, sponsor, approvals by supplement, and current status — queryable without registration (for example, the KEBILIDI gene-therapy record, BLA 125786, approved November 2024, was verifiable there the day this lesson was written). For a researcher, it is the fastest primary-source check a drug claim can get.
