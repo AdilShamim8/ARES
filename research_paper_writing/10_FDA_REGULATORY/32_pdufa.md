@@ -6,3 +6,10 @@ The Prescription Drug User Fee Amendments let the FDA collect fees from drug spo
 ## In your paper
 
 PDUFA commitments (like the RWE program goals) are the machinery behind many FDA initiatives your introduction may reference in one sentence — cite the user-fee page rather than a press story.
+## Sources & where to verify
+
+- [User fee programs](https://www.fda.gov/industry/fda-user-fee-programs)
+- [PDUFA VII](https://www.fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-vii-fiscal-years-2023-2027)
+- [PDUFA VIII](https://www.fda.gov/industry/prescription-drug-user-fee-amendments/pdufa-viii-fiscal-years-2028-2032)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
