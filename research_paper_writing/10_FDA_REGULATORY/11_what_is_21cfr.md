@@ -3,3 +3,6 @@
 *Lesson 11 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
 
 The Code of Federal Regulations Title 21 (Food and Drugs) is where the FDA's binding regulations live. The eCFR is the current, official online version, updated continuously — cite the part number and the eCFR, not a PDF you found on a random site. Parts are grouped: Part 50 and 56 protect human subjects, Part 312 governs drug investigations, Part 812 device investigations, Part 58 laboratory practice.
+## In your paper
+
+Cite regulations by part and section (21 CFR 50.20, not just 21 CFR 50) — exact citations distinguish a methods section that was written from one that was remembered.
