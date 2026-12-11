@@ -6,3 +6,8 @@
 ## In your paper
 
 Registry-based papers should report the registry's governance (who runs it, since when, who enters data) — the guidance's checklist and your methods paragraph should visibly agree.
+## Sources & where to verify
+
+- [Registries notice (2023)](https://www.federalregister.gov/documents/2023/12/22/2023-28289/real-world-data-assessing-registries-to-support-regulatory-decision-making-for-drug-and-biological)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
