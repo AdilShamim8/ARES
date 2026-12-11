@@ -57,6 +57,19 @@
 
 ---
 
+## Pick Your Path (60 seconds)
+
+| Your situation | Start here |
+|:---|:---|
+| 🆕 **Never written a paper** | The [12-step program](research_paper_writing/00_GETTING_STARTED/00_START_HERE.md) — eight weeks part-time, an exit test gates every step |
+| ⏰ **In a hurry (30 minutes)** | [Quick start](research_paper_writing/00_GETTING_STARTED/03_quick_start_30_minutes.md) — one session, first artifact in hand |
+| 🏥 **Clinical / health research, FDA rules unclear** | The new [FDA & real-world-data library](research_paper_writing/10_FDA_REGULATORY/README.md) — 100 beginner lessons, verified sources |
+| 📄 **Have data, need the paper** | [THE_WRITING_ROADMAP.md](research_paper_writing/THE_WRITING_ROADMAP.md) + the [tools matrix](research_paper_writing/06_TOOLS/06_tool_comparison_matrix.md) |
+| 🧪 **Draft done — review it** | [Quality Fortress](skills/06_quality_fortress/SKILL.md) + the [evaluators](#quantitative-evaluator-suite-0100-rubrics) |
+| 🎓 **Want a full curriculum by career stage** | [Learning paths](research_paper_writing/08_LEARNING_PATHS/README.md) — undergrad to PhD, ESL, clinical, CS, sprint |
+
+---
+
 ## Why Does ARES Exist?
 
 Generic LLM prompt collections produce shallow summaries, hallucinated citations, and boilerplate prose that elite reviewers reject in minutes. ARES takes the opposite approach:
