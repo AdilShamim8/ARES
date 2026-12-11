@@ -6,3 +6,8 @@ On 12 November 2026 the FDA issued a request for information on patient-level da
 ## In your paper
 
 If your dataset's data-sharing arrangements are still being negotiated, note in your limitations that submission expectations are actively evolving — cite the docket.
+## Sources & where to verify
+
+- [Patient-level data RFI (Nov 2026)](https://www.federalregister.gov/documents/2026/11/12/2026-22996/patient-level-data-for-drugs-and-biological-products-submissions-containing-real-world-data-and)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
