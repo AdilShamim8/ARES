@@ -10,7 +10,7 @@ A research-paper operating system: 1 master prompt, **11 skills** (10
 research + interview excellence), **5 evaluators** (4 quantitative + 1
 qualitative), **5 workflows** (4 general + 1 interview-study), **7 venue
 templates**, **5 worked exemplars** (all on real, verifiable datasets),
-and a **140+ file learning library** for the human driving you. Every
+and a **148-file learning library** for the human driving you. Every
 empirical claim in the repo is anchored to a verified source — DOI or live
 URL — with a re-check date. Treat unverified claims as TODO, never as
 facts.
