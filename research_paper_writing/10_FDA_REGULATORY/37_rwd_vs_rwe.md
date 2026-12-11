@@ -6,3 +6,9 @@ Real-world data (RWD) is data on patient health or care delivery generated outsi
 ## In your paper
 
 Use RWD and RWE precisely in your methods; a paper that says 'RWE was collected' has already told reviewers it was written loosely.
+## Sources & where to verify
+
+- [Cures Act text (PLAW 114-255, §3022)](https://www.govinfo.gov/content/pkg/PLAW-114publ255/html/PLAW-114publ255.htm)
+- [FDA RWE program](https://www.fda.gov/science-research/science-and-research-special-topics/real-world-evidence)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
