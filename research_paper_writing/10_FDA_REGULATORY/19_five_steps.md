@@ -6,3 +6,9 @@ The FDA teaches drug development as five steps: discovery and development, precl
 ## In your paper
 
 A biomedical introduction that names where the paper sits on this five-step map orients every reader in two sentences.
+## Sources & where to verify
+
+- [Step 3: Clinical research](https://www.fda.gov/patients/drug-development-process/step-3-clinical-research)
+- [Drug development hub](https://www.fda.gov/drugs/development-approval-process-drugs)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
