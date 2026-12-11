@@ -3,3 +3,6 @@
 *Lesson 47 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
 
 On 12 November 2026 the FDA issued a request for information on patient-level data for submissions containing real-world data and real-world evidence (docket FDA-2026-N-10742) — an open question to the field about how raw RWD should accompany filings. Watching dockets like this is how a researcher sees the rules change in public, before the guidance lands.
+## In your paper
+
+If your dataset's data-sharing arrangements are still being negotiated, note in your limitations that submission expectations are actively evolving — cite the docket.
