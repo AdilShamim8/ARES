@@ -6,3 +6,8 @@ A Risk Evaluation and Mitigation Strategy is a safety program the FDA can requir
 ## In your paper
 
 If your study drug carries a REMS, your methods must show the REMS constraints were honored (eligible prescribers, enrolled patients) — an inspection can check.
+## Sources & where to verify
+
+- [FDA's drug review process](https://www.fda.gov/drugs/information-consumers-drugs/fdas-drug-review-process-ensuring-drugs-are-safe-and-effective)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
