@@ -6,3 +6,8 @@ Three biases account for most retractions-by-embarrassment in RWD work. Confound
 ## In your paper
 
 Name the bias that most threatens your design in the limitations, and the design or statistical choice that addresses it in the methods — paired sentences are what credibility reads like.
+## Sources & where to verify
+
+- [ICH M14 notice](https://www.federalregister.gov/documents/2026/03/04/2026-04253/m14-general-principles-on-planning-designing-analyzing-and-reporting-of-non-interventional-studies)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
