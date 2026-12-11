@@ -6,3 +6,9 @@ FDA Grand Rounds is the agency's guest-lecture series — hour-long, technical, 
 ## In your paper
 
 Grand Rounds sessions on your method area are citable as viewed lectures in a reading list; for a manuscript, cite the underlying regulatory documents.
+## Sources & where to verify
+
+- [Grand Rounds playlist](https://www.youtube.com/playlist?list=PLey4Qe-UxcxbCwqH5nYVgHhc67LIG9DEH)
+- [CDRH RWE session](https://www.youtube.com/watch?v=GTCbnrtfaZ0)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
