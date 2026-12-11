@@ -3,3 +3,6 @@
 *Lesson 99 of the [FDA & real-world-data library](README.md) — beginner-first; every fact verified 11 December 2026.*
 
 Everything in this library converges on a short paragraph in your methods or introduction. The template: the product and its class (drug/biologic/device — NDA/BLA/IDE route); the stage (investigational, Phase N, approved, post-market); the oversight (IND/IDE number, IRB name and approval, registration NCT number, consent under 21 CFR 50); the data layer for any RWD (dataset, version, access tier, de-identification standard, DUA); and the guidance that governed the design, cited by title and year. Six clauses, each traceable to a primary source, each a fact a reviewer can check in under a minute.
+## In your paper
+
+Write this paragraph even for a non-clinical paper — it generalizes to 'regulatory and ethical context': dataset provenance, approval statuses of tools you benchmark against, and the standards you report against.
