@@ -6,3 +6,9 @@ MAUDE is the FDA's Manufacturer and User Facility Device Experience database: ad
 ## In your paper
 
 Pair any MAUDE signal with the device's regulatory context (clearance pathway, recalls) from the same openFDA platform — reviewers will, and the pairing is what makes the claim defensible.
+## Sources & where to verify
+
+- [openFDA device events](https://open.fda.gov/apis/device/event.json)
+- [openFDA](https://open.fda.gov/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
