@@ -6,3 +6,8 @@ The University of California San Diego's free-to-audit 'Drug Discovery' course c
 ## In your paper
 
 For a discovery-side paper, this course supplies the vocabulary of hits, leads, and candidates that introductions are expected to use correctly.
+## Sources & where to verify
+
+- [Drug Discovery (Coursera)](https://www.coursera.org/learn/drug-discovery)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
