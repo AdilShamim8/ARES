@@ -6,3 +6,9 @@ Two late-2025 developments: the final guidance 'Use of Real-World Evidence to Su
 ## In your paper
 
 Device studies can now cite a final, current RWE guidance — update any draft-era citations in your bibliography; the final text is what reviewers will hold you to.
+## Sources & where to verify
+
+- [Device RWE final guidance notice](https://www.federalregister.gov/documents/2025/12/18/2025-23252/use-of-real-world-evidence-to-support-regulatory-decision-making-for-medical-devices-guidance-for)
+- [FDA press announcement](https://www.fda.gov/news-events/press-announcements/fda-eliminates-major-barrier-using-real-world-evidence-drug-and-device-application-reviews)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
