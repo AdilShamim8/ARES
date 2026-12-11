@@ -6,3 +6,9 @@ For video learners who want trial vocabulary fast: the verified 'Basics of Clini
 ## In your paper
 
 Use it to preview or review course modules; keep the regulatory citations sourced from the FDA and eCFR links in these lessons.
+## Sources & where to verify
+
+- [Basics of Clinical Research (playlist)](https://www.youtube.com/playlist?list=PLj0ZCArv7ngFCC9-jXfmUlPNdyPpL7lxC)
+- [Clinical trials part 1](https://www.youtube.com/watch?v=b7-jrjHHIEg)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
