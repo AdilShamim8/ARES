@@ -6,3 +6,10 @@ Health datasets come in three access models. Open: download and go (openFDA, CDC
 ## In your paper
 
 Name the access tier in your methods; it is part of reproducibility, because it determines who can attempt replication.
+## Sources & where to verify
+
+- [openFDA](https://open.fda.gov/)
+- [PhysioNet](https://physionet.org/)
+- [ResDAC (CMS)](https://resdac.org/)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
