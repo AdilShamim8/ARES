@@ -6,3 +6,8 @@ Expanded access (often called compassionate use) is the pathway for patients wit
 ## In your paper
 
 Manuscripts discussing single-patient access should distinguish it from trial evidence: expanded-access reports are uncontrolled observations, and saying so plainly is what makes them publishable.
+## Sources & where to verify
+
+- [Expanded access and other options](https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
