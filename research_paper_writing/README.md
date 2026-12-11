@@ -78,6 +78,7 @@ The steps point here on demand — you never browse these cold:
 | [`07_SECTION_GUIDES/`](07_SECTION_GUIDES/) | 14 | One written guide per manuscript section, each paired to its video + ARES skill |
 | [`08_LEARNING_PATHS/`](08_LEARNING_PATHS/) | 8 | Career-stage sequences: undergraduate → master's → PhD/ECR + ESL, clinical, engineering/CS paths |
 | [`09_SOURCE_VERIFICATION/`](09_SOURCE_VERIFICATION/) | 4 | The audit trail: method, URL master list, limitations, update policy |
+| [`10_FDA_REGULATORY/`](10_FDA_REGULATORY/) | 101 | **New (v3.5)** — the FDA & real-world-data library: 100 beginner lessons plus the shelf index |
 
 ## How this library pairs with ARES
 
