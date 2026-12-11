@@ -28,5 +28,10 @@ Terms are defined the way this library and the ARES skills use them.
 | **Systematic review** | A protocol-driven review (PRISMA-style) rather than a narrative one; supported by ARES `02_literature_command/systematic_review_prompt.md`. |
 | **Venue limits** | The per-venue caps (abstract words, page counts) tracked in `templates/` and `SETUP.md`. |
 | **Writing assistant (AI)** | Tools like Paperpal/SciSpace that polish or check drafts; ARES itself is the disciplined pipeline above them. |
+| **IND / IDE** | The application that lets an unapproved drug (IND) or device (IDE) be tested in humans; see the [FDA library](../10_FDA_REGULATORY/README.md). |
+| **RWD / RWE** | Real-world data (EHRs, claims, registries) and the evidence derived from analyzing it; the FDA judges both. |
+| **Accelerated Approval** | Approval on a surrogate endpoint with confirmatory trials required after — a debt the FDA can call (withdrawals are public). |
+| **De-identification** | Removing identifiers per HIPAA Safe Harbor, or a documented Expert Determination, before health data can be shared. |
+| **DUA** | Data use agreement — the contract governing who may use a controlled dataset, for what, and what may leave. |
 
 *Cross-references point inside this repository. Last verified: 5 November 2026.*
