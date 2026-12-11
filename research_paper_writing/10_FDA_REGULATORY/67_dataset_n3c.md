@@ -6,3 +6,9 @@ The National Clinical Cohort Collaborative (NCATS/NIH) harmonizes EHR data from 
 ## In your paper
 
 Enclave-based studies must state the enclave's output-review rule in their methods; a table cell that could not leave the enclave is a cell a reviewer will ask about.
+## Sources & where to verify
+
+- [N3C program](https://ncats.nih.gov/n3c)
+- [N3C clinical cohort enclave](https://n3c.ncats.nih.gov/clinical-cohort)
+
+*Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
