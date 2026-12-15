@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontier — AI Research Universe</title>
+<meta name="description" content="The Frontier knowledge graph: the concepts, skills, labs, evaluators and library of the AI Research Universe as one connected map — every node a real artifact, every edge a teaching relation.">
+<link rel="stylesheet" href="../styles/academy.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Frontier">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html" aria-current="page">Frontier</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="frontier-intro" style="margin-top: var(--sp-6);">
+    <h1>Frontier</h1>
+    <p>The whole universe as one map: the six Foundations concepts, the eleven skills, the four labs, the evaluator gates, and the library — connected by the relations that actually matter while you work. Every node is a <b>real artifact</b> (a lesson page, a skill file, a rubric, a shelf) and every edge carries a relation and a teaching note. The map answers real questions: <i>“I just finished Day 4 — what do I do with this candidate contribution?”</i> becomes “follow the edges from the contribution node.”</p>
+    <p class="meta-row">
+      <span><b id="node-count">19</b> nodes</span>
+      <span><b id="edge-count">19</b> edges</span>
+      <span>Validated: referential integrity + connectivity</span>
+    </p>
+  </section>
+
+  <section id="explorer">
+    <h2>Explore</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">Pick a starting point; the explorer shows its neighborhood — where it leads, what feeds it, what gates it. Or search by name.</p>
+      <div class="widget-bar">
+        <label for="node-select">Start from</label>
+        <select id="node-select" aria-label="Choose a starting node"></select>
+        <input id="node-search" type="search" placeholder="filter nodes…" aria-label="Filter nodes by name">
+      </div>
+      <div class="card" id="node-detail" style="margin: var(--sp-3) 0;">
+        <p><b id="nd-label">—</b> <span class="day-tag" id="nd-kind" style="font-size:.68rem;">—</span></p>
+        <p id="nd-note" style="color: var(--ink-soft);">—</p>
+        <p><a id="nd-link" href="#">Open the artifact →</a></p>
+        <div class="tbl-scroll"><table class="tbl" id="nd-edges">
+          <thead><tr><th>Relation</th><th>Node</th><th>Teaching note</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="the-map">
+    <h2>The map</h2>
+    <div class="widget">
+      <svg id="graph-svg" viewBox="0 0 900 560" role="img" aria-label="The Frontier knowledge graph: nodes for concepts, skills, labs, evaluators and library, connected by labeled relations" style="background: var(--paper-raise); border: 1px solid var(--line); border-radius: var(--radius);"></svg>
+      <p style="font-size:.85rem; color: var(--ink-faint);">Node colors: concept (forest), skill (terracotta), lab (green), evaluator (amber), library (blue-gray). The graph is drawn from the same <code>graph.json</code> the validator checks — the map cannot lie about the repository.</p>
+    </div>
+  </section>
+
+  <section id="path-questions">
+    <h2>Questions this map answers</h2>
+    <ul>
+      <li><b>“I finished Day 4’s contribution.”</b> Follow its outgoing edges: score it with the Ideation Engine (skill), evidence it with Literature Command, and clear the Novelty gate ≥ 70 before committing months.</li>
+      <li><b>“Why does a validity audit exist?”</b> Its incoming edges: the design is audited by it; its outgoing edges: Lab 01 (why one p is one draw), Lab 02 (why the analysis plan is part of validity), and the Rigor gate.</li>
+      <li><b>“What gates a qualitative study?”</b> The approach node’s edge to the Qualitative Rigor rubric — ≥ 75.</li>
+      <li><b>“Where does ethics enter?”</b> The ethics node constrains the design (conditions, not paperwork) and follows the verification shelf (claims proportional to evidence).</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Frontier · AI Research Universe · data: <a href="../../research_academy/frontier/graph.json">graph.json</a> · validated by <a href="../../tests/test_frontier.py">test_frontier.py</a> · reviewed 2026-12-15</p>
+</footer>
+
+<script>
+(function () {
+  var GRAPH_PATH = "../../research_academy/frontier/graph.json";
+  // Embedded copy is avoided: fetch works from file:// in Chromium for same-directory JSON only.
+  // For maximal robustness (file:// in some browsers blocks fetch), the graph is inlined below
+  // by scripts/generate_frontier_page.py and kept in sync by tests/test_frontier.py (node count check).
+  var GRAPH = {"description": "The Frontier knowledge graph — nodes and edges over the real repository artifacts. Every node names a real file or page; edges carry a relation label and a teaching note. Validated by tests/test_frontier.py (referential integrity: every node target exists on disk, every edge endpoint exists).", "review_date": "2026-12-15", "nodes": [{"id": "question", "label": "A research question", "kind": "concept", "target": "website/pages/day-01.html", "note": "The artifact every journey starts from (Day 1 deliverable)."}, {"id": "design", "label": "An experimental design", "kind": "concept", "target": "website/pages/day-02.html", "note": "Day 2 deliverable: variables, controls, confounder plan."}, {"id": "approach", "label": "A methodology choice", "kind": "concept", "target": "website/pages/day-03.html", "note": "Day 3 deliverable: quant/qual/mixed with rationale."}, {"id": "contribution", "label": "A candidate contribution", "kind": "concept", "target": "website/pages/day-04.html", "note": "Day 4 deliverable: the one-sentence contribution + gap evidence."}, {"id": "validity", "label": "A validity audit", "kind": "concept", "target": "website/pages/day-05.html", "note": "Day 5 deliverable: the leakage audit."}, {"id": "ethics", "label": "An ethics checklist", "kind": "concept", "target": "website/pages/day-06.html", "note": "Day 6 deliverable: permissions, attribution, disclosure, pre-commitment."}, {"id": "ideation", "label": "Ideation Engine", "kind": "skill", "target": "skills/01_ideation/SKILL.md", "note": "Scores the novelty of a candidate contribution."}, {"id": "literature", "label": "Literature Command", "kind": "skill", "target": "skills/02_literature_command/SKILL.md", "note": "Systematic search behind the gap argument."}, {"id": "methodology", "label": "Methodology Architect", "kind": "skill", "target": "skills/03_methodology_architect/SKILL.md", "note": "Design review and power plans."}, {"id": "dataintel", "label": "Data Intelligence", "kind": "skill", "target": "skills/04_data_intelligence/SKILL.md", "note": "Results audits, effect-size architecture."}, {"id": "sampling", "label": "Lab 01 · Sampling distributions", "kind": "lab", "target": "website/pages/labs/lab-01.html", "note": "Why one p-value is one draw from a cloud."}, {"id": "stopping", "label": "Lab 02 · Optional stopping", "kind": "lab", "target": "website/pages/labs/lab-02.html", "note": "What peeking does to the false-positive rate."}, {"id": "power", "label": "Lab 03 · Power & sample size", "kind": "lab", "target": "website/pages/labs/lab-03.html", "note": "The n a study needs, measured and formula-verified."}, {"id": "confound", "label": "Lab 04 · Confounding", "kind": "lab", "target": "website/pages/labs/lab-04.html", "note": "The ghost effect and its adjustment death."}, {"id": "rigor", "label": "Rigor rubric", "kind": "evaluator", "target": "evaluators/RIGOR_RUBRIC.md", "note": "Gate ≥ 75: design validity, power, reproducibility."}, {"id": "novelty", "label": "Novelty rubric", "kind": "evaluator", "target": "evaluators/NOVELTY_SCORE_RUBRIC.md", "note": "Gate ≥ 70: the five novelty axes."}, {"id": "qrigor", "label": "Qualitative rigor rubric", "kind": "evaluator", "target": "evaluators/QUALITATIVE_RIGOR_RUBRIC.md", "note": "Gate ≥ 75 for qualitative strands."}, {"id": "roadmap", "label": "The writing roadmap", "kind": "library", "target": "research_paper_writing/THE_WRITING_ROADMAP.md", "note": "The 148-file library's manual."}, {"id": "verification", "label": "Source-verification shelf", "kind": "library", "target": "research_paper_writing/09_SOURCE_VERIFICATION/README.md", "note": "The provenance discipline every claim follows."}], "edges": [{"from": "question", "to": "design", "relation": "is operationalized by", "note": "A question only becomes testable once its variables exist (Day 1 → Day 2)."}, {"from": "question", "to": "approach", "relation": "is answered by", "note": "The approach must match the question's shape — numbers, categories, or both (Day 3)."}, {"from": "design", "to": "validity", "relation": "is audited by", "note": "No design survives without its leakage and validity audit (Day 5)."}, {"from": "design", "to": "confound", "relation": "learns from", "note": "Lab 04 shows why uncontrolled Z manufactures a ghost effect."}, {"from": "design", "to": "power", "relation": "is sized by", "note": "Lab 03's planner turns the design into an n per group."}, {"from": "approach", "to": "qrigor", "relation": "is gated by", "note": "Qualitative strands must clear the qualitative rigor rubric."}, {"from": "question", "to": "contribution", "relation": "earns its novelty through", "note": "The gap argument (Day 4) connects a question to a durable contribution."}, {"from": "contribution", "to": "ideation", "relation": "is scored by", "note": "The Ideation Engine quantifies novelty before you commit months."}, {"from": "contribution", "to": "literature", "relation": "is evidenced by", "note": "A gap is a documented search, not a hunch."}, {"from": "contribution", "to": "novelty", "relation": "is gated by", "note": "Gate ≥ 70 across the five novelty axes."}, {"from": "validity", "to": "stopping", "relation": "learns from", "note": "Lab 02: the analysis plan is part of validity — peeking inflates α."}, {"from": "validity", "to": "sampling", "relation": "learns from", "note": "Lab 01: one study is one draw; p is noisy by construction."}, {"from": "validity", "to": "rigor", "relation": "is gated by", "note": "The rigor rubric's validity axes grade the audit."}, {"from": "ethics", "to": "verification", "relation": "follows", "note": "Claims proportional to evidence, verified — the library's core discipline."}, {"from": "contribution", "to": "roadmap", "relation": "becomes a paper through", "note": "Days 25–30 (recorded reference-only) live in the writing roadmap today."}, {"from": "dataintel", "to": "rigor", "relation": "is gated by", "note": "Data Intelligence's results audits are graded by the rigor rubric."}, {"from": "methodology", "to": "power", "relation": "plans with", "note": "The Methodology Architect's power plan is Lab 03's planner in production form."}, {"from": "ethics", "to": "design", "relation": "constrains", "note": "Permissions, consent, and pre-commitment are design conditions, not paperwork — they change what the study may do."}, {"from": "verification", "to": "literature", "relation": "disciplines", "note": "Every claim the Literature Command leans on is verified with a source and a date — the same shelf discipline."}]};
+  document.getElementById("node-count").textContent = GRAPH.nodes.length;
+  document.getElementById("edge-count").textContent = GRAPH.edges.length;
+
+  var KINDCOLOR = { concept: "var(--primary-soft)", skill: "var(--terracotta)", lab: "var(--ok)", evaluator: "var(--warn)", library: "var(--ink-faint)" };
+  var nodes = GRAPH.nodes, edges = GRAPH.edges;
+  var byId = {}; nodes.forEach(function (n) { byId[n.id] = n; });
+
+  // select + detail
+  var sel = document.getElementById("node-select");
+  nodes.forEach(function (n) {
+    var o = document.createElement("option"); o.value = n.id; o.textContent = n.label; sel.appendChild(o);
+  });
+  function show(id) {
+    var n = byId[id]; if (!n) return;
+    document.getElementById("nd-label").textContent = n.label;
+    document.getElementById("nd-kind").textContent = n.kind;
+    document.getElementById("nd-note").textContent = n.note;
+    var link = document.getElementById("nd-link");
+    link.href = "../../" + n.target; link.textContent = "Open " + n.target + " →";
+    var tb = document.querySelector("#nd-edges tbody"); tb.innerHTML = "";
+    edges.forEach(function (e) {
+      if (e.from === id || e.to === id) {
+        var other = e.from === id ? byId[e.to] : byId[e.from];
+        var rel = e.from === id ? ("→ " + e.relation + " →") : ("← " + e.relation + " ←");
+        var tr = document.createElement("tr");
+        tr.innerHTML = "<td>" + rel + "</td><td>" + other.label + "</td><td><small>" + e.note + "</small></td>";
+        tb.appendChild(tr);
+      }
+    });
+  }
+  sel.addEventListener("change", function () { show(sel.value); });
+  show("contribution");
+
+  // search filter
+  document.getElementById("node-search").addEventListener("input", function () {
+    var q = this.value.toLowerCase();
+    Array.prototype.forEach.call(sel.options, function (o) {
+      o.hidden = q && o.textContent.toLowerCase().indexOf(q) < 0;
+    });
+  });
+
+  // map layout: deterministic radial-by-kind placement + slight jitter from ids
+  var svg = document.getElementById("graph-svg");
+  var pos = {};
+  var ring = { concept: 0, skill: 1, lab: 2, evaluator: 3, library: 4 };
+  var per = {};
+  nodes.forEach(function (n) { per[n.kind] = (per[n.kind] || 0) + 1; });
+  var idx = {};
+  nodes.forEach(function (n) {
+    var r = ring[n.kind];
+    idx[n.kind] = (idx[n.kind] || 0) + 1;
+    var a = (idx[n.kind] / (per[n.kind] + 1)) * 2 * Math.PI + r * 0.6;
+    var rad = 90 + r * 88;
+    pos[n.id] = [450 + rad * Math.cos(a), 280 + rad * Math.sin(a)];
+  });
+  var out = [];
+  edges.forEach(function (e) {
+    var p1 = pos[e.from], p2 = pos[e.to];
+    out.push('<line x1="' + p1[0] + '" y1="' + p1[1] + '" x2="' + p2[0] + '" y2="' + p2[1] + '" stroke="var(--line-strong)" stroke-width="1.2" marker-end="url(#af)"/>');
+  });
+  nodes.forEach(function (n) {
+    var p = pos[n.id];
+    out.push('<g data-node="' + n.id + '" style="cursor: pointer;"><circle cx="' + p[0] + '" cy="' + p[1] + '" r="26" fill="' + KINDCOLOR[n.kind] + '" stroke="var(--paper-raise)" stroke-width="2.5"><title>' + n.label + '</title></circle><text x="' + p[0] + '" y="' + (p[1] + 4) + '" font-size="11" text-anchor="middle" fill="var(--paper-raise)" font-family="var(--font-head)">' + n.label.split(" ").map(function (w) { return w[0]; }).join("").slice(0, 3) + '</text></g>');
+  });
+  out.push('<defs><marker id="af" markerWidth="7" markerHeight="7" refX="6" refY="2.5" orient="auto"><path d="M0,0 L6,2.5 L0,5 z" fill="var(--line-strong)"/></marker></defs>');
+  svg.innerHTML = out.join("");
+  svg.querySelectorAll("[data-node]").forEach(function (g) {
+    g.addEventListener("click", function () {
+      var id = g.getAttribute("data-node");
+      sel.value = id; show(id);
+    });
+  });
+})();
+</script>
+</body>
+</html>
