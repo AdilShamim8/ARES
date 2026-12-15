@@ -21,7 +21,7 @@ def check(path):
     for s in p.stack: p.errs.append(f"unclosed <{s[0]}> from line {s[1][0]}")
     return p.errs
 
-files = sys.argv[1:] or sorted(glob.glob("website/pages/*.html")) + ["index.html"]
+files = sys.argv[1:] or sorted(glob.glob("website/pages/*.html") + glob.glob("website/pages/labs/*.html")) + ["index.html"]
 bad = 0
 for f in files:
     errs = check(f)
