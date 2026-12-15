@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills Registry — AI Research Universe</title>
+<meta name="description" content="The eleven ARES research skills as a journey: what each does, when to call it, what it outputs, and the gate it must pass. Links to the real skill files.">
+<link rel="stylesheet" href="../styles/academy.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Registry">
+      <a href="../../index.html">Home</a>
+      <a href="academy.html">Academy</a>
+      <a href="skills.html" aria-current="page">Skills</a>
+      <a href="#journey">The journey</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="registry-intro" style="margin-top: var(--sp-6);">
+    <h1>Skills Registry</h1>
+    <p>The eleven ARES research skills, mapped as the journey a project actually travels: idea → literature → design → data → writing → quality → venue → ethics → citations → impact, with the qualitative pipeline available wherever it is needed. Each row links to the real skill files in this repository — nothing here is a copy, so it can never drift from the source.</p>
+    <p class="meta-row">
+      <span><b>11</b> skills</span>
+      <span><b>53</b> module files (verified against the tree)</span>
+      <span>Reviewed 2026-12-15</span>
+    </p>
+    <p style="border-left: 3px solid var(--terracotta); padding-left: var(--sp-4);"><b>How to use a skill.</b> The skills are conversation contracts for an LLM agent (Claude recommended). Follow the repository's <a href="../../AGENT_INSTALL_PROTOCOL.md">install protocol</a>: clone, paste <code>MASTER_PROMPT.md</code> into Project Instructions, then invoke a skill by its activation command — e.g. <code>ACTIVATE: IDEATION</code> — with your working draft. The skill returns structured output; the gate rubrics above judge it.</p>
+  </section>
+
+  <section id="journey">
+    <h2>The journey, in order</h2>
+    <div class="tbl-scroll">
+      <table class="tbl">
+        <thead><tr><th>Skill</th><th>Role</th><th>When</th><th>Representative outputs</th><th>Activation</th></tr></thead>
+        <tbody>
+      <tr id="sk-01">
+        <td><span class="mono">01 · <a href="../../skills/01_ideation/">Ideation Engine</a></span><br>
+            <small>4 module files · gate: <a href="../../evaluators/NOVELTY_SCORE_RUBRIC.md">NOVELTY_SCORE_RUBRIC.md</a> ≥ 70</small></td>
+        <td>Generate and score ideas before you commit months to one</td>
+        <td><small>Before the question is fixed — or when a project has died and you need the next one</small></td>
+        <td><small>novelty certificate (0-100, gate at 70) · gap typology · hypothesis forge</small></td>
+        <td><code>ACTIVATE: IDEATION</code></td>
+      </tr>
+      <tr id="sk-02">
+        <td><span class="mono">02 · <a href="../../skills/02_literature_command/">Literature Command</a></span><br>
+            <small>4 module files · gate: <a href="../../evaluators/NOVELTY_SCORE_RUBRIC.md">NOVELTY_SCORE_RUBRIC.md</a> ≥ 70 (novelty axis)</small></td>
+        <td>Own the literature of your field — synthesize, don't summarize</td>
+        <td><small>Once the question exists; continuously until submission</small></td>
+        <td><small>intellectual genealogy · consensus map · citation architecture</small></td>
+        <td><code>ACTIVATE: LITERATURE</code></td>
+      </tr>
+      <tr id="sk-03">
+        <td><span class="mono">03 · <a href="../../skills/03_methodology_architect/">Methodology Architect</a></span><br>
+            <small>4 module files · gate: <a href="../../evaluators/RIGOR_RUBRIC.md">RIGOR_RUBRIC.md</a> ≥ 75</small></td>
+        <td>Match the question to a design that can actually answer it</td>
+        <td><small>After the question, before any data are collected</small></td>
+        <td><small>design selection matrix · threat-to-validity audit · power plan</small></td>
+        <td><code>ACTIVATE: METHODOLOGY</code></td>
+      </tr>
+      <tr id="sk-04">
+        <td><span class="mono">04 · <a href="../../skills/04_data_intelligence/">Data Intelligence</a></span><br>
+            <small>3 module files · gate: <a href="../../evaluators/RIGOR_RUBRIC.md">RIGOR_RUBRIC.md</a> ≥ 75</small></td>
+        <td>Turn raw results into honest, readable evidence</td>
+        <td><small>While data arrive and during analysis</small></td>
+        <td><small>results audit · effect-size architecture · colorblind-safe figure specs</small></td>
+        <td><code>ACTIVATE: DATA</code></td>
+      </tr>
+      <tr id="sk-05">
+        <td><span class="mono">05 · <a href="../../skills/05_writing_excellence/">Writing Excellence</a></span><br>
+            <small>7 module files · gate: <a href="../../evaluators/CLARITY_ANALYZER.md">CLARITY_ANALYZER.md</a> ≥ 80</small></td>
+        <td>Write the paper so the argument survives skeptical readers</td>
+        <td><small>From first draft to camera-ready</small></td>
+        <td><small>seven-sentence abstract · introduction arc · methods precision</small></td>
+        <td><code>ACTIVATE: WRITING</code></td>
+      </tr>
+      <tr id="sk-06">
+        <td><span class="mono">06 · <a href="../../skills/06_quality_fortress/">Quality Fortress</a></span><br>
+            <small>5 module files · gate: <a href="../../evaluators/RIGOR_RUBRIC.md">RIGOR_RUBRIC.md</a> ≥ 75 (review-mode)</small></td>
+        <td>Break the paper before reviewers do</td>
+        <td><small>Between drafts and before submission</small></td>
+        <td><small>11-dimension audit · VLM figure inspection · PeerRead-calibrated relative rank</small></td>
+        <td><code>ACTIVATE: QUALITY</code></td>
+      </tr>
+      <tr id="sk-07">
+        <td><span class="mono">07 · <a href="../../skills/07_journal_strategy/">Journal Strategy</a></span><br>
+            <small>4 module files · gate: <a href="../../evaluators/IMPACT_PREDICTOR.md">IMPACT_PREDICTOR.md</a> ≥ 75</small></td>
+        <td>Choose the venue that fits the paper, and land it there</td>
+        <td><small>When the paper is close to submittable</small></td>
+        <td><small>venue decision matrix · editor cover letter · reviewer-response plan</small></td>
+        <td><code>ACTIVATE: JOURNAL</code></td>
+      </tr>
+      <tr id="sk-08">
+        <td><span class="mono">08 · <a href="../../skills/08_ethics_compliance/">Ethics & Compliance</a></span><br>
+            <small>3 module files · gate: <a href="../../evaluators/RIGOR_RUBRIC.md">RIGOR_RUBRIC.md</a> ≥ 75 (ethics axes)</small></td>
+        <td>Keep the work worthy of trust — permission, consent, disclosure</td>
+        <td><small>From design through publication (and retroactively if rules changed)</small></td>
+        <td><small>IRB checklists · FAIR data management plan · dual-use safety review</small></td>
+        <td><code>ACTIVATE: ETHICS</code></td>
+      </tr>
+      <tr id="sk-09">
+        <td><span class="mono">09 · <a href="../../skills/09_citation_mastery/">Citation Mastery</a></span><br>
+            <small>3 module files · gate: <a href="../../evaluators/CLARITY_ANALYZER.md">CLARITY_ANALYZER.md</a> ≥ 80 (reference axes)</small></td>
+        <td>Cite what is actually load-bearing — and verify every reference exists</td>
+        <td><small>Continuously; final sweep before submission</small></td>
+        <td><small>citation cartography · balance audit · hallucination screening</small></td>
+        <td><code>ACTIVATE: CITATION</code></td>
+      </tr>
+      <tr id="sk-10">
+        <td><span class="mono">10 · <a href="../../skills/10_impact_amplifier/">Impact Amplifier</a></span><br>
+            <small>3 module files · gate: <a href="../../evaluators/IMPACT_PREDICTOR.md">IMPACT_PREDICTOR.md</a> ≥ 75</small></td>
+        <td>Make the finding reach the people who should act on it</td>
+        <td><small>After acceptance (or with the preprint)</small></td>
+        <td><small>press release · policy translation memo · follow-up agenda</small></td>
+        <td><code>ACTIVATE: IMPACT</code></td>
+      </tr>
+      <tr id="sk-11">
+        <td><span class="mono">11 · <a href="../../skills/11_interview_excellence/">Interview Excellence</a></span><br>
+            <small>13 module files · gate: <a href="../../evaluators/QUALITATIVE_RIGOR_RUBRIC.md">QUALITATIVE_RIGOR_RUBRIC.md</a> ≥ 75</small></td>
+        <td>The full qualitative pipeline — from guide to archive</td>
+        <td><small>Whenever the approach (Day 3) is qualitative or has a qualitative strand</small></td>
+        <td><small>interview guide architecture · saturation judgment (Guest 12 · Hennink 16-24 · Malterud) · reflexive TA</small></td>
+        <td><code>ACTIVATE: INTERVIEW</code></td>
+      </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="journey-map">
+    <h2>Reading the journey</h2>
+    <p>Three of the skills are not stations in the sequence but disciplines that run alongside it: <a href="#sk-08">Ethics &amp; Compliance</a> from design through publication, <a href="#sk-09">Citation Mastery</a> continuously, and <a href="#sk-11">Interview Excellence</a> whenever the approach (Academy Day 3) is qualitative or has a qualitative strand. The Academy's Foundations lessons (<a href="academy.html">Days 1–6</a>) teach the concepts behind all of these before you ever need an agent to run one.</p>
+    <p>The gates are the repository's evaluator rubrics — a skill's output is judged against the threshold shown, not against vibes. If a draft fails its gate, the rubric's axes tell you which dimension failed, which is the fix list.</p>
+  </section>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Skills Registry · AI Research Universe · data: <a href="../../research_academy/skills_registry.json">skills_registry.json</a> (verified against the tree) · generated by <a href="../../scripts/generate_skills_registry.py">generate_skills_registry.py</a></p>
+</footer>
+</body>
+</html>

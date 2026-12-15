@@ -72,6 +72,29 @@ for lid in lessons:
         if not os.path.exists(f):
             errors.append(f"missing record: {f}")
 
+
+# 7. skills registry checks
+REG = json.load(open("research_academy/skills_registry.json"))
+import os as _os
+for s in REG["journey"]:
+    d = s["dir"]
+    if not _os.path.isdir(d):
+        errors.append(f"registry: missing dir {d}")
+        continue
+    md = [f for f in _os.listdir(d) if f.endswith(".md")]
+    # modules field counts module files; interview = SKILL.md + 13 modules
+    expect = s["modules"] + (1 if s["id"] == "interview" else 0)
+    if len(md) != expect:
+        errors.append(f"registry {s['id']}: {len(md)} files on disk vs {expect} expected")
+    if not _os.path.exists(s["gate"]["file"]):
+        errors.append(f"registry {s['id']}: gate file missing {s['gate']['file']}")
+skills_page = open("website/pages/skills.html").read() if _os.path.exists("website/pages/skills.html") else ""
+for s in REG["journey"]:
+    if s["name"] not in skills_page or f"ACTIVATE: {s['activation']}" not in skills_page:
+        errors.append(f"skills.html missing {s['name']} / activation")
+if len(REG["journey"]) != 11:
+    errors.append("registry must have 11 skills")
+
 print("curriculum lessons:", len(lessons), "| interactive:", n_interactive)
 if errors:
     print("FAILURES:")

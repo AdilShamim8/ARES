@@ -1,0 +1,105 @@
+{
+  "description": "Skills registry data — names, activation commands, module counts, and one-line descriptions are the verified facts of the repository (cross-checked against index.html's cards and the skills/ tree by tests/test_academy.py). Registry stage: maps the research journey a learner travels with the skills.",
+  "review_date": "2026-12-15",
+  "journey": [
+    {
+      "id": "ideation", "num": "01", "dir": "skills/01_ideation/",
+      "name": "Ideation Engine", "activation": "IDEATION",
+      "role": "Generate and score ideas before you commit months to one",
+      "when": "Before the question is fixed — or when a project has died and you need the next one",
+      "modules": 4,
+      "outputs": ["novelty certificate (0-100, gate at 70)", "gap typology", "hypothesis forge"],
+      "gate": {"file": "evaluators/NOVELTY_SCORE_RUBRIC.md", "threshold": "70"}
+    },
+    {
+      "id": "literature", "num": "02", "dir": "skills/02_literature_command/",
+      "name": "Literature Command", "activation": "LITERATURE",
+      "role": "Own the literature of your field — synthesize, don't summarize",
+      "when": "Once the question exists; continuously until submission",
+      "modules": 4,
+      "outputs": ["intellectual genealogy", "consensus map", "citation architecture"],
+      "gate": {"file": "evaluators/NOVELTY_SCORE_RUBRIC.md", "threshold": "70 (novelty axis)"}
+    },
+    {
+      "id": "methodology", "num": "03", "dir": "skills/03_methodology_architect/",
+      "name": "Methodology Architect", "activation": "METHODOLOGY",
+      "role": "Match the question to a design that can actually answer it",
+      "when": "After the question, before any data are collected",
+      "modules": 4,
+      "outputs": ["design selection matrix", "threat-to-validity audit", "power plan", "pre-registration language"],
+      "gate": {"file": "evaluators/RIGOR_RUBRIC.md", "threshold": "75"}
+    },
+    {
+      "id": "data", "num": "04", "dir": "skills/04_data_intelligence/",
+      "name": "Data Intelligence", "activation": "DATA",
+      "role": "Turn raw results into honest, readable evidence",
+      "when": "While data arrive and during analysis",
+      "modules": 3,
+      "outputs": ["results audit", "effect-size architecture", "colorblind-safe figure specs"],
+      "gate": {"file": "evaluators/RIGOR_RUBRIC.md", "threshold": "75"}
+    },
+    {
+      "id": "writing", "num": "05", "dir": "skills/05_writing_excellence/",
+      "name": "Writing Excellence", "activation": "WRITING",
+      "role": "Write the paper so the argument survives skeptical readers",
+      "when": "From first draft to camera-ready",
+      "modules": 7,
+      "outputs": ["seven-sentence abstract", "introduction arc", "methods precision", "discussion defense"],
+      "gate": {"file": "evaluators/CLARITY_ANALYZER.md", "threshold": "80"}
+    },
+    {
+      "id": "quality", "num": "06", "dir": "skills/06_quality_fortress/",
+      "name": "Quality Fortress", "activation": "QUALITY",
+      "role": "Break the paper before reviewers do",
+      "when": "Between drafts and before submission",
+      "modules": 5,
+      "outputs": ["11-dimension audit", "VLM figure inspection", "PeerRead-calibrated relative rank"],
+      "gate": {"file": "evaluators/RIGOR_RUBRIC.md", "threshold": "75 (review-mode)"}
+    },
+    {
+      "id": "journal", "num": "07", "dir": "skills/07_journal_strategy/",
+      "name": "Journal Strategy", "activation": "JOURNAL",
+      "role": "Choose the venue that fits the paper, and land it there",
+      "when": "When the paper is close to submittable",
+      "modules": 4,
+      "outputs": ["venue decision matrix", "editor cover letter", "reviewer-response plan"],
+      "gate": {"file": "evaluators/IMPACT_PREDICTOR.md", "threshold": "75"}
+    },
+    {
+      "id": "ethics", "num": "08", "dir": "skills/08_ethics_compliance/",
+      "name": "Ethics & Compliance", "activation": "ETHICS",
+      "role": "Keep the work worthy of trust — permission, consent, disclosure",
+      "when": "From design through publication (and retroactively if rules changed)",
+      "modules": 3,
+      "outputs": ["IRB checklists", "FAIR data management plan", "dual-use safety review"],
+      "gate": {"file": "evaluators/RIGOR_RUBRIC.md", "threshold": "75 (ethics axes)"}
+    },
+    {
+      "id": "citation", "num": "09", "dir": "skills/09_citation_mastery/",
+      "name": "Citation Mastery", "activation": "CITATION",
+      "role": "Cite what is actually load-bearing — and verify every reference exists",
+      "when": "Continuously; final sweep before submission",
+      "modules": 3,
+      "outputs": ["citation cartography", "balance audit", "hallucination screening"],
+      "gate": {"file": "evaluators/CLARITY_ANALYZER.md", "threshold": "80 (reference axes)"}
+    },
+    {
+      "id": "impact", "num": "10", "dir": "skills/10_impact_amplifier/",
+      "name": "Impact Amplifier", "activation": "IMPACT",
+      "role": "Make the finding reach the people who should act on it",
+      "when": "After acceptance (or with the preprint)",
+      "modules": 3,
+      "outputs": ["press release", "policy translation memo", "follow-up agenda"],
+      "gate": {"file": "evaluators/IMPACT_PREDICTOR.md", "threshold": "75"}
+    },
+    {
+      "id": "interview", "num": "11", "dir": "skills/11_interview_excellence/",
+      "name": "Interview Excellence", "activation": "INTERVIEW",
+      "role": "The full qualitative pipeline — from guide to archive",
+      "when": "Whenever the approach (Day 3) is qualitative or has a qualitative strand",
+      "modules": 13, "_note": "13 module files + SKILL.md = 14 .md in the directory",
+      "outputs": ["interview guide architecture", "saturation judgment (Guest 12 · Hennink 16-24 · Malterud)", "reflexive TA", "COREQ/SRQR report"],
+      "gate": {"file": "evaluators/QUALITATIVE_RIGOR_RUBRIC.md", "threshold": "75"}
+    }
+  ]
+}
