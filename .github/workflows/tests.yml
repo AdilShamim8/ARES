@@ -1,0 +1,32 @@
+name: tests
+# Runs the repository's own suites on every push/PR to any branch.
+# Deliberately does NOT touch deployment: Pages keeps its default pipeline.
+on:
+  push:
+  pull_request:
+    branches: [main]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: HTML tag balance (site + academy pages)
+        run: python3 scripts/validate_html.py
+      - name: Link integrity (all Markdown + HTML)
+        run: python3 tests/test_links.py
+      - name: Academy consistency (curriculum ↔ pages ↔ records)
+        run: python3 tests/test_academy.py
+      - name: Frontier graph validation
+        run: python3 tests/test_frontier.py
+      - name: Lab reference computations (verified numbers)
+        run: |
+          node scripts/lab_check_lab01.js
+          node scripts/lab_check_lab02.js
+          node scripts/lab_check_lab03.js
+          node scripts/lab_check_lab04.js
