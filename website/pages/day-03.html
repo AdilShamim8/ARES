@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 3 · Research approaches — Research Academy</title>
+<meta name="description" content="Day 3: compare quantitative, qualitative, and mixed-methods approaches; choose and justify a methodology for real scenarios.">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="day-02.html">← Day 2</a>
+      <a href="day-03.html" aria-current="page">Day 3</a>
+      <a href="day-04.html">Day 4 →</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a> › Foundations › Day 3</p>
+
+<article class="lesson" data-progress-lesson="day-03">
+  <div class="lesson-head">
+    <span class="day-tag">Day 3 · Foundations · ~45 min · Beginner</span>
+    <h1>Research approaches</h1>
+    <p class="meta-row"><span><b>Objective:</b> choose a research approach for a question and justify it against rivals.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-03','studied',!ARESProgress.get().lessons['day-03']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>The approach decides what counts as an answer before you collect anything. Choose numbers when the field already agrees on the measures; choose words when it does not. The expensive failure is doing the wrong kind of study well: a flawless survey of a phenomenon nobody has yet described in depth, or forty interviews answering a question a census would have settled.</p>
+  </section>
+
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p><a href="day-01.html">Day 1</a> (a question with an evidence criterion) and <a href="day-02.html">Day 2</a> (variable roles).</p>
+  </section>
+
+  <section aria-labelledby="cards">
+    <h2 id="cards">The three approaches — comparison cards</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th></th><th>Quantitative</th><th>Qualitative</th><th>Mixed methods</th></tr></thead>
+      <tbody>
+        <tr><td><b>Answers</b></td><td>How much? Does X change Y? Which is bigger?</td><td>How? What is it like? What categories matter?</td><td>Both, in a designed order — not two parallel studies</td></tr>
+        <tr><td><b>Measures</b></td><td>Pre-defined, numeric, comparable across people</td><td>Emerged from the data (codes, themes)</td><td>Numbers and themes, linked by design</td></tr>
+        <tr><td><b>Sampling</b></td><td>Large enough for the intended inference; representative</td><td>Saturation — enough to see the pattern repeat (Guest 12; Hennink 9/16–24)</td><td>Each strand follows its own rule</td></tr>
+        <tr><td><b>Trust comes from</b></td><td>Validity, power, pre-registration</td><td>Reflexivity, audit trail, saturation, member checking</td><td>Integration actually done (joint displays)</td></tr>
+        <tr><td><b>Typical outputs</b></td><td>Effect sizes with uncertainty</td><td>Themes with defining quotes</td><td>One claim triangulated two ways</td></tr>
+        <tr><td><b>Fails when</b></td><td>Measures invented on the fly; N too small; leakage</td><td>Interviews that steer; coding without audit trail; N=3 and calling it saturation</td><td>Strand done, integration skipped — the most common failure</td></tr>
+      </tbody>
+    </table></div>
+    <p>The saturation numbers are the repository’s verified figures — Interview Excellence module 3 carries the sources (Guest et al. 2006; Hennink et al.; Malterud 2016).</p>
+  </section>
+
+  <section aria-labelledby="practice">
+    <h2 id="practice">Interactive · scenario chooser</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">Five real-feeling research situations. Pick the approach — the widget grades only one thing: does your choice match what the situation actually needs, and every option shows the reasoning after you commit.</p>
+      <div id="scenarios"></div>
+      <div class="widget-bar" style="margin-top: var(--sp-4);">
+        <button class="btn btn-primary" id="sc-check">Check choices</button>
+        <button class="btn" id="sc-reset">Reset</button>
+      </div>
+      <div class="feedback" id="sc-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <details class="tech-layer" aria-labelledby="tl3">
+    <summary id="tl3">Deeper layer · mixed methods is a design, not a pile</summary>
+    <p>Legitimate mixed designs specify the order and the precedence: exploratory sequential (qualitative first, to build measures worth quantifying), explanatory sequential (quantitative first, qualitative to interpret the surprising cases), convergent (both at once, integrated in a joint display). The integration point is where quality lives — a study that runs both strands and never joins them has not mixed anything.</p>
+  </details>
+
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <ul>
+      <li><b>“Quantitative is more scientific.”</b> Rigor is approach-appropriate: a power calculation and an audit trail are different instruments for the same virtue — discipline.</li>
+      <li><b>“Qualitative is easier.”</b> It front-loads the hardest work: interview craft, coding discipline, saturation judgment. Lazy qualitative is easier to fake but harder to publish.</li>
+      <li><b>“Mixed is automatically better.”</b> Unintegrated mixed methods is two weak studies stapled together.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>What it does here</th><th>Activation</th></tr></thead>
+      <tbody>
+        <tr><td><a href="../../skills/03_methodology_architect/SKILL.md">Methodology Architect</a></td><td>Approach routing by question type</td><td><code>ACTIVATE: METHODOLOGY</code></td></tr>
+        <tr><td><a href="../../skills/11_interview_excellence/SKILL.md">Interview Excellence</a></td><td>The full qualitative pipeline (13 modules)</td><td><code>ACTIVATE: INTERVIEW</code></td></tr>
+        <tr><td><a href="../../evaluators/QUALITATIVE_RIGOR_RUBRIC.md">Qualitative Rigor</a></td><td>Gate ≥ 75 for qual strands</td><td>evaluator</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Mastery assessment</h2>
+    <div class="widget" id="quiz">
+      <fieldset class="quiz-q"><legend><b>Q1.</b> “What barriers do first-time supervisors actually encounter when giving feedback?” — best first move?</legend>
+        <label class="quiz-opt"><input type="radio" name="q1" value="a"> A 1,000-person rating survey</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="b"> Semi-structured interviews to saturation, then build categories</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="c"> A simulation</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q2.</b> The two strands of a mixed study must have…</legend>
+        <label class="quiz-opt"><input type="radio" name="q2" value="a"> equal sample sizes</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="b"> a designed integration point (joint display or sequential hand-off)</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="c"> the same researcher</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q3.</b> Qualitative saturation (the repository’s verified numbers)…</legend>
+        <label class="quiz-opt"><input type="radio" name="q3" value="a"> means 100+ interviews always</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="b"> is judgment backed by Guest 12 / Hennink 9–24 / Malterud information power — and must be argued, not asserted</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="c"> is whatever N you can afford</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q4.</b> Numbers are the right choice when…</legend>
+        <label class="quiz-opt"><input type="radio" name="q4" value="a"> the field already agrees on the measures</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="b"> nobody has described the phenomenon yet</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="c"> always</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q5.</b> The most common mixed-methods failure is…</legend>
+        <label class="quiz-opt"><input type="radio" name="q5" value="a"> too many interviews</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="b"> running both strands but never integrating them</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="c"> using software</label>
+      </fieldset>
+      <div class="widget-bar" style="margin-top: var(--sp-4);">
+        <button class="btn btn-primary" id="quiz-submit">Submit assessment</button>
+      </div>
+      <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 3 · methodology selection and rationale</h2>
+    <p>For your own Day 1–2 question: state the approach, why it beats the two rivals <i>for your question</i>, and — if mixed — the exact integration point.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — approach + rationale</label>
+      <textarea class="dlv" id="dlv-input" rows="7" placeholder="My question: …&#10;Chosen approach: quantitative / qualitative / mixed (which design?)&#10;Why it fits: …&#10;Why the rivals lose: …&#10;Integration point (if mixed): …"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td><a href="../../skills/11_interview_excellence/SKILL.md">Interview Excellence</a> modules 3–4 (repository)</td><td>Saturation numbers and qualitative design routing</td><td>Prompt skill</td></tr>
+        <tr><td>Scenario cards in this lesson</td><td>Practice the choice</td><td>Hypothetical — labeled</td></tr>
+        <tr><td>Lesson content basis</td><td>Mission document §9 (Day 3 spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-15</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-02.html">← Day 2</a>
+    <a class="btn btn-primary" href="day-04.html">Next: Day 4 — Novelty and contribution →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 3 · Foundations · AI Research Universe · <a href="../../research_academy/assessments/assessment-day-03.md">assessment record</a> · <a href="../../research_academy/assignments/assignment-day-03.md">assignment record</a></p>
+</footer>
+
+<script>
+(function () {
+  var SC = [
+    { txt: "No validated measure exists for a newly noticed clinic workflow behavior; you need to know what it even is.", ok: "qualitative", why: "The phenomenon is undescribed — measures cannot exist yet. Interviews to saturation first; numbers later." },
+    { txt: "A screening tool exists with a validated score; policy needs its effect on 20,000 records, ±3% precision.", ok: "quantitative", why: "Agreed measure + inference at scale → a designed quantitative study answers with known uncertainty." },
+    { txt: "A national survey finds 30% of labs adopted a tool, and nobody can explain why adoption stalled.", ok: "mixed", why: "Explanatory sequential: quantitative established the puzzle; qualitative interprets the surprising cases." },
+    { txt: "Twelve people total exist with a rare condition; the field needs to know what their daily trade-offs look like.", ok: "qualitative", why: "The whole population is small and the question is experiential — a census would still answer with categories, not causes." },
+    { txt: "A rating scale exists, but two clinics use it in observably different ways before any comparison is meaningful.", ok: "mixed", why: "Exploratory sequential: qualitative work first to standardize what the scale means, then quantitative comparison." }
+  ];
+  var box = document.getElementById("scenarios");
+  SC.forEach(function (s, i) {
+    var fs = document.createElement("fieldset"); fs.className = "quiz-q";
+    fs.innerHTML = '<legend><b>S' + (i + 1) + '.</b> ' + s.txt + "</legend>" +
+      ["quantitative", "qualitative", "mixed"].map(function (o) {
+        return '<label class="quiz-opt"><input type="radio" name="sc' + i + '" value="' + o + '"> ' + o + "</label>";
+      }).join("");
+    box.appendChild(fs);
+  });
+  document.getElementById("sc-check").addEventListener("click", function () {
+    var right = 0, reasons = [];
+    SC.forEach(function (s, i) {
+      var sel = document.querySelector('input[name="sc' + i + '"]:checked');
+      if (sel && sel.value === s.ok) { right++; reasons.push("S" + (i + 1) + " ✓ — " + s.why); }
+      else if (sel) { reasons.push("S" + (i + 1) + " ✗ — " + s.why); }
+    });
+    var fb = document.getElementById("sc-fb");
+    fb.dataset.kind = right === SC.length ? "ok" : (right >= 3 ? "warn" : "err");
+    fb.innerHTML = right + "/5 correct.<br>" + reasons.join("<br>");
+    if (right === SC.length) window.ARESProgress.setFlag("day-03", "practiced", true);
+  });
+  document.getElementById("sc-reset").addEventListener("click", function () {
+    document.querySelectorAll("#scenarios input").forEach(function (i) { i.checked = false; });
+    var fb = document.getElementById("sc-fb"); fb.textContent = ""; fb.dataset.kind = "warn";
+  });
+
+  var KEYQ = { q1: "b", q2: "b", q3: "b", q4: "a", q5: "b" };
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) { fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", "); return; }
+    var passed = window.ARESProgress.setScore("day-03", score, 5, 4);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/5 — " + (passed ? "assessment passed." : "not yet (4/5 needed). Retake after rereading the cards.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-03", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Approach saved. Day 4 asks whether your question is actually new." : "Nothing to save yet — state the approach and the rationale.";
+  });
+  document.addEventListener("DOMContentLoaded", function () {
+    var rec = window.ARESProgress.get().lessons["day-03"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>
