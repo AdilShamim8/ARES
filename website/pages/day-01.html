@@ -245,12 +245,12 @@
   });
 
   // Quiz — criterion-referenced, scored locally
-  var KEY1 = { q1: "b", q2: "b", q3: "b", q4: "b", q5: "b" };
+  var KEYQ = { q1: "b", q2: "b", q3: "b", q4: "b", q5: "b" };
   document.getElementById("quiz-submit").addEventListener("click", function () {
     var score = 0, unanswered = [];
-    Object.keys(KEY1).forEach(function (q) {
+    Object.keys(KEYQ).forEach(function (q) {
       var sel = document.querySelector("input[name=" + q + "]:checked");
-      if (!sel) unanswered.push(q); else if (sel.value === KEY1[q]) score++;
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
     });
     var fb = document.getElementById("quiz-fb");
     if (unanswered.length) {
