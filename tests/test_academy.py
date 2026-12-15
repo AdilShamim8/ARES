@@ -95,6 +95,21 @@ for s in REG["journey"]:
 if len(REG["journey"]) != 11:
     errors.append("registry must have 11 skills")
 
+
+# 8. laboratory checks
+LABS = json.load(open("research_academy/labs/labs.json"))
+for lb in LABS["labs"]:
+    if not _os.path.exists(lb["page"]):
+        errors.append(f"labs.json: missing page {lb['page']}")
+    if not _os.path.exists(lb["reference_check"]):
+        errors.append(f"labs.json: missing reference {lb['reference_check']}")
+idx = open("website/pages/labs/lab-index.html").read()
+for lb in LABS["labs"]:
+    if lb["id"] + ".html" not in idx:
+        errors.append(f"lab-index missing link to {lb['id']}")
+if len(LABS["labs"]) != 4:
+    errors.append("labs.json must list 4 labs")
+
 print("curriculum lessons:", len(lessons), "| interactive:", n_interactive)
 if errors:
     print("FAILURES:")
