@@ -49,3 +49,42 @@ The leakage-sandbox arithmetic was re-implemented independently of the page (mis
 1. `file://` base: the Pages-specific `/ARES/` base path is not exercised here (relative links are all root-relative to the page's own directory, which is base-path-agnostic by construction; a post-deploy link check on the Pages URL is listed in the backlog).
 2. Accessibility checks are structural (focus-visible styles, aria-live regions, aria-pressed, fieldset/legend semantics, reduced-motion guard, contrast pairs documented per token) — a dedicated screen-reader pass and a full axe-core run are backlog items.
 3. Performance budgets (LCP/CLS/INP) are declared targets, not yet lab measurements; the pages ship no third-party network requests, which bounds the risk.
+
+---
+
+# Addendum — extended environments (same date, later run)
+
+The platform grew beyond the first release; this addendum records the additional suites' actual results.
+
+## 7. Skills registry — `tests/test_academy.py` (extended)
+
+- Registry checks PASS: 11 skills, module counts verified against the tree (interview: 13 modules + SKILL.md = 14 files), gate files exist, skills.html renders every name + activation, 11-skill invariant.
+
+## 8. Laboratory — reference implementations `scripts/lab_check_labNN.js`
+
+| Lab | Protocol | Measured (same-seed runs) |
+|---|---|---|
+| 01 | seed 20261215 single study | t = −1.2622, df 57.2, p = 0.206861 |
+| 01 | 200 studies, d=0.5, n=30 | empirical power 51.5%; SE 0.254 vs theoretical 0.258 |
+| 02 | 1000 fixed-horizon vs 1000 optional-stopping (null) | 3.9% vs 18.0% false positives — 4.6× inflation |
+| 03 | power curve, 10 n values × 500 runs | max empirical-vs-theoretical gap 3.9pp; planner n=63/group (theoretical 80.1%, empirical 80.4%) |
+| 04 | ghost effect, n=300, seed 161803399 | naive b=0.509 p<0.0001 (true effect 0); adjusted b=0.070 p=0.25 |
+| 04 | Simpson structure, n=400 | aggregate 0.637 vs 0.129 flips; within-stratum −0.027/0.091 and 0.828/0.806 — equal |
+
+Engine determinism verified: same seed → byte-identical results. Normal-tail approximation checked against canonical values: p(1.96)=0.049996, p(2.576)=0.009995.
+
+## 9. Frontier — `tests/test_frontier.py`
+
+- 19 nodes, 19 edges: all targets exist on disk, all edges valid, **graph weakly connected**. The validator caught the initially isolated ethics/verification island (fixed with the "constrains design" and "disciplines literature" edges). Inline copy in frontier.html verified identical to graph.json.
+
+## 10. Extended browser smoke — `scripts/smoke_environments.py` (Playwright)
+
+13/13 PASS, 0 console/page errors: skills registry (11 rows), all four labs' interactive flows (draw-study, 200-study histogram, the 1000-run verdict with peeking >10%, the 10-row power curve, planner output, ghost-death and Simpson tables), frontier (19/19 nodes clickable, neighborhood table), theme cycling (auto→light→dark→auto), 404.
+
+Bugs found and fixed by this pass: `labs.js` with `defer` made `ARESLabs` undefined at inline-script parse time (load-order bug — labs.js now loads synchronously before the inline script); 7+5 wrong relative paths for `theme.js` caught by the link checker.
+
+## 11. Totals after all extensions
+
+- HTML links: **214 checked, 0 broken** · Markdown links: **750 checked, 0 broken**
+- HTML tag balance: 16 pages PASS (index, 404, academy, skills, frontier, 6 lessons, 5 lab pages, minus shared counts)
+- Screenshots: 14 files in `docs/tests/screenshots/` (9 first-release + 5 environment)
