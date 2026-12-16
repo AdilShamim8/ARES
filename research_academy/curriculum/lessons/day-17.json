@@ -1,0 +1,143 @@
+{
+  "day": 17,
+  "id": "day-17",
+  "title": "What makes a question researchable",
+  "group": "literature-questions",
+  "group_name": "Literature and Questions",
+  "difficulty": "beginner",
+  "duration_minutes": 40,
+  "objective": "sharpen a gap into a question that specifies population, comparison, and outcome",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-16"
+  ],
+  "next_title": "From question to hypothesis",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "A gap names what is missing; a researchable question specifies what you will do about it. Most project failures at the proposal stage are question failures: populations too vague to sample, comparisons too diffuse to measure, outcomes with no instrument. The FINER-style discipline (feasible, interesting, novel, ethical, relevant) is a checklist — the anatomy below is the machine that actually produces the sentence."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 16's surviving gap."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "A researchable question names three things, each a commitment:",
+        {
+          "ul": [
+            "Population: who or what, bounded — sampleable with means you have.",
+            "Comparison: the contrast that produces evidence — without it nothing could refute you (Day 1).",
+            "Outcome: the measurable with a named instrument — and its analysis, pre-stated."
+          ]
+        },
+        "Test each with its failure question: can I recruit/reach it? what result would count against me? does the measure exist and validate? A question failing any of the three is not wrong — it is not yet a question, it is a topic."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination gap as anatomy: population — online-panel survey responses (bounded: purchasable panels; reachable); comparison — responses known AI-generated vs known human-written on the same items (a paired design; refutable if rates match); outcome — item-level inflation of conclusions with a stated analysis (measure exists from the survey literature). Three commitments, three failure questions answered. The question sentence: 'Do AI-generated panel responses change item-level conclusions, compared with matched human responses, on standard survey instruments?' — each phrase carries one commitment."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "A topic is a question. 'AI and surveys' is a topic; the anatomy shows what is missing — all three commitments.",
+        "Refinability excuses vagueness — 'we will figure out the comparison later.' The comparison IS the evidence machine; deferred comparisons produce unfalsifiable studies.",
+        "Novelty requires exotic populations or measures. Re-pairing an existing instrument with an existing population can be the novel act if the comparison is new."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the anatomy drill",
+      "body": "Take your Day-16 gap. Write the three commitments (population / comparison / outcome+analysis), run each failure question on it, then write the one-sentence question where each phrase carries a commitment. Where a commitment fails, iterate it — the drill is the point. The anatomy + question sentence is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "question anatomy, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "c",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "A researchable question commits to all three of…",
+        "opts": [
+          "title, abstract, keywords",
+          "population, comparison, outcome",
+          "hypothesis, method, statistic",
+          "venue, genre, timeline"
+        ]
+      },
+      {
+        "q": "The comparison's failure question is…",
+        "opts": [
+          "can I recruit it?",
+          "what result would count against me?",
+          "does the measure exist?",
+          "is it novel?"
+        ]
+      },
+      {
+        "q": "'AI and surveys' is…",
+        "opts": [
+          "a researchable question",
+          "a topic — missing all three commitments",
+          "a comparison",
+          "a population"
+        ]
+      },
+      {
+        "q": "A deferred comparison tends to produce…",
+        "opts": [
+          "faster studies",
+          "unfalsifiable studies",
+          "better venues",
+          "cheaper measures"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "question anatomy + the sentence",
+    "desc": "Three commitments with their failure-question answers, and the one-sentence question.",
+    "prompt": "anatomy + question",
+    "feeds": "Day 18 turns it into a testable hypothesis."
+  },
+  "skills": [
+    {
+      "path": "skills/03_methodology_architect/SKILL.md",
+      "name": "Methodology Architect",
+      "use": "question-to-design matching"
+    },
+    {
+      "path": "skills/01_ideation/SKILL.md",
+      "name": "Ideation Engine",
+      "use": "novelty scoring of the sharpened question"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/03_methodology_architect/SKILL.md",
+      "name": "Methodology Architect",
+      "role": "question anatomy",
+      "type": "ARES skill"
+    },
+    {
+      "path": "research_paper_writing/01_COURSES/README.md",
+      "name": "Courses shelf",
+      "role": "question-formation materials",
+      "type": "Library shelf"
+    }
+  ]
+}

@@ -640,6 +640,80 @@
       "page": "website/pages/day-15.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 16,
+      "id": "day-16",
+      "title": "Turning literature into research questions",
+      "group": "literature-questions",
+      "difficulty": "beginner",
+      "objectives": [
+        "test an empty matrix cell for gap-worthiness before claiming it"
+      ],
+      "prerequisites": [
+        "day-15"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "two tested gap verdicts",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/01_ideation/SKILL.md",
+        "skills/02_literature_command/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Ideation Engine",
+          "path": "skills/01_ideation/SKILL.md"
+        },
+        {
+          "name": "Novelty rubric",
+          "path": "evaluators/NOVELTY_SCORE_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-16.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 17,
+      "id": "day-17",
+      "title": "What makes a question researchable",
+      "group": "literature-questions",
+      "difficulty": "beginner",
+      "objectives": [
+        "sharpen a gap into a question that specifies population, comparison, and outcome"
+      ],
+      "prerequisites": [
+        "day-16"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "question anatomy + the sentence",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/01_ideation/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        },
+        {
+          "name": "Courses shelf",
+          "path": "research_paper_writing/01_COURSES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-17.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
