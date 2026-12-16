@@ -110,6 +110,20 @@ for lb in LABS["labs"]:
 if len(LABS["labs"]) != 4:
     errors.append("labs.json must list 4 labs")
 
+
+# 9. count invariants — README claims must match the derived tree counts
+import subprocess as _sp, re as _re
+_counts = json.loads(_sp.check_output(["python3", "scripts/audit_counts.py"]).decode())
+if _counts["library_total"] != 148:
+    errors.append(f"count drift: library_total={_counts['library_total']} but README claims 148")
+if _counts["skill_total"] != 54:
+    errors.append(f"count drift: skill_total={_counts['skill_total']} (11 skills preserved)")
+if len(_counts["evaluators"]) != 5 or len(_counts["workflows"]) != 5 or len(_counts["templates"]) != 7:
+    errors.append(f"count drift: evaluators={len(_counts['evaluators'])} workflows={len(_counts['workflows'])} templates={len(_counts['templates'])}")
+_readme = open("README.md", encoding="utf-8").read()
+if "148" not in _readme:
+    errors.append("README no longer states the 148-file library size")
+
 print("curriculum lessons:", len(lessons), "| interactive:", n_interactive)
 if errors:
     print("FAILURES:")
