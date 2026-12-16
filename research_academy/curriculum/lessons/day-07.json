@@ -1,0 +1,42 @@
+{
+  "day": 7, "id": "day-07", "title": "The kinds of papers researchers write",
+  "group": "paper-types-venues", "group_name": "Paper Types and Venues",
+  "difficulty": "beginner", "duration_minutes": 40,
+  "objective": "recognize the main paper genres and choose the right one for your contribution",
+  "review_date": "2026-12-16", "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": ["day-01", "day-04"],
+  "next_title": "Choosing where to submit",
+  "sections": [
+    {"id": "why", "title": "Why this matters", "body": "A discovery is not a paper until it is shaped into one — and the shape is chosen, not given. Reviewers reject sound science in the wrong genre: a methods contribution hidden inside a survey, a replication submitted as a novel result. Choosing the genre is the first publishing decision you make, and you make it before writing a word."},
+    {"id": "prereq", "title": "Prerequisites", "body": "Days 1–6 (Foundations), especially Day 4's contribution types. Nothing else — this group opens the publishing half of the course."},
+    {"id": "intuition", "title": "The intuition first", "body": ["Read any paper's first paragraph and you can usually name its genre: it either reports something new that was measured, builds something new that was tested, gathers and organizes what is known, or checks a published claim. Everything else — length, venue, review style — follows from that one sentence.", {"ul": ["Research article — 'we measured/found X': new evidence answering a question.", "Methods/tools paper — 'we built X and it does Y better': a validated instrument others can use.", "Survey/review — 'here is the map of what is known': organization, not new evidence.", "Replication/registered report — 'we checked claim X': verification with a pre-decided criterion.", "Position/perspective — 'the field should change course because…': argument over evidence.", "Case study / short report — bounded observation, often clinical or field-specific."]}]},
+    {"id": "worked", "title": "Worked example (hypothetical, labeled as such)", "body": "Suppose Day 4 left you with a candidate contribution: a cheap text-heuristic that predicts whether survey responses were AI-generated. Which genre? If you evaluated it on held-out labeled data, it is a research article ('accuracy of X under conditions Y'). If the contribution is the heuristic itself for others to deploy, a methods paper. If you only tested it on three examples, it is — for now — a short report, and saying so honestly is what gets it published; claiming a research article on three examples is what gets it rejected."},
+    {"id": "miscon", "title": "Common misconceptions", "body": ["A survey is an easy first paper. The opposite: reviews from newcomers rarely clear editorial screening because they have no synthesis — only lists. A survey earns its place by organizing a literature you already command.", "More pages mean more contribution. Contribution and length are nearly independent; reviewers judge the delta over what is known, not the page count.", "A replication is a lesser genre. In credibility terms it outranks the novel claim it checks — the mission's own hierarchy (verify before extend) puts it there on purpose."]},
+    {"id": "practice", "title": "Hands-on · classify five abstracts", "body": "Take five abstracts (any venue, or the library's biomedical example set): for each, write one sentence naming its genre and the signal that gave it away — the verb the abstract leads with. Then do the same for YOUR Day-4 contribution. That classification is today's deliverable."}
+  ],
+  "assessment": {
+    "criterion": "all four questions correctly classified",
+    "pass_score": 3, "key": ["c", "a", "b", "b"],
+    "questions": [
+      {"q": "An abstract opens: 'We propose a new sampling method and evaluate it on three benchmarks…' Genre?", "opts": ["Survey", "Research article", "Methods paper", "Position paper"]},
+      {"q": "Which genre's acceptance depends least on producing new empirical evidence?", "opts": ["Methods paper", "Survey/review", "Replication", "Research article"]},
+      {"q": "A registered report's review happens mainly…", "opts": ["after the results are known", "before data collection, on the plan", "never — it is not peer-reviewed", "only at the proof stage"]},
+      {"q": "Your study verified a published result did not hold. Most honest genre?", "opts": ["Novel research article", "Replication report", "Position paper", "Survey"]}
+    ]
+  },
+  "deliverable": {
+    "title": "your contribution's genre + one-sentence rationale",
+    "desc": "One line naming your Day-4 contribution, its genre, and the signal that fixes the classification.",
+    "prompt": "Contribution, genre, and the signal",
+    "feeds": "Day 8 turns it into venue requirements."
+  },
+  "skills": [
+    {"path": "skills/07_journal_strategy/SKILL.md", "name": "Journal Strategy", "use": "venue decision matrix — the genre-to-venue mapping this group teaches"},
+    {"path": "skills/01_ideation/SKILL.md", "name": "Ideation Engine", "use": "novelty scoring — different genres clear different bars"}
+  ],
+  "refs": [
+    {"path": "research_paper_writing/THE_WRITING_ROADMAP.md", "name": "THE_WRITING_ROADMAP", "role": "paper-part conventions across genres", "type": "Educational reference"},
+    {"path": "research_paper_writing/01_COURSES/README.md", "name": "Courses shelf", "role": "venue-landscape teaching materials", "type": "Library shelf"}
+  ]
+}
