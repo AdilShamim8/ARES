@@ -381,6 +381,80 @@
       "page": "website/pages/day-08.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 9,
+      "id": "day-09",
+      "title": "Journals, conferences, and their review models",
+      "group": "paper-types-venues",
+      "difficulty": "beginner",
+      "objectives": [
+        "read a venue's review model and predict how your paper will be judged"
+      ],
+      "prerequisites": [
+        "day-08"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "review-model map + contestation prediction",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        },
+        {
+          "name": "Journal Strategy skill",
+          "path": "skills/07_journal_strategy/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-09.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 10,
+      "id": "day-10",
+      "title": "Preprints, open access, and the publishing contract",
+      "group": "paper-types-venues",
+      "difficulty": "beginner",
+      "objectives": [
+        "decide your access model and rights before submission — not after acceptance"
+      ],
+      "prerequisites": [
+        "day-09"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "access plan (preprint + target + self-archive rights)",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/08_ethics_compliance/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Tools shelf",
+          "path": "research_paper_writing/06_TOOLS/README.md"
+        },
+        {
+          "name": "Getting-started shelf",
+          "path": "research_paper_writing/00_GETTING_STARTED/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-10.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {

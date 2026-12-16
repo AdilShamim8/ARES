@@ -1,0 +1,143 @@
+{
+  "day": 10,
+  "id": "day-10",
+  "title": "Preprints, open access, and the publishing contract",
+  "group": "paper-types-venues",
+  "group_name": "Paper Types and Venues",
+  "difficulty": "beginner",
+  "duration_minutes": 40,
+  "objective": "decide your access model and rights before submission — not after acceptance",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-09"
+  ],
+  "next_title": "Search tools and databases (Find and Read)",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "The contract you sign at submission decides who can read your work, who can build on it, and what you may do with your own figures and text — for decades. It is negotiable almost only before acceptance. Yet most researchers sign it unread. This is the one day where an hour of reading genuinely outperforms a month of writing."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Days 7–9. This closes the Paper Types and Venues group."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Three independent dials, often confused as one:",
+        {
+          "ul": [
+            "Peer-review gate: does a version exist that passed formal review? (preprints: no; journals: yes)",
+            "Reader access: can anyone read the version of record? (toll access: no; open access: yes — gold/green/hybrid differ in who pays which layer)",
+            "Re-use rights: what may others do with it? (the license: CC-BY allows remix; all-rights-reserved does not, regardless of access)"
+          ]
+        },
+        "A paper can sit anywhere on each dial independently: a green-OA preprint of a paywalled article, an OA article under a restrictive license, a diamond venue where neither author nor reader pays."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The heuristic example, third draft. Options: (a) submit to a toll-access journal with a 24-month embargo and green deposit allowed — the preprint is citable from day one, but the version of record sits behind the wall for two years; (b) a hybrid journal with an APC — version of record open immediately, license CC-BY at extra negotiation; (c) a diamond OA venue — nobody pays, but a narrower audience. For a niche method, audience (c) fits; for the citation half-life of the result, (a)'s preprint does most of the work anyway. The worksheet makes the trade explicit: speed of access, breadth, cost, rights."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Open access means peer-reviewed. Access and gatekeeping are independent dials — a preprint is open and unrefereed.",
+        "You lose copyright by publishing OA. You retain copyright under most OA licenses; you grant specific permissions, not ownership.",
+        "The APC is the only cost. Green OA costs zero; diamond costs zero; hybrid APCs are often avoidable by checking institutional agreements before submitting."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the access plan",
+      "body": "For your contribution: decide the preprint plan (when, where, what license), the target's access model from its own pages, and your self-archiving rights under its policy. Write the three-dial position as one sentence: gate / access / rights. That sentence plus the preprint plan is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "the three-dial separation, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "b",
+      "b",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "A preprint differs from the version of record mainly by…",
+        "opts": [
+          "price",
+          "the peer-review gate",
+          "author rights",
+          "file format"
+        ]
+      },
+      {
+        "q": "Green open access means…",
+        "opts": [
+          "the author pays an APC",
+          "depositing an accepted version in an open repository, often after an embargo",
+          "the publisher pays everything",
+          "CC-BY licensing only"
+        ]
+      },
+      {
+        "q": "CC-BY primarily governs…",
+        "opts": [
+          "who reviewed it",
+          "re-use permissions others get",
+          "where it is indexed",
+          "the embargo length"
+        ]
+      },
+      {
+        "q": "Under a typical all-rights-reserved toll-access article, another researcher may NOT…",
+        "opts": [
+          "read it via a library",
+          "quote a short passage with citation",
+          "remix a figure into a new CC-BY work without permission",
+          "cite it"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "access plan (preprint + target + self-archive rights)",
+    "desc": "One sentence: gate/access/rights position, plus the preprint plan.",
+    "prompt": "three-dial access plan",
+    "feeds": "Group 3 (Find and Read) starts: others' papers become your raw material."
+  },
+  "skills": [
+    {
+      "path": "skills/07_journal_strategy/SKILL.md",
+      "name": "Journal Strategy",
+      "use": "venue terms; the access dials are part of its matrix"
+    },
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "use": "licensing and disclosure discipline for the plan"
+    }
+  ],
+  "refs": [
+    {
+      "path": "research_paper_writing/06_TOOLS/README.md",
+      "name": "Tools shelf",
+      "role": "reference managers and submission tooling profiles",
+      "type": "Library shelf"
+    },
+    {
+      "path": "research_paper_writing/00_GETTING_STARTED/README.md",
+      "name": "Getting-started shelf",
+      "role": "publication-process onboarding materials",
+      "type": "Library shelf"
+    }
+  ]
+}
