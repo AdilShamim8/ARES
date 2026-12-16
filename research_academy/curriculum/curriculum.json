@@ -1121,6 +1121,80 @@
       "page": "website/pages/day-28.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 29,
+      "id": "day-29",
+      "title": "The discussion's contract",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "interpret honestly: what it means, what it limits, what it opens"
+      ],
+      "prerequisites": [
+        "day-28"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "four-move discussion draft",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/05_writing_excellence/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Writing Excellence",
+          "path": "skills/05_writing_excellence/SKILL.md"
+        },
+        {
+          "name": "Clarity analyzer",
+          "path": "evaluators/CLARITY_ANALYZER.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-29.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 30,
+      "id": "day-30",
+      "title": "The seven-sentence abstract",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "compress the whole paper into the document most people will actually read"
+      ],
+      "prerequisites": [
+        "day-29"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "the swept abstract",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/05_writing_excellence/SKILL.md",
+        "skills/09_citation_mastery/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Writing Excellence",
+          "path": "skills/05_writing_excellence/SKILL.md"
+        },
+        {
+          "name": "THE_WRITING_ROADMAP",
+          "path": "research_paper_writing/THE_WRITING_ROADMAP.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-30.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
