@@ -1,0 +1,145 @@
+{
+  "day": 49,
+  "id": "day-49",
+  "title": "Independent research beyond the course",
+  "group": "research-practice",
+  "group_name": "Research Practice",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "plan the next study yourself: from idea to pre-registration without the course's scaffolding",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-48"
+  ],
+  "next_title": "The 50-day close",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "The course's scaffolding — the stations, the templates, the checks — was training wheels, and this day takes them off. The test of the course is not what you can do inside it; it is the study you design when nothing prompts you. This day is that test, run safely: the full research cycle one more time, deliberately, at the speed you will actually work at — and with the habits that survive when nobody is watching."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 48's locked chains (the portfolio is your reference library of yourself)."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The unscaffolded cycle — Day 1's loop, run without prompts:",
+        {
+          "ul": [
+            "Curiosity -> question: pick something you actually wonder about (not a 'good research topic' — your wonder); run Day 1's testable-verb and evidence-criterion checks from memory.",
+            "Gap test, unscaffolded: the three legs, searched honestly — Day 11's three-round trail, Day 16's verdict.",
+            "Pre-commit everything: question anatomy, hypothesis clauses, analysis plan — written and timestamped BEFORE any data exists (Day 18's discipline, unenforced).",
+            "Design and power: the axes, the frame, the instruments, the n — the Day 21-24 sequence compressed to a working document.",
+            "The honesty rail: when (not if) you deviate, flag it (Day 28); when the result is null, report it (the file drawer's cure); when you are wrong, say so (Day 35)."
+          ]
+        },
+        "The deliverable is a complete pre-registration package for a study you intend to actually run — the course's whole arc in one document, self-generated."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (the course's own design, honestly)",
+      "body": "This course was itself designed by the loop it teaches: the gap (mission document's stated gap in research education, tested against what existed), the question (can a static, framework-free site take a beginner to independent-researcher capability?), the hypothesis (interactive stations with criterion assessments and one cumulative project), the design (50-day structure, eight groups, executable laboratories), and the pre-commitment (the mission's own non-negotiables: no fabricated numbers, execute-before-publish, tests-not-weakened — violated nowhere, auditable everywhere in docs/ and tests/). One full cycle, self-referential, and it is the pattern this day hands over."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Independent means alone. It means unprompted; the collaboration contracts (Day 39) and communities (Day 38) are part of independent research, not its opposite.",
+        "The course's skills are the ceiling. They are the floor — the ARES skills extend each station beyond the course's teaching scope (the Skills Registry maps exactly where), and real research will demand their depth.",
+        "The next study must be impressive. It must be honest and finishable — small, complete, reported: the mission's own definition of success (one defensible investigation)."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the unscaffolded pre-registration",
+      "body": "Choose a question you genuinely wonder about (small is fine). Produce the package: question with evidence criterion, three-leg gap verdict with a real search trail, the three-clause hypothesis, the design sketch with power plan, and a one-paragraph ethics note. Timestamp it before any data. The package is the deliverable — and it is real: nothing stops you from running it."
+    }
+  ],
+  "assessment": {
+    "criterion": "unscaffolded-cycle logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "b",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "The unscaffolded cycle's key test is…",
+        "opts": [
+          "speed",
+          "the study you design when nothing prompts you",
+          "publication venue",
+          "funding"
+        ]
+      },
+      {
+        "q": "The pre-registration package is timestamped…",
+        "opts": [
+          "after data",
+          "before any data exists — unenforced, self-imposed",
+          "by the venue",
+          "by the advisor"
+        ]
+      },
+      {
+        "q": "'Independent research' means…",
+        "opts": [
+          "working alone",
+          "unprompted — communities and contracts are part of it, not its opposite",
+          "no funding",
+          "no advisors ever"
+        ]
+      },
+      {
+        "q": "The course's own design followed…",
+        "opts": [
+          "a different methodology",
+          "the same loop it teaches — gap, question, hypothesis, pre-commitment, auditable",
+          "no documented design",
+          "the PDF exclusively"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the unscaffolded pre-registration package",
+    "desc": "A real question's question/gap-verdict/hypothesis/design/power/ethics package, timestamped before data.",
+    "prompt": "pre-registration package",
+    "feeds": "Day 50: the course's close."
+  },
+  "skills": [
+    {
+      "path": "skills/03_methodology_architect/SKILL.md",
+      "name": "Methodology Architect",
+      "use": "the pre-registration language your package uses"
+    },
+    {
+      "path": "skills/01_ideation/SKILL.md",
+      "name": "Ideation Engine",
+      "use": "scoring your chosen question before committing"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/03_methodology_architect/SKILL.md",
+      "name": "Methodology Architect",
+      "role": "pre-registration",
+      "type": "ARES skill"
+    },
+    {
+      "path": "evaluators/NOVELTY_SCORE_RUBRIC.md",
+      "name": "Novelty rubric",
+      "role": "gap-claim gate",
+      "type": "ARES evaluator"
+    }
+  ]
+}

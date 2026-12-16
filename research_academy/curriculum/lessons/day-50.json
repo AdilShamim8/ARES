@@ -1,0 +1,144 @@
+{
+  "day": 50,
+  "id": "day-50",
+  "title": "The 50-day close: what you now are",
+  "group": "research-practice",
+  "group_name": "Research Practice",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "close the course: what you carry, what you owe, and the first study that is fully yours",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-49"
+  ],
+  "next_title": "",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Fifty days ago research was something other people did — a foreign country with unfamiliar customs, gated by institutions you did not belong to. Today you hold the whole loop: you can test a gap, sharpen a question, commit an analysis, size a study, read a paper hostilely, write an argument, take a review, correct a record, and evaluate behavior systems honestly. This day closes the course by naming exactly what you carry — and what you owe it."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Days 1–49. All of them."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "What you carry (checkable, not rhetorical — each is a thing you did):",
+        {
+          "ul": [
+            "The loop: question -> gap -> hypothesis -> design -> evidence -> analysis -> communication -> correction — operated by hand across one cumulative project (the portfolio's chains are the proof).",
+            "The instruments: search trails, reading matrices, ledger discipline, power arithmetic, dual-rate evaluation, kappa — the tools, used at least once each.",
+            "The honesty rail: pre-commitment, flagged deviations, null results reported, synthetic labels — the habits that hold when nobody checks.",
+            "The meta-skill: you now know how to learn a research method you do not yet know (Day 44's map pattern: find the map, find the bets, find the failure modes)."
+          ]
+        },
+        "What you owe: the same things, in public — your next study's record must be the kind you benefited from reading (Day 34's report, Day 36's data, Day 37's stack). The field's trust machinery is every graduate paying it forward."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (the repository's own close, honestly)",
+      "body": "This course ends as its own final example: an open, static, framework-free environment — 50 lessons, six laboratories with executed and verified experiments, a validated knowledge graph, a portfolio system, and the honesty infrastructure (tests, audits, records) that the mission demanded. Its known limits are stated in its own audit trail: the source PDF never arrived, so all content is labeled mission-spec-original; Days 7-50 were built to the mission's specifications and remain unverified against that absent source. That last sentence is the course's final lesson demonstrated live: a completed thing that states plainly what it is not."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Graduating the course = researcher. The course made you capable of BECOMING one; the becoming happens in the next study (Day 49's package), run and reported.",
+        "The skills are memorized and will fade. The instruments live in the repository (the Skills Registry) — fading is fine; retrieval is the design.",
+        "This is the end. It is the start: the question you chose on Day 49 is waiting, and nobody is prompting you. That discomfort is the course's last gift — independence feels exactly like this."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the close-out",
+      "body": "Write the two-paragraph close-out: paragraph one, what you carry — the three chains you completed and the one you left owed, named honestly; paragraph two, what you owe — your next study's first commitment (Day 49's package, referenced, with its timestamp). Then export the portfolio (Day 48) one last time. The close-out + the export is the course's final deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "the course's integration, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "c",
+      "d",
+      "a"
+    ],
+    "questions": [
+      {
+        "q": "The course's claim about your capability is grounded in…",
+        "opts": [
+          "attendance",
+          "the portfolio's chains — things operated by hand",
+          "the final quiz score",
+          "the certificate"
+        ]
+      },
+      {
+        "q": "'What you owe' means…",
+        "opts": [
+          "tuition",
+          "the next study's record being the kind you benefited from reading",
+          "citing the course",
+          "joining an institution"
+        ]
+      },
+      {
+        "q": "The repository's final honesty lesson is…",
+        "opts": [
+          "perfect polish",
+          "a completed thing that states plainly what it is not — the missing PDF, labeled",
+          "unlimited ambition",
+          "the README's length"
+        ]
+      },
+      {
+        "q": "Independence, on the day after the course, feels like…",
+        "opts": [
+          "freedom from rigor",
+          "the unprompted question waiting — nobody prompting you",
+          "a vacation",
+          "a job title"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the close-out",
+    "desc": "Two paragraphs: what you carry (chains completed and owed, named honestly) and what you owe (Day 49's package, referenced) — plus the final portfolio export.",
+    "prompt": "close-out",
+    "feeds": "Beyond the course: the next study, unprompted."
+  },
+  "skills": [
+    {
+      "path": "skills/10_impact_amplifier/SKILL.md",
+      "name": "Impact Amplifier",
+      "use": "the follow-up agenda — what your work opens next"
+    },
+    {
+      "path": "skills/06_quality_fortress/SKILL.md",
+      "name": "Quality Fortress",
+      "use": "the pre-submission audit for the next study"
+    }
+  ],
+  "refs": [
+    {
+      "path": "website/pages/portfolio.html",
+      "name": "The portfolio",
+      "role": "your chains, exported",
+      "type": "Course environment"
+    },
+    {
+      "path": "website/pages/skills.html",
+      "name": "Skills Registry",
+      "role": "the instruments' permanent home",
+      "type": "Course environment"
+    }
+  ]
+}

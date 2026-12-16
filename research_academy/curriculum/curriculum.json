@@ -1861,6 +1861,80 @@
       "page": "website/pages/day-48.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 49,
+      "id": "day-49",
+      "title": "Independent research beyond the course",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "plan the next study yourself: from idea to pre-registration without the course's scaffolding"
+      ],
+      "prerequisites": [
+        "day-48"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the unscaffolded pre-registration package",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/01_ideation/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        },
+        {
+          "name": "Novelty rubric",
+          "path": "evaluators/NOVELTY_SCORE_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-49.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 50,
+      "id": "day-50",
+      "title": "The 50-day close: what you now are",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "close the course: what you carry, what you owe, and the first study that is fully yours"
+      ],
+      "prerequisites": [
+        "day-49"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the close-out",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/10_impact_amplifier/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "The portfolio",
+          "path": "website/pages/portfolio.html"
+        },
+        {
+          "name": "Skills Registry",
+          "path": "website/pages/skills.html"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-50.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
