@@ -1,6 +1,6 @@
 name: tests
-# Runs the repository's own suites on every push/PR to any branch.
-# Deliberately does NOT touch deployment: Pages keeps its default pipeline.
+# The repository's full verification stack on every push/PR.
+# Deployment is deliberately untouched: Pages keeps its own pipeline.
 on:
   push:
   pull_request:
@@ -16,17 +16,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: HTML tag balance (site + academy pages)
+      - name: Install Playwright browsers (for browser suites)
+        run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: HTML tag balance (all 23 pages + index)
         run: python3 scripts/validate_html.py
-      - name: Link integrity (all Markdown + HTML)
+      - name: Link integrity — local (Markdown + HTML)
         run: python3 tests/test_links.py
-      - name: Academy consistency (curriculum ↔ pages ↔ records)
+      - name: Link integrity — remote (403-tolerant, 404s still fail)
+        run: python3 tools/check_links.py
+      - name: Academy consistency (curriculum ↔ pages ↔ records ↔ counts)
         run: python3 tests/test_academy.py
       - name: Frontier graph validation
         run: python3 tests/test_frontier.py
-      - name: Lab reference computations (verified numbers)
+      - name: Laboratory reference computations (all six labs)
         run: |
           node scripts/lab_check_lab01.js
           node scripts/lab_check_lab02.js
           node scripts/lab_check_lab03.js
           node scripts/lab_check_lab04.js
+          node scripts/lab_check_lab05.js
+          python3 scripts/lab06_experiment.py
+      - name: Browser smoke — the full course (50 lessons, labs, portfolio, axe WCAG)
+        run: python3 scripts/smoke_full_course.py
