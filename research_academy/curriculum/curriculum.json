@@ -566,6 +566,80 @@
       "page": "website/pages/day-13.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 14,
+      "id": "day-14",
+      "title": "Reading matrices: seeing the field as a table",
+      "group": "find-read",
+      "difficulty": "beginner",
+      "objectives": [
+        "aggregate structured notes into a matrix that shows what is known and what is missing"
+      ],
+      "prerequisites": [
+        "day-13"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "reading matrix + three pattern sentences",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/02_literature_command/SKILL.md",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Literature Command",
+          "path": "skills/02_literature_command/SKILL.md"
+        },
+        {
+          "name": "Section guides",
+          "path": "research_paper_writing/07_SECTION_GUIDES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-14.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 15,
+      "id": "day-15",
+      "title": "Reading critically: what to believe and why",
+      "group": "find-read",
+      "difficulty": "beginner",
+      "objectives": [
+        "grade a paper's credibility by its evidence chain, not its venue"
+      ],
+      "prerequisites": [
+        "day-14"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "three credibility chains with grades",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/09_citation_mastery/SKILL.md",
+        "skills/02_literature_command/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Citation Mastery",
+          "path": "skills/09_citation_mastery/SKILL.md"
+        },
+        {
+          "name": "Source-verification shelf",
+          "path": "research_paper_writing/09_SOURCE_VERIFICATION/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-15.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {

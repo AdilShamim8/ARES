@@ -1,0 +1,146 @@
+{
+  "day": 14,
+  "id": "day-14",
+  "title": "Reading matrices: seeing the field as a table",
+  "group": "find-read",
+  "group_name": "Find and Read",
+  "difficulty": "beginner",
+  "duration_minutes": 40,
+  "objective": "aggregate structured notes into a matrix that shows what is known and what is missing",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-13"
+  ],
+  "next_title": "Reading critically: what to believe and why",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Fifty structured notes are a pile; a reading matrix is a picture. The matrix — studies as rows, dimensions as columns (population, method, measure, finding) — is the tool that turns 'I read a lot' into 'here is the design space and its empty cells'. Reviewers ask for exactly this table; the gap argument (Day 16, next group) is built on it."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 13's structured notes — the matrix's raw material."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Columns come from your question's anatomy, not the papers':",
+        {
+          "ul": [
+            "population: who/what was studied",
+            "comparison: what was contrasted",
+            "measure: what was the outcome metric",
+            "method: how was it studied (design)",
+            "finding: the direction and size",
+            "certainty: what the authors vouch for"
+          ]
+        },
+        "Once notes sit in the matrix, three patterns pop mechanically: clusters (cells with many studies — settled zones), scattered designs (same question, incompatible measures — the comparison problem), and empty cells (dimensions nobody combined — candidate gaps). Empty cells are only candidate gaps: some are empty because they are impossible or pointless, which Day 16 will test."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The heuristic corpus in a matrix: 6 rows measure detection accuracy x benchmark datasets; 3 rows measure human-vs-AI judgment; the column 'downstream survey contamination' is empty across all 9 — but so is 'replication of any row'. Two empties, different worth: the first is the Day-4 candidate gap; the second is a methodological hole someone should fill regardless. The matrix does not judge the cells' worth; it just refuses to let you not see them."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "A matrix is busywork before writing. It IS the review's skeleton — writing the review is mostly narrating the matrix's patterns.",
+        "Every column must be filled from the abstract. Abstracts routinely omit the measure or the sample — filling those cells requires the read-depth extraction from Day 12, and an honest 'unstated' cell is a finding about reporting quality.",
+        "Empty cells equal novelty. They are candidates; Day 16's gap test (does a reason exist for the emptiness?) sorts the possible from the pointless."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · build your matrix",
+      "body": "Turn your Day-13 notes into a matrix with the six columns above (add one question-specific column). Mark each cell filled/stated-empty/unstated. Then write three sentences: one per pattern (cluster, comparison problem, empty cells). The matrix + three sentences is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "matrix reading, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "b",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "Matrix columns come from…",
+        "opts": [
+          "each paper's section headings",
+          "your question's anatomy (population, comparison, measure…)",
+          "the database's fields",
+          "the venue's template"
+        ]
+      },
+      {
+        "q": "An empty matrix cell is…",
+        "opts": [
+          "a proven gap",
+          "a candidate gap until a reason-for-emptiness test",
+          "an error in the matrix",
+          "proof of novelty"
+        ]
+      },
+      {
+        "q": "Scattered designs across the same question usually signal…",
+        "opts": [
+          "bad searching",
+          "the comparison problem — incompatible measures",
+          "too few papers",
+          "a mature literature"
+        ]
+      },
+      {
+        "q": "An honest 'unstated' cell represents…",
+        "opts": [
+          "your failure to read",
+          "a finding about the paper's reporting quality",
+          "a typo",
+          "an irrelevant study"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "reading matrix + three pattern sentences",
+    "desc": "The six-plus-one-column matrix over your notes, with cluster/comparison/empty pattern sentences.",
+    "prompt": "matrix + patterns",
+    "feeds": "Day 15 adds the critical eye before the gap group."
+  },
+  "skills": [
+    {
+      "path": "skills/02_literature_command/SKILL.md",
+      "name": "Literature Command",
+      "use": "the synthesis table and consensus mapping"
+    },
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "use": "effect-size architecture for the finding column"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/02_literature_command/SKILL.md",
+      "name": "Literature Command",
+      "role": "matrix discipline",
+      "type": "ARES skill"
+    },
+    {
+      "path": "research_paper_writing/07_SECTION_GUIDES/README.md",
+      "name": "Section guides",
+      "role": "how review sections are built",
+      "type": "Library shelf"
+    }
+  ]
+}
