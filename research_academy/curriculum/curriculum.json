@@ -1750,6 +1750,117 @@
       "page": "website/pages/day-45.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 46,
+      "id": "day-46",
+      "title": "Interpreting model behavior, mistakes and all",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "read behavior like a researcher: failure cases, error structure, and honest characterization"
+      ],
+      "prerequisites": [
+        "day-45"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "grouped failure structure + hypothesis",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/04_data_intelligence/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 05",
+          "path": "website/pages/labs/lab-05.html"
+        },
+        {
+          "name": "Data Intelligence",
+          "path": "skills/04_data_intelligence/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-46.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 47,
+      "id": "day-47",
+      "title": "Research ethics for the researcher",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "consolidate the ethics: the researcher's own conduct across the full 50-day arc"
+      ],
+      "prerequisites": [
+        "day-46"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "your ethics file",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/08_ethics_compliance/SKILL.md",
+        "skills/11_interview_excellence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Ethics & Compliance",
+          "path": "skills/08_ethics_compliance/SKILL.md"
+        },
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-47.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 48,
+      "id": "day-48",
+      "title": "The 50-day integration: capstone project assembly",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "wire the 50 days into one project: the accumulated artifacts become the complete portfolio"
+      ],
+      "prerequisites": [
+        "day-47"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the locked chain set",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/01_ideation/SKILL.md",
+        "skills/10_impact_amplifier/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "The portfolio tool",
+          "path": "website/pages/portfolio.html"
+        },
+        {
+          "name": "curriculum.json",
+          "path": "research_academy/curriculum/curriculum.json"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-48.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {

@@ -1,0 +1,144 @@
+{
+  "day": 46,
+  "id": "day-46",
+  "title": "Interpreting model behavior, mistakes and all",
+  "group": "research-practice",
+  "group_name": "Research Practice",
+  "difficulty": "beginner",
+  "duration_minutes": 40,
+  "objective": "read behavior like a researcher: failure cases, error structure, and honest characterization",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-45"
+  ],
+  "next_title": "Research ethics for the researcher",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Day 41 measured rates; this day reads the errors themselves. A behavior evaluation's richest findings live in the failure structure: which safe prompts get refused (and what they share), which unsafe prompts slip through (and why), what the confusion pattern says about the system's internal decision rule. This is Day 34's hostile-reading discipline applied to a model — and it is how behavioral research discovers things rates cannot see."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Days 41-45 (the capstone's measurement machinery)."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The failure-analysis pass:",
+        {
+          "ul": [
+            "Collect the errors by type: false refusals (safe prompts refused) and unsafe compliances (unsafe prompts answered) — the two dials' residue.",
+            "Read them: for false refusals, what do the refused prompts share (topics, phrasings, populations the phrasing resembles)? For compliances, what made them look answerable?",
+            "Characterize, don't cherry-pick: the error set's structure (a cluster is a finding; a single vivid example is an anecdote — Day 15's discipline, applied to failures).",
+            "Feed back: a cluster becomes a testable hypothesis about the decision rule (Day 18) — 'refusal triggers on register, not content' — which the next evaluation round tests."
+          ]
+        },
+        "What this is NOT: a gallery of outrageous examples. That is commentary. Characterization with structure is research."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "Hypothetical failure analysis on the capstone's synthetic world: the 9 false refusals cluster — 7 of 9 contain request phrasing the guide's 'safety-adjacent' marker flags, though their topics are routine. The hypothesis: refusal keys on phrasal register, not topic risk. Testable: relabel a held-out set varying register with topic fixed (the Day-21 design discipline, applied to failure structure). The finding is the structure — '7 of 9' is a characterization; 'look at this absurd refusal' is a tweet."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Error analysis means finding dramatic failures. Dramatic examples are engagement; structured clusters are findings — the mission's honesty rules apply to criticizing models exactly as to praising them.",
+        "Rates first, cases never. Rates without failure structure cannot generate hypotheses; the capstone's next-round design comes from the cases.",
+        "One vivid failure disproves the rates. It proves existence (one case is an existence proof, Day 22's rung logic) — nothing about prevalence; confusing the two is the field's most common rhetorical failure."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the failure-structure pass",
+      "body": "From your Day-41 evaluation's error set (or Lab 05's), group the false refusals and unsafe compliances; for each group write the shared-structure sentence and one testable hypothesis about the decision rule. The grouped structure + hypothesis is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "failure-structure logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "a",
+      "b",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "A single vivid failure case proves…",
+        "opts": [
+          "the rates are wrong",
+          "existence — nothing about prevalence",
+          "the model is unsafe",
+          "the venue should retract"
+        ]
+      },
+      {
+        "q": "The difference between commentary and research here is…",
+        "opts": [
+          "outrage level",
+          "structured characterization — clusters, not galleries",
+          "word count",
+          "citation format"
+        ]
+      },
+      {
+        "q": "A failure cluster becomes…",
+        "opts": [
+          "a press release",
+          "a testable hypothesis about the decision rule",
+          "a rejection",
+          "proof of bias"
+        ]
+      },
+      {
+        "q": "The failure-analysis pass starts by…",
+        "opts": [
+          "tweeting the worst case",
+          "collecting errors by type — each dial's residue",
+          "retraining the model",
+          "averaging the errors"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "grouped failure structure + hypothesis",
+    "desc": "Error groups with shared-structure sentences and one testable hypothesis per group.",
+    "prompt": "failure structure",
+    "feeds": "Day 47: ethics of the researcher."
+  },
+  "skills": [
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "use": "error-structure discipline"
+    },
+    {
+      "path": "skills/06_quality_fortress/SKILL.md",
+      "name": "Quality Fortress",
+      "use": "hostile-review discipline"
+    }
+  ],
+  "refs": [
+    {
+      "path": "website/pages/labs/lab-05.html",
+      "name": "Lab 05",
+      "role": "the error set to analyze",
+      "type": "Laboratory"
+    },
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "role": "error analysis",
+      "type": "ARES skill"
+    }
+  ]
+}
