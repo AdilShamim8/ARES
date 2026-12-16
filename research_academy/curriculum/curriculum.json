@@ -1269,6 +1269,117 @@
       "page": "website/pages/day-32.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 33,
+      "id": "day-33",
+      "title": "Responding to reviewers",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "write a response that addresses every point honestly — including disagreement"
+      ],
+      "prerequisites": [
+        "day-32"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the response draft",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/08_ethics_compliance/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Journal Strategy",
+          "path": "skills/07_journal_strategy/SKILL.md"
+        },
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-33.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 34,
+      "id": "day-34",
+      "title": "Peer review ethics: reviewing others",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "review as a responsibility: the report you would want to receive"
+      ],
+      "prerequisites": [
+        "day-33"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "a real report skeleton",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/06_quality_fortress/SKILL.md",
+        "skills/08_ethics_compliance/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Quality Fortress",
+          "path": "skills/06_quality_fortress/SKILL.md"
+        },
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-34.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 35,
+      "id": "day-35",
+      "title": "Post-publication: corrections, retractions, and the record",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "maintain a published paper: errata, corrections, and what the record owes"
+      ],
+      "prerequisites": [
+        "day-34"
+      ],
+      "duration_minutes": 35,
+      "interaction": "in-text exercise",
+      "deliverable": "the correction protocol",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/08_ethics_compliance/SKILL.md",
+        "skills/10_impact_amplifier/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Ethics & Compliance",
+          "path": "skills/08_ethics_compliance/SKILL.md"
+        },
+        {
+          "name": "Source-verification shelf",
+          "path": "research_paper_writing/09_SOURCE_VERIFICATION/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-35.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
