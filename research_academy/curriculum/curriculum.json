@@ -1528,6 +1528,80 @@
       "page": "website/pages/day-39.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 40,
+      "id": "day-40",
+      "title": "Research project management",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "manage a study like a project: milestones, risks, and the timeline that survives contact with reality"
+      ],
+      "prerequisites": [
+        "day-39"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "the honest timeline",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/10_impact_amplifier/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Getting-started shelf",
+          "path": "research_paper_writing/00_GETTING_STARTED/README.md"
+        },
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-40.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 41,
+      "id": "day-41",
+      "title": "The capstone begins: evaluating model behavior (synthetic)",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "capstone part 1: build a synthetic evaluation and measure false refusal and unsafe compliance"
+      ],
+      "prerequisites": [
+        "day-40"
+      ],
+      "duration_minutes": 50,
+      "interaction": "in-text exercise",
+      "deliverable": "two rates + denominator lines",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "website/pages/labs/lab-05.html",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 05",
+          "path": "website/pages/labs/lab-05.html"
+        },
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-41.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {

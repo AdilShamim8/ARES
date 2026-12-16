@@ -27,7 +27,7 @@
     <h1>Research Laboratory</h1>
     <p>The Laboratory is where the Academy's concepts become visible: run the experiments, read the computed numbers, reproduce them yourself. Every lab is a <b>seeded, deterministic simulation</b> — the same seed always yields the same numbers — and every finding quoted in a lab page has an independent reference implementation (<code>scripts/lab_check_labNN.js</code>) that reproduces it outside the browser. Simulations are labeled as simulations; nothing here is field data.</p>
     <p class="meta-row">
-      <span><b>4</b> labs · 25–30 min each</span>
+      <span><b>5</b> labs · 25–30 min each</span>
       <span>Prerequisites: named Academy days</span>
       <span>Zero tracking, zero network calls — all computation is local</span>
     </p>
@@ -55,6 +55,13 @@
       <p><b>Question:</b> how big must n be to detect a real effect? Measure the power curve empirically (500 runs per point), overlay the textbook formula, and use the planner it validates.</p>
       <p class="meta-row"><span>After Day 2</span><span>~30 min</span></p>
       <p><small>Verified findings: empirical points sit on the curve (max gap 3.9pp) · planner: n=63 per group for 80% power at d=0.5.</small></p>
+    </div>
+
+    <div class="card">
+      <h3><a href="lab-05.html">Lab 05 · Evaluating model behavior</a></h3>
+      <p><b>Question:</b> how do you measure two error directions without conflating them? The capstone companion: a synthetic prompt set, a simulated responder, false refusal and unsafe compliance with their correct denominators, exact binomial tests and Clopper–Pearson intervals.</p>
+      <p class="meta-row"><span>After Day 41 (capstone)</span><span>~30 min</span></p>
+      <p><small>Verified findings: 4.5% false refusal / 4.0% unsafe compliance at seed 42424242; the averaged “error rate” shown to describe neither dial.</small></p>
     </div>
 
     <div class="card">

@@ -1,0 +1,143 @@
+{
+  "day": 40,
+  "id": "day-40",
+  "title": "Research project management",
+  "group": "research-practice",
+  "group_name": "Research Practice",
+  "difficulty": "beginner",
+  "duration_minutes": 40,
+  "objective": "manage a study like a project: milestones, risks, and the timeline that survives contact with reality",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-39"
+  ],
+  "next_title": "The capstone begins (Days 41-43)",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "A study is a project with one hard deliverable (the manuscript) and one hard constraint (your sanity). Research timelines fail predictably: optimistic data collection, unbounded analysis, and writing squeezed into whatever remains. Project management for research is not corporate ceremony — it is the same pre-commitment discipline applied to time: milestones stated, risks named, and buffers honest."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 39's collaboration contract (people scheduled, now the work)."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The research-project anatomy:",
+        {
+          "ul": [
+            "Milestones in dependency order: question -> design -> instruments -> pilot -> full collection -> analysis (pre-registered!) -> manuscript -> submission. Each named with its exit criterion — 'pilot done' means the instrument works, not that you feel done.",
+            "Risks are named, not feared: recruitment shortfall (the sampling frame is thinner than Day 22 assumed), instrument failure (Day 23's dossier has a hole), analysis surprises (Day 28's ledger disagrees with Day 18's hypothesis). Each risk carries a pre-decided fallback (raise n? fix instrument? report honestly?).",
+            "Buffers are honest: collection takes longer than planned by a factor experience can teach; the buffer is a designed margin, not a lie to yourself."
+          ]
+        },
+        "The interactive milestone planner concept from the mission's visualization table lives here: dependencies drawn, the critical path visible, the slack real."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination study's plan, hypothetically: 10 weeks — question+design exit (week 1, criteria: proposal locked per Day 20); instruments + pilot (weeks 2-3, exit: kappa over threshold); collection (weeks 4-6, buffer +2); analysis (week 7, pre-registered Day 18 clauses); manuscript (weeks 8-9); submission (week 10). Risks: panel shortfalls -> fallback = extend or reduce scope honestly (Day 24's power boundary restated); kappa low -> re-adjudicate or label as limitation. Every line has an exit criterion or a fallback — no line has a mood."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Planning kills discovery. Planning kills dead time; discovery happens inside designed slack — the buffer IS the exploratory budget.",
+        "Milestones are dates. They are exit criteria — 'the instrument works' is a milestone; 'March 15' is a guess wearing a milestone's clothes.",
+        "The Gantt chart is the management. The chart is communication; the risk fallbacks are the management — most research timelines fail on un-named risks, not un-drawn boxes."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the honest timeline",
+      "body": "Build your project's plan: milestones with exit criteria in dependency order, three named risks with pre-decided fallbacks, and one honest buffer line. Then the contact test: which milestone would reality hit first, and does its fallback exist? The honest timeline is the deliverable — the capstone (next day) runs on it."
+    }
+  ],
+  "assessment": {
+    "criterion": "project-anatomy logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "a",
+      "b",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "A milestone is properly…",
+        "opts": [
+          "a date",
+          "an exit criterion — a state achieved",
+          "a meeting",
+          "a feeling"
+        ]
+      },
+      {
+        "q": "Buffers are…",
+        "opts": [
+          "lies to stakeholders",
+          "designed margins for discovery and delay",
+          "optional decorations",
+          "the client's problem"
+        ]
+      },
+      {
+        "q": "Most research timelines fail on…",
+        "opts": [
+          "bad Gantt software",
+          "un-named risks without fallbacks",
+          "too many collaborators",
+          "insufficient caffeine"
+        ]
+      },
+      {
+        "q": "The pre-registered analysis sits in the plan at…",
+        "opts": [
+          "whenever data arrives",
+          "a fixed milestone before collection ends",
+          "after the discussion section",
+          "the buffer"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the honest timeline",
+    "desc": "Milestones with exit criteria, three risks with fallbacks, one honest buffer.",
+    "prompt": "honest timeline",
+    "feeds": "Day 41 opens the capstone."
+  },
+  "skills": [
+    {
+      "path": "skills/03_methodology_architect/SKILL.md",
+      "name": "Methodology Architect",
+      "use": "design milestones and exit criteria"
+    },
+    {
+      "path": "skills/10_impact_amplifier/SKILL.md",
+      "name": "Impact Amplifier",
+      "use": "the follow-up agenda the plan must leave room for"
+    }
+  ],
+  "refs": [
+    {
+      "path": "research_paper_writing/00_GETTING_STARTED/README.md",
+      "name": "Getting-started shelf",
+      "role": "the 12-step program as a worked timeline",
+      "type": "Library shelf"
+    },
+    {
+      "path": "skills/03_methodology_architect/SKILL.md",
+      "name": "Methodology Architect",
+      "role": "exit criteria discipline",
+      "type": "ARES skill"
+    }
+  ]
+}

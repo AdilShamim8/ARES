@@ -107,8 +107,8 @@ idx = open("website/pages/labs/lab-index.html").read()
 for lb in LABS["labs"]:
     if lb["id"] + ".html" not in idx:
         errors.append(f"lab-index missing link to {lb['id']}")
-if len(LABS["labs"]) != 4:
-    errors.append("labs.json must list 4 labs")
+if len(LABS["labs"]) < 4:
+    errors.append("labs.json must list at least 4 labs")
 
 
 # 9. count invariants — README claims must match the derived tree counts
