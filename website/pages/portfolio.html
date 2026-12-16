@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Portfolio — AI Research Universe</title>
+<meta name="description" content="The Research Portfolio: one cumulative project across all 50 days — the question chain, evidence chain, communication chain, conduct chain, and capstone, assembled from your saved deliverables, with export.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Portfolio">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="pf-intro" style="margin-top: var(--sp-6);">
+    <h1>Research Portfolio</h1>
+    <p>The course was one cumulative project, not fifty assignments. This page assembles it: every deliverable you saved in the lessons — the question, the tested gap, the hypothesis, the design, the ethics file, the capstone report — gathered into the five chains (Day 48) and exportable as one document. Nothing is stored anywhere but your own device (the Day-5/36 privacy discipline, kept).</p>
+    <p class="meta-row">
+      <span><b>50</b> days of deliverables</span>
+      <span><b>5</b> chains</span>
+      <span>Device-local; export and import whenever you like</span>
+    </p>
+    <div class="widget-bar" style="margin-top: var(--sp-4);">
+      <button class="btn btn-primary" id="pf-export">Export the portfolio (Markdown)</button>
+      <button class="btn" id="pf-import">Import</button>
+      <button class="btn" id="pf-reset">Reset (with confirm)</button>
+    </div>
+    <input type="file" id="pf-file" accept=".json" style="display:none;">
+    <div class="feedback" id="pf-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section id="pf-chains">
+    <h2>The five chains (Day 48)</h2>
+    <p style="color: var(--ink-soft);">Each chain lists its stations with the lesson that owns them. A station shows <b class="ok-text">filled</b> once its lesson's deliverable is saved; <b class="warn-text">owed</b> otherwise — honest gaps over fake completeness (Day 47's rule).</p>
+    <div id="chains-root"></div>
+  </section>
+
+  <section id="pf-mastery">
+    <h2>Completion versus mastery</h2>
+    <p>The mission's distinction, kept honest: this page counts <b>saved deliverables</b> — that is completion, evidence you walked the stations. It does not certify mastery: mastery is demonstrated when the chains lock (each artifact names the next) and when your work stands up to the gates — the evaluator rubrics, a reviewer's reading (Day 34), or replication (Day 37). The chips below say <i>what exists</i>; only the chains' seams say <i>what works</i>.</p>
+    <div class="tbl-scroll"><table class="tbl" id="master-table">
+      <thead><tr><th>State</th><th>Means</th><th>Where it shows here</th></tr></thead>
+      <tbody>
+        <tr><td>studied</td><td>lesson read</td><td>lesson chips (not shown here)</td></tr>
+        <tr><td>practiced</td><td>exercise engaged</td><td>lesson chips</td></tr>
+        <tr><td>assessment passed</td><td>criterion quiz cleared</td><td>lesson chips</td></tr>
+        <tr><td><b>deliverable saved</b></td><td>artifact exists on device</td><td><b>the chains below</b></td></tr>
+        <tr><td>demonstrated</td><td>the artifact survives external checks</td><td>beyond this page — reviewers, rubrics, replication</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="pf-export-note">
+    <h2>What the export contains</h2>
+    <p>The export is a single Markdown document with the five chains in order, every saved artifact under its station, timestamps, and the honest-gaps list — a portfolio you can hand to a person (or keep for your future self, Day 13's rule). It contains your device's saved state only; no server, no account, no telemetry.</p>
+  </section>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Research Portfolio · AI Research Universe · device-local by design · companion to Day 48</p>
+</footer>
+
+<script>
+(function () {
+  var CHAINS = [
+    { name: "The question chain", stations: [
+      ["day-01", "The question (testable, with evidence criterion)"],
+      ["day-16", "The tested gap (three legs)"],
+      ["day-17", "The question anatomy (P/C/O commitments)"],
+      ["day-18", "The hypothesis (direction / falsifier / analysis)"]
+    ]},
+    { name: "The evidence chain", stations: [
+      ["day-21", "The design table (three axes)"],
+      ["day-22", "The frame audit + claims sentence"],
+      ["day-23", "The instrument dossier"],
+      ["day-24", "The power plan"],
+      ["day-28", "The results ledger"]
+    ]},
+    { name: "The communication chain", stations: [
+      ["day-19", "The argued review skeleton"],
+      ["day-26", "The introduction's five stations"],
+      ["day-30", "The seven-sentence abstract"],
+      ["day-33", "The response letter"]
+    ]},
+    { name: "The conduct chain", stations: [
+      ["day-06", "The ethics checklist"],
+      ["day-35", "The correction protocol"],
+      ["day-36", "The FAIR data plan"],
+      ["day-37", "The open-science stack audit"],
+      ["day-47", "The ethics file"]
+    ]},
+    { name: "The capstone chain", stations: [
+      ["day-41", "The dual-rate evaluation"],
+      ["day-42", "The paired comparison"],
+      ["day-43", "The capstone report (labels + kappa)"],
+      ["day-48", "The locked chain set"]
+    ]}
+  ];
+  var ALL_STATIONS = CHAINS.flatMap(function (c) { return c.stations; });
+
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+
+  function render() {
+    var data = window.ARESProgress.get();
+    var root = document.getElementById("chains-root");
+    root.innerHTML = "";
+    var filled = 0;
+    CHAINS.forEach(function (chain) {
+      var card = document.createElement("div");
+      card.className = "card";
+      var h = "<h3>" + esc(chain.name) + "</h3><div class='tbl-scroll'><table class='tbl'><thead><tr><th>Station</th><th>State</th></tr></thead><tbody>";
+      chain.stations.forEach(function (st) {
+        var rec = data.lessons[st[0]];
+        var has = !!(rec && rec.deliverable && rec.deliverable.trim());
+        if (has) filled++;
+        h += "<tr><td><a href='" + st[0] + ".html'>Day " + parseInt(st[0].slice(4), 10) + "</a> · " + esc(st[1]) + "</td><td>" +
+             (has ? "<b style='color: var(--ok)'>filled</b>" : "<b style='color: var(--warn)'>owed</b>") + "</td></tr>";
+      });
+      card.innerHTML = h + "</tbody></table></div>";
+      root.appendChild(card);
+    });
+    var pct = Math.round(100 * filled / ALL_STATIONS.length);
+    document.querySelector("#pf-intro .meta-row").innerHTML =
+      "<span><b>" + filled + " / " + ALL_STATIONS.length + "</b> stations filled (" + pct + "%)</span>" +
+      "<span><b>5</b> chains</span><span>Completion, not mastery — see below</span>";
+  }
+
+  document.getElementById("pf-export").addEventListener("click", function () {
+    var data = window.ARESProgress.get();
+    var md = "# Research Portfolio — AI Research Universe\n\n*Exported " + new Date().toISOString() + " · device-local data · " +
+             "completion states (deliverables saved), not mastery certifications*\n\n";
+    var gaps = [];
+    CHAINS.forEach(function (chain) {
+      md += "\n## " + chain.name + "\n\n";
+      chain.stations.forEach(function (st) {
+        var rec = data.lessons[st[0]];
+        var text = rec && rec.deliverable && rec.deliverable.trim();
+        md += "### Day " + parseInt(st[0].slice(4), 10) + " · " + st[1] + "\n\n";
+        if (text) {
+          md += text.split("\n").map(function (l) { return "> " + l; }).join("\n") + "\n\n";
+        } else {
+          md += "> _OWED — not yet saved_\n\n";
+          gaps.push("Day " + parseInt(st[0].slice(4), 10) + ": " + st[1]);
+        }
+      });
+    });
+    md += "\n## Honest gaps\n\n" + (gaps.length ? gaps.map(function (g) { return "- " + g; }).join("\n") : "- none — all stations filled") + "\n";
+    var blob = new Blob([md], { type: "text/markdown" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "research-portfolio.md";
+    a.click();
+    var fb = document.getElementById("pf-fb");
+    fb.dataset.kind = "ok";
+    fb.textContent = "Exported research-portfolio.md (" + gaps.length + " honest gaps listed at the end).";
+  });
+
+  document.getElementById("pf-import").addEventListener("click", function () {
+    document.getElementById("pf-file").click();
+  });
+  document.getElementById("pf-file").addEventListener("change", function (e) {
+    var f = e.target.files[0];
+    if (!f) return;
+    var r = new FileReader();
+    r.onload = function () {
+      try {
+        window.ARESProgress.importJSON(r.result);
+        render();
+        document.getElementById("pf-fb").dataset.kind = "ok";
+        document.getElementById("pf-fb").textContent = "Imported " + f.name + " — chains re-rendered.";
+      } catch (err) {
+        document.getElementById("pf-fb").dataset.kind = "err";
+        document.getElementById("pf-fb").textContent = "Import failed: not a valid export file.";
+      }
+    };
+    r.readAsText(f);
+  });
+
+  document.getElementById("pf-reset").addEventListener("click", function () {
+    if (confirm("Reset ALL saved progress, deliverables, and notes on this device? This cannot be undone.")) {
+      window.ARESProgress.reset();
+      render();
+      document.getElementById("pf-fb").dataset.kind = "warn";
+      document.getElementById("pf-fb").textContent = "Progress reset. The chains now show everything owed.";
+    }
+  });
+
+  document.addEventListener("DOMContentLoaded", render);
+  if (document.readyState !== "loading") { render(); }
+})();
+</script>
+</body>
+</html>
