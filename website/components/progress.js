@@ -135,7 +135,12 @@
           var name = st.getAttribute("data-state");
           var on = !!(rec && rec[name]);
           st.classList.toggle("on", on);
-          st.setAttribute("aria-pressed", on ? "true" : "false");
+          // aria-pressed belongs on buttons only; spans report via aria-disabled
+          if (st.tagName === "BUTTON") {
+            st.setAttribute("aria-pressed", on ? "true" : "false");
+          } else {
+            st.setAttribute("aria-disabled", on ? "false" : "true");
+          }
         });
         el.dispatchEvent(new CustomEvent("progress:updated", { bubbles: true, detail: { lessonId: id, record: rec } }));
       });
