@@ -1,0 +1,143 @@
+{
+  "day": 18,
+  "id": "day-18",
+  "title": "From question to hypothesis",
+  "group": "literature-questions",
+  "group_name": "Literature and Questions",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "write a directional, falsifiable hypothesis with a stated analysis before any data",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-17"
+  ],
+  "next_title": "Literature reviews that argue",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "A question asks; a hypothesis bets. The bet is what makes the study a test instead of a tour: a direction (which way the difference goes), a falsifier (what result would prove it wrong), and an analysis stated before data arrives (Day 5's pre-commitment, now at the origin). Studies without pre-stated analyses measure whatever the data happens to reward — Lab 02 showed exactly what that does to the error rate."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 17's question anatomy."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The hypothesis sentence is three clauses:",
+        {
+          "ul": [
+            "Direction: the effect's sign, with its mechanism story — 'AI-generated responses inflate item means' carries a mechanism (bots answer toward the middle, where humans spread).",
+            "Falsifier: the pre-decided result that would count against — 'inflation below the pre-registered threshold refutes it'.",
+            "Analysis: the test and its inferential frame, named in advance — paired comparison, alpha, and the uncertainty you will report."
+          ]
+        },
+        "Direction + falsifier + analysis. Miss one and you have a wish, not a hypothesis: directionless = unfalsifiable, falsifierless = unkillable, analysis-less = whatever-the-data-says."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "From Day 17's sentence, the hypothesis: 'AI-generated responses inflate item means relative to matched human responses (direction, mechanism: response-distribution compression), refuted if the paired difference falls below the pre-registered threshold (falsifier), tested by paired comparison of item means with 95% CIs, alpha pre-set (analysis).' Three clauses, one sentence. Everything Day 24's design and Day 21's power plan will do is already implied by these three clauses — that is the point: the hypothesis is the design compressed."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "A hypothesis is a guess at the result. It is a commitment to the test — the direction is falsifiable precisely because you could be wrong.",
+        "The null hypothesis is the study's hypothesis. Your research hypothesis is the directional bet; the null is the contrast's other side, an analysis device.",
+        "Exploratory findings excuse analysis post-hoc. They produce hypotheses for the NEXT study, not conclusions for this one — the two-register rule from Day 5."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the three-clause drill",
+      "body": "Write your hypothesis in exactly three clauses: direction (+mechanism), falsifier (+threshold), analysis (+inferential frame). Check each clause against its failure mode (unfalsifiable / unkillable / data-driven). Then write the one-sentence version. The clause drill + sentence is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "hypothesis clause logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "b",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "The three hypothesis clauses are…",
+        "opts": [
+          "why, how, when",
+          "direction, falsifier, analysis",
+          "intro, methods, results",
+          "sample, measure, venue"
+        ]
+      },
+      {
+        "q": "A directionless hypothesis is…",
+        "opts": [
+          "safer",
+          "unfalsifiable",
+          "cheaper",
+          "more novel"
+        ]
+      },
+      {
+        "q": "The analysis clause exists to prevent…",
+        "opts": [
+          "longer papers",
+          "whatever-the-data-rewards conclusions (Day 5 / Lab 02)",
+          "replication",
+          "peer review"
+        ]
+      },
+      {
+        "q": "Exploratory findings produce…",
+        "opts": [
+          "conclusions for this study",
+          "hypotheses for the next study",
+          "proofs",
+          "null results only"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "three-clause hypothesis",
+    "desc": "Direction (+mechanism), falsifier (+threshold), analysis (+frame) — plus the one-sentence version.",
+    "prompt": "hypothesis clauses",
+    "feeds": "Day 19 embeds it in an argued review."
+  },
+  "skills": [
+    {
+      "path": "skills/03_methodology_architect/SKILL.md",
+      "name": "Methodology Architect",
+      "use": "hypothesis-to-design and pre-registration language"
+    },
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "use": "the analysis clause's inferential frame"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/03_methodology_architect/SKILL.md",
+      "name": "Methodology Architect",
+      "role": "pre-registration language",
+      "type": "ARES skill"
+    },
+    {
+      "path": "research_paper_writing/THE_WRITING_ROADMAP.md",
+      "name": "THE_WRITING_ROADMAP",
+      "role": "argument construction for the review that follows",
+      "type": "Educational reference"
+    }
+  ]
+}

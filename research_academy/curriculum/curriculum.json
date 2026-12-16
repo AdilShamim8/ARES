@@ -714,6 +714,80 @@
       "page": "website/pages/day-17.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 18,
+      "id": "day-18",
+      "title": "From question to hypothesis",
+      "group": "literature-questions",
+      "difficulty": "beginner",
+      "objectives": [
+        "write a directional, falsifiable hypothesis with a stated analysis before any data"
+      ],
+      "prerequisites": [
+        "day-17"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "three-clause hypothesis",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        },
+        {
+          "name": "THE_WRITING_ROADMAP",
+          "path": "research_paper_writing/THE_WRITING_ROADMAP.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-18.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 19,
+      "id": "day-19",
+      "title": "Literature reviews that argue",
+      "group": "literature-questions",
+      "difficulty": "beginner",
+      "objectives": [
+        "write a synthesis review where the literature becomes the argument for your gap"
+      ],
+      "prerequisites": [
+        "day-18"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the four-paragraph review skeleton",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/02_literature_command/SKILL.md",
+        "skills/05_writing_excellence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Literature Command",
+          "path": "skills/02_literature_command/SKILL.md"
+        },
+        {
+          "name": "Section guides",
+          "path": "research_paper_writing/07_SECTION_GUIDES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-19.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {

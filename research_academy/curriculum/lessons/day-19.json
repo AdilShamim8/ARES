@@ -1,0 +1,143 @@
+{
+  "day": 19,
+  "id": "day-19",
+  "title": "Literature reviews that argue",
+  "group": "literature-questions",
+  "group_name": "Literature and Questions",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "write a synthesis review where the literature becomes the argument for your gap",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-18"
+  ],
+  "next_title": "Scoping a study (Design and Analysis)",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "A review that summarizes is a list; a review that argues is a machine that delivers your reader to your gap believing it is real. The difference is structure: not 'here is what everyone did' but 'here is what is settled, here is what is contested, here is what is missing — and the missing cell is where this study lives'. Reviewers reject narrative lists and accept argued syntheses; the same document decides both fates."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Days 13–18: the matrix (Day 14), the grades (Day 15), the tested gap (Day 16), the question and hypothesis (Days 17–18)."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Three moves, in this order:",
+        {
+          "ul": [
+            "Settled: what the field agrees on — the cluster cells — stated so the reader trusts your command. One paragraph, cited densely.",
+            "Contested: where credible studies disagree — the comparison problem — analyzed, not just reported: what differs between the designs that could explain the disagreement.",
+            "Open: the tested gap, with the three legs from Day 16 visible — the reader arrives already convinced it is a gap because they watched you test it."
+          ]
+        },
+        "The funnel: broad claims narrow to the single empty cell your hypothesis occupies. Every sentence either earns the next one or dies."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination review in three moves: settled — response-quality screening is standard practice in panel research (cluster cites); contested — detection tools disagree wildly across benchmarks (the matrix's comparison problem, with the design differences that explain it); open — no study measures downstream item-level conclusions, the Day-16-tested gap, arriving with its three legs. Then the hypothesis sentence lands as the review's final sentence — the reader has been waiting for it."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "More citations = stronger review. Density in the settled paragraph, analysis in the contested one; a citation that does no argumentative work is filler reviewers can smell.",
+        "Chronology is structure. 'First X (2020), then Y (2022)…' is a list wearing a clock; the argued structure is settled/contested/open, regardless of years.",
+        "The review must be 'balanced'. It must be fair — every claim graded honestly (Day 15) — but it argues for a gap, and fairness is what makes the argument win."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the three-move paragraph set",
+      "body": "Write your review's skeleton: one settled paragraph (cluster cites), one contested paragraph (the disagreement + the design differences that explain it), one open paragraph (the gap + its three legs), ending with your hypothesis sentence. The four-paragraph skeleton is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "argued-review structure, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "d",
+      "a",
+      "c"
+    ],
+    "questions": [
+      {
+        "q": "The argued review's three moves are…",
+        "opts": [
+          "intro, body, conclusion",
+          "settled, contested, open",
+          "methods, results, discussion",
+          "past, present, future"
+        ]
+      },
+      {
+        "q": "In the contested move, a researcher does not just report disagreement but…",
+        "opts": [
+          "sides with the majority",
+          "analyzes what design differences could explain it",
+          "drops the disagreeing studies",
+          "averages the findings"
+        ]
+      },
+      {
+        "q": "A citation that does no argumentative work is…",
+        "opts": [
+          "required",
+          "filler",
+          "evidence of breadth",
+          "a hedge"
+        ]
+      },
+      {
+        "q": "The review's final sentence should be…",
+        "opts": [
+          "a summary",
+          "your hypothesis — the reader has been argued into waiting for it",
+          "the funding statement",
+          "a limitation list"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the four-paragraph review skeleton",
+    "desc": "Settled / contested / open paragraphs ending in the hypothesis sentence.",
+    "prompt": "review skeleton",
+    "feeds": "Day 20 stages the full proposal; the Design group starts next."
+  },
+  "skills": [
+    {
+      "path": "skills/02_literature_command/SKILL.md",
+      "name": "Literature Command",
+      "use": "synthesis discipline — this day's production form"
+    },
+    {
+      "path": "skills/05_writing_excellence/SKILL.md",
+      "name": "Writing Excellence",
+      "use": "introduction-arc structure that hosts the three moves"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/02_literature_command/SKILL.md",
+      "name": "Literature Command",
+      "role": "synthesis",
+      "type": "ARES skill"
+    },
+    {
+      "path": "research_paper_writing/07_SECTION_GUIDES/README.md",
+      "name": "Section guides",
+      "role": "review-section construction",
+      "type": "Library shelf"
+    }
+  ]
+}
