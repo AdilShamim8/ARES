@@ -1,0 +1,145 @@
+{
+  "day": 25,
+  "id": "day-25",
+  "title": "Paper anatomy and the IMRAD logic",
+  "group": "write-paper",
+  "group_name": "Write the Paper",
+  "difficulty": "beginner",
+  "duration_minutes": 40,
+  "objective": "read the paper shape as an argument machine before writing your own",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-24"
+  ],
+  "next_title": "The introduction's arc",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Every paper is the same argument wearing the same clothes: Introduction establishes the tension, Methods says what you did, Results says what you found, Discussion says what it means, and the abstract is the whole thing at one-30th the size. You have read in this shape since Day 12; this day is writing in it. The shape is not a formality — it is the argument's load-bearing structure, and every section has exactly one job."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "The proposal (Day 20) — a paper is the proposal after data. This group opens the writing half of the course."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "One job per section:",
+        {
+          "ul": [
+            "Abstract: the claim + the evidence in one sentence each — written last, read first.",
+            "Introduction: why this question and why now — ending at your hypothesis (Day 19's three moves).",
+            "Methods: what you did, in enough detail that a stranger could redo it — the reproducibility contract (Day 5).",
+            "Results: what was found, numbers with uncertainty, no interpretation — the Day 18 analysis clause's execution.",
+            "Discussion: what it means, what it limits, what it opens — interpretation with its contracts stated."
+          ]
+        },
+        "The order of writing is not the order of reading: Methods and Results first (facts), Discussion second (meaning), Introduction and Abstract last (the funnel built once the argument exists)."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination study's skeleton mapped to sections: the Day-19 review becomes the Introduction's middle; the design table (Day 21) and instrument dossier (Day 23) are the Methods' spine; the pre-set analysis (Day 18) executes in Results; and the Discussion's first paragraph is the Day-20 contribution section — who changes what they do — plus the frame limitations from Day 22. Nothing written today is new: the paper is the accumulated deliverables in IMRAD order. That is the cumulative project's payoff."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Write it linearly, abstract first. The abstract compresses a finished argument; writing it first produces a promise the paper then fails to keep.",
+        "Methods can be compressed for space. The Methods is the reproducibility contract; cutting it converts your paper into an anecdote with extra steps.",
+        "Results and Discussion can mix 'for flow'. Interpretation inside Results is how unsupported claims smuggle aboard — the strict split is a validity mechanism, not a style."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the section map",
+      "body": "Map your accumulated deliverables (Days 16-24) onto the five sections: for each section, list which deliverable fills it and what gap remains. The map plus the writing-order plan is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "IMRAD load-bearing logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "a",
+      "d",
+      "b"
+    ],
+    "questions": [
+      {
+        "q": "The Methods section's contract is…",
+        "opts": [
+          "summarize the field",
+          "enough detail that a stranger could redo it",
+          "present the statistics",
+          "state the limitations"
+        ]
+      },
+      {
+        "q": "The recommended writing order begins with…",
+        "opts": [
+          "the abstract",
+          "Methods and Results — the facts",
+          "the title",
+          "the conclusion"
+        ]
+      },
+      {
+        "q": "Interpretation inside the Results section is…",
+        "opts": [
+          "good flow",
+          "how unsupported claims smuggle aboard",
+          "required by venues",
+          "a style choice"
+        ]
+      },
+      {
+        "q": "The Introduction's final sentence should be…",
+        "opts": [
+          "the hypothesis — the funnel's end",
+          "a citation",
+          "the funding",
+          "the contribution's restatement"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "section map + writing-order plan",
+    "desc": "Which deliverable fills each IMRAD section, what remains, and the order you will write in.",
+    "prompt": "section map",
+    "feeds": "Day 26 builds the introduction's arc."
+  },
+  "skills": [
+    {
+      "path": "skills/05_writing_excellence/SKILL.md",
+      "name": "Writing Excellence",
+      "use": "the seven-sentence abstract and section discipline — this group's production form"
+    },
+    {
+      "path": "research_paper_writing/THE_WRITING_ROADMAP.md",
+      "name": "THE_WRITING_ROADMAP",
+      "use": "per-section conventions with sources"
+    }
+  ],
+  "refs": [
+    {
+      "path": "research_paper_writing/THE_WRITING_ROADMAP.md",
+      "name": "THE_WRITING_ROADMAP",
+      "role": "section-by-section writing manual",
+      "type": "Educational reference"
+    },
+    {
+      "path": "research_paper_writing/07_SECTION_GUIDES/README.md",
+      "name": "Section guides",
+      "role": "per-section guides",
+      "type": "Library shelf"
+    }
+  ]
+}

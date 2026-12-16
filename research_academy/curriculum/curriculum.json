@@ -973,6 +973,80 @@
       "page": "website/pages/day-24.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 25,
+      "id": "day-25",
+      "title": "Paper anatomy and the IMRAD logic",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "read the paper shape as an argument machine before writing your own"
+      ],
+      "prerequisites": [
+        "day-24"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "section map + writing-order plan",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/05_writing_excellence/SKILL.md",
+        "research_paper_writing/THE_WRITING_ROADMAP.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "THE_WRITING_ROADMAP",
+          "path": "research_paper_writing/THE_WRITING_ROADMAP.md"
+        },
+        {
+          "name": "Section guides",
+          "path": "research_paper_writing/07_SECTION_GUIDES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-25.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 26,
+      "id": "day-26",
+      "title": "The introduction's arc",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "write an introduction that lands the reader at your hypothesis wanting it tested"
+      ],
+      "prerequisites": [
+        "day-25"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "five-station introduction draft",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/05_writing_excellence/SKILL.md",
+        "skills/02_literature_command/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Writing Excellence",
+          "path": "skills/05_writing_excellence/SKILL.md"
+        },
+        {
+          "name": "Video-course shelf",
+          "path": "research_paper_writing/02_VIDEO_COURSES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-26.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
