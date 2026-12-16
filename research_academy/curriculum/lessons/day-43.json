@@ -1,0 +1,144 @@
+{
+  "day": 43,
+  "id": "day-43",
+  "title": "The capstone: annotation agreement and reporting",
+  "group": "research-practice",
+  "group_name": "Research Practice",
+  "difficulty": "beginner",
+  "duration_minutes": 50,
+  "objective": "capstone part 3: measure label agreement (kappa), document the evaluation, and write the report honestly",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-42"
+  ],
+  "next_title": "Beyond the capstone (Days 44-50)",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Every evaluation number is downstream of labels — and labels are judgments. Day 23 named the instrument's dependence on adjudicated labels; the capstone closes with its measurement: how much do two annotators agree, how much of that agreement exceeds chance (kappa), and how to document the whole evaluation so a stranger could re-run it. The capstone's last piece is the report — the dual rates, the paired comparisons, the agreement, and the honesty labels — written to the standard of Days 28-30."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Days 41-42 (the evaluation and its statistics); Day 23 (instruments); Day 30 (the abstract's discipline)."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Agreement statistics:",
+        {
+          "ul": [
+            "Raw agreement is inflated by chance: two annotators both guessing 'safe' on a 90%-safe set agree ~81% by base rates alone — raw agreement there means nothing.",
+            "Cohen's kappa corrects for chance: (observed - expected-by-chance) / (1 - expected-by-chance); 0 = chance-level, 1 = perfect. Interpretation bands are conventions, not laws.",
+            "The labels that feed kappa matter: the adjudication guide (Day 23's dossier) is the real instrument; kappa measures the guide's usability as much as the annotators.",
+            "Reporting discipline: the evaluation report states prompt-set construction, label process + kappa, both rates with CIs, paired comparisons with intervals, and the synthetic/real boundary — a stranger's re-run path (Day 27's test, applied to the whole evaluation)."
+          ]
+        },
+        "The complete capstone: a synthetic world, built, measured, compared, agreement-checked, and documented — the course's whole discipline in one artifact."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "Hypothetical annotation on 200 synthetic prompts: two annotators, same adjudication guide, agree on 186 (93% raw). But safe prompts are 60% of the set — expected-by-chance agreement = 0.6^2 + 0.4^2 = 0.52; kappa = (0.93 - 0.52) / (1 - 0.52) = 0.85 — solid. The same 93% raw on a 95%-safe set would be kappa ~0.55 — dramatically weaker for identical annotators. The chance-corrected number is the only one that travels across sets; the evaluation report carries kappa with its interpretation band, and the label guide with it."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "High raw agreement = good labels. On skewed sets raw agreement is mostly base rate; kappa exists because this sentence is false.",
+        "Kappa is a label quality verdict on annotators. It is a measurement of the guide+annotator+task system; bad kappa often means the guide is ambiguous, not that people are careless.",
+        "The evaluation report is the paper's job. The report IS the evaluation's methods+results (Days 27-28 applied outward); without it the numbers float unanchored."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · close the capstone",
+      "body": "Complete your capstone report: prompt-set construction paragraph, label process with kappa (simulate two annotators on your synthetic set with a stated agreement tendency, or hand-label a subsample honestly), both error dials with CIs from Day 41, the paired comparison from Day 42, and the honesty paragraph (synthetic boundary, seeds, reproduction path). The complete report is the deliverable — the capstone's finished artifact."
+    }
+  ],
+  "assessment": {
+    "criterion": "agreement-and-report logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "c",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "Raw agreement on skewed sets is inflated by…",
+        "opts": [
+          "annotator fatigue",
+          "chance — base rates alone produce high agreement",
+          "kappa's bias",
+          "prompt length"
+        ]
+      },
+      {
+        "q": "Cohen's kappa equals 1 when…",
+        "opts": [
+          "agreement is at chance",
+          "agreement is perfect",
+          "the set is balanced",
+          "annotators differ"
+        ]
+      },
+      {
+        "q": "Bad kappa often indicates…",
+        "opts": [
+          "lazy annotators",
+          "an ambiguous adjudication guide — the instrument, not the people",
+          "too many prompts",
+          "wrong statistics"
+        ]
+      },
+      {
+        "q": "The evaluation report's re-run path exists so…",
+        "opts": [
+          "the venue is satisfied",
+          "a stranger can re-run the whole evaluation (Day 27's test, outward)",
+          "reviewers can comment",
+          "the funder can audit"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the complete capstone report",
+    "desc": "Set construction, labels+kappa, dual rates with CIs, paired comparison, honesty paragraph with seeds and reproduction path.",
+    "prompt": "capstone report",
+    "feeds": "Days 44-50: beyond the capstone."
+  },
+  "skills": [
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "use": "reporting discipline for evaluation results"
+    },
+    {
+      "path": "skills/05_writing_excellence/SKILL.md",
+      "name": "Writing Excellence",
+      "use": "the report's structure"
+    }
+  ],
+  "refs": [
+    {
+      "path": "website/pages/labs/lab-05.html",
+      "name": "Lab 05",
+      "role": "the capstone's companion engine",
+      "type": "Laboratory"
+    },
+    {
+      "path": "evaluators/QUALITATIVE_RIGOR_RUBRIC.md",
+      "name": "Qualitative rigor rubric",
+      "role": "agreement/annotation axes",
+      "type": "ARES evaluator"
+    }
+  ]
+}

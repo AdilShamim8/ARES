@@ -1602,6 +1602,80 @@
       "page": "website/pages/day-41.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 42,
+      "id": "day-42",
+      "title": "The capstone: paired comparisons and uncertainty",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "capstone part 2: compare two systems on the same prompt set — paired, with uncertainty you can defend"
+      ],
+      "prerequisites": [
+        "day-41"
+      ],
+      "duration_minutes": 50,
+      "interaction": "in-text exercise",
+      "deliverable": "paired table + two-sentence verdict",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "website/pages/labs/lab-05.html",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 05",
+          "path": "website/pages/labs/lab-05.html"
+        },
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-42.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 43,
+      "id": "day-43",
+      "title": "The capstone: annotation agreement and reporting",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "capstone part 3: measure label agreement (kappa), document the evaluation, and write the report honestly"
+      ],
+      "prerequisites": [
+        "day-42"
+      ],
+      "duration_minutes": 50,
+      "interaction": "in-text exercise",
+      "deliverable": "the complete capstone report",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/04_data_intelligence/SKILL.md",
+        "skills/05_writing_excellence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 05",
+          "path": "website/pages/labs/lab-05.html"
+        },
+        {
+          "name": "Qualitative rigor rubric",
+          "path": "evaluators/QUALITATIVE_RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-43.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
