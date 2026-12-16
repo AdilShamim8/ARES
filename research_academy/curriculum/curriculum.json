@@ -1454,6 +1454,80 @@
       "page": "website/pages/day-37.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 38,
+      "id": "day-38",
+      "title": "Research careers and communities",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "understand the researcher's world: roles, communities, and how work gets recognized"
+      ],
+      "prerequisites": [
+        "day-37"
+      ],
+      "duration_minutes": 35,
+      "interaction": "in-text exercise",
+      "deliverable": "the three-row world map",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/11_interview_excellence/SKILL.md",
+        "skills/10_impact_amplifier/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Getting-started shelf",
+          "path": "research_paper_writing/00_GETTING_STARTED/README.md"
+        },
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-38.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 39,
+      "id": "day-39",
+      "title": "Working with advisors and collaborators",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "work with people: advisor relations, collaboration contracts, and credit"
+      ],
+      "prerequisites": [
+        "day-38"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "one six-line collaboration contract",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/11_interview_excellence/SKILL.md",
+        "skills/08_ethics_compliance/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        },
+        {
+          "name": "Ethics & Compliance",
+          "path": "skills/08_ethics_compliance/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-39.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {

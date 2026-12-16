@@ -1,0 +1,143 @@
+{
+  "day": 39,
+  "id": "day-39",
+  "title": "Working with advisors and collaborators",
+  "group": "research-practice",
+  "group_name": "Research Practice",
+  "difficulty": "beginner",
+  "duration_minutes": 40,
+  "objective": "work with people: advisor relations, collaboration contracts, and credit",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-38"
+  ],
+  "next_title": "Research project management",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Almost all failure and joy in research careers is interpersonal: the advisor who reads or does not read, the collaborator who carries or coasts, the credit that flows fairly or does not. None of this is soft — it is the same design discipline as the course itself: explicit contracts, pre-stated expectations, and honest correction. The one-lab rule applies: a collaboration is a study whose methods section is human."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 38's world map."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Three contracts, stated early:",
+        {
+          "ul": [
+            "Advisor-advisee: what each owes — feedback cadence, authorship expectations, independence milestones. State it in week one, not year three; the mismatch you discover late costs years.",
+            "Collaborator: contribution-to-credit mapping — who does what, who is on what author list position, decided BEFORE the work, revisited when reality diverges (CRediT-style contribution taxonomies exist for exactly this).",
+            "The lab: data + code ownership, reuse rights, and what leaves when you do (Day 36's data plan, at lab scale)."
+          ]
+        },
+        "The discipline is identical to Day 18's: contracts pre-stated before the data, deviations flagged when they happen — authorship disputes are almost always un-stated contracts discovered post-hoc."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination author's collaboration contract, hypothetically: 'Advisor: weekly 30-minute feedback, manuscript comments within two weeks, authorship = senior position. Author: design ownership, data stewardship, writing, first authorship. External collaborator (panel company): data access, no authorship (agreed contribution threshold not met — acknowledged section). Data: derived tables open per Day 36's plan; raw stays with company.' Six lines, written before collection, zero disputes because nothing was discovered."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Authorship disputes mean bad people. They almost always mean unstated contracts discovered post-hoc — the pre-commitment cure (Day 18's discipline) works here identically.",
+        "Advisors owe constant availability. They owe what the contract says; negotiating cadence explicitly is professional, not demanding.",
+        "Credit conversations are awkward, so have them later. Later is when leverage has already been spent; week-one awkwardness is the cheap kind."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · write one contract",
+      "body": "Pick your most likely collaboration (advisor, peer, or external). Write the contract's six lines: feedback cadence, contribution-to-credit mapping, data/code ownership and exit terms. Then the confrontation test: which dispute that could happen later does this line prevent? The contract is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "collaboration-contract logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "a",
+      "d",
+      "c"
+    ],
+    "questions": [
+      {
+        "q": "Authorship disputes are usually…",
+        "opts": [
+          "bad people",
+          "unstated contracts discovered post-hoc",
+          "venue problems",
+          "unavoidable"
+        ]
+      },
+      {
+        "q": "Contribution-to-credit mapping is decided…",
+        "opts": [
+          "after the work, by memory",
+          "before the work, revisited on divergence",
+          "by the venue",
+          "by seniority alone"
+        ]
+      },
+      {
+        "q": "The advisor contract states…",
+        "opts": [
+          "eternal availability",
+          "what each owes — cadence, expectations, milestones",
+          "salary",
+          "the thesis topic only"
+        ]
+      },
+      {
+        "q": "The lab contract's data lines cover…",
+        "opts": [
+          "citations",
+          "ownership, reuse rights, exit terms",
+          "the abstract",
+          "teaching load"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "one six-line collaboration contract",
+    "desc": "Feedback cadence, credit mapping, ownership/exit — with the dispute it prevents named.",
+    "prompt": "collaboration contract",
+    "feeds": "Day 40: managing the project itself."
+  },
+  "skills": [
+    {
+      "path": "skills/11_interview_excellence/SKILL.md",
+      "name": "Interview Excellence",
+      "use": "interpersonal communication discipline"
+    },
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "use": "credit and authorship ethics"
+    }
+  ],
+  "refs": [
+    {
+      "path": "research_paper_writing/05_MENTORSHIP/README.md",
+      "name": "Mentorship shelf",
+      "role": "advisor/collaborator craft",
+      "type": "Library shelf"
+    },
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "role": "credit ethics",
+      "type": "ARES skill"
+    }
+  ]
+}
