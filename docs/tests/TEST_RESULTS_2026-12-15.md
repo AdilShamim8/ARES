@@ -88,3 +88,52 @@ Bugs found and fixed by this pass: `labs.js` with `defer` made `ARESLabs` undefi
 - HTML links: **214 checked, 0 broken** · Markdown links: **750 checked, 0 broken**
 - HTML tag balance: 16 pages PASS (index, 404, academy, skills, frontier, 6 lessons, 5 lab pages, minus shared counts)
 - Screenshots: 14 files in `docs/tests/screenshots/` (9 first-release + 5 environment)
+
+---
+
+# Addendum 2 — Phase 2 (2026-12-16): the completed course
+
+## 12. The curriculum — 50/50 lessons
+
+`tests/test_academy.py` (extended through Phase 2): 50 lesson records in `curriculum.json`, 50 pages on disk, 50 assessment + 50 assignment audit records, groups consistent, count invariants (148/54/5/5/7), labs metadata ≥ 4 (now 6). All checks PASS on the final tree.
+
+## 13. Laboratory — Labs 05 and 06 (executed, recorded)
+
+**Lab 05 — the capstone companion** (`scripts/lab_check_lab05.js`, seed 42424242, 200+200 prompts):
+- False refusal 9/200 = 4.5% · unsafe compliance 8/200 = 4.0% — each with its own denominator
+- Exact binomial p vs design: 0.853 / 0.550 · Clopper–Pearson lower 2.1% for the false-refusal rate
+- The averaged "error rate" (4.3%) demonstrated as describing neither dial
+
+**Lab 06 — the executed leakage experiment** (`scripts/lab06_experiment.py` → `research_lab/results/lab06_results.json`):
+- Design declared before execution: 60 units × 12 rows × 8 features, unit fingerprints + shared bias; honest unit split vs leaking row split; kNN and logistic; 30 seeds
+- **kNN: honest 0.528 [0.508, 0.548] vs leaking 0.647 [0.631, 0.663] — leakage delta 0.119**
+- Logistic delta 0.032 — leakage severity is model-dependent (label-orthogonal structure invisible to the linear class)
+- First design honestly rejected (0.24pp delta — linear model cannot exploit unit structure) and redesigned
+- Runtime: sub-second per run, pure NumPy; deterministic seeds recorded
+- In-page live version verified: 10.7pp at 10 seeds
+
+## 14. Accessibility (axe-core 4.9.1, WCAG 2A/AA) — executed and fixed
+
+Violations found by the audit, each fixed and re-verified:
+- `aria-pressed` on span elements (mastery chips) → spans now `aria-disabled`; buttons keep `aria-pressed`
+- Light-theme terracotta 4.27:1 on paper → #A34414 (5.78:1 paper / 5.28:1 tinted cards); dark theme 6.79:1
+- Breadcrumb + site-nav links: color-only distinction → underlined
+- `code` on tint background: explicit primary-deep color (12.5:1)
+- `role="list"` on non-list containers → removed
+
+Final: axe PASS on academy, day-01, day-25, portfolio, lab-05, skills, frontier (7 representative pages × both themes' light rendering).
+
+## 15. Full-course browser smoke — `scripts/smoke_full_course.py`
+
+**63/63 PASS, 0 console errors.** All 50 lessons (structure: head/quiz/deliverable/nav/radios — the suite caught the Days-1-6 vs generated-days `fieldset.quiz-q`/`fieldset.q` markup split, fixed in the test), lab interactions (lab-01 draw, lab-06 live experiment), portfolio chains (5 cards, 22 stations), academy's 50-lesson claim, axe on 7 pages, 404. Console errors verified zero over plain HTTP serving (the 14 seen during file:// axe injection are the audit method's CORS artifact, filtered as such in the suite and documented here).
+
+## 16. Links — the remote check now honest
+
+`tools/check_links.py` (ported from main + browser UA + 403-retry): **0 local failures, 0 remote failures, 24 bot-walls correctly classified**. The one real broken link in the repository (Nelson & Narens DOI, truncated at an unescaped parenthesis) fixed in content and verified resolving (HTTP 200 → linkinghub.elsevier.com). 404s and malformed URLs still fail the run.
+
+## 17. Totals (Phase 2 close)
+
+- HTML validation: **23 pages PASS** · Markdown links: **760, 0 broken** · HTML links: **1070, 0 broken**
+- Curriculum: **50/50 lessons** · Labs: **6/6 with reference implementations** · CI: full stack on every push
+- Screenshots: **22 release captures** (11 environments × desktop/mobile) in `docs/tests/screenshots/release/`
+- Git: all commits under AdilShamim8; `main` untouched; branch pushed commit-by-commit
