@@ -455,6 +455,117 @@
       "page": "website/pages/day-10.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 11,
+      "id": "day-11",
+      "title": "Search tools and databases",
+      "group": "find-read",
+      "difficulty": "beginner",
+      "objectives": [
+        "build a real literature search: databases, operators, and a search you can defend"
+      ],
+      "prerequisites": [
+        "day-10"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "a three-round search audit trail",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/02_literature_command/SKILL.md",
+        "research_paper_writing/06_TOOLS/README.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Tools shelf",
+          "path": "research_paper_writing/06_TOOLS/README.md"
+        },
+        {
+          "name": "Literature Command",
+          "path": "skills/02_literature_command/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-11.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 12,
+      "id": "day-12",
+      "title": "How to read a paper without drowning",
+      "group": "find-read",
+      "difficulty": "beginner",
+      "objectives": [
+        "triage papers by depth (skim / read / deep-read) and extract exactly what you need"
+      ],
+      "prerequisites": [
+        "day-11"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "triaged corpus + extraction notes",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "research_paper_writing/02_VIDEO_COURSES/README.md",
+        "skills/02_literature_command/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Video-course shelf",
+          "path": "research_paper_writing/02_VIDEO_COURSES/README.md"
+        },
+        {
+          "name": "Section guides",
+          "path": "research_paper_writing/07_SECTION_GUIDES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-12.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 13,
+      "id": "day-13",
+      "title": "Structured paper notes",
+      "group": "find-read",
+      "difficulty": "beginner",
+      "objectives": [
+        "capture papers in structured notes that synthesize instead of summarize"
+      ],
+      "prerequisites": [
+        "day-12"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "ten structured notes + relation tally",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/02_literature_command/SKILL.md",
+        "skills/09_citation_mastery/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Literature Command",
+          "path": "skills/02_literature_command/SKILL.md"
+        },
+        {
+          "name": "Books shelf",
+          "path": "research_paper_writing/03_BOOKS/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-13.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
