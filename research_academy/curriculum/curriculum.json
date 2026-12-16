@@ -788,6 +788,43 @@
       "page": "website/pages/day-19.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 20,
+      "id": "day-20",
+      "title": "Research proposals: the first full artifact",
+      "group": "literature-questions",
+      "difficulty": "beginner",
+      "objectives": [
+        "assemble the proposal: gap, question, hypothesis, design sketch, and the contribution it promises"
+      ],
+      "prerequisites": [
+        "day-19"
+      ],
+      "duration_minutes": 50,
+      "interaction": "in-text exercise",
+      "deliverable": "the locked five-section proposal",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/01_ideation/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        },
+        {
+          "name": "Getting-started shelf",
+          "path": "research_paper_writing/00_GETTING_STARTED/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-20.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
