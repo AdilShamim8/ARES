@@ -343,6 +343,44 @@
       "page": "website/pages/day-07.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 8,
+      "id": "day-08",
+      "title": "Choosing where to submit: venue types and their contracts",
+      "group": "paper-types-venues",
+      "difficulty": "beginner",
+      "objectives": [
+        "compare venue types by what they actually demand, and shortlist venues for your contribution"
+      ],
+      "prerequisites": [
+        "day-04",
+        "day-07"
+      ],
+      "duration_minutes": 45,
+      "interaction": "venue-contract worksheet (in-text)",
+      "deliverable": "three-venue contract worksheet + shortlist with rationale",
+      "assessment": "4-question venue-contract quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Courses shelf",
+          "path": "research_paper_writing/01_COURSES/README.md"
+        },
+        {
+          "name": "Journal Strategy skill",
+          "path": "skills/07_journal_strategy/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-08.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
