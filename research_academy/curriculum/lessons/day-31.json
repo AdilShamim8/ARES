@@ -1,0 +1,144 @@
+{
+  "day": 31,
+  "id": "day-31",
+  "title": "Cover letters and submission mechanics",
+  "group": "publish-revise",
+  "group_name": "Publish and Revise",
+  "difficulty": "beginner",
+  "duration_minutes": 35,
+  "objective": "submit: the cover letter, the checklist, and the mechanics that prevent avoidable desk outcomes",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-30"
+  ],
+  "next_title": "Understanding peer review",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "A desk rejection is the cheapest possible rejection — no review, one editor's decision, often a scope or checklist mismatch you could have prevented. The cover letter is the one document written directly to the editor: it states fit, novelty, and integrity — in five sentences, not marketing prose. This day is the mechanical craft that keeps your paper out of the avoidable-rejection pile."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 30's complete manuscript skeleton. The Publish and Revise group opens here."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The cover letter's four sentences (plus the mechanics):",
+        {
+          "ul": [
+            "What you submit: genre + title + core finding in one sentence (Day 30's sentence five).",
+            "Why here: the fit argument — the venue's stated scope and audience (Day 8's worksheet), quoted back at them.",
+            "Why it matters: the contribution's three legs in one sentence (Day 16).",
+            "Integrity statements: originality, no concurrent submission, and any disclosures (Day 6's discipline)."
+          ]
+        },
+        "Mechanics that end desk-rejections: the venue's submission checklist read literally (reference style, word limits, figure formats), the suggested reviewers with stated non-conflict reasons, and data-availability statements matching Day 5's discipline."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination cover letter, four sentences: 'We submit the research article ' + chr(34) + 'AI-generated responses change item-level conclusions in panel surveys' + chr(34) + ', reporting a 0.14-unit shift (95% CI [0.09, 0.19]) across standard instruments. (what) The study addresses the decision-relevance question your journal's survey-methods scope explicitly names. (why here — quote their scope sentence) No existing study measures conclusion-level contamination — a gap documented in our Day-16-style search trail, available in the supplement. (why it matters) All data are panel-purchased with agreements attached; no concurrent submission. (integrity)' Four sentences. No adjectives."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "The cover letter sells. It states. Editors read claims they can check in ninety seconds; marketing prose reads as inexperience.",
+        "Checklists are bureaucratic. They are the editor's triage instrument; failing one means your paper never reaches the people who could say yes.",
+        "Suggested reviewers are politics. They are fit information — name them with stated reasons and declared non-conflicts, and they help the editor do their actual job."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the four-sentence letter",
+      "body": "Write your cover letter's four sentences, with the venue's scope sentence quoted verbatim as the fit anchor. Then the mechanics pass: the venue's submission checklist, item by item, with the one you would have missed named. The letter + checked checklist is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "submission mechanics, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "b",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "A desk rejection is typically…",
+        "opts": [
+          "a full review outcome",
+          "an editor's pre-review decision, often on scope/checklist",
+          "a funding failure",
+          "the reviewer's first vote"
+        ]
+      },
+      {
+        "q": "The cover letter's job is to…",
+        "opts": [
+          "sell the paper",
+          "state fit, novelty, and integrity in a few sentences",
+          "summarize the literature",
+          "list the references"
+        ]
+      },
+      {
+        "q": "The fit argument is anchored by…",
+        "opts": [
+          "your enthusiasm",
+          "the venue's own stated scope sentence, quoted",
+          "the impact factor",
+          "the editor's prior work"
+        ]
+      },
+      {
+        "q": "A data-availability statement should…",
+        "opts": [
+          "be vague",
+          "match the Day-5 reproducibility discipline",
+          "omit for proprietary data silently",
+          "promise future release"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "four-sentence cover letter + checked checklist",
+    "desc": "The letter with quoted scope anchor, plus the venue checklist pass with the would-have-missed item named.",
+    "prompt": "cover letter + checklist",
+    "feeds": "Day 32 reads the review process from inside."
+  },
+  "skills": [
+    {
+      "path": "skills/07_journal_strategy/SKILL.md",
+      "name": "Journal Strategy",
+      "use": "cover-letter and venue-fit discipline — the production form"
+    },
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "use": "the integrity statements"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/07_journal_strategy/SKILL.md",
+      "name": "Journal Strategy",
+      "role": "submission craft",
+      "type": "ARES skill"
+    },
+    {
+      "path": "research_paper_writing/05_MENTORSHIP/README.md",
+      "name": "Mentorship shelf",
+      "role": "editors' perspectives on submissions",
+      "type": "Library shelf"
+    }
+  ]
+}

@@ -1195,6 +1195,80 @@
       "page": "website/pages/day-30.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 31,
+      "id": "day-31",
+      "title": "Cover letters and submission mechanics",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "submit: the cover letter, the checklist, and the mechanics that prevent avoidable desk outcomes"
+      ],
+      "prerequisites": [
+        "day-30"
+      ],
+      "duration_minutes": 35,
+      "interaction": "in-text exercise",
+      "deliverable": "four-sentence cover letter + checked checklist",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/08_ethics_compliance/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Journal Strategy",
+          "path": "skills/07_journal_strategy/SKILL.md"
+        },
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-31.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 32,
+      "id": "day-32",
+      "title": "Understanding peer review",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "read the review process as a system: who decides what, and when"
+      ],
+      "prerequisites": [
+        "day-31"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "the tagged decision letter",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        },
+        {
+          "name": "Journal Strategy",
+          "path": "skills/07_journal_strategy/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-32.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
