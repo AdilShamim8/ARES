@@ -899,6 +899,80 @@
       "page": "website/pages/day-22.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 23,
+      "id": "day-23",
+      "title": "Measurement and instruments",
+      "group": "design-analysis",
+      "difficulty": "beginner",
+      "objectives": [
+        "choose or build a measure with demonstrated validity and reliability"
+      ],
+      "prerequisites": [
+        "day-22"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "instrument dossier",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/04_data_intelligence/SKILL.md",
+        "skills/11_interview_excellence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Data Intelligence",
+          "path": "skills/04_data_intelligence/SKILL.md"
+        },
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-23.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 24,
+      "id": "day-24",
+      "title": "Power and sample size: the Lab 03 connection",
+      "group": "design-analysis",
+      "difficulty": "beginner",
+      "objectives": [
+        "size the study before running it — the arithmetic behind every 'n per group' you will ever write"
+      ],
+      "prerequisites": [
+        "day-23"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "power plan + Lab 03 verification",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 03",
+          "path": "website/pages/labs/lab-03.html"
+        },
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-24.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {

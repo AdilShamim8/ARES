@@ -1,0 +1,144 @@
+{
+  "day": 23,
+  "id": "day-23",
+  "title": "Measurement and instruments",
+  "group": "design-analysis",
+  "group_name": "Design and Analysis",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "choose or build a measure with demonstrated validity and reliability",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-22"
+  ],
+  "next_title": "Power and sample size (the Lab 03 connection)",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Every statistic you will ever compute is about a number the instrument produced, not about the construct you care about. The bridge between them — validity — is built by evidence, not by naming: a measure called 'anxiety' measures whatever it measures, and calling it anxiety adds nothing. Weak instruments attenuate effects (you find less than there is) and add noise (you find things that are not there); no analysis downstream can repair a broken bridge."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 22's frame audit."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Four validity flavors, four different questions:",
+        {
+          "ul": [
+            "Content: does the instrument cover the construct's full territory? (items span the domain — evidence: domain mapping, expert review)",
+            "Construct: does it actually measure the intended thing? (evidence: convergent/discriminant patterns — correlates with what it should, not with what it shouldn't)",
+            "Criterion: does it agree with a gold standard? (concurrent/predictive — the contamination study's outcome measure is criterion-validated against labeled truth)",
+            "Reliability: does it repeat consistently? (test-retest, inter-rater — agreement quantified, not asserted)"
+          ]
+        },
+        "For established instruments you inherit this evidence (cite it); for new ones you owe it. Inter-rater reliability is where annotation studies live or die — the Day 41-43 capstone's agreement statistics exist for exactly this reason."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination study's outcome: 'item-level conclusion change' needs an instrument — the survey literature's index scores, criterion-validated in prior panel-quality studies. Inherited evidence: content (the item battery's domain mapping, cited), criterion (agreement with adjudicated outcomes). The AI-label side needs its own instrument: labeled origin, with inter-rater agreement quantified (two annotators, kappa reported) — because the labels ARE the treatment, mislabeling dilutes the effect toward the null. Each instrument's evidence type is named in the methods section — that naming is the discipline."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "A published instrument is a validated one. Publication is documentation; read which validity flavors carry evidence and which are claimed.",
+        "Reliability implies validity. A bathroom scale measures weight reliably — consistently wrong if miscalibrated; consistency and truth are separate bridges.",
+        "Our labels are obviously correct. Adjudicated labels with quantified agreement are correct enough to state; obviousness is not an evidence type."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the instrument dossier",
+      "body": "For each construct in your design: name the instrument, and write which validity flavors carry evidence (cited) and which you owe (and how you will collect it — the kappa plan, the domain map). The dossier is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "validity-flavor logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "d",
+      "a",
+      "c"
+    ],
+    "questions": [
+      {
+        "q": "Content validity asks…",
+        "opts": [
+          "does it repeat consistently?",
+          "does it span the construct's territory?",
+          "does it predict the gold standard?",
+          "does it correlate with itself?"
+        ]
+      },
+      {
+        "q": "Criterion validity is agreement with…",
+        "opts": [
+          "theory",
+          "a gold standard",
+          "other constructs",
+          "expert opinion only"
+        ]
+      },
+      {
+        "q": "Reliable-but-invalid is like…",
+        "opts": [
+          "a miscalibrated scale — consistently wrong",
+          "a broken clock",
+          "a random number",
+          "an unreliable scale"
+        ]
+      },
+      {
+        "q": "In annotation studies, label quality is typically evidenced by…",
+        "opts": [
+          "novelty",
+          "inter-rater agreement, quantified",
+          "sample size",
+          "venue prestige"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "instrument dossier",
+    "desc": "Per construct: instrument, evidence flavors (cited or owed), and the plan for owed evidence.",
+    "prompt": "instrument dossier",
+    "feeds": "Day 24 computes the n the instruments imply."
+  },
+  "skills": [
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "use": "measure provenance and reliability reporting"
+    },
+    {
+      "path": "skills/11_interview_excellence/SKILL.md",
+      "name": "Interview Excellence",
+      "use": "guide-as-instrument discipline for qualitative strands"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "role": "measure audit",
+      "type": "ARES skill"
+    },
+    {
+      "path": "evaluators/RIGOR_RUBRIC.md",
+      "name": "Rigor rubric",
+      "role": "measurement axes",
+      "type": "ARES evaluator"
+    }
+  ]
+}

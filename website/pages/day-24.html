@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 24 · Power and sample size: the Lab 03 connection — Research Academy</title>
+<meta name="description" content="Day 24 of the Research Academy (Design and Analysis): size the study before running it — the arithmetic behind every 'n per group' you will ever write">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="day-24.html" aria-current="page">Day 24</a>
+      <a href="day-25.html">Day 25 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a> › Design and Analysis › Day 24</p>
+
+<article class="lesson" data-progress-lesson="day-24">
+  <div class="lesson-head">
+    <span class="day-tag">Day 24 · Design and Analysis · ~45 min · Beginner</span>
+    <h1>Power and sample size: the Lab 03 connection</h1>
+    <p class="meta-row"><span><b>Objective:</b> size the study before running it — the arithmetic behind every 'n per group' you will ever write.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-24','studied',!ARESProgress.get().lessons['day-24']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>An underpowered study is not a cheap study — it is an expensive non-answer: it can only detect large effects, so it returns 'no significant difference' regardless of truth, wasting every unit recruited. Sample size is the one design number set entirely before data, from three ingredients you already possess: the effect you expect, the error rate you accept, and the design you chose. Lab 03 measured the whole curve; this day is the planner as a design decision.</p>
+  </section>
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>Day 23's instruments (the effect's measurable form); Lab 03 (the curve you will use); Day 18's analysis clause (the test the plan must power).</p>
+  </section>
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>The four-ingredient recipe:</p>
+    <ul><li>Effect size: the smallest difference that matters — from Day 15's graded literature (what counts as consequential in this field), not from hope.</li><li>Alpha: the false-positive rate you accept (conventionally 0.05; Day 5 taught it is a choice, not a law).</li><li>Power: the true-positive rate you demand (conventionally 0.8 — meaning one-in-five real effects still go undetected; Lab 01 showed that number being live).</li><li>Design: paired/clustered structures change the effective n — matched designs (Day 21) often need far fewer units.</li></ul>
+    <p>Change any ingredient and n moves: halve the effect and n roughly quadruples (the square law); that is why effect-size honesty is where the plan lives or dies.</p>
+  </section>
+  <section aria-labelledby="worked">
+    <h2 id="worked">Worked example (hypothetical, labeled as such)</h2>
+    <p>The contamination study's plan: effect — from the detection literature, a consequence-threshold of 0.1 scale units on item means (the smallest change that alters a conclusion); alpha 0.05, power 0.8; paired structure at item level. The formula (Lab 03's planner applied with d=0.5 equivalents) lands near n=63 independent units per arm — but items cluster within surveys, so the effective n shrinks by the design effect; the honest plan recruits for it. Every number traceable to its ingredient, and the plan is written before recruitment: the pre-registration (Day 5) exists to make this day's numbers binding.</p>
+  </section>
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <p>Power analysis after seeing data. Then it is a rationalization, not a plan — the peeking logic of Lab 02 applies to planning too.</p>
+    <p>More is always better. Beyond the powered n, units buy precision, not validity — and budget has opportunity cost (Day 26's ethics of recruitment).</p>
+    <p>The convention 0.8 is a law. It is one-in-five real effects missed; whether that is acceptable is the learner's evidence criterion (Day 1) applied to their own study.</p>
+  </section>
+  <section aria-labelledby="practice">
+    <h2 id="practice">Hands-on · the power plan</h2>
+    <p>Write your four ingredients with sources (literature-graded effect, chosen alpha, chosen power with its meaning stated, design structure), compute or look up the n, and adjust for design effect where clustered. Then verify in Lab 03's planner (same ingredients) and record the match. The plan + the verification line is the deliverable.</p>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: power-plan logic, 3 of 4.</p>
+      <fieldset class="q"><legend>1. An underpowered study is accurately described as…</legend>
+        <label><input type="radio" name="q1" value="a"> cheap</label>
+        <label><input type="radio" name="q1" value="b"> an expensive non-answer</label>
+        <label><input type="radio" name="q1" value="c"> ethical</label>
+        <label><input type="radio" name="q1" value="d"> sufficient for small effects</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. Halving the expected effect size typically changes n by…</legend>
+        <label><input type="radio" name="q2" value="a"> halves it</label>
+        <label><input type="radio" name="q2" value="b"> roughly quadruples it</label>
+        <label><input type="radio" name="q2" value="c"> no change</label>
+        <label><input type="radio" name="q2" value="d"> doubles it</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. The effect-size ingredient should come from…</legend>
+        <label><input type="radio" name="q3" value="a"> hope</label>
+        <label><input type="radio" name="q3" value="b"> the graded literature's consequential threshold</label>
+        <label><input type="radio" name="q3" value="c"> the venue</label>
+        <label><input type="radio" name="q3" value="d"> the statistician's mood</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. Lab 03's role in this day is…</legend>
+        <label><input type="radio" name="q4" value="a"> a decorative chart</label>
+        <label><input type="radio" name="q4" value="b"> the measured, formula-verified planner you verify against</label>
+        <label><input type="radio" name="q4" value="c"> a citation</label>
+        <label><input type="radio" name="q4" value="d"> an alternative to pre-registration</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 24 · power plan + Lab 03 verification</h2>
+    <p>Four sourced ingredients, computed n, design-effect adjustment, verification line.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — power plan</label>
+      <textarea class="dlv" id="dlv-input" rows="5"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>Use it to…</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../skills/03_methodology_architect/SKILL.md">Methodology Architect</a></td><td>power plans in production form</td></tr>
+      <tr><td><a href="../../skills/04_data_intelligence/SKILL.md">Data Intelligence</a></td><td>effect-size architecture feeding the plan</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../website/pages/labs/lab-03.html">Lab 03</a></td><td>the measured power planner</td><td>Laboratory</td></tr>
+      <tr><td><a href="../../skills/03_methodology_architect/SKILL.md">Methodology Architect</a></td><td>power plans</td><td>ARES skill</td></tr>
+      <tr><td>Lesson content basis</td><td>Mission §8 (Design and Analysis group spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-16</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-23.html">← Day 23</a>
+    <a class="btn btn-primary" href="day-25.html">Next: Day 25 — Writing the paper (Write the Paper group) →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 24 · Design and Analysis · AI Research Universe · <a href="../../research_academy/curriculum/lessons/day-24.json">lesson record</a></p>
+</footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "c", "q2": "b", "q3": "a", "q4": "d"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) {
+      fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first.";
+      return;
+    }
+    var passed = window.ARESProgress.setScore("day-24", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed. The mastery chip above is now live." : "not yet passed (3/4 needed). Reread the section the missed question came from and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-24", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Deliverable saved on this device. The Write the Paper group (Day 25) opens: the paper that reports this design." : "Nothing to save yet — write the deliverable first.";
+  });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var d = window.ARESProgress.get();
+    var rec = d.lessons["day-24"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>
