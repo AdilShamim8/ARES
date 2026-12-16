@@ -1,6 +1,6 @@
 # Group guide — Find and Read (Days 11–15)
 
-**Status: reference-only.** The interactive lesson build (the Days 1–6 pattern: objective, interactive model, assessment, deliverable) has not yet reached this group. What this guide provides instead is an honest index into resources that already exist in this repository — each listed below is a real file you can open today.
+**Status: the group is now interactive — all its lessons are implemented** in the [Academy](../../website/pages/academy.html) with the full architecture. This guide remains the group's curated index into deeper repository resources — library shelves, skills, labs and gates beyond what the lessons themselves hold. Every listed item is a real file you can open today.
 
 ## What this group covers
 
@@ -15,8 +15,8 @@ How to actually find papers — search tools, databases, filtering — and how t
 
 - [`SKILL.md`](../../skills/02_literature_command/SKILL.md) — Literature Command — systematic search, synthesis over summary
 
-## When this group is built
+## Beyond the lessons
 
-It will follow the Foundations pattern exactly: 18-part lesson architecture, one interactive model per lesson, criterion-referenced assessment, a cumulative deliverable, and a `content_status` label in `curriculum.json` (mission-spec-original or PDF-sourced). Until then this guide is the honest bridge — nothing on it claims lessons that do not exist.
+The lessons are built to the same architecture as Foundations: 18-part structure, criterion-referenced assessment, a cumulative deliverable, and a `content_status: mission-spec-original` label in `curriculum.json` (the source PDF has never been supplied — when it arrives, each lesson gets a source-fidelity audit). This guide is the group's map to everything deeper than the lessons can hold.
 
 *Reviewed 2026-12-15 · part of the AI Research Universe group-guide layer*
