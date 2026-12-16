@@ -1047,6 +1047,80 @@
       "page": "website/pages/day-26.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 27,
+      "id": "day-27",
+      "title": "Methods that a stranger could redo",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "write methods whose procedures, measures, and analyses another researcher could execute"
+      ],
+      "prerequisites": [
+        "day-26"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "Methods draft passing the stranger test",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/05_writing_excellence/SKILL.md",
+        "skills/03_methodology_architect/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Writing Excellence",
+          "path": "skills/05_writing_excellence/SKILL.md"
+        },
+        {
+          "name": "Section guides",
+          "path": "research_paper_writing/07_SECTION_GUIDES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-27.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 28,
+      "id": "day-28",
+      "title": "Results: numbers with uncertainty",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "report what was found with uncertainty attached, and nothing else"
+      ],
+      "prerequisites": [
+        "day-27"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the swept ledger",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/04_data_intelligence/SKILL.md",
+        "skills/05_writing_excellence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Data Intelligence",
+          "path": "skills/04_data_intelligence/SKILL.md"
+        },
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-28.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
