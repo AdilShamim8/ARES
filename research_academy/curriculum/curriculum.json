@@ -1676,6 +1676,80 @@
       "page": "website/pages/day-43.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 44,
+      "id": "day-44",
+      "title": "Machine learning basics for research",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "hold the researcher's map of ML: what is learned, what generalizes, what leaks"
+      ],
+      "prerequisites": [
+        "day-43"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the evaluation-section verdict",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/04_data_intelligence/SKILL.md",
+        "website/pages/labs/lab-06.html"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 06",
+          "path": "website/pages/labs/lab-06.html"
+        },
+        {
+          "name": "Data Intelligence",
+          "path": "skills/04_data_intelligence/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-44.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 45,
+      "id": "day-45",
+      "title": "Data leakage in practice (Lab 06 companion)",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "run the executed leakage experiment and read its real results"
+      ],
+      "prerequisites": [
+        "day-44"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the variation note",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "website/pages/labs/lab-06.html",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 06",
+          "path": "website/pages/labs/lab-06.html"
+        },
+        {
+          "name": "Data Intelligence",
+          "path": "skills/04_data_intelligence/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-45.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {

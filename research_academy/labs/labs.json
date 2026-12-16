@@ -68,6 +68,20 @@
         "exact binomial p vs design: 0.853 / 0.550; Clopper-Pearson lower 2.1%",
         "the averaged 'error rate' (4.3%) shown to describe neither dial"
       ]
+    },
+    {
+      "id": "lab-06",
+      "page": "website/pages/labs/lab-06.html",
+      "title": "Data leakage in practice: the executed experiment",
+      "question": "What does a careless split actually cost — measured, not asserted?",
+      "prereq": "Day 45",
+      "duration_minutes": 35,
+      "reference_check": "scripts/lab06_experiment.py",
+      "verified_findings": [
+        "executed 30-seed: kNN honest 0.528 [0.508,0.548] vs leaking 0.647 [0.631,0.663] — delta 0.119",
+        "logistic delta 0.032 — leakage severity is model-dependent, not data alone",
+        "in-page 10-seed version: 10.7pp live"
+      ]
     }
   ]
 }
