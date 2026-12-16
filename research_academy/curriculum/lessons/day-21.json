@@ -1,0 +1,143 @@
+{
+  "day": 21,
+  "id": "day-21",
+  "title": "Research designs",
+  "group": "design-analysis",
+  "group_name": "Design and Analysis",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "match the question's shape to a design family that can answer it",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-20"
+  ],
+  "next_title": "Sampling and recruitment",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "The design is the answer's manufacturing process: experimental vs observational, between- vs within-subjects, cross-sectional vs longitudinal — each pair changes what causal stories the data can support and what it cannot. A question answered by the wrong design is not answered at all; it is redescribed with noise. This day builds the design-choice map that Day 2's variable logic implied."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 20's proposal (its design sketch is the input); Day 2 (variables, confounders) and Day 3 (approach families)."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Three design axes, each a tradeoff:",
+        {
+          "ul": [
+            "Assignment: experimental (you assign — causal claims stronger, reach narrower) vs observational (you observe — reach wider, confounders ride along, Lab 04 showed the ghost).",
+            "Comparison structure: between-subjects (clean, no carryover; more noise, more n) vs within/paired (each unit its own control; carryover risk; matched designs like the contamination study).",
+            "Time: cross-sectional (one slice; snapshot) vs longitudinal (change over time; attrition and practice effects join the design."
+          ]
+        },
+        "The question's comparison clause (Day 17) usually fixes one axis outright — matched-question-words demand pairs — and the design search is over the remaining two."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination sketch as design choices: assignment — the 'treatment' (response origin) can be bought, not assigned: an experimental simulation (inject known-AI responses into real surveys) rather than observation of naturally-occurring bots (which confounds origin with incentive). Structure — within-instrument pairs (same items, both origins) because the comparison is at item level; between-surveys replication for generality. Time — cross-sectional with a temporal replication at the end (does the effect grow as generation improves?). Each choice named, each alternative named with its cost: the design table is the deliverable."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Observational studies are failed experiments. They are a different instrument: reach and realism purchased with causal caution — the trade is priced, not inferior.",
+        "Randomization fixes everything. It fixes assignment confounding; selection, attrition, and measurement artifacts are separate failure families (Day 5's audit exists for those).",
+        "Design is the statistician's job at the end. Design is where the question is either answerable or not; statistics cannot rescue an unanswered-question design."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the design table",
+      "body": "For your proposal's sketch: choose each axis (assignment / structure / time), and write the one-sentence justification naming the alternative you rejected and its cost. Where an axis is fixed by your question's comparison clause, say so — that is a locked constraint, not a choice. The three-row design table is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "design-axis logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "c",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "Experimental designs buy stronger causal claims at the cost of…",
+        "opts": [
+          "randomization",
+          "reach and realism",
+          "statistics",
+          "ethics only"
+        ]
+      },
+      {
+        "q": "A matched/within-subjects comparison primarily controls…",
+        "opts": [
+          "history effects",
+          "unit-level variation — each unit its own control",
+          "attrition",
+          "regression to the mean"
+        ]
+      },
+      {
+        "q": "Observational data means confounders ride along — demonstrated where?",
+        "opts": [
+          "Lab 01",
+          "Lab 03",
+          "Lab 04 (the ghost effect)",
+          "Day 7"
+        ]
+      },
+      {
+        "q": "A cross-sectional design captures…",
+        "opts": [
+          "change over time",
+          "one slice — a snapshot",
+          "practice effects",
+          "attrition"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the design table",
+    "desc": "Three axes chosen with justifications and named rejected alternatives.",
+    "prompt": "design table",
+    "feeds": "Day 22 decides who the units are and how they are recruited."
+  },
+  "skills": [
+    {
+      "path": "skills/03_methodology_architect/SKILL.md",
+      "name": "Methodology Architect",
+      "use": "the design selection matrix — this day's production form"
+    },
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "use": "which designs support which analyses"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/03_methodology_architect/SKILL.md",
+      "name": "Methodology Architect",
+      "role": "design matrix",
+      "type": "ARES skill"
+    },
+    {
+      "path": "evaluators/RIGOR_RUBRIC.md",
+      "name": "Rigor rubric",
+      "role": "design-validity axes gate",
+      "type": "ARES evaluator"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 21 · Research designs — Research Academy</title>
+<meta name="description" content="Day 21 of the Research Academy (Design and Analysis): match the question's shape to a design family that can answer it">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="day-21.html" aria-current="page">Day 21</a>
+      <a href="day-22.html">Day 22 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a> › Design and Analysis › Day 21</p>
+
+<article class="lesson" data-progress-lesson="day-21">
+  <div class="lesson-head">
+    <span class="day-tag">Day 21 · Design and Analysis · ~45 min · Beginner</span>
+    <h1>Research designs</h1>
+    <p class="meta-row"><span><b>Objective:</b> match the question's shape to a design family that can answer it.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-21','studied',!ARESProgress.get().lessons['day-21']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>The design is the answer's manufacturing process: experimental vs observational, between- vs within-subjects, cross-sectional vs longitudinal — each pair changes what causal stories the data can support and what it cannot. A question answered by the wrong design is not answered at all; it is redescribed with noise. This day builds the design-choice map that Day 2's variable logic implied.</p>
+  </section>
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>Day 20's proposal (its design sketch is the input); Day 2 (variables, confounders) and Day 3 (approach families).</p>
+  </section>
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>Three design axes, each a tradeoff:</p>
+    <ul><li>Assignment: experimental (you assign — causal claims stronger, reach narrower) vs observational (you observe — reach wider, confounders ride along, Lab 04 showed the ghost).</li><li>Comparison structure: between-subjects (clean, no carryover; more noise, more n) vs within/paired (each unit its own control; carryover risk; matched designs like the contamination study).</li><li>Time: cross-sectional (one slice; snapshot) vs longitudinal (change over time; attrition and practice effects join the design.</li></ul>
+    <p>The question's comparison clause (Day 17) usually fixes one axis outright — matched-question-words demand pairs — and the design search is over the remaining two.</p>
+  </section>
+  <section aria-labelledby="worked">
+    <h2 id="worked">Worked example (hypothetical, labeled as such)</h2>
+    <p>The contamination sketch as design choices: assignment — the 'treatment' (response origin) can be bought, not assigned: an experimental simulation (inject known-AI responses into real surveys) rather than observation of naturally-occurring bots (which confounds origin with incentive). Structure — within-instrument pairs (same items, both origins) because the comparison is at item level; between-surveys replication for generality. Time — cross-sectional with a temporal replication at the end (does the effect grow as generation improves?). Each choice named, each alternative named with its cost: the design table is the deliverable.</p>
+  </section>
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <p>Observational studies are failed experiments. They are a different instrument: reach and realism purchased with causal caution — the trade is priced, not inferior.</p>
+    <p>Randomization fixes everything. It fixes assignment confounding; selection, attrition, and measurement artifacts are separate failure families (Day 5's audit exists for those).</p>
+    <p>Design is the statistician's job at the end. Design is where the question is either answerable or not; statistics cannot rescue an unanswered-question design.</p>
+  </section>
+  <section aria-labelledby="practice">
+    <h2 id="practice">Hands-on · the design table</h2>
+    <p>For your proposal's sketch: choose each axis (assignment / structure / time), and write the one-sentence justification naming the alternative you rejected and its cost. Where an axis is fixed by your question's comparison clause, say so — that is a locked constraint, not a choice. The three-row design table is the deliverable.</p>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: design-axis logic, 3 of 4.</p>
+      <fieldset class="q"><legend>1. Experimental designs buy stronger causal claims at the cost of…</legend>
+        <label><input type="radio" name="q1" value="a"> randomization</label>
+        <label><input type="radio" name="q1" value="b"> reach and realism</label>
+        <label><input type="radio" name="q1" value="c"> statistics</label>
+        <label><input type="radio" name="q1" value="d"> ethics only</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. A matched/within-subjects comparison primarily controls…</legend>
+        <label><input type="radio" name="q2" value="a"> history effects</label>
+        <label><input type="radio" name="q2" value="b"> unit-level variation — each unit its own control</label>
+        <label><input type="radio" name="q2" value="c"> attrition</label>
+        <label><input type="radio" name="q2" value="d"> regression to the mean</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. Observational data means confounders ride along — demonstrated where?</legend>
+        <label><input type="radio" name="q3" value="a"> Lab 01</label>
+        <label><input type="radio" name="q3" value="b"> Lab 03</label>
+        <label><input type="radio" name="q3" value="c"> Lab 04 (the ghost effect)</label>
+        <label><input type="radio" name="q3" value="d"> Day 7</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. A cross-sectional design captures…</legend>
+        <label><input type="radio" name="q4" value="a"> change over time</label>
+        <label><input type="radio" name="q4" value="b"> one slice — a snapshot</label>
+        <label><input type="radio" name="q4" value="c"> practice effects</label>
+        <label><input type="radio" name="q4" value="d"> attrition</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 21 · the design table</h2>
+    <p>Three axes chosen with justifications and named rejected alternatives.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — design table</label>
+      <textarea class="dlv" id="dlv-input" rows="5"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>Use it to…</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../skills/03_methodology_architect/SKILL.md">Methodology Architect</a></td><td>the design selection matrix — this day's production form</td></tr>
+      <tr><td><a href="../../skills/04_data_intelligence/SKILL.md">Data Intelligence</a></td><td>which designs support which analyses</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../skills/03_methodology_architect/SKILL.md">Methodology Architect</a></td><td>design matrix</td><td>ARES skill</td></tr>
+      <tr><td><a href="../../evaluators/RIGOR_RUBRIC.md">Rigor rubric</a></td><td>design-validity axes gate</td><td>ARES evaluator</td></tr>
+      <tr><td>Lesson content basis</td><td>Mission §8 (Design and Analysis group spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-16</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-20.html">← Day 20</a>
+    <a class="btn btn-primary" href="day-22.html">Next: Day 22 — Sampling and recruitment →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 21 · Design and Analysis · AI Research Universe · <a href="../../research_academy/curriculum/lessons/day-21.json">lesson record</a></p>
+</footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "b", "q2": "c", "q3": "a", "q4": "d"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) {
+      fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first.";
+      return;
+    }
+    var passed = window.ARESProgress.setScore("day-21", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed. The mastery chip above is now live." : "not yet passed (3/4 needed). Reread the section the missed question came from and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-21", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Deliverable saved on this device. Day 22 decides who the units are and how they are recruited." : "Nothing to save yet — write the deliverable first.";
+  });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var d = window.ARESProgress.get();
+    var rec = d.lessons["day-21"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>
