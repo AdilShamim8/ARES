@@ -77,7 +77,7 @@ All representative papers benchmarked in the cartography scan (Table 1.1) and te
 | **Calibration** | Xiong et al. (2024) | Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation (*ICLR 2024*) | [arXiv:2306.13063](https://arxiv.org/abs/2306.13063) |
 | **Calibration** | Lin et al. (2024) | Generating with Confidence: Uncertainty Quantification for Black-Box LLMs (*TMLR*) | [arXiv:2305.19187](https://arxiv.org/abs/2305.19187) |
 | **Cognitive Theory** | Flavell (1979) | Metacognition and Cognitive Monitoring (*American Psychologist*) | [10.1037/0003-066X.34.10.906](https://doi.org/10.1037/0003-066X.34.10.906) |
-| **Cognitive Theory** | Nelson & Narens (1990) | Metamemory: A Theoretical Framework and New Findings (*Psychol. Learn. Motiv.*) | [10.1016/S0079-7421(08)60053-5](https://doi.org/10.1016/S0079-7421(08)60053-5) |
+| **Cognitive Theory** | Nelson & Narens (1990) | Metamemory: A Theoretical Framework and New Findings (*Psychol. Learn. Motiv.*) | [10.1016/S0079-7421(08)60053-5](https://doi.org/10.1016/S0079-7421%2808%2960053-5) |
 
 ---
 
