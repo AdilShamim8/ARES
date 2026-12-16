@@ -1,0 +1,144 @@
+{
+  "day": 37,
+  "id": "day-37",
+  "title": "Open science and reproducibility",
+  "group": "publish-revise",
+  "group_name": "Publish and Revise",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "practice the open-science stack: pre-registration, materials, code, and what reproducibility actually means",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-36"
+  ],
+  "next_title": "Research careers and communities (Research Practice group)",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Reproducibility is the claim the whole course has been orbiting: analysis reproducible (same data + code -> same numbers — the Laboratory's discipline), results replicable (new data -> same direction — Day 5's distinction), and methods repeatable by a stranger (Day 27's test). Open science is the practice stack that makes the claim checkable rather than asserted: pre-registration, materials sharing, code release, and transparent correction. This day assembles the stack the 36 previous days each touched."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Days 5 (validity/honesty), 27 (stranger-test methods), 33-35 (the record), 36 (the data plan). This closes the Publish and Revise group."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The stack's four layers, and what each makes checkable:",
+        {
+          "ul": [
+            "Pre-registration: the analysis plan timestamped before data — Day 18's clauses, externalized so deviations are visible (Day 28's flagged deviations are only provable against this layer).",
+            "Materials: instruments, stimuli, guides — the Day-23 dossier, deposited.",
+            "Code: the analysis with seeds — the Laboratory's reference-implementation discipline (scripts/lab_check_*.js) is exactly this layer, in production.",
+            "Correction transparency: Day 35's protocol, public."
+          ]
+        },
+        "What the stack does NOT promise: reproducible-but-wrong is possible (a seeded, documented analysis of a confounded design — Lab 04's ghost, beautifully reproducible). The stack makes validity checkable; it is not validity itself."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination paper's open-science block, as its final paragraph: 'Analysis pre-registered (timestamped plan, [repository]); deviations from plan are flagged in Results (one: added attrition analysis, labeled post-hoc). Materials: instrument battery and adjudication guide deposited ([repository]). Analysis code with seeds released ([repository]). Correction protocol stated.' Four layers, four links, one sentence each — the paper's claims become checkable claims. That paragraph is what separates 'trust me' science from open science; it costs a day's work at design time (Day 18) and nothing at submission time."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Open science guarantees good science. It guarantees checkable science — Lab 04's ghost effect would be perfectly reproducible; the design, not the documentation, decides validity.",
+        "Pre-registration forbids exploration. It labels it — the two-register rule (Day 5/18): exploratory results are hypotheses for the next study, and the label is the honesty mechanism.",
+        "Releasing code 'later' after cleaning it up. Later is never; the messy-with-seeds version is the reproducible one — cleaned-up code and released code drift apart within weeks (the Laboratory's own generator/reference sync discipline exists because of exactly this)."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the stack audit",
+      "body": "Audit your project against the four layers: for each, write present/absent/owed and what completing it would take. Then write your paper's open-science paragraph (the worked example's shape) with real repositories named or TODO-marked honestly. The audit + paragraph is the deliverable — the Publish and Revise group closes with the record you would leave behind you."
+    }
+  ],
+  "assessment": {
+    "criterion": "open-science stack logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "a",
+      "d",
+      "b"
+    ],
+    "questions": [
+      {
+        "q": "Analysis-reproducible vs results-replicable differ in that replication uses…",
+        "opts": [
+          "the same data",
+          "new data, checking the direction",
+          "the same code",
+          "the same seeds"
+        ]
+      },
+      {
+        "q": "Reproducible-but-wrong is…",
+        "opts": [
+          "impossible",
+          "possible — a documented analysis of a confounded design",
+          "the reviewer's problem",
+          "rare and harmless"
+        ]
+      },
+      {
+        "q": "Pre-registration's relationship to exploration is…",
+        "opts": [
+          "forbids it",
+          "labels it — the two-register rule",
+          "replaces it",
+          "delays it to publication"
+        ]
+      },
+      {
+        "q": "The Laboratory's reference-implementation discipline is the stack's…",
+        "opts": [
+          "pre-registration layer",
+          "code layer, in production",
+          "correction layer",
+          "materials layer"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "stack audit + open-science paragraph",
+    "desc": "Four layers audited present/absent/owed, plus the paper's final open-science paragraph.",
+    "prompt": "stack audit",
+    "feeds": "The Research Practice group (Day 38) opens: the researcher's life."
+  },
+  "skills": [
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "use": "the open-science stack's integrity core"
+    },
+    {
+      "path": "skills/10_impact_amplifier/SKILL.md",
+      "name": "Impact Amplifier",
+      "use": "communicating open work without overclaim"
+    }
+  ],
+  "refs": [
+    {
+      "path": "website/pages/labs/lab-02.html",
+      "name": "Lab 02",
+      "role": "why pre-commitment exists — the 4.6x lesson",
+      "type": "Laboratory"
+    },
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "role": "open science integrity",
+      "type": "ARES skill"
+    }
+  ]
+}

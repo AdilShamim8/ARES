@@ -1380,6 +1380,80 @@
       "page": "website/pages/day-35.html",
       "review_date": "2026-12-16",
       "version": "1.0.0"
+    },
+    {
+      "day": 36,
+      "id": "day-36",
+      "title": "Research data management and sharing",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "steward your data: FAIR storage, licensing, and a sharing plan others can follow"
+      ],
+      "prerequisites": [
+        "day-35"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "the checked data plan",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/08_ethics_compliance/SKILL.md",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Ethics & Compliance",
+          "path": "skills/08_ethics_compliance/SKILL.md"
+        },
+        {
+          "name": "Source-verification shelf",
+          "path": "research_paper_writing/09_SOURCE_VERIFICATION/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-36.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 37,
+      "id": "day-37",
+      "title": "Open science and reproducibility",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "practice the open-science stack: pre-registration, materials, code, and what reproducibility actually means"
+      ],
+      "prerequisites": [
+        "day-36"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "stack audit + open-science paragraph",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/08_ethics_compliance/SKILL.md",
+        "skills/10_impact_amplifier/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 02",
+          "path": "website/pages/labs/lab-02.html"
+        },
+        {
+          "name": "Ethics & Compliance",
+          "path": "skills/08_ethics_compliance/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-37.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
     }
   ],
   "reference_only_days": {
