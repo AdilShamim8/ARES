@@ -23,8 +23,8 @@ def lesson_flow(day):
         p.wait_for_selector("#quiz-submit")           # assessment exists
         p.wait_for_selector("#dlv-save")              # deliverable exists
         p.wait_for_selector("nav.card a.btn")        # lesson nav (last lesson: back-to-academy)
-        # quiz radio group present
-        p.wait_for_selector("fieldset.q input[type=radio]")
+        # quiz radio group present (Days 1-6: fieldset.quiz-q; generated: fieldset.q)
+        p.wait_for_selector("fieldset.q input[type=radio], fieldset.quiz-q input[type=radio]")
     return fn
 
 with sync_playwright() as pw:
