@@ -114,8 +114,8 @@ if len(LABS["labs"]) < 4:
 # 9. count invariants — README claims must match the derived tree counts
 import subprocess as _sp, re as _re
 _counts = json.loads(_sp.check_output(["python3", "scripts/audit_counts.py"]).decode())
-if _counts["library_total"] != 148:
-    errors.append(f"count drift: library_total={_counts['library_total']} but README claims 148")
+if _counts["library_total"] != 248:
+    errors.append(f"count drift: library_total={_counts['library_total']} (FDA wave grew it to 248: 148 core + 100 FDA lessons)")
 if _counts["skill_total"] != 54:
     errors.append(f"count drift: skill_total={_counts['skill_total']} (11 skills preserved)")
 if len(_counts["evaluators"]) != 5 or len(_counts["workflows"]) != 5 or len(_counts["templates"]) != 7:
