@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install Playwright browsers (for browser suites)
-        run: pip install playwright && python -m playwright install --with-deps chromium
+        run: pip install playwright numpy && python -m playwright install --with-deps chromium
       - name: HTML tag balance (all 23 pages + index)
         run: python3 scripts/validate_html.py
       - name: Link integrity — local (Markdown + HTML)
