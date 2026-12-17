@@ -159,7 +159,7 @@
   rows.forEach(function (r) { var tr = document.createElement("tr"); tr.innerHTML = "<td>" + r[0] + "</td><td><b>" + r[1] + "</b></td><td>" + r[2] + "</td>"; tb.appendChild(tr); });
   var fb = document.getElementById("fb-cm-05");
   fb.dataset.kind = "ok";
-  fb.textContent = "Coverage " + (hit / reps * 100).toFixed(1) + "% over " + reps + " samples — the interval is a repeat-performance contract, not a probability about one fixed parameter. Set n=4 and watch coverage hold ≈95% while widths explode: precision costs n, coverage comes free with the formula.";
+  fb.textContent = "Coverage " + (hit / reps * 100).toFixed(1) + "% over " + reps + " samples — a binomial draw around the 95% target (its own 95% range at " + reps + " reps is roughly ±" + (1.96 * Math.sqrt(0.95 * 0.05 / reps) * 100).toFixed(1) + "pp), exactly the long-run meaning of the interval: it is a repeat-performance contract, not a probability about one fixed parameter. Set n=4 and watch coverage stay near target while widths explode: precision costs n, coverage comes with the formula.";
 });
 })();
 </script>
