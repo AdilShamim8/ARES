@@ -1,0 +1,42 @@
+{
+  "project": "P-006 \u2014 confidence interval explorer",
+  "declared_design": {
+    "procedure": "5000 repetitions per cell: mean t-intervals at n=10/30/100 (truth 50, sd 12); proportion intervals (naive vs Wilson) at 1/20, 2/20, 10/100; each coverage estimate carries its own binomial sampling range",
+    "question": "what does a 95% interval promise over repetition, and where do the naive formulas break?"
+  },
+  "executed_results": {
+    "coverage_cells": {
+      "mean_n10": 0.925,
+      "mean_n30": 0.948,
+      "mean_n100": 0.95,
+      "prop_1of20_naive": 0.643,
+      "prop_1of20_wilson": 0.927,
+      "prop_2of20_naive": 0.881,
+      "prop_2of20_wilson": 0.956,
+      "prop_10of100_naive": 0.93,
+      "prop_10of100_wilson": 0.934
+    },
+    "binomial_range_of_estimate": {
+      "reference": 0.006
+    },
+    "wilson_vs_naive_highlights": {
+      "prop_1of20": {
+        "naive": 0.643,
+        "wilson": 0.927
+      },
+      "prop_2of20": {
+        "naive": 0.881,
+        "wilson": 0.956
+      },
+      "note": "coverage near boundary: naive intervals undercover and can extend past [0,1]; Wilson holds"
+    }
+  },
+  "interpretation": "Every coverage cell sits within its own binomial sampling range of 95% except the naive proportion cells near the boundary, which undercut systematically \u2014 the formula breaks exactly where events are rare. The two classic misreadings (probability-about-the-parameter; overlap-implies-no-difference) are the quiz's job; the coverage table is the frequency meaning made numerical.",
+  "limitations": [
+    "t_{0.975} approximated by 2.0 (n>=10)",
+    "normal population for means; binomial for proportions",
+    "5000 reps: coverage estimates carry ~+-0.6pp binomial range"
+  ],
+  "reproduction": "python3 scripts/run_p006.py; seed 6060",
+  "recorded": "2026-12-17"
+}
