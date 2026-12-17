@@ -1,0 +1,29 @@
+{
+  "project": "P-014 \u2014 propensity score matching",
+  "declared_design": {
+    "world": "synthetic observational study (labeled educational): N=2000, confounders X1 (continuous) + X2 (binary) driving both T and Y; TRUE ATT = 0.80 by construction",
+    "machinery": "logistic PS via Newton-Raphson; 1:1 nearest-neighbor matching on the logit with caliper 0.2; SMD balance computed BEFORE outcomes; matched ATT"
+  },
+  "executed_results": {
+    "naive_difference": 1.51,
+    "matched_pairs": 599,
+    "balance_before": {
+      "X1": 0.925,
+      "X2": 0.371
+    },
+    "balance_after": {
+      "X1": 0.026,
+      "X2": -0.021
+    },
+    "matched_ATT": 0.856,
+    "truth": 0.8
+  },
+  "interpretation": "Balance before outcomes: the SMD table shows the confounding (X1 especially) and its closure in the matched set \u2014 the ATT estimate is only readable after the balance rows, which is the pre-outcome discipline. The naive-vs-matched gap is the confounding removed; the remaining distance from truth is the matched set's sampling noise.",
+  "limitations": [
+    "1:1 greedy matching (optimal matching exists; caliper fixed at 0.2 on the logit)",
+    "binary exposure, continuous outcome",
+    "no unmeasured confounding by construction \u2014 the assumption the real world never grants"
+  ],
+  "reproduction": "python3 scripts/run_p014.py; seed 31415",
+  "recorded": "2026-12-17"
+}
