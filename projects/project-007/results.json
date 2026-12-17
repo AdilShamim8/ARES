@@ -1,0 +1,57 @@
+{
+  "project": "P-007 \u2014 statistical power analysis",
+  "declared_design": {
+    "question": "what n does a question need before anyone recruits a single unit?",
+    "ingredients": "effect d=0.5 (from the graded literature's consequential threshold), alpha 0.05, power target 0.80, two-arm normal endpoint",
+    "verification": "z-approx formula vs 2000-rep Monte Carlo of the actual test"
+  },
+  "executed_results": {
+    "power_plan": {
+      "d": 0.5,
+      "alpha": 0.05,
+      "target_power": 0.8,
+      "n_per_arm_formula": 63,
+      "formula_power_at_63": 0.801
+    },
+    "formula_vs_simulation": {
+      "16": {
+        "formula": 0.293,
+        "simulated": 0.281,
+        "gap": 0.012
+      },
+      "32": {
+        "formula": 0.516,
+        "simulated": 0.519,
+        "gap": 0.003
+      },
+      "63": {
+        "formula": 0.801,
+        "simulated": 0.808,
+        "gap": 0.007
+      },
+      "100": {
+        "formula": 0.942,
+        "simulated": 0.94,
+        "gap": 0.002
+      },
+      "200": {
+        "formula": 0.999,
+        "simulated": 0.998,
+        "gap": 0.001
+      }
+    },
+    "underpowered_same_truth": {
+      "underpowered_n16": 0.281,
+      "powered_n63": 0.808
+    },
+    "note": "at n=16/arm the same true effect (d=0.5) is detected 22-30% of the time: an underpowered study mostly returns 'not significant' REGARDLESS of truth \u2014 the expensive non-answer"
+  },
+  "interpretation": "The formula and the simulation agree within Monte-Carlo noise at every n (gaps <= 0.02), so the planner can be trusted; the n=16 vs n=63 contrast is the economics lesson: units below the powered threshold buy 'no significant difference' whatever the truth, which is why an underpowered study is an expensive non-answer, not a cheap study.",
+  "limitations": [
+    "normal endpoint with known sigma (t vs z differences at small n)",
+    "z-threshold 1.96 in both formula and simulation (t_0.975 slightly larger at small n: real power slightly lower than reported at n<30)",
+    "single effect size; the curve, not a point, is the planner"
+  ],
+  "reproduction": "python3 scripts/run_p007.py; seeds fixed",
+  "recorded": "2026-12-17"
+}
