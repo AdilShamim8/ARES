@@ -79,6 +79,20 @@ with sync_playwright() as pw:
                     raise AssertionError(f"{res['violations']} axe violations")
             check(page, f"axe WCAG2A/AA: {rel}", audit)
 
+    # 5b. the expansion pages
+    page.goto(f"file://{BASE}/website/pages/fda.html")
+    check(page, "fda academy page", lambda p: p.wait_for_selector("h1"))
+    page.goto(f"file://{BASE}/website/pages/projects.html")
+    check(page, "projects page", lambda p: p.wait_for_selector("h1"))
+    page.goto(f"file://{BASE}/website/pages/clinical.html")
+    check(page, "clinical index", lambda p: p.wait_for_selector("h1"))
+    page.goto(f"file://{BASE}/website/pages/clinical/cm-01.html")
+    check(page, "cm-01 module page", lambda p: p.wait_for_selector("#quiz-submit"))
+    page.goto(f"file://{BASE}/website/pages/clinical/cm-08.html")
+    check(page, "cm-08 module page", lambda p: p.wait_for_selector("#quiz-submit"))
+    page.goto(f"file://{BASE}/website/pages/labs/lab-05.html")
+    check(page, "lab-05 page", lambda p: p.wait_for_selector("#run5"))
+
     # 6. 404
     page.goto(f"file://{BASE}/website/pages/404.html")
     check(page, "404 loads", lambda p: p.wait_for_selector("h1"))
