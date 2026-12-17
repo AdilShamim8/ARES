@@ -1,49 +1,38 @@
-# Preservation Inventory — What Must Survive the AI Research Universe Build
+# Preservation Inventory — 2026-12-17 (post-merge)
 
-**Audit date:** 15 December 2026 · **Branch:** `research-universe`
-**Rule of record:** nothing in this inventory is deleted, moved, renamed, or have its activation contract altered without an explicit approved change. Relocations require a redirect or an updated cross-reference sweep (see `tests/test_links.py`).
+**Rule (mission §2):** preserve all working functionality, skills, evaluators, workflows, templates, examples, FDA lessons, research-writing resources and installation protocols. This inventory records what exists on the merged branch and the mechanism that keeps it preserved. *(Supersedes the 15-Dec version; that one predates the FDA wave and is preserved in git history.)*
 
-## A. Authoritative prompt contracts (highest preservation value)
+## A. Assets and preservation state
 
-| Asset | Path | Activation | What must not change |
+| Asset class | Count (derived 2026-12-17) | Location | Preservation mechanism |
 |---|---|---|---|
-| Ideation Engine | `skills/01_ideation/` | `ACTIVATE: IDEATION` | SKILL.md + 3 modules, quantified novelty assessment |
-| Literature Command | `skills/02_literature_command/` | `ACTIVATE: LITERATURE` | SKILL.md + 3 modules |
-| Methodology Architect | `skills/03_methodology_architect/` | `ACTIVATE: METHODOLOGY` | SKILL.md + 3 modules |
-| Data Intelligence | `skills/04_data_intelligence/` | `ACTIVATE: DATA` | SKILL.md + 2 modules |
-| Writing Excellence | `skills/05_writing_excellence/` | `ACTIVATE: WRITING` | SKILL.md + 6 modules |
-| Quality Fortress | `skills/06_quality_fortress/` | `ACTIVATE: QUALITY` | SKILL.md + 4 modules, 11 audit dimensions |
-| Journal Strategy | `skills/07_journal_strategy/` | `ACTIVATE: JOURNAL` | SKILL.md + 3 modules |
-| Ethics & Compliance | `skills/08_ethics_compliance/` | `ACTIVATE: ETHICS` | SKILL.md + 2 modules, FDA materials, consent-form elements |
-| Citation Mastery | `skills/09_citation_mastery/` | `ACTIVATE: CITATION` | SKILL.md + 2 modules, 11 rules |
-| Impact Amplifier | `skills/10_impact_amplifier/` | `ACTIVATE: IMPACT` | SKILL.md + 2 modules |
-| Interview Excellence | `skills/11_interview_excellence/` | `ACTIVATE: INTERVIEW` | SKILL.md + 13 modules, saturation numbers (Guest 12, Hennink 9/16–24, Malterud), COREQ 32 / SRQR 21 items |
+| FDA lessons | 100 (+ README index) | `research_paper_writing/10_FDA_REGULATORY/` | merged from `main` intact; numbering contiguity grep-verified; index links repaired during merge |
+| Core learning library | 148 content files | `research_paper_writing/` (shelves 00–09) | unchanged since v3.4; byte-identical through the merge |
+| Skills | 11 dirs / 54 md files | `skills/` | count gate in `tests/test_academy.py` |
+| Evaluators | 5 | `evaluators/` | count gate |
+| Workflows | 5 | `workflows/` | count gate |
+| Templates | 7 | `templates/` | count gate |
+| Examples | 5 | `examples/` | count gate |
+| Installation protocol | 1 | `AGENT_INSTALL_PROTOCOL.md` | mission-named; merged cleanly |
+| Research Academy | 50 lessons / 8 groups | `research_academy/` + `website/pages/day-*.html` | curriculum consistency suite (records ↔ pages ↔ metadata) |
+| Laboratory | 6 labs | `website/pages/labs/` + reference scripts | reference computations re-run green post-merge; lab 06 deterministic re-executed |
+| Frontier graph | 19 nodes / 19 edges | `research_academy/frontier/graph.json` | `tests/test_frontier.py` |
+| Portfolio | 1 environment | `website/pages/portfolio.html` | browser smoke (chains render, export) |
+| Site pages | 55 + index | `website/pages/`, `index.html` | HTML validator + link checker (1071+1165, 0 broken) |
+| Community files | CoC, CONTRIBUTING, SECURITY | root | Phase-2 versions kept in merge |
+| Verification audit trail | 09_SOURCE_VERIFICATION shelf | `research_paper_writing/09_SOURCE_VERIFICATION/` | includes the FDA wave appendix (main's addition) |
 
-## B. Evaluation and workflow contracts
+## B. The library count invariant, updated honestly
 
-- `evaluators/NOVELTY_SCORE_RUBRIC.md` (gate ≥ 70), `RIGOR_RUBRIC.md` (≥ 75), `CLARITY_ANALYZER.md` (≥ 80), `IMPACT_PREDICTOR.md` (≥ 75), `QUALITATIVE_RIGOR_RUBRIC.md` (≥ 75) — weights and thresholds are cited across the site, README, and workflows.
-- `workflows/*.md` — five documents with timelines and stage gates.
-- `templates/*.md` — seven venue structures.
-- `examples/*.md` — five worked exemplar papers, including the real-archive qualitative exemplar (UKDS SN 5072).
+The Phase-2 invariant `library_total == 148` **correctly failed after the merge**: the FDA wave legitimately grew the library to **248** content files. The gate was updated to the new derived truth (still enforced, still tree-derived) — exactly the designed behavior: counts follow the tree, drift fails CI.
 
-## C. The learning library (148 content files) and its verification trail
+## C. What the merge deliberately kept from each side
 
-- `research_paper_writing/THE_WRITING_ROADMAP.md` and the 12-step program — externally linked, must keep their URLs.
-- `09_SOURCE_VERIFICATION/` — the URL master list, method, limitations: the repository's provenance discipline. Any new product content must join this convention, not bypass it.
-- All ten shelves — paths stable; the site's reference-shelf table and the hub README count them (28/20/10/9/5/32/14/8/4 + root file).
+- From `main`: the FDA library (all 100), the v3.5 site identity (`index.html` title/meta), the FDA shelf wiring (README, library index, clinical path, glossary), the weekly link-check workflow, the source-verification appendix, the community files.
+- From this branch: the 50-day platform, the six labs, the portfolio, the 403-tolerant link checker (supersedes main's copy), the full-stack CI, the docs/audits tree, the accessibility fixes, the Phase-2 CoC/CONTRIBUTING (superset versions).
 
-## D. System documents
+## D. Standing risks
 
-- `MASTER_PROMPT.md` (ARIA v3.3 engine prompt), `AGENT_INSTALL_PROTOCOL.md` (five-step install for LLM agents), `SETUP.md`, `ARES_MASTER_REPO.md`, `README.md` (v3.4 history table), `LICENSE` (MIT).
-- `index.html` — production site; anchors `#skills`, `#evaluators`, `#workflows`, `#datasets`, `#learn`, `#start`, `#quality` are in active use.
-
-## E. Preservation verdict per asset class
-
-| Asset | Move? | Extend? | Rationale |
-|---|---|---|---|
-| skills/, evaluators/, workflows/, templates/, examples/ | **No** | Yes — add registry pages that *point to* files, never inline copies that drift | Activation contracts and deep links |
-| research_paper_writing/ | **No** | Yes — new Academy lessons may cite, not duplicate | Externally linked; the verification trail is the repo's core trust asset |
-| Root docs | **No** | Yes — version-history rows only | Authoritative system contracts |
-| index.html | Keep at root | Yes — link out to new pages; do not rewrite into a SPA | Production deployment with stable anchors |
-
-**New-content convention:** everything the mission adds (Academy, Laboratory, Frontier, audits) lives in new directories (`research_academy/`, `research_lab/`, `research_frontier/`, `docs/`, `website/`) and joins the existing source-verification discipline with its own review dates.
+1. **The deployed site (`main`) does not yet contain the platform** — the PR is the vehicle for that; no merge without owner approval.
+2. **The FDA index's numbering shifts** (pre-wave numbers in its README) were fixed during the merge; the lesson files themselves were never renumbered.
+3. **Book content** — none is preserved because none exists yet; the registry (Milestone 1) will record access status honestly.
