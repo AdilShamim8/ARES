@@ -1,0 +1,27 @@
+{
+  "defects_injected": {
+    "lab_missingness": "MNAR by design: missingness rises with severity and outcome (sicker patients lack the lab)",
+    "coding_drift": "5% of diagnosis codes off-by-one",
+    "duplication": "2% exact duplicate rows",
+    "provenance_gap": "source field missing on 8%"
+  },
+  "audit_measurements": {
+    "lab_missing_rate": 0.529,
+    "mnar_evidence": "outcome rate with lab present 0.138 vs absent 0.072",
+    "dx_mismatch_count": 171,
+    "duplicate_rows": 60,
+    "provenance_missing": 203
+  },
+  "fitness_for_use": {
+    "relevance": "endpoint + population fields present and queryable \u2014 relevant to the demo question",
+    "reliability": "degraded: lab is MNAR (not usable without modeling the mechanism), diagnosis codes carry 5% drift (phenotype PPV ceiling ~0.95 before any real-world noise), duplicates inflate n",
+    "verdict": "CONDITIONAL: usable for method teaching with the defect table stated; NOT usable for a real submission's primary endpoint without repair + sensitivity analyses"
+  },
+  "provenance_line": "synthetic claims-like dataset, seed 40, generated 2026-12-17, defects injected and documented above \u2014 educational; no real data source involved",
+  "limitations": [
+    "defects are single and detectable by design; real defects compound and hide",
+    "the audit measures what it looks for; an audit checklist is not exhaustive discovery"
+  ],
+  "reproduction": "python3 scripts/run_p004.py; seed 40",
+  "recorded": "2026-12-17"
+}
