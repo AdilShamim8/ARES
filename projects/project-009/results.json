@@ -1,0 +1,23 @@
+{
+  "project": "P-009 \u2014 synthetic EHR analysis",
+  "declared_design": {
+    "world": "EHR-shaped synthetic records (labeled educational): N=8000; exposure assignment confounded by age and prior admissions; outcome logistic in exposure/age/prior/sex; TRUE marginal RR measured directly under randomized assignment (the conditional OR parameter exp(0.55)~1.73 does NOT equal the marginal RR \u2014 non-collapsibility, stated)",
+    "analysis": "crude RR, age-band standardized RR; cohort clauses stated; provenance paragraph decides the claims"
+  },
+  "executed_results": {
+    "crude_RR": 1.33,
+    "age_adjusted_RR": 1.24,
+    "truth_marginal_RR": 1.14,
+    "conditional_OR_parameter": 1.733,
+    "cohort": "washout proxy applied (uncomplicated-history patients retained)"
+  },
+  "provenance_paragraph": "All data synthetic (seed 931, generated 2026-12-17); no real patients, no real records; the provenance line in a real study would name source, version, extract date, and DUA \u2014 the paragraph that decides which claims survive (FDA lesson 50's discipline, demonstrated on a world where the answer is known).",
+  "interpretation": "Confounded crude RR (1.33) reads above the marginal truth (1.14) \u2014 age and prior admissions drove exposure assignment; the age-standardized estimate moves down toward truth but prior admissions remains unadjusted (measured-but-unmodeled: the residual is the lesson, stated not hidden). AND the meta-lesson this project records: the first draft compared estimates to exp(0.55)=1.73, the wrong truth \u2014 conditional OR is not marginal RR in a logistic world; the truth was re-measured directly by randomizing assignment on the same covariates.",
+  "limitations": [
+    "single-world synthetic; logit structure known",
+    "age-only standardization by design (the residual confounding IS the teaching point)",
+    "no CIs (demonstration scale)"
+  ],
+  "reproduction": "python3 scripts/run_p009.py; seed 931",
+  "recorded": "2026-12-17"
+}
