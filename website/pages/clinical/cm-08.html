@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Causal graphs, confounders, mediators, colliders — Clinical Knowledge System</title>
+<meta name="description" content="the diagram discipline that replaces adjustment-by-convention — module CM-08 of the ARES clinical knowledge system (Causal inference).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+<script src="../components/labs.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Clinical">
+      <a href="academy.html">Academy</a>
+      <a href="clinical.html" aria-current="page">Clinical</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="portfolio.html">Portfolio</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+<main class="wrap">
+<p class="breadcrumb"><a href="clinical.html">Clinical knowledge system</a> › Causal inference › CM-08</p>
+
+<article class="lesson" data-progress-lesson="cm-08">
+  <div class="lesson-head">
+    <span class="day-tag">CM-08 · Causal inference · ~45 min · Beginner-friendly</span>
+    <h1>Causal graphs, confounders, mediators, colliders</h1>
+    <p class="meta-row"><span><b>Objective:</b> read a causal DAG and choose the adjustment set that identifies the effect.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('cm-08','studied',!ARESProgress.get().lessons['cm-08']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why"><h2 id="why">Why this matters</h2><p>Every observational analysis adjusts for something. The question is whether the something is right. Adjustment-by-convention (age, sex, and whatever the last paper adjusted) sometimes blocks real confounding paths and sometimes opens bias paths that did not exist. The causal graph (DAG) makes the choice mechanical: draw your assumptions, read off the valid adjustment sets, and — this module's experiment — watch the numbers confirm or betray the diagram.</p></section>
+  <section aria-labelledby="prereq"><h2 id="prereq">Prerequisites</h2><p>CM-01 (2x2 thinking). No graph theory needed — DAGs here are arrows and paths.</p></section>
+
+  <section aria-labelledby="beginner"><h2 id="beginner">Level 1 · Beginner intuition</h2><p>A DAG is just arrows you believe: A→B says A changes B. Confounder: a third variable that causes BOTH treatment and outcome (Z→T, Z→Y) — it creates a spurious association you must adjust away. Mediator: a variable ON the causal path (T→M→Y) — adjusting for it removes part of the effect you are trying to measure (usually a mistake if you want the total effect). Collider: a variable caused by BOTH sides (T→C←Y) — adjusting for it CREATES an association between variables that were independent: selection bias in a diagram. Three shapes, three different obligations.</p></section>
+  <section aria-labelledby="technical"><h2 id="technical">Level 2 · Technical understanding</h2><p>Identification by the backdoor criterion: a set S identifies the causal effect of T on Y if (1) S contains no descendant of T, and (2) S blocks every path from T to Y that enters T through an arrow INTO T (a backdoor path). Blocking a path means it contains a chain or fork whose middle node is in S, or a collider whose middle node is NOT in S and none of its descendants are. The classic failure: adjusting a collider conditions on a variable that opens a T-Y association where none existed (Berkson's selection machine). The mediator rule: for the TOTAL effect, do not adjust variables on T→Y directed paths; for the DIRECT effect, the game changes (mediation analysis — research-level below). d-separation is the formal engine; the experiment implements the logic concretely so the formalism can be checked against numbers.</p></section>
+  <section aria-labelledby="research"><h2 id="research">Level 3 · Research-level application</h2><p>In RWD studies the DAG is where domain knowledge enters the statistics (FDA lesson 73's bias checklist becomes a drawn graph): 'does smoking cause both the exposure and the outcome?' is a clinical judgment encoded as an arrow. Sensitivity to unmeasured confounding (CM-09's territory) begins as 'which arrows could be missing?' DAG conflicts between experts are legitimate scientific disputes, not notation errors; pre-registration of the adjustment set from the pre-committed DAG (Academy Day 18's discipline) is the honest practice, because choosing the adjustment set after seeing estimates is researcher degrees of freedom — the same Lab-02 lesson in causal clothing.</p></section>
+
+  <section aria-labelledby="worked"><h2 id="worked">Worked example (educational, labeled as such)</h2><p>A synthetic world, truth known by construction (labeled educational, verified at n=200,000): T's TOTAL effect on Y = 0.70 (direct 0.50 + mediated 0.5×0.4=0.20). A confounder Z causes both T (0.8) and Y (0.6): the naive estimate ≈ 1.18 (total + 0.48 confounding); adjusting for Z recovers ≈ 0.70. A collider C is caused by T and Y; adjusting for C instead of Z leaves confounding AND injects collider bias (the experiment shows the estimate moving AWAY). A mediator M sits on the causal path (T→M→Y with path weight); adjusting for Z is right for the total effect; adjusting for Z AND M answers a different (direct-effect) question. Four adjustment choices, four different numbers from one dataset — the machine below computes all of them so no claim rests on prose.</p></section>
+
+  <section aria-labelledby="experiment"><h2 id="experiment">Interactive experiment · the adjustment-set sandbox</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">One seeded synthetic dataset (n=4000) with a known truth (true total effect 0.70, direct 0.50; verified at n=200k: adjust-Z 0.693, adjust-Z+M 0.495, naive 1.241, collider −0.589). Choose your adjustment set — the machine fits the adjusted regression for each choice and shows which sets identify the effect and which open bias paths. The DAG is drawn in SVG so the visual and the numbers stay in sync.</p>
+      <div class="widget-bar">
+        <label for="seed-cm-08">Seed</label><input id="seed-cm-08" type="number" value="90210" style="width:10em;">
+        <button class="btn" data-adj="none" aria-pressed="true">Adjust: nothing (naive)</button>
+        <button class="btn" data-adj="Z">Adjust: Z (confounder)</button>
+        <button class="btn" data-adj="C">Adjust: C (collider)</button>
+        <button class="btn" data-adj="ZM">Adjust: Z + M (mediator too)</button>
+        <button class="btn btn-primary" id="run-cm-08">Run</button>
+      </div>
+      <div class="tbl-scroll"><table class="tbl" id="out-cm-08"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
+      <div class="feedback" id="fb-cm-08" role="status" aria-live="polite"></div>
+      <p style="font-size:.85rem; color: var(--ink-soft);">Assumptions: linear-Gaussian synthetic world (labeled educational): Z~N(0,1) causes T (+0.8 sd) and Y (+0.6 sd); T→Y=0.5; T→M (+0.5) →Y (+0.4) mediator path; C = T + Y + noise collider; n=4000 per seed; OLS point estimates — an educational simulation, not real patient data.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="miscon"><h2 id="miscon">Common mistakes</h2><ul><li>Adjust for everything measurable. Each collider in 'everything' is a loaded gun: conditioning on a variable caused by treatment AND outcome manufactures bias. The backdoor criterion tells you which variables are safe — convention does not.</li><li>Mediators are confounders. A mediator sits ON the causal path (T→M→Y); adjusting for it removes the effect you are measuring. Confounders sit on BACKDOOR paths; adjusting for them reveals the effect. Same verb, opposite meanings.</li><li>The DAG is decoration before the regression. It is the analysis's specification: every adjusted variable must be justified by its position in the diagram, and pre-registered before outcomes are seen.</li><li>DAGs are only for causal obsessives. FDA lesson 73's classic RWD bias checklist is a DAG written in prose — selection bias is collider conditioning; confounding is an open backdoor; information bias is arrow mis-measurement.</li></ul></section>
+  <section aria-labelledby="assign"><h2 id="assign">Practical assignment</h2><p>Draw the DAG for a treatment-effect question you care about (from your Day-1 question or any paper): treatment, outcome, one plausible confounder, one plausible mediator, one plausible collider (often 'being in the dataset at all'). Mark which set identifies the total effect, and write the two sentences that justify each arrow — those sentences are your domain knowledge, stated honestly.</p></section>
+
+  <section aria-labelledby="assessment"><h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: DAG-reading logic, 3 of 4.</p>
+      <fieldset class="q"><legend>1. A variable that causes BOTH treatment and outcome is a…</legend>
+        <label><input type="radio" name="q1" value="a"> mediator</label>
+        <label><input type="radio" name="q1" value="b"> collider</label>
+        <label><input type="radio" name="q1" value="c"> confounder (backdoor path)</label>
+        <label><input type="radio" name="q1" value="d"> stratifier</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. Adjusting for a mediator when you want the TOTAL effect…</legend>
+        <label><input type="radio" name="q2" value="a"> controls bias</label>
+        <label><input type="radio" name="q2" value="b"> removes part of the effect you are measuring</label>
+        <label><input type="radio" name="q2" value="c"> is always required</label>
+        <label><input type="radio" name="q2" value="d"> does nothing</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. Conditioning on a collider (T→C←Y)…</legend>
+        <label><input type="radio" name="q3" value="a"> blocks bias</label>
+        <label><input type="radio" name="q3" value="b"> creates an association that did not exist — selection bias</label>
+        <label><input type="radio" name="q3" value="c"> is the backdoor solution</label>
+        <label><input type="radio" name="q3" value="d"> improves power</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. A valid backdoor adjustment set must…</legend>
+        <label><input type="radio" name="q4" value="a"> include all variables</label>
+        <label><input type="radio" name="q4" value="b"> block backdoor paths while containing no treatment descendants</label>
+        <label><input type="radio" name="q4" value="c"> exclude confounders</label>
+        <label><input type="radio" name="q4" value="d"> maximize R²</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="fda"><h2 id="fda">Linked FDA lessons</h2><p>FDA lesson 73 (the classic RWD biases) is this module's regulatory twin: its selection/information/confounding checklist maps arrow-for-arrow onto DAG language. Lessons 42-45 (guidance on EHR/claims fitness) presuppose exactly this cohort-and-bias machinery.</p></section>
+
+  <section aria-labelledby="refs"><h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Access status</th></tr></thead>
+      <tbody><tr><td>FDA lesson 73 (repository)</td><td>the RWD bias checklist in prose</td><td>preserved library</td></tr><tr><td>B03 Causal Inference for Data Science (registry B03)</td><td>causal-graph territory</td><td>Metadata verified — no full-text review claimed</td></tr><tr><td>B01 Real World Health Care Data Analysis (registry B01)</td><td>confounding and bias in observational health data</td><td>Metadata verified</td></tr></tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: original ARES teaching material</span><span>Reviewed 2026-12-17</span></p>
+  </section>
+</article>
+</main>
+<footer class="site-foot wrap"><p>CM-08 · Causal inference · AI Research Universe · module record: <code>research_academy/clinical/modules/modules.json</code></p></footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "c", "q2": "b", "q3": "a", "q4": "d"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) { fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first."; return; }
+    var passed = window.ARESProgress.setScore("cm-08", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed." : "not yet passed (3/4 needed); reread the section the missed question came from.");
+  });
+
+  // the experiment
+  (function () {
+  var seedInput = document.getElementById("seed-cm-08");
+  function run() {
+    var seed = parseInt(seedInput.value, 10) || 1;
+    var rng = window.ARESLabs.mulberry32(seed);
+    var n = 4000, i, Z = [], T = [], Y = [], M = [], C = [];
+    for (i = 0; i < n; i++) {
+      var z = window.ARESLabs.normalPair(rng)[0];
+      var t = 0.8 * z + 0.5 * window.ARESLabs.normalPair(rng)[0];
+      var u = window.ARESLabs.normalPair(rng)[0];
+      var m = 0.5 * t + 0.3 * window.ARESLabs.normalPair(rng)[0];
+      var y = 0.5 * t + 0.4 * m + 0.6 * z + u;
+      var c = t + y + 0.5 * window.ARESLabs.normalPair(rng)[0];
+      Z.push(z); T.push(t); M.push(m); Y.push(y); C.push(c);
+    }
+    function ols(yv, Xcols) {
+      var k = Xcols.length;
+      // X'X and X'y accumulation with means removed (intercept handled)
+      var A = [], b = [];
+      var means = [];
+      for (var c2 = 0; c2 < k; c2++) means.push(window.ARESLabs.mean(Xcols[c2]));
+      var my = window.ARESLabs.mean(yv);
+      for (var r = 0; r < k; r++) { A.push([]); b.push(0); for (var c3 = 0; c3 < k; c3++) A[r].push(0); }
+      for (var i2 = 0; i2 < yv.length; i2++) {
+        for (var r = 0; r < k; r++) {
+          var xr = Xcols[r][i2] - means[r];
+          b[r] += xr * (yv[i2] - my);
+          for (var c4 = 0; c4 < k; c4++) A[r][c4] += xr * (Xcols[c4][i2] - means[c4]);
+        }
+      }
+      // solve k x k (k<=2): closed form
+      var sol;
+      if (k === 1) { sol = [b[0] / A[0][0]]; }
+      else if (k === 2) {
+        var det = A[0][0] * A[1][1] - A[0][1] * A[1][0];
+        sol = [(b[0] * A[1][1] - b[1] * A[1][0]) / det, (b[1] * A[0][0] - b[0] * A[0][1]) / det];
+      }
+      else { // k=3: Gaussian elimination
+        var Mx = A.map(function (r2, ii) { return r2.concat([b[ii]]); });
+        for (var cc = 0; cc < k; cc++) {
+          var piv = Mx[cc][cc];
+          for (var rr = cc + 1; rr < k; rr++) {
+            var f = Mx[rr][cc] / piv;
+            for (var cc2 = cc; cc2 <= k; cc2++) Mx[rr][cc2] -= f * Mx[cc][cc2];
+          }
+        }
+        sol = new Array(k);
+        for (var rr2 = k - 1; rr2 >= 0; rr2--) {
+          var s2 = Mx[rr2][k];
+          for (var cc3 = rr2 + 1; cc3 < k; cc3++) s2 -= Mx[rr2][cc3] * sol[cc3];
+          sol[rr2] = s2 / Mx[rr2][rr2];
+        }
+      }
+      return sol;
+    }
+    var results = {
+      none: { est: ols(Y, [T])[0], label: "naive: confounding inflates" },
+      Z: { est: ols(Y, [T, Z])[0], label: "backdoor blocked: ~ truth" },
+      C: { est: ols(Y, [T, C])[0], label: "collider opened: sign-flipped bias" },
+      ZM: { est: ols(Y, [T, Z, M])[0], label: "direct effect: a different question" }
+    };
+    var tb = document.querySelector("#out-cm-08 tbody"); tb.innerHTML = "";
+    Object.keys(results).forEach(function (kk) {
+      var tr = document.createElement("tr");
+      var delta = (results[kk].est - 0.7);
+      tr.innerHTML = "<td>Adjust " + (kk === "none" ? "nothing" : kk.split("").join("+")) + "</td><td><b>" + results[kk].est.toFixed(3) + "</b></td><td>" + (Math.abs(delta) < 0.08 ? "✓ total effect (≈0.70 truth)" : (kk === "ZM" ? "✓ direct effect (0.50 truth — a different question)" : "✗ off by " + delta.toFixed(2))) + "</td><td>" + results[kk].label + "</td>";
+      tb.appendChild(tr);
+    });
+    var fb = document.getElementById("fb-cm-08");
+    fb.dataset.kind = "ok";
+    fb.textContent = "Truth: total effect = 0.70, direct = 0.50 (by construction; verified at n=200k), seed " + seed + ". The Z adjustment recovers the TOTAL effect; the collider adjustment C injects selection bias; Z+M answers the DIRECT effect (a legitimate but different question). The DAG predicted every number before the regression ran — that is the point of the diagram.";
+  }
+  document.getElementById("run-cm-08").addEventListener("click", run);
+  run();
+})();
+})();
+</script>
+</body>
+</html>
