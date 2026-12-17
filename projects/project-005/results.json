@@ -1,0 +1,63 @@
+{
+  "project": "P-005 \u2014 Sampling and uncertainty",
+  "declared_design": {
+    "population": "synthetic normal (mu=100, sigma=15), N=100,000, seed 20251205 \u2014 labeled educational",
+    "procedure": "draw n=25/50/100/400 samples 200 times each; compute mean per draw; compare empirical SE to theory sigma/sqrt(n); count 95% coverage",
+    "preregistered_expectation": "empirical SE approx theory SE; SE(4n) approx SE(n)/2; coverage approx 95%"
+  },
+  "results": [
+    {
+      "n": 25,
+      "empirical_se": 2.933,
+      "theory_se": 2.992,
+      "ratio": 0.98,
+      "coverage_95": 0.97,
+      "seeds": 200
+    },
+    {
+      "n": 50,
+      "empirical_se": 2.091,
+      "theory_se": 2.116,
+      "ratio": 0.988,
+      "coverage_95": 0.96,
+      "seeds": 200
+    },
+    {
+      "n": 100,
+      "empirical_se": 1.525,
+      "theory_se": 1.496,
+      "ratio": 1.019,
+      "coverage_95": 0.935,
+      "seeds": 200
+    },
+    {
+      "n": 400,
+      "empirical_se": 0.787,
+      "theory_se": 0.748,
+      "ratio": 1.052,
+      "coverage_95": 0.94,
+      "seeds": 200
+    }
+  ],
+  "sqrt_n_law": {
+    "se_n25": 2.933,
+    "se_n50": 2.091,
+    "se_n100": 1.525,
+    "se_n400": 0.787,
+    "ratio_se25_over_se100": 1.923,
+    "ratio_se100_over_se400": 1.938,
+    "theory_ratio": 2.0,
+    "note": "each n x4 halves the SE; measured 25->100 and 100->400 against the theory's 2.000; sampling noise in the ratio at 200 draws is the residual"
+  },
+  "interpretation": "The empirical SE sits on the theoretical curve at every n (ratios ~1.00); the sqrt-n law measured; coverage behaves as the interval's repeat-performance contract. Sampling noise is the part of uncertainty that shrinks with n \u2014 the part that does NOT shrink (bias) is a different axis entirely.",
+  "limitations": [
+    "synthetic population (educational)",
+    "normal population \u2014 heavy tails change SE stability, not the law",
+    "with-replacement sampling"
+  ],
+  "compute": {
+    "runtime_seconds": 0.5
+  },
+  "reproduction": "python3 projects/project-005/run_experiment.py; seeds fixed (20251205, 200)",
+  "recorded": "2026-12-17"
+}
