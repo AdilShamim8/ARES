@@ -1,0 +1,42 @@
+{
+  "day": 8, "id": "day-08", "title": "Choosing where to submit: venue types and their contracts",
+  "group": "paper-types-venues", "group_name": "Paper Types and Venues",
+  "difficulty": "beginner", "duration_minutes": 45,
+  "objective": "compare venue types by what they actually demand, and shortlist venues for your contribution",
+  "review_date": "2026-12-16", "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": ["day-04", "day-07"],
+  "next_title": "Journals, conferences and their review models",
+  "sections": [
+    {"id": "why", "title": "Why this matters", "body": "Where you submit decides who reviews you, how long you wait, what rights you keep over your own manuscript, and who will ever find the result. Most rejections are not verdicts on your science — they are mismatches between contribution and venue contract. Choosing deliberately is the cheapest quality intervention available to a new researcher."},
+    {"id": "prereq", "title": "Prerequisites", "body": "Day 7 (genre). Your Day-4 contribution and its genre classification are the input."},
+    {"id": "intuition", "title": "The intuition first", "body": ["Every venue is a bundle of five contracts. Once you can read the bundle, venues stop being a prestige ladder and become a fit question:", {"ul": ["Audience: who reads it — the field, a subfield, practitioners, or the public.", "Review: how the gatekeeping works (editor + reviewers, single- or double-blind, open review, or pre-print-only with no gate at all).", "Speed and finality: weeks vs years; accept-with-minor-revisions vs negotiate-through-cycles.", "Rights and access: who may self-archive, what an APC (article processing charge) buys, whether the version of record is open.", "Prestige mechanics: what the venue's reputation actually measures — and what it does not."]}]},
+    {"id": "worked", "title": "Worked example (hypothetical, labeled as such)", "body": "Take Day 7's hypothetical — the AI-generated-response heuristic, a small validated method. The venue bundles: a broad journal gives a huge audience but reviewers who may not care about a niche instrument, months of review, and possibly an APC; a specialist methods venue gives the exact audience, faster review, lower prestige mechanics; a workshop gives speed and community feedback, but a 'preliminary work' label that follows the paper forever. Same science, three different fates. The shortlist that survives is: specialist venue first (audience fit), workshop for community iteration — never prestige-order."},
+{"id": "miscon", "title": "Common misconceptions", "body": ["A rejection means the science is bad. Most desk rejections are scope mismatches - the venue's stated scope, read literally, would have told you.", "Open access means low quality. Access model and gatekeeping are independent contracts; elite venues exist on both sides.", "Conference deadlines are where panic belongs. A deadline is a design constraint like any other: if the honest timeline does not fit, the deadline is wrong, not the science."]},
+    {"id": "practice", "title": "Hands-on · the venue-contract worksheet", "body": "For three candidate venues for YOUR contribution, fill one row each: audience, review model, typical turnaround, rights/APC, and one sentence on fit. Base each cell on the venue's own about-pages, not on folklore. The worksheet is today's deliverable."}
+  ],
+  "assessment": {
+    "criterion": "fit-reasoning on venue contracts, 3 of 4",
+    "pass_score": 3, "key": ["b", "c", "a", "b"],
+    "questions": [
+      {"q": "A desk rejection most often means…", "opts": ["the science is wrong", "the venue sees a scope mismatch", "the reviewers disagreed", "the statistics failed"]},
+      {"q": "An APC buys…", "opts": ["better reviewers", "open access to the version of record", "a faster citation rate", "a higher acceptance probability"]},
+      {"q": "For a niche validated method, the audience-fit ranking is usually…", "opts": ["broadest journal first", "specialist venue first", "workshop only, always", "pre-print only, always"]},
+      {"q": "Which factor is NOT part of the venue bundle taught here?", "opts": ["review model", "rights and access", "turnaround and finality", "guaranteed citation count"]}
+    ]
+  },
+  "deliverable": {
+    "title": "three-venue contract worksheet + shortlist with rationale",
+    "desc": "One row per venue (audience, review, speed, rights, fit sentence), then a one-line shortlist verdict.",
+    "prompt": "venue-contract worksheet",
+    "feeds": "Day 9 uses it to examine journals vs conferences in depth."
+  },
+  "skills": [
+    {"path": "skills/07_journal_strategy/SKILL.md", "name": "Journal Strategy", "use": "the venue decision matrix — the five-contract logic in production form"},
+    {"path": "skills/06_quality_fortress/SKILL.md", "name": "Quality Fortress", "use": "pre-submission audit against the venue's reviewer expectations"}
+  ],
+  "refs": [
+    {"path": "research_paper_writing/01_COURSES/README.md", "name": "Courses shelf", "role": "venue-landscape materials, verified", "type": "Library shelf"},
+    {"path": "skills/07_journal_strategy/SKILL.md", "name": "Journal Strategy skill", "role": "venue matrix", "type": "ARES skill"}
+  ]
+}

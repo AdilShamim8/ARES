@@ -11,3 +11,14 @@ dbGaP accessions (phs000NNN) belong in your data-availability statement; they ar
 - [dbGaP](https://dbgap.ncbi.nlm.nih.gov/)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What does dbGaP combine?
+2. Why is genomic 'de-identified' data re-identification-sensitive?
+
+**Mini-exercise:** Write the governance sentence for a genomic secondary-use study.
+
+**Mastery criterion:** You can state the genomic re-identification risk.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

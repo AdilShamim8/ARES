@@ -1,0 +1,144 @@
+{
+  "day": 28,
+  "id": "day-28",
+  "title": "Results: numbers with uncertainty",
+  "group": "write-paper",
+  "group_name": "Write the Paper",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "report what was found with uncertainty attached, and nothing else",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-27"
+  ],
+  "next_title": "The discussion's contract",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "The Results section is the paper's ledger: effects with their uncertainty, stated plainly. One number without its interval is a claim wearing a costume; one interpretation inside Results is smuggling (Day 25's rule). This day is the reporting half of Day 5's discipline: the analysis was pre-set, the uncertainty was planned, and the ledger just records — no narrative rescue missions, no favorable subsets."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 27's Methods (the ledger records what the methods prescribed)."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Ledger rules:",
+        {
+          "ul": [
+            "Every effect carries its uncertainty — estimate + interval, or estimate + test + p, as pre-planned; never a naked number.",
+            "The sequence mirrors the pre-registered analysis, in order — deviations appear as named, flagged deviations, not silent ones.",
+            "Figures and tables carry the load; text points ('Table 1; Figure 2') and states the direction, it does not narrate interpretations.",
+            "Negative and null results are reported with the same care as positives — the ledger does not have moods."
+          ]
+        },
+        "The Data Intelligence skill's results audit exists for this section; the effect-size architecture (Day 23's cousins) is what gets reported."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination ledger's core row, as it would appear: 'Item means differed by 0.14 scale units (95% CI [0.09, 0.19]; paired t = 4.6, p < .001, d = 0.31) — pre-registered analysis, all items, no exclusions beyond the flow table.' The companion sentence that must NOT appear in Results: '…suggesting alarming contamination of survey conclusions' — that is the Discussion's sentence, wearing Results clothes (the smuggling pattern)."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Significant = reportable, non-significant = omit. Selective reporting is the file-drawer problem manufacturing itself in your own Results — the ledger reports the pre-planned set, all of it.",
+        "p-values need no intervals. The interval is what carries magnitude and precision; p alone says 'surprised, given the null' — Day 15's certainty-language discipline applies to your own writing.",
+        "Beautiful figures rescue weak ledgers. The 30-second figure test (Day 4 / Data Intelligence) — a figure is load-bearing or it is decoration; decoration belongs nowhere."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the ledger pass",
+      "body": "Write your Results as ledger rows: each pre-planned analysis, its estimate with interval and test, deviations flagged, text that points and states direction only. Then the smuggling sweep: strike every interpretive word (suggests/alarming/important) — those belong to Discussion. The swept ledger is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "ledger discipline, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "c",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "A naked number (no interval) in Results is…",
+        "opts": [
+          "fine if significant",
+          "a claim wearing a costume",
+          "required by some venues",
+          "a space-saving choice"
+        ]
+      },
+      {
+        "q": "'Suggesting alarming conclusions' inside Results is…",
+        "opts": [
+          "good writing",
+          "interpretation smuggling — Discussion's sentence in Results clothes",
+          "a hedge",
+          "required"
+        ]
+      },
+      {
+        "q": "Null results in the pre-planned set are…",
+        "opts": [
+          "omitted for space",
+          "reported with the same care — the ledger has no moods",
+          "moved to supplement silently",
+          "re-analyzed until significant"
+        ]
+      },
+      {
+        "q": "Results text's job is to…",
+        "opts": [
+          "narrate the story",
+          "point at tables/figures and state direction",
+          "interpret meaning",
+          "repeat the abstract"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the swept ledger",
+    "desc": "Results rows with uncertainty, flagged deviations, and every interpretive word struck.",
+    "prompt": "results ledger",
+    "feeds": "Day 29 writes the Discussion's contract."
+  },
+  "skills": [
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "use": "results audit and effect-size architecture — this section's production form"
+    },
+    {
+      "path": "skills/05_writing_excellence/SKILL.md",
+      "name": "Writing Excellence",
+      "use": "the reporting discipline"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "role": "results audits",
+      "type": "ARES skill"
+    },
+    {
+      "path": "evaluators/RIGOR_RUBRIC.md",
+      "name": "Rigor rubric",
+      "role": "analysis-validity axes",
+      "type": "ARES evaluator"
+    }
+  ]
+}

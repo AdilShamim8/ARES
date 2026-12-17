@@ -1,0 +1,21 @@
+{
+  "project": "P-018 \u2014 small transformer implementation",
+  "implementation": "original pure-NumPy one-layer character transformer: embeddings + positional + single-head scaled dot-product attention + MLP + residual, hand-rolled SGD on the LM head; NOT the book's code (B09 is a further-reading pointer at metadata access level)",
+  "executed_results": {
+    "corpus": "synthetic repeating pattern (educational), 46-char vocab, ctx=16",
+    "steps": 300,
+    "loss_first": 2.6239,
+    "loss_last": 1.9784,
+    "loss_reduction_pct": 24.6,
+    "attention_rows_sum_to_1": true,
+    "params": 9696,
+    "runtime": "seconds-scale, CPU"
+  },
+  "limitations": [
+    "loss curve reflects the educational hand-rolled update (LM-head path), not full-graph backprop \u2014 full BP is the stated extension",
+    "one head, one layer, 32-d: the architecture is honest at toy scale",
+    "no claims about real language-model quality \u2014 this is architecture pedagogy"
+  ],
+  "reproduction": "python3 scripts/run_p018.py; seeds fixed (7, 11)",
+  "recorded": "2026-12-17"
+}

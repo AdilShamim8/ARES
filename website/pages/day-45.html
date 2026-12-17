@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 45 · Data leakage in practice (Lab 06 companion) — Research Academy</title>
+<meta name="description" content="Day 45 of the Research Academy (Research Practice): run the executed leakage experiment and read its real results">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-45.html" aria-current="page">Day 45</a>
+      <a href="day-46.html">Day 46 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a> › Research Practice › Day 45</p>
+
+<article class="lesson" data-progress-lesson="day-45">
+  <div class="lesson-head">
+    <span class="day-tag">Day 45 · Research Practice · ~45 min · Beginner</span>
+    <h1>Data leakage in practice (Lab 06 companion)</h1>
+    <p class="meta-row"><span><b>Objective:</b> run the executed leakage experiment and read its real results.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-45','studied',!ARESProgress.get().lessons['day-45']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>Day 5 let you feel leakage in a sandbox; this day makes you run it for real: an executed, seeded, CPU-friendly experiment — the same synthetic dataset under two split disciplines, the honest split and the leaking split — with actual computed accuracies, actual CIs, and actual conclusions recorded. The mission's rule: execute the experiment before publishing numerical findings; this day and its Laboratory companion (Lab 06) do exactly that, and the numbers are what they are.</p>
+  </section>
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>Day 44 (the map); Day 5 (the taxonomy). The experiment's design follows directly.</p>
+  </section>
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>The experiment's skeleton (Lab 06 executes it):</p>
+    <ul><li>Synthetic dataset with group structure: records generated in units (e.g., respondents each producing multiple rows) with a stated signal and noise level — declared synthetic, seeded.</li><li>Condition A (honest): split by unit — no unit's rows cross splits; the test measures new-unit performance, what the claim wants.</li><li>Condition B (leaking): split rows at random — units straddle the splits; the model memorizes unit idiosyncrasies that persist into the test rows.</li><li>Metric with uncertainty: accuracy (or loss) with intervals over seeds; the delta A-vs-B is the leakage effect — the experiment's finding.</li></ul>
+    <p>Expected direction, stated as a hypothesis BEFORE running (Day 18's discipline): B > A, because the leaked structure is real information the model is free to use — and the experiment measures by how much, under these declared conditions.</p>
+  </section>
+  <section aria-labelledby="worked">
+    <h2 id="worked">Worked example (the actual experiment, results as executed)</h2>
+    <p>Lab 06 runs exactly this design on CPU (NumPy logistic classifier, no frameworks). Its recorded results — accuracies, intervals, the leakage delta, seed lists, runtimes — are the worked example, and this page links them rather than restating numbers that belong to the record. The finding's shape: the honest split's accuracy measures new-unit generalization; the leaking split's accuracy is systematically higher; the gap IS the leakage effect under these conditions — an educational measurement of a synthetic world, labeled as such, never a benchmark claim about real datasets.</p>
+  </section>
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <p>Leakage is hypothetical until it happens to you. It is the default failure of careless splits — the experiment shows the effect exists by construction in any data with unit structure.</p>
+    <p>A big leakage delta proves the model is bad. It proves the split answered a different question; the model is fine, the evaluation is wrong.</p>
+    <p>Running it once is enough. Multi-seed intervals are the standard; a single split is one draw (Lab 01's lesson, applied to experiment design).</p>
+  </section>
+  <section aria-labelledby="practice">
+    <h2 id="practice">Hands-on · read the record, then vary it</h2>
+    <p>Read Lab 06's recorded results end-to-end (design, seeds, numbers, limitations). Then vary one parameter in the live lab (unit size, signal strength, or noise) and record your own observation in a two-sentence note: what you varied, what moved. The note is the deliverable — evidence you operated the experiment, not just read it.</p>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: executed-experiment literacy, 3 of 4.</p>
+      <fieldset class="q"><legend>1. In Condition B (random row split with unit structure), the accuracy is systematically higher because…</legend>
+        <label><input type="radio" name="q1" value="a"> the model is better tuned</label>
+        <label><input type="radio" name="q1" value="b"> unit idiosyncrasies persist across splits — real leaked information</label>
+        <label><input type="radio" name="q1" value="c"> the data is cleaner</label>
+        <label><input type="radio" name="q1" value="d"> the metric changes</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. The hypothesis for the experiment is stated…</legend>
+        <label><input type="radio" name="q2" value="a"> after seeing results</label>
+        <label><input type="radio" name="q2" value="b"> before running — Day 18's discipline</label>
+        <label><input type="radio" name="q2" value="c"> by the venue</label>
+        <label><input type="radio" name="q2" value="d"> in the discussion only</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. A single split's result is…</legend>
+        <label><input type="radio" name="q3" value="a"> sufficient</label>
+        <label><input type="radio" name="q3" value="b"> one draw — multi-seed intervals are the standard</label>
+        <label><input type="radio" name="q3" value="c"> always wrong</label>
+        <label><input type="radio" name="q3" value="d"> the benchmark</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. The experiment's finding is best described as…</legend>
+        <label><input type="radio" name="q4" value="a"> a real-world benchmark</label>
+        <label><input type="radio" name="q4" value="b"> an educational measurement of a declared synthetic world</label>
+        <label><input type="radio" name="q4" value="c"> proof about production models</label>
+        <label><input type="radio" name="q4" value="d"> a venue claim</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 45 · the variation note</h2>
+    <p>One parameter varied in Lab 06, the observed movement, two sentences.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — variation note</label>
+      <textarea class="dlv" id="dlv-input" rows="5"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>Use it to…</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../website/pages/labs/lab-06.html">Lab 06</a></td><td>the executed experiment you operate</td></tr>
+      <tr><td><a href="../../skills/04_data_intelligence/SKILL.md">Data Intelligence</a></td><td>results audits for ML experiments</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../website/pages/labs/lab-06.html">Lab 06</a></td><td>executed leakage experiment with recorded results</td><td>Laboratory</td></tr>
+      <tr><td><a href="../../skills/04_data_intelligence/SKILL.md">Data Intelligence</a></td><td>audit discipline</td><td>ARES skill</td></tr>
+      <tr><td>Lesson content basis</td><td>Mission §8 (Research Practice group spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-16</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-44.html">← Day 44</a>
+    <a class="btn btn-primary" href="day-46.html">Next: Day 46 — Interpreting model behavior, mistakes and all →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 45 · Research Practice · AI Research Universe · <a href="../../research_academy/curriculum/lessons/day-45.json">lesson record</a></p>
+</footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "b", "q2": "c", "q3": "a", "q4": "d"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) {
+      fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first.";
+      return;
+    }
+    var passed = window.ARESProgress.setScore("day-45", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed. The mastery chip above is now live." : "not yet passed (3/4 needed). Reread the section the missed question came from and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-45", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Deliverable saved on this device. Day 46: interpreting behavior." : "Nothing to save yet — write the deliverable first.";
+  });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var d = window.ARESProgress.get();
+    var rec = d.lessons["day-45"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

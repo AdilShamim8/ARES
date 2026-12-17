@@ -11,3 +11,14 @@ Cite Register documents by their URL/number and date; the citation style your jo
 - [FDA agency page at the Register](https://www.federalregister.gov/agencies/food-and-drug-administration)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. How do you read a Federal Register notice?
+2. Why is the FR the canonical publication channel?
+
+**Mini-exercise:** Find one FR notice (any) and extract: issuing body, action, dates, comment window.
+
+**Mastery criterion:** You can parse an FR notice's structure.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

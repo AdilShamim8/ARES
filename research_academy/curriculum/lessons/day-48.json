@@ -1,0 +1,145 @@
+{
+  "day": 48,
+  "id": "day-48",
+  "title": "The 50-day integration: capstone project assembly",
+  "group": "research-practice",
+  "group_name": "Research Practice",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "wire the 50 days into one project: the accumulated artifacts become the complete portfolio",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-47"
+  ],
+  "next_title": "Independent research beyond the course",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "The course's promise was one cumulative project, not 50 disconnected assignments — and this day is where the promise is physically cashed: every deliverable from Day 1's question to Day 45's evaluation record, assembled into one coherent research portfolio. The assembly is not busywork; it is the audit of the course itself — a gap in the artifact chain is a lesson that did not transfer, and this is the day you find out which."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Days 1-47 — the accumulated deliverables ARE the prerequisites."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The portfolio's spine — the research loop the course ran from Day 1:",
+        {
+          "ul": [
+            "The question chain: Day 1's question -> Day 16's tested gap -> Day 17's anatomy -> Day 18's hypothesis — one lineage, four refinements.",
+            "The evidence chain: Day 21's design -> Day 22's frame -> Day 23's instruments -> Day 24's power -> Day 28's ledger -> Lab 06's executed discipline.",
+            "The communication chain: Day 19's argued review -> Day 26's arc -> Day 30's abstract -> Day 33's response letter.",
+            "The conduct chain: Day 6's checklist -> Day 35's corrections -> Day 36's data plan -> Day 37's stack -> Day 47's ethics file.",
+            "The capstone: Days 41-43's evaluation + Lab 05/06's executed companions — the project's independent demonstration."
+          ]
+        },
+        "Five chains, one spine. The assembly checks the seams: each chain's links must name each other (the Day-20 lock discipline, applied to the whole course)."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (the repository's own version)",
+      "body": "This repository is the worked example at institutional scale: its chains are the auditable artifacts — curriculum.json (the question chain's record), the laboratories' reference implementations (the evidence chain), the test suites (the conduct chain's enforcement), and the docs tree (the communication chain). The portfolio page (this course's next artifact) does for the learner what docs/ does here: one place where the whole argument is checkable."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "The portfolio is a PDF binder of everything. It is a curated chain of the load-bearing artifacts — the five chains, not the 50 pages; completeness without curation is a shoebox.",
+        "Assembly is for job hunting. It is for the audit: the portfolio's gaps are the course's gaps in YOUR transfer — the most valuable thing this day can show you.",
+        "The chains are separate documents. They must name each other; a question file that never cites the ledger that answered it is two documents, not a project."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · assemble the portfolio",
+      "body": "Lay out your five chains: for each, list its artifacts in order and verify each link names the next (the lock test). Where a link is missing, write the lesson number that owes it. The locked chain set is the deliverable — it feeds the portfolio tool (next) and the course's final day."
+    }
+  ],
+  "assessment": {
+    "criterion": "portfolio-chain logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "c",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "The portfolio's spine is…",
+        "opts": [
+          "chronological date order",
+          "the research loop's five chains, linked",
+          "the venue's template",
+          "page count"
+        ]
+      },
+      {
+        "q": "The assembly's real job is…",
+        "opts": [
+          "looking impressive",
+          "auditing which lessons transferred — a gap is a lesson that did not",
+          "meeting a deadline",
+          "the advisor's requirement"
+        ]
+      },
+      {
+        "q": "A question file that never cites its own ledger is…",
+        "opts": [
+          "fine — chains are stylistic",
+          "two documents, not a project",
+          "the venue's problem",
+          "an appendix"
+        ]
+      },
+      {
+        "q": "Completeness without curation is…",
+        "opts": [
+          "a complete portfolio",
+          "a shoebox",
+          "the rubric's requirement",
+          "open science"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the locked chain set",
+    "desc": "Five chains with their artifacts in order, links verified, gaps attributed to their lessons.",
+    "prompt": "locked chains",
+    "feeds": "Day 49: the portfolio tool; Day 50: independent research."
+  },
+  "skills": [
+    {
+      "path": "skills/01_ideation/SKILL.md",
+      "name": "Ideation Engine",
+      "use": "the question chain's scoring"
+    },
+    {
+      "path": "skills/10_impact_amplifier/SKILL.md",
+      "name": "Impact Amplifier",
+      "use": "the portfolio as the work's public face"
+    }
+  ],
+  "refs": [
+    {
+      "path": "website/pages/portfolio.html",
+      "name": "The portfolio tool",
+      "role": "the assembly's instrument",
+      "type": "Course environment"
+    },
+    {
+      "path": "research_academy/curriculum/curriculum.json",
+      "name": "curriculum.json",
+      "role": "the course's own artifact chain",
+      "type": "Repository record"
+    }
+  ]
+}

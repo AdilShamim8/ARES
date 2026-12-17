@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 06 · Data leakage in practice — Research Laboratory</title>
+<meta name="description" content="Lab 06: the executed, seeded, CPU-only experiment — the same synthetic world under an honest unit split vs a leaking row split, kNN and logistic. Real recorded results; educational measurement of a synthetic world.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../styles/academy.css">
+<script src="../../components/labs.js"></script>
+<script src="../../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Laboratory">
+      <a href="../academy.html">Academy</a>
+      <a href="../skills.html">Skills</a>
+      <a href="lab-index.html" aria-current="page">Lab</a>
+      <a href="lab-05.html">← 05</a>
+      <a href="lab-index.html">Index →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="lab-index.html">Laboratory</a> › Lab 06</p>
+
+<article class="lesson">
+  <div class="lesson-head">
+    <span class="day-tag">Lab 06 · Laboratory · ~35 min · companion to Day 45</span>
+    <h1>Data leakage in practice: the executed experiment</h1>
+    <p class="meta-row"><span><b>Type:</b> executed experiment — CPU, NumPy-class logic, seeded, recorded</span></p>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">The question this lab answers</h2>
+    <p>Day 5 let you feel leakage in a sandbox; this lab runs it for real. One synthetic world (60 units × 12 rows × 8 features, declared below), two split disciplines — the <b>honest</b> split by unit (no unit's rows cross splits) and the <b>leaking</b> random row split (units straddle) — and two models, kNN (a flexible memorizer) and logistic (linear). The experiment was executed before this page was written, per the mission's rule: <b>execute before publishing numerical findings</b>. Everything below cites the recorded results in <code>research_lab/results/lab06_results.json</code>.</p>
+  </section>
+
+  <section aria-labelledby="design">
+    <h2 id="design">The declared design</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Element</th><th>Declaration</th></tr></thead>
+      <tbody>
+        <tr><td>World</td><td>Synthetic: 60 units × 12 rows × 8 features; each unit a label-orthogonal fingerprint + shared label bias N(0, 1.5); logit = 0.8·x₁ + unit bias + row noise — weak global signal, strong within-unit homogeneity</td></tr>
+        <tr><td>Condition A (honest)</td><td>Split <b>by unit</b>: 40 train / 20 test units — test measures new-unit performance</td></tr>
+        <tr><td>Condition B (leaking)</td><td>Random 2/3–1/3 <b>row</b> split — units straddle; same-unit rows are memorizable</td></tr>
+        <tr><td>Models</td><td>kNN (k=3, train-standardized) and L2 logistic — a memorizer and a linear learner</td></tr>
+        <tr><td>Protocol</td><td>30 seeds per cell; mean accuracy with 95% t-intervals; hypothesis stated before running</td></tr>
+        <tr><td>Hypothesis (pre-registered)</td><td>kNN shows a large B−A delta (leakage exploited); logistic ~none — <b>leakage severity is model-dependent</b></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="results">
+    <h2 id="results">The executed results (as recorded)</h2>
+    <div class="tbl-scroll"><table class="tbl" id="results-table">
+      <thead><tr><th>Model</th><th>Condition</th><th>Mean accuracy</th><th>95% CI</th></tr></thead>
+      <tbody>
+        <tr><td>kNN (k=3)</td><td>A — honest unit split</td><td>0.528</td><td>[0.508, 0.548]</td></tr>
+        <tr><td>kNN (k=3)</td><td>B — leaking row split</td><td><b>0.647</b></td><td>[0.631, 0.663]</td></tr>
+        <tr><td>Logistic</td><td>A — honest unit split</td><td>0.599</td><td>[0.577, 0.621]</td></tr>
+        <tr><td>Logistic</td><td>B — leaking row split</td><td>0.630</td><td>[0.614, 0.647]</td></tr>
+      </tbody>
+    </table></div>
+    <div class="widget" style="margin-top: var(--sp-3);">
+      <p style="font-size:.9rem; color: var(--ink-soft);">The leakage deltas (B − A): kNN <b>0.119</b> · logistic 0.032. Same data, same split disciplines, two model classes — the memorizer's evaluation inflated by 12 accuracy points that mean nothing about new units; the linear model largely blind to the leaked structure.</p>
+      <div class="feedback" id="exp-fb" role="status" aria-live="polite">
+        <b>Reading:</b> the honest split's numbers are what the evaluation should report; the leaking split's numbers are what careless pipelines report. The gap between them (12 points for kNN here) is the validity destroyed — invisible in the code, visible only in the discipline. And the logistic column is the subtler lesson: leakage severity is a property of data <i>and</i> model class, so "no observed gain" never certifies a split as clean.
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="exp1">
+    <h2 id="exp1">Experiment · run it in-page (the same design, seeded)</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">A compact in-browser version of the same experiment: the world generator, the two splits, and both models — computed live with the shared seeded engine (scaled: 40 units × 8 rows for browser speed). Vary the unit-bias strength (the within-unit homogeneity) and watch the leakage delta move.</p>
+      <div class="widget-bar">
+        <label for="bias">Unit bias SD (homogeneity)</label>
+        <input id="bias" type="number" value="1.5" step="0.25" min="0" style="width: 5em;">
+        <button class="btn btn-primary" id="run6">Run both splits × both models (10 seeds)</button>
+      </div>
+      <div class="tbl-scroll"><table class="tbl" id="live-table">
+        <thead><tr><th>Model</th><th>Condition</th><th>Mean accuracy (10 seeds, in-page)</th><th>Delta B−A</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <div class="feedback" id="live-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="so-what">
+    <h2 id="so-what">What you should have observed</h2>
+    <ul>
+      <li><b>The delta is the finding.</b> 12 accuracy points from split discipline alone — no model change, no data change. This is why Day 5 called leakage the quietest validity killer: nothing in the pipeline reports an error.</li>
+      <li><b>Model class gates the leak.</b> kNN exploits the straddling units; logistic cannot (the fingerprints are label-orthogonal). A clean-looking result does not certify a clean split — the next model class may not be so forgiving.</li>
+      <li><b>Homogeneity drives it.</b> In the live run, raise unit-bias toward 2.5: the leaking split's kNN advantage grows; drop it toward 0.5 and the two conditions converge — leakage needs exploitable within-unit structure.</li>
+      <li><b>Synthetic honesty.</b> These numbers describe this declared synthetic world. They are an educational measurement of a mechanism, not a benchmark of any real dataset or production model.</li>
+    </ul>
+  </section>
+
+  <details class="tech-layer" aria-labelledby="tl6">
+    <summary id="tl6">Deeper layer · the full record</summary>
+    <p>The authoritative record — exact design, all 30 seeds, CIs, limitations, runtimes, reproduction command — lives in <code>research_lab/results/lab06_results.json</code>, generated by <code>scripts/lab06_experiment.py</code> (pure NumPy, deterministic, sub-second per run). The in-page version mirrors the design at reduced scale for browser speed; the recorded numbers on this page are the executed full-scale ones. Companion lesson: Day 45.</p>
+  </details>
+
+  <section aria-labelledby="lab-refs">
+    <h2 id="lab-refs">Reproducibility record</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Artefact</th><th>Where</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td>Experiment + record generator</td><td><code>scripts/lab06_experiment.py</code></td><td>Executed; deterministic</td></tr>
+        <tr><td>Results record (30 seeds)</td><td><code>research_lab/results/lab06_results.json</code></td><td>The record this page cites</td></tr>
+        <tr><td>In-page live version</td><td>This page (scaled: 40 units × 8 rows)</td><td>Same design, browser-speed</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Reviewed 2026-12-16</span><span>Version 1.0.0</span><span>Companion: Day 45</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lab navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="lab-05.html">← Lab 05</a>
+    <a class="btn btn-primary" href="lab-index.html">Back to the Laboratory index</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Lab 06 · Research Laboratory · AI Research Universe · executed experiment; synthetic world, honestly labeled</p>
+</footer>
+
+<script>
+(function () {
+  var L = window.ARESLabs;
+
+  function genWorld(seed, nUnits, rowsPer, D, biasSD) {
+    var rng = L.mulberry32(seed);
+    var t = function () { var p = L.normalPair(rng); return p[0]; };
+    var units = [];
+    for (var u = 0; u < nUnits; u++) {
+      var fp = [], i;
+      for (i = 0; i < D; i++) fp.push(t());
+      var bias = biasSD * t();
+      for (var r = 0; r < rowsPer; r++) {
+        var x = [];
+        for (i = 0; i < D; i++) x.push(fp[i] + 0.5 * t());
+        var logit = 0.8 * x[0] + bias + 0.5 * t();
+        var pr = 1 / (1 + Math.exp(-logit));
+        units.push({ x: x, y: rng() < pr ? 1 : 0, u: u });
+      }
+    }
+    return units;
+  }
+
+  function splitByUnit(rows, seed) {
+    var rng = L.mulberry32(seed + 9973);
+    var perm = [];
+    for (var i = 0; i < 40; i++) perm.push(i);
+    for (i = 39; i > 0; i--) { var j = Math.floor(rng() * (i + 1)); var tmp = perm[i]; perm[i] = perm[j]; perm[j] = tmp; }
+    var trU = {};
+    for (i = 0; i < 26; i++) trU[perm[i]] = 1;   // 26 train / 14 test units
+    var tr = [], te = [];
+    rows.forEach(function (row) { (trU[row.u] ? tr : te).push(row); });
+    return { tr: tr, te: te };
+  }
+
+  function splitRows(rows, seed) {
+    var rng = L.mulberry32(seed + 9973);
+    var copy = rows.slice();
+    for (var i = copy.length - 1; i > 0; i--) { var j = Math.floor(rng() * (i + 1)); var tmp = copy[i]; copy[i] = copy[j]; copy[j] = tmp; }
+    var cut = Math.floor(2 / 3 * copy.length);
+    return { tr: copy.slice(0, cut), te: copy.slice(cut) };
+  }
+
+  function knnAcc(tr, te, k) {
+    var D = tr[0].x.length;
+    var mu = [], sd = [];
+    for (var d = 0; d < D; d++) {
+      var m = L.mean(tr.map(function (r) { return r.x[d]; }));
+      var s = L.sd(tr.map(function (r) { return r.x[d]; }));
+      mu.push(m); sd.push(s + 1e-9);
+    }
+    var correct = 0;
+    te.forEach(function (row) {
+      var dists = tr.map(function (r) {
+        var s = 0;
+        for (var d = 0; d < D; d++) { var z = (row.x[d] - mu[d]) / sd[d] - (r.x[d] - mu[d]) / sd[d]; s += z * z; }
+        return { d: s, y: r.y };
+      }).sort(function (a, b) { return a.d - b.d; }).slice(0, k);
+      var sum = dists.reduce(function (a, b) { return a + b.y; }, 0);
+      if ((sum > k / 2 ? 1 : 0) === row.y) correct++;
+    });
+    return correct / te.length;
+  }
+
+  function logisticAcc(tr, te, epochs) {
+    var D = tr[0].x.length;
+    var w = new Array(D + 1).fill(0), lr = 0.05, l2 = 1e-3;
+    var n = tr.length;
+    for (var ep = 0; ep < (epochs || 250); ep++) {
+      var g = new Array(D + 1).fill(0);
+      tr.forEach(function (row) {
+        var z = w[D];
+        for (var d = 0; d < D; d++) z += w[d] * row.x[d];
+        var p = 1 / (1 + Math.exp(-z));
+        var e = p - row.y;
+        for (d = 0; d < D; d++) g[d] += e * row.x[d] / n;
+        g[D] += e / n;
+      });
+      for (d = 0; d <= D; d++) w[d] -= lr * (g[d] + l2 * w[d]);
+    }
+    var correct = 0;
+    te.forEach(function (row) {
+      var z = w[D];
+      for (var d = 0; d < D; d++) z += w[d] * row.x[d];
+      if (((z > 0) ? 1 : 0) === row.y) correct++;
+    });
+    return correct / te.length;
+  }
+
+  document.getElementById("run6").addEventListener("click", function () {
+    var biasSD = parseFloat(document.getElementById("bias").value) || 1.5;
+    var seeds = [11, 22, 33, 44, 55, 66, 77, 88, 99, 111];
+    var cells = { knn: { honest: [], leaking: [] }, logistic: { honest: [], leaking: [] } };
+    seeds.forEach(function (s) {
+      var rows = genWorld(s, 40, 8, 8, biasSD);
+      var byU = splitByUnit(rows, s), byR = splitRows(rows, s);
+      cells.knn.honest.push(knnAcc(byU.tr, byU.te, 3));
+      cells.knn.leaking.push(knnAcc(byR.tr, byR.te, 3));
+      cells.logistic.honest.push(logisticAcc(byU.tr, byU.te));
+      cells.logistic.leaking.push(logisticAcc(byR.tr, byR.te));
+    });
+    var tb = document.querySelector("#live-table tbody"); tb.innerHTML = "";
+    [["kNN (k=3)", "knn"], ["Logistic", "logistic"]].forEach(function (pair) {
+      ["honest", "leaking"].forEach(function (cond) {
+        var m = L.mean(cells[pair[1]][cond]);
+        var tr = document.createElement("tr");
+        tr.innerHTML = "<td>" + pair[0] + "</td><td>" + (cond === "honest" ? "A — honest unit split" : "B — leaking row split") + "</td><td>" + (m * 100).toFixed(1) + "%</td><td>" + (cond === "honest" ? "—" : ((L.mean(cells[pair[1]].leaking) - L.mean(cells[pair[1]].honest)) * 100).toFixed(1) + " pp") + "</td>";
+        tb.appendChild(tr);
+      });
+    });
+    var dk = (L.mean(cells.knn.leaking) - L.mean(cells.knn.honest)) * 100;
+    var dl = (L.mean(cells.logistic.leaking) - L.mean(cells.logistic.honest)) * 100;
+    var fb = document.getElementById("live-fb");
+    fb.dataset.kind = "ok";
+    fb.textContent = "In-page 10-seed run at unit-bias SD " + biasSD + ": kNN leakage delta " + dk.toFixed(1) + "pp, logistic " + dl.toFixed(1) + "pp. The recorded full-scale 30-seed results (kNN 11.9pp) are the authoritative numbers; this run shows the same mechanism live — vary the bias and watch it move.";
+  });
+})();
+</script>
+</body>
+</html>

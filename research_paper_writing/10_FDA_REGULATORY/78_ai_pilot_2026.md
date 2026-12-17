@@ -12,3 +12,14 @@ Track this docket if your methods depend on early-phase design conventions; pilo
 - [Extension notice](https://www.federalregister.gov/documents/2026/05/28/2026-10602/ai-enabled-optimization-of-early-phase-clinical-trials-pilot-program-request-for-information)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What is the 2026 early-phase-trial AI pilot?
+2. Why is a pilot not a program?
+
+**Mini-exercise:** Write the sentence describing pilot status honestly.
+
+**Mastery criterion:** You can scope pilot programs.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

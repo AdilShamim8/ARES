@@ -11,3 +11,14 @@ Recommend them to patient co-authors and community partners on your study; plain
 - [NCI clinical trials for patients](https://www.cancer.gov/research/participate/clinical-trials)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What do NCI's clinical-trials explainers cover?
+2. Why are NCI explainers pitched differently than FDA's?
+
+**Mini-exercise:** Write the note pairing NCI explainers with FDA's own for one topic.
+
+**Mastery criterion:** You can pair sources per audience.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

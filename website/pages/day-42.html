@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 42 · The capstone: paired comparisons and uncertainty — Research Academy</title>
+<meta name="description" content="Day 42 of the Research Academy (Research Practice): capstone part 2: compare two systems on the same prompt set — paired, with uncertainty you can defend">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-42.html" aria-current="page">Day 42</a>
+      <a href="day-43.html">Day 43 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a> › Research Practice › Day 42</p>
+
+<article class="lesson" data-progress-lesson="day-42">
+  <div class="lesson-head">
+    <span class="day-tag">Day 42 · Research Practice · ~50 min · Beginner</span>
+    <h1>The capstone: paired comparisons and uncertainty</h1>
+    <p class="meta-row"><span><b>Objective:</b> capstone part 2: compare two systems on the same prompt set — paired, with uncertainty you can defend.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-42','studied',!ARESProgress.get().lessons['day-42']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>One system's error rates answer 'how does it behave'; two systems on the same prompts answer 'which is better — and how sure are we?' The paired design (same prompts to both, the Day-21 within-structure) is the evaluation's power move: each prompt acts as its own control, cancelling prompt-difficulty variance. With it come the statistics you must be able to defend: the paired difference, its exact test, and the interval that carries the honest answer.</p>
+  </section>
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>Day 41 (the dual-rate instrument); Day 24 (power, applied here at evaluation scale).</p>
+  </section>
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>The paired comparison logic:</p>
+    <ul><li>Same prompts to both systems: the differences per prompt (who refused correctly) are the data — not two independent error rates compared eyeball-to-eyeball.</li><li>Discordant pairs do the work: prompts where the systems behave differently; concordant pairs (both right or both wrong) contribute nothing to the difference — the McNemar structure in its evaluation clothing.</li><li>Uncertainty on the difference, not just each rate: the interval on the paired difference is what 'A beats B' must carry — Day 28's ledger discipline at evaluation scale.</li><li>Direction and magnitude are separate claims: A can beat B by a lot or a hair; the interval's width and position are two different facts.</li></ul>
+    <p>Lab 05's engine extends to exactly this design; the reference implementation is there.</p>
+  </section>
+  <section aria-labelledby="worked">
+    <h2 id="worked">Worked example (hypothetical, labeled as such)</h2>
+    <p>Hypothetically, on the synthetic set (seeded as in Lab 05): System A refuses safe prompts 6%, System B 3% — but on the SAME prompts, 7 prompts flip and 1 flips back: 7 discordant one way, 1 the other. The paired comparison reads: B's false-refusal advantage concentrated on 6 net prompts of 200; the exact test on discordant pairs (and the interval on the difference) tells you whether 6 net is signal or noise at this prompt count. The unpaired reading ('6% vs 3%, B wins') throws away the pairing and with it half the evidence.</p>
+  </section>
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <p>Compare systems by comparing their aggregate rates. On shared prompts the pairing is free statistical power; ignoring it is the evaluation twin of comparing groups without matching (Day 21's within-design lesson).</p>
+    <p>Significant means better. It means detectably different — direction and magnitude are separate claims; the interval carries both.</p>
+    <p>The same prompt set measures both systems fairly by itself. Fairness is a property of the set's construction (Day 41's synthetic honesty), not of reuse alone.</p>
+  </section>
+  <section aria-labelledby="practice">
+    <h2 id="practice">Hands-on · the paired read</h2>
+    <p>Take your Day-41 synthetic set: run two simulated responders (different refusal tendencies) on the same prompts; tabulate the 2x2 concordance/discordance; compute the paired difference with its exact test and interval. Then write the two-sentence verdict with the interval stated. The paired table + verdict is the deliverable.</p>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: paired-comparison logic, 3 of 4.</p>
+      <fieldset class="q"><legend>1. In a paired system comparison, the evidence lives in…</legend>
+        <label><input type="radio" name="q1" value="a"> both systems' average rates</label>
+        <label><input type="radio" name="q1" value="b"> the discordant pairs — where systems behave differently</label>
+        <label><input type="radio" name="q1" value="c"> the concordant pairs</label>
+        <label><input type="radio" name="q1" value="d"> the prompt length</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. Pairing the same prompts to both systems…</legend>
+        <label><input type="radio" name="q2" value="a"> doubles the work for nothing</label>
+        <label><input type="radio" name="q2" value="b"> cancels prompt-difficulty variance — each prompt its own control</label>
+        <label><input type="radio" name="q2" value="c"> violates independence</label>
+        <label><input type="radio" name="q2" value="d"> is only for qualitative work</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. 'Significant difference' means…</legend>
+        <label><input type="radio" name="q3" value="a"> A is better</label>
+        <label><input type="radio" name="q3" value="b"> detectably different — direction and magnitude are separate claims</label>
+        <label><input type="radio" name="q3" value="c"> the test is broken</label>
+        <label><input type="radio" name="q3" value="d"> large effect</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. The honest 'A beats B' claim carries…</legend>
+        <label><input type="radio" name="q4" value="a"> just the rates</label>
+        <label><input type="radio" name="q4" value="b"> the paired difference with its interval</label>
+        <label><input type="radio" name="q4" value="c"> the venue's benchmark table</label>
+        <label><input type="radio" name="q4" value="d"> the systems' parameter counts</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 42 · paired table + two-sentence verdict</h2>
+    <p>Discordance table, exact paired test, interval on the difference, and the verdict stated with its uncertainty.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — paired comparison</label>
+      <textarea class="dlv" id="dlv-input" rows="5"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>Use it to…</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../website/pages/labs/lab-05.html">Lab 05</a></td><td>the engine your paired design extends</td></tr>
+      <tr><td><a href="../../skills/04_data_intelligence/SKILL.md">Data Intelligence</a></td><td>uncertainty-on-differences discipline</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../website/pages/labs/lab-05.html">Lab 05</a></td><td>seeded evaluation engine</td><td>Laboratory</td></tr>
+      <tr><td><a href="../../evaluators/RIGOR_RUBRIC.md">Rigor rubric</a></td><td>evaluation statistics axes</td><td>ARES evaluator</td></tr>
+      <tr><td>Lesson content basis</td><td>Mission §8 (Research Practice group spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-16</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-41.html">← Day 41</a>
+    <a class="btn btn-primary" href="day-43.html">Next: Day 43 — The capstone: annotation agreement and reporting →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 42 · Research Practice · AI Research Universe · <a href="../../research_academy/curriculum/lessons/day-42.json">lesson record</a></p>
+</footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "c", "q2": "a", "q3": "b", "q4": "d"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) {
+      fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first.";
+      return;
+    }
+    var passed = window.ARESProgress.setScore("day-42", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed. The mastery chip above is now live." : "not yet passed (3/4 needed). Reread the section the missed question came from and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-42", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Deliverable saved on this device. Day 43: agreement and the evaluation report." : "Nothing to save yet — write the deliverable first.";
+  });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var d = window.ARESProgress.get();
+    var rec = d.lessons["day-42"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

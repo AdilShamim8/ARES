@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Laboratory — AI Research Universe</title>
+<meta name="description" content="The Research Laboratory: executable, seeded, reproducible experiments that make the Academy's statistical concepts visible. Every displayed number is computed live and independently verified.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../styles/academy.css">
+<script src="../../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Laboratory">
+      <a href="../academy.html">Academy</a>
+      <a href="../skills.html">Skills</a>
+      <a href="lab-index.html" aria-current="page">Lab</a>
+      <a href="../frontier.html">Frontier</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../clinical.html">Clinical</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../fda.html">FDA</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="lab-intro" style="margin-top: var(--sp-6);">
+    <h1>Research Laboratory</h1>
+    <p>The Laboratory is where the Academy's concepts become visible: run the experiments, read the computed numbers, reproduce them yourself. Every lab is a <b>seeded, deterministic simulation</b> — the same seed always yields the same numbers — and every finding quoted in a lab page has an independent reference implementation (<code>scripts/lab_check_labNN.js</code>) that reproduces it outside the browser. Simulations are labeled as simulations; nothing here is field data.</p>
+    <p class="meta-row">
+      <span><b>6</b> labs · 25–35 min each</span>
+      <span>Prerequisites: named Academy days</span>
+      <span>Zero tracking, zero network calls — all computation is local</span>
+    </p>
+  </section>
+
+  <section id="lab-list">
+    <h2>The experiments</h2>
+
+    <div class="card">
+      <h3><a href="lab-01.html">Lab 01 · Sampling distributions and uncertainty</a></h3>
+      <p><b>Question:</b> what would the same experiment have shown on a different draw? Draw single studies, then 200 at once, and watch the sampling distribution of the mean difference form — with its empirical SE converging on the theoretical one.</p>
+      <p class="meta-row"><span>After Day 2</span><span>~25 min</span></p>
+      <p><small>Verified findings: seed 20261215 → t ≈ −1.26, p ≈ 0.207 · empirical SE 0.254 vs theoretical 0.258 · empirical power 51.5% (d=0.5, n=30).</small></p>
+    </div>
+
+    <div class="card">
+      <h3><a href="lab-02.html">Lab 02 · p-values and optional stopping</a></h3>
+      <p><b>Question:</b> how often does peeking manufacture a false discovery? Under a declared true null, compare the fixed-horizon protocol with look-every-10-and-stop-at-significant, 1000 runs each.</p>
+      <p class="meta-row"><span>After Day 5</span><span>~25 min</span></p>
+      <p><small>Verified findings: 3.9% vs 18.0% false positives — a 4.6× inflation of the nominal α = 0.05.</small></p>
+    </div>
+
+    <div class="card">
+      <h3><a href="lab-03.html">Lab 03 · Power and sample size</a></h3>
+      <p><b>Question:</b> how big must n be to detect a real effect? Measure the power curve empirically (500 runs per point), overlay the textbook formula, and use the planner it validates.</p>
+      <p class="meta-row"><span>After Day 2</span><span>~30 min</span></p>
+      <p><small>Verified findings: empirical points sit on the curve (max gap 3.9pp) · planner: n=63 per group for 80% power at d=0.5.</small></p>
+    </div>
+
+    <div class="card">
+      <h3><a href="lab-06.html">Lab 06 · Data leakage in practice</a></h3>
+      <p><b>Question:</b> what does a careless split actually cost — measured, not asserted? The executed experiment: one synthetic world, an honest unit split vs a leaking row split, kNN and logistic, 30 seeds, recorded results.</p>
+      <p class="meta-row"><span>After Day 45</span><span>~35 min</span></p>
+      <p><small>Verified findings: kNN 0.528 → 0.647 (leakage delta 0.119); logistic 0.032 — leakage severity is model-dependent. In-page live run reproduces the mechanism.</small></p>
+    </div>
+
+    <div class="card">
+      <h3><a href="lab-05.html">Lab 05 · Evaluating model behavior</a></h3>
+      <p><b>Question:</b> how do you measure two error directions without conflating them? The capstone companion: a synthetic prompt set, a simulated responder, false refusal and unsafe compliance with their correct denominators, exact binomial tests and Clopper–Pearson intervals.</p>
+      <p class="meta-row"><span>After Day 41 (capstone)</span><span>~30 min</span></p>
+      <p><small>Verified findings: 4.5% false refusal / 4.0% unsafe compliance at seed 42424242; the averaged “error rate” shown to describe neither dial.</small></p>
+    </div>
+
+    <div class="card">
+      <h3><a href="lab-04.html">Lab 04 · Confounding and adjustment</a></h3>
+      <p><b>Question:</b> why does a confounded comparison find an effect that does not exist? Build a world where X does nothing to Y, watch the naive estimate find a ghost, then adjust and watch it die.</p>
+      <p class="meta-row"><span>After Day 2 (Day 3 helps)</span><span>~30 min</span></p>
+      <p><small>Verified findings: ghost b=0.509 at p&lt;0.0001 for a true-zero effect; adjusted b=0.070; Simpson's reversal manufactured in the second experiment.</small></p>
+    </div>
+  </section>
+
+  <section id="lab-protocol">
+    <h2>The laboratory protocol</h2>
+    <p>Each lab follows the same discipline, mirroring the mission's experimental standards:</p>
+    <ul>
+      <li><b>Declared model.</b> The population/structural model is stated before any number appears — including its parameters and what is deliberately set to zero.</li>
+      <li><b>Seeded determinism.</b> A mulberry32 RNG with a visible seed; the same seed reproduces every number on any machine.</li>
+      <li><b>Independent reference check.</b> <code>scripts/lab_check_labNN.js</code> recomputes the quoted findings outside the page; the page's displayed numbers must match.</li>
+      <li><b>Honesty labels.</b> Simulations are labeled simulations; approximations state their error bounds (e.g. the normal tail's |error| &lt; 7.5e-8).</li>
+      <li><b>Teaching-first.</b> Every experiment answers one question a learner actually asks — no decorative animation.</li>
+    </ul>
+    <p>The engine is shared (<code>website/components/labs.js</code>, browser + Node dual-environment) so the labs and their checks cannot drift apart. Metadata for this index lives in <a href="../../../research_academy/labs/labs.json">research_academy/labs/labs.json</a>.</p>
+  </section>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Research Laboratory · AI Research Universe · engine <a href="../../../website/components/labs.js">labs.js</a> · metadata <a href="../../../research_academy/labs/labs.json">labs.json</a> · reviewed 2026-12-15</p>
+</footer>
+</body>
+</html>

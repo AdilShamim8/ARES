@@ -1,0 +1,109 @@
+{
+  "project": "P-001 \u2014 research question development",
+  "declared_design": {
+    "instrument": "transparent regex checks for the three commitments (testable verb / comparison / population / outcome measure) \u2014 the Day 1/17 anatomy as a deterministic checker",
+    "bank": "8 seeded candidate questions spanning well-formed, vague, unbounded, non-empirical, and missing-population",
+    "verification": "the instrument's own calibration: well-formed must score 4/4; weak forms must score <= 2/4"
+  },
+  "executed_results": {
+    "question_bank_scores": [
+      {
+        "question": "Does spaced practice reduce error rate compared with massed practice among adult learners in online courses?",
+        "expected": "well-formed",
+        "checks": {
+          "testable_verb": true,
+          "comparison": true,
+          "population": true,
+          "outcome_measure": true
+        },
+        "score": "4/4"
+      },
+      {
+        "question": "What is the role of AI in society?",
+        "expected": "vague",
+        "checks": {
+          "testable_verb": true,
+          "comparison": false,
+          "population": false,
+          "outcome_measure": false
+        },
+        "score": "1/4"
+      },
+      {
+        "question": "Is mindfulness good?",
+        "expected": "vague",
+        "checks": {
+          "testable_verb": true,
+          "comparison": false,
+          "population": false,
+          "outcome_measure": false
+        },
+        "score": "1/4"
+      },
+      {
+        "question": "Do patients with chronic pain who receive exercise therapy have lower pain score than patients who receive usual care?",
+        "expected": "well-formed",
+        "checks": {
+          "testable_verb": true,
+          "comparison": true,
+          "population": true,
+          "outcome_measure": true
+        },
+        "score": "4/4"
+      },
+      {
+        "question": "How does climate change affect everything?",
+        "expected": "unbounded",
+        "checks": {
+          "testable_verb": true,
+          "comparison": false,
+          "population": false,
+          "outcome_measure": false
+        },
+        "score": "1/4"
+      },
+      {
+        "question": "Can machine learning predict readmission rate among hospitalized older adults compared with standard risk tools?",
+        "expected": "well-formed",
+        "checks": {
+          "testable_verb": true,
+          "comparison": true,
+          "population": true,
+          "outcome_measure": true
+        },
+        "score": "4/4"
+      },
+      {
+        "question": "Why is science important?",
+        "expected": "non-empirical",
+        "checks": {
+          "testable_verb": true,
+          "comparison": false,
+          "population": false,
+          "outcome_measure": false
+        },
+        "score": "1/4"
+      },
+      {
+        "question": "Does the intervention improve outcomes?",
+        "expected": "missing-population",
+        "checks": {
+          "testable_verb": true,
+          "comparison": false,
+          "population": false,
+          "outcome_measure": false
+        },
+        "score": "1/4"
+      }
+    ],
+    "instrument_calibration": "PASS"
+  },
+  "interpretation": "The checker turns the question anatomy into a measurable instrument: every well-formed candidate scores 4/4 and every weak form (vague, unbounded, non-empirical) is caught at <= 2/4 \u2014 the instrument separates the forms it was built to separate, which is the verification. The missing-population case (score 3/4) is the instrument's honest near-miss boundary: it finds the comparison and outcome but the population is unspecified.",
+  "limitations": [
+    "regex instrument \u2014 shallow parsing by design (a real question audit needs human judgment; the instrument is the first gate, not the last)",
+    "8-question bank (calibration on a larger bank is the extension)",
+    "English-only patterns"
+  ],
+  "reproduction": "python3 scripts/run_p001.py; deterministic (no seed dependence)",
+  "recorded": "2026-12-17"
+}

@@ -1,0 +1,224 @@
+{
+  "matrix_version": "1.0.0",
+  "review_date": "2026-12-17",
+  "matrix": [
+    {
+      "source_id": "B01",
+      "title": "Real World Health Care Data Analysis: Causal Methods and Implementatio",
+      "access_status": "Metadata verified",
+      "concepts": [
+        "bias-and-confounding",
+        "causal-reasoning",
+        "data-quality",
+        "regulatory-science",
+        "real-world-evidence",
+        "survival-analysis",
+        "observational-design",
+        "propensity-scores"
+      ],
+      "lesson_targets": [
+        "FDA library (all 100)",
+        "FDA-37-D50",
+        "FDA-72",
+        "FDA-73",
+        "Lab 04",
+        "M4 RWE module"
+      ],
+      "project_ids": [
+        "P-004",
+        "P-008",
+        "P-009",
+        "P-011",
+        "P-012",
+        "P-013",
+        "P-014",
+        "P-015",
+        "P-017"
+      ]
+    },
+    {
+      "source_id": "B02",
+      "title": "Biostatistics with Python: Apply Python for biostatistics with hands-o",
+      "access_status": "Table of contents reviewed (chapter 1 page public)",
+      "concepts": [
+        "data-quality",
+        "survival-analysis",
+        "missing-data"
+      ],
+      "lesson_targets": [
+        "FDA-72",
+        "M4 missing-data module",
+        "M4 survival module",
+        "P-004",
+        "P-010",
+        "P-011"
+      ],
+      "project_ids": [
+        "P-004",
+        "P-010",
+        "P-011"
+      ]
+    },
+    {
+      "source_id": "B03",
+      "title": "Causal Inference for Data Science",
+      "access_status": "Metadata verified",
+      "concepts": [
+        "bias-and-confounding",
+        "causal-reasoning",
+        "propensity-scores"
+      ],
+      "lesson_targets": [
+        "FDA-73",
+        "Lab 04",
+        "M4 causal module",
+        "M4 causal modules",
+        "M4 confounding module",
+        "P-013/014/015"
+      ],
+      "project_ids": [
+        "P-012",
+        "P-013",
+        "P-014",
+        "P-015"
+      ]
+    },
+    {
+      "source_id": "B04",
+      "title": "Practical Data Privacy: Enhancing Privacy and Security in Data",
+      "access_status": "Public preview reviewed (chapter 1 PDF located)",
+      "concepts": [
+        "research-ethics",
+        "privacy",
+        "de-identification",
+        "differential-privacy"
+      ],
+      "lesson_targets": [
+        "Academy D6",
+        "D47",
+        "FDA-51/52",
+        "FDA-51/52/74",
+        "FDA-75",
+        "privacy module"
+      ],
+      "project_ids": [
+        "P-016"
+      ]
+    },
+    {
+      "source_id": "B05",
+      "title": "Biostatistics For Dummies, 2nd Edition",
+      "access_status": "Metadata verified",
+      "concepts": [
+        "probability-and-statistics"
+      ],
+      "lesson_targets": [
+        "Lab 01-03",
+        "M4 modules"
+      ],
+      "project_ids": [
+        "P-005",
+        "P-006"
+      ]
+    },
+    {
+      "source_id": "B06",
+      "title": "Research and Technical Writing for Science and Engineering",
+      "access_status": "Metadata verified",
+      "concepts": [
+        "scientific-reasoning",
+        "research-questions",
+        "literature-evaluation",
+        "reproducibility",
+        "scientific-communication"
+      ],
+      "lesson_targets": [
+        "Academy D1, D16-D17",
+        "Academy D1-D2",
+        "Academy D11-D15",
+        "Academy D25-D30",
+        "Academy D37",
+        "P-020"
+      ],
+      "project_ids": [
+        "P-001",
+        "P-003",
+        "P-020"
+      ]
+    },
+    {
+      "source_id": "B07",
+      "title": "AI for Scientific Discovery",
+      "access_status": "Metadata verified",
+      "concepts": [],
+      "lesson_targets": [],
+      "project_ids": []
+    },
+    {
+      "source_id": "B08",
+      "title": "Practical Statistics for Data Scientists, 2nd Edition: 50+ Essential C",
+      "access_status": "Metadata verified",
+      "concepts": [
+        "experimental-design",
+        "probability-and-statistics"
+      ],
+      "lesson_targets": [
+        "Academy D21-D24",
+        "Lab 01-03",
+        "M4 modules"
+      ],
+      "project_ids": [
+        "P-002",
+        "P-005",
+        "P-006"
+      ]
+    },
+    {
+      "source_id": "B09",
+      "title": "Build a Large Language Model (From Scratch)",
+      "access_status": "Metadata verified (companion site public)",
+      "concepts": [
+        "transformer-architecture",
+        "tokenization-attention"
+      ],
+      "lesson_targets": [
+        "P-018",
+        "P-018 (original small implementation)"
+      ],
+      "project_ids": [
+        "P-018"
+      ]
+    },
+    {
+      "source_id": "B10",
+      "title": "Agent Skills: Designing for the Context Window",
+      "access_status": "Metadata verified",
+      "concepts": [
+        "agent-capabilities"
+      ],
+      "lesson_targets": [
+        "P-019",
+        "skills library framing"
+      ],
+      "project_ids": [
+        "P-019"
+      ]
+    },
+    {
+      "source_id": "B11",
+      "title": "Evals for AI Engineers",
+      "access_status": "Metadata verified",
+      "concepts": [
+        "ai-evaluation"
+      ],
+      "lesson_targets": [
+        "D41-D46",
+        "Lab 05",
+        "P-019"
+      ],
+      "project_ids": [
+        "P-019"
+      ]
+    }
+  ]
+}

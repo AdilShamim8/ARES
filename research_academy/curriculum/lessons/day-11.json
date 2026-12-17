@@ -1,0 +1,145 @@
+{
+  "day": 11,
+  "id": "day-11",
+  "title": "Search tools and databases",
+  "group": "find-read",
+  "group_name": "Find and Read",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "build a real literature search: databases, operators, and a search you can defend",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-10"
+  ],
+  "next_title": "How to read a paper without drowning",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Day 10's three dials made other people's papers your raw material. This day is how you find them. The difference between a beginner and a researcher is not reading speed — it is retrieval quality: the papers that matter, found in an hour, with a query you can show someone else and defend."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Days 1–10. Your research question from Day 1 drives the search."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Different databases index different worlds, so the database choice is the first scope decision:",
+        {
+          "ul": [
+            "Multidisciplinary abstracts: Scopus/Web-of-Science-style — broad coverage, subscription access, strong citation graph.",
+            "Life-sciences: PubMed-style — free, MeSH-controlled vocabulary, clinical filters.",
+            "Preprints: arXiv/bioRxiv-style — newest claims, no gate (Day 9's preprint dial).",
+            "Scholar mirrors: Google-Scholar-style — broad and free, noisy, metrics you must treat skeptically.",
+            "Domain databases: PsyINFO, ERIC, IEEE Xplore — controlled vocabularies your field actually uses."
+          ]
+        },
+        "Search is iteration: keywords -> results -> their titles/MeSH terms -> better keywords. The library's tools shelf (Elicit, Consensus, Connected Papers, Inciteful, ResearchRabbit, Scite) accelerates exactly this loop — but the operator vocabulary (AND/OR, phrase quotes, field tags, filters) is what makes the loop yours."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "Take the Day-1 question 'does AI-generated text inflate survey responses, compared to human-written, among online-panel participants?' Round 1 keyword search returns 2,000 hits. Round 2: phrases and field tags — the databases' subject headings for surveys and for AI-generated text, AND-joined, date-filtered — returns 120. Round 3: backward search (citations in the 30 most relevant) and forward search (who cites the 5 seminal ones) adds 40. Total ~160, coverage defensible. The deliverable is that audit trail: three rounds, each query recorded."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "One database is enough. Coverage overlap between the majors is surprisingly partial; systematic work searches at least two.",
+        "More hits means better search. The opposite: precision is the metric. A defensible search prunes; it does not accumulate.",
+        "The first page of results is the field. Ranking reflects popularity and recency, not relevance to YOUR question — which is why the citation-graph tools exist (forward/backward search), not just keyword search."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the three-round search",
+      "body": "Run your own three rounds for your Day-1 question: keywords, then controlled vocabulary + filters, then backward/forward on the most relevant. Record every query string and hit count. The audit trail is the deliverable — a search someone else could rerun and reproduce your 160 (or your number)."
+    }
+  ],
+  "assessment": {
+    "criterion": "search mechanics and iteration logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "a",
+      "d",
+      "b"
+    ],
+    "questions": [
+      {
+        "q": "The first scope decision in a literature search is…",
+        "opts": [
+          "keyword choice",
+          "database choice",
+          "date filter",
+          "citation tracking"
+        ]
+      },
+      {
+        "q": "A search that returns 2,000 hits should next be…",
+        "opts": [
+          "narrowed with controlled vocabulary, phrases, and filters",
+          "read in full, in order",
+          "exported as the final corpus",
+          "searched with fewer operators"
+        ]
+      },
+      {
+        "q": "Backward search means…",
+        "opts": [
+          "searching newer papers first",
+          "following citations OUT of the found papers to older ones",
+          "citation tracking from newer papers IN",
+          "removing irrelevant hits"
+        ]
+      },
+      {
+        "q": "Why run the same query on a second database?",
+        "opts": [
+          "faster results",
+          "coverage overlap between majors is partial",
+          "the first may be wrong",
+          "different PDFs of the same paper"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "a three-round search audit trail",
+    "desc": "Every query string, hit count per round, and the final corpus size — reproducible by another person.",
+    "prompt": "search audit trail",
+    "feeds": "Day 12 teaches triaging what you found."
+  },
+  "skills": [
+    {
+      "path": "skills/02_literature_command/SKILL.md",
+      "name": "Literature Command",
+      "use": "systematic search protocol — the three-round discipline in production form"
+    },
+    {
+      "path": "research_paper_writing/06_TOOLS/README.md",
+      "name": "Tools shelf",
+      "use": "the literature-AI stack profiles with verified pricing"
+    }
+  ],
+  "refs": [
+    {
+      "path": "research_paper_writing/06_TOOLS/README.md",
+      "name": "Tools shelf",
+      "role": "literature tool profiles",
+      "type": "Library shelf"
+    },
+    {
+      "path": "skills/02_literature_command/SKILL.md",
+      "name": "Literature Command",
+      "role": "search protocol",
+      "type": "ARES skill"
+    }
+  ]
+}

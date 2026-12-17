@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 36 · Research data management and sharing — Research Academy</title>
+<meta name="description" content="Day 36 of the Research Academy (Publish and Revise): steward your data: FAIR storage, licensing, and a sharing plan others can follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-36.html" aria-current="page">Day 36</a>
+      <a href="day-37.html">Day 37 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a> › Publish and Revise › Day 36</p>
+
+<article class="lesson" data-progress-lesson="day-36">
+  <div class="lesson-head">
+    <span class="day-tag">Day 36 · Publish and Revise · ~40 min · Beginner</span>
+    <h1>Research data management and sharing</h1>
+    <p class="meta-row"><span><b>Objective:</b> steward your data: FAIR storage, licensing, and a sharing plan others can follow.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-36','studied',!ARESProgress.get().lessons['day-36']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>Your data outlives your paper: it is what replicators, meta-analysts, and your future self inherit — or do not, when it dies on a laptop. Data management is decided at design time (Day 5's discipline), not at submission; and sharing is a contract — what you release, under what license, with what documentation — that either makes your study reproducible or decorative. The FAIR discipline (findable, accessible, interoperable, reusable) is the field's agreed minimum.</p>
+  </section>
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>Day 23's instruments (what the data mean); Day 35's record discipline (what the record owes).</p>
+  </section>
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>The data-sharing plan's four lines:</p>
+    <ul><li>Storage: where the data live after the laptop — repository with a persistent identifier, not a personal site; institutional or disciplinary repositories with access controls where consent requires them (Day 6).</li><li>Documentation: a README a stranger could execute — variables, instruments (the Day-23 dossier), collection procedures (Day 27's methods), cleaning decisions, and the analysis code with seeds (the Laboratory's discipline).</li><li>License: what others may do — an explicit open license for reuse, or a documented access-gated path where the data are sensitive; 'available on request' is a known failure mode.</li><li>Timing: at publication (the norm) or embargoed with a stated end date — silent embargo is a Day-35-style record gap.</li></ul>
+    <p>FAIR is checkable: a dataset with a persistent identifier, a README, a license, and a code path is FAIR; each missing line is a named check failure, not vibes.</p>
+  </section>
+  <section aria-labelledby="worked">
+    <h2 id="worked">Worked example (hypothetical, labeled as such)</h2>
+    <p>The contamination study's data plan: purchased panel data — license permits deposit of derived tables, not raw responses (the license's actual terms, read); deposited: the paired item-level table, the labeling adjudication with kappa, the analysis script with its seed; README documents the exclusion flow (Day 27's flow table); access: open for derived tables, none for raw (purchase terms). Each line follows from a constraint already stated in the paper — the plan is the methods' promises, kept.</p>
+  </section>
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <p>Data sharing means dumping raw files. Dumped raw data is the opposite of reusable — undocumented data is write-only; the README and code ARE the sharing.</p>
+    <p>'Available upon request' is a plan. It is a plan for the data to vanish — the known failure mode the field has stopped accepting, and reviewers increasingly check it.</p>
+    <p>Sensitive data cannot be shared. It can be FAIR: access-gated repositories with documented processes exist precisely for consent-bound data — FAIR's accessible means retrievable by stated terms, not open by default.</p>
+  </section>
+  <section aria-labelledby="practice">
+    <h2 id="practice">Hands-on · the data plan</h2>
+    <p>Write your study's four lines: repository choice (with its identifier type), the README's table of contents, the license decision with its constraint source, and the timing statement. Then the FAIR check: mark each of the four letters satisfied-or-not by your plan. The checked plan is the deliverable.</p>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: data stewardship logic, 3 of 4.</p>
+      <fieldset class="q"><legend>1. FAIR's 'accessible' means…</legend>
+        <label><input type="radio" name="q1" value="a"> open to everyone</label>
+        <label><input type="radio" name="q1" value="b"> retrievable by stated, documented terms — access gates allowed</label>
+        <label><input type="radio" name="q1" value="c"> free of charge</label>
+        <label><input type="radio" name="q1" value="d"> in one repository only</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. 'Available upon request' is…</legend>
+        <label><input type="radio" name="q2" value="a"> a plan</label>
+        <label><input type="radio" name="q2" value="b"> a known vanishing failure mode</label>
+        <label><input type="radio" name="q2" value="c"> required by venues</label>
+        <label><input type="radio" name="q2" value="d"> the FAIR standard</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. The documentation core of a shareable dataset is…</legend>
+        <label><input type="radio" name="q3" value="a"> the license alone</label>
+        <label><input type="radio" name="q3" value="b"> a README a stranger could execute + analysis code with seeds</label>
+        <label><input type="radio" name="q3" value="c"> the paper itself</label>
+        <label><input type="radio" name="q3" value="d"> the abstract</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. Consent-bound data is best handled by…</legend>
+        <label><input type="radio" name="q4" value="a"> dumping it anyway</label>
+        <label><input type="radio" name="q4" value="b"> access-gated repositories with documented processes</label>
+        <label><input type="radio" name="q4" value="c"> never sharing anything</label>
+        <label><input type="radio" name="q4" value="d"> emailing requesters files</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 36 · the checked data plan</h2>
+    <p>Four lines (storage/documentation/license/timing) with the FAIR check marked per letter.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — data plan</label>
+      <textarea class="dlv" id="dlv-input" rows="5"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>Use it to…</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../skills/08_ethics_compliance/SKILL.md">Ethics & Compliance</a></td><td>FAIR data-management plans — the production form</td></tr>
+      <tr><td><a href="../../skills/04_data_intelligence/SKILL.md">Data Intelligence</a></td><td>data provenance discipline</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../skills/08_ethics_compliance/SKILL.md">Ethics & Compliance</a></td><td>FAIR data management</td><td>ARES skill</td></tr>
+      <tr><td><a href="../../research_paper_writing/09_SOURCE_VERIFICATION/README.md">Source-verification shelf</a></td><td>provenance discipline</td><td>Library shelf</td></tr>
+      <tr><td>Lesson content basis</td><td>Mission §8 (Publish and Revise group spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-16</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-35.html">← Day 35</a>
+    <a class="btn btn-primary" href="day-37.html">Next: Day 37 — Open science and reproducibility →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 36 · Publish and Revise · AI Research Universe · <a href="../../research_academy/curriculum/lessons/day-36.json">lesson record</a></p>
+</footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "b", "q2": "c", "q3": "a", "q4": "d"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) {
+      fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first.";
+      return;
+    }
+    var passed = window.ARESProgress.setScore("day-36", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed. The mastery chip above is now live." : "not yet passed (3/4 needed). Reread the section the missed question came from and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-36", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Deliverable saved on this device. Day 37 completes open-science practice." : "Nothing to save yet — write the deliverable first.";
+  });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var d = window.ARESProgress.get();
+    var rec = d.lessons["day-36"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 11 · Search tools and databases — Research Academy</title>
+<meta name="description" content="Day 11 of the Research Academy (Find and Read): build a real literature search: databases, operators, and a search you can defend">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-11.html" aria-current="page">Day 11</a>
+      <a href="day-12.html">Day 12 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a> › Find and Read › Day 11</p>
+
+<article class="lesson" data-progress-lesson="day-11">
+  <div class="lesson-head">
+    <span class="day-tag">Day 11 · Find and Read · ~45 min · Beginner</span>
+    <h1>Search tools and databases</h1>
+    <p class="meta-row"><span><b>Objective:</b> build a real literature search: databases, operators, and a search you can defend.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-11','studied',!ARESProgress.get().lessons['day-11']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>Day 10's three dials made other people's papers your raw material. This day is how you find them. The difference between a beginner and a researcher is not reading speed — it is retrieval quality: the papers that matter, found in an hour, with a query you can show someone else and defend.</p>
+  </section>
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>Days 1–10. Your research question from Day 1 drives the search.</p>
+  </section>
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>Different databases index different worlds, so the database choice is the first scope decision:</p>
+    <ul><li>Multidisciplinary abstracts: Scopus/Web-of-Science-style — broad coverage, subscription access, strong citation graph.</li><li>Life-sciences: PubMed-style — free, MeSH-controlled vocabulary, clinical filters.</li><li>Preprints: arXiv/bioRxiv-style — newest claims, no gate (Day 9's preprint dial).</li><li>Scholar mirrors: Google-Scholar-style — broad and free, noisy, metrics you must treat skeptically.</li><li>Domain databases: PsyINFO, ERIC, IEEE Xplore — controlled vocabularies your field actually uses.</li></ul>
+    <p>Search is iteration: keywords -> results -> their titles/MeSH terms -> better keywords. The library's tools shelf (Elicit, Consensus, Connected Papers, Inciteful, ResearchRabbit, Scite) accelerates exactly this loop — but the operator vocabulary (AND/OR, phrase quotes, field tags, filters) is what makes the loop yours.</p>
+  </section>
+  <section aria-labelledby="worked">
+    <h2 id="worked">Worked example (hypothetical, labeled as such)</h2>
+    <p>Take the Day-1 question 'does AI-generated text inflate survey responses, compared to human-written, among online-panel participants?' Round 1 keyword search returns 2,000 hits. Round 2: phrases and field tags — the databases' subject headings for surveys and for AI-generated text, AND-joined, date-filtered — returns 120. Round 3: backward search (citations in the 30 most relevant) and forward search (who cites the 5 seminal ones) adds 40. Total ~160, coverage defensible. The deliverable is that audit trail: three rounds, each query recorded.</p>
+  </section>
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <p>One database is enough. Coverage overlap between the majors is surprisingly partial; systematic work searches at least two.</p>
+    <p>More hits means better search. The opposite: precision is the metric. A defensible search prunes; it does not accumulate.</p>
+    <p>The first page of results is the field. Ranking reflects popularity and recency, not relevance to YOUR question — which is why the citation-graph tools exist (forward/backward search), not just keyword search.</p>
+  </section>
+  <section aria-labelledby="practice">
+    <h2 id="practice">Hands-on · the three-round search</h2>
+    <p>Run your own three rounds for your Day-1 question: keywords, then controlled vocabulary + filters, then backward/forward on the most relevant. Record every query string and hit count. The audit trail is the deliverable — a search someone else could rerun and reproduce your 160 (or your number).</p>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: search mechanics and iteration logic, 3 of 4.</p>
+      <fieldset class="q"><legend>1. The first scope decision in a literature search is…</legend>
+        <label><input type="radio" name="q1" value="a"> keyword choice</label>
+        <label><input type="radio" name="q1" value="b"> database choice</label>
+        <label><input type="radio" name="q1" value="c"> date filter</label>
+        <label><input type="radio" name="q1" value="d"> citation tracking</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. A search that returns 2,000 hits should next be…</legend>
+        <label><input type="radio" name="q2" value="a"> narrowed with controlled vocabulary, phrases, and filters</label>
+        <label><input type="radio" name="q2" value="b"> read in full, in order</label>
+        <label><input type="radio" name="q2" value="c"> exported as the final corpus</label>
+        <label><input type="radio" name="q2" value="d"> searched with fewer operators</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. Backward search means…</legend>
+        <label><input type="radio" name="q3" value="a"> searching newer papers first</label>
+        <label><input type="radio" name="q3" value="b"> following citations OUT of the found papers to older ones</label>
+        <label><input type="radio" name="q3" value="c"> citation tracking from newer papers IN</label>
+        <label><input type="radio" name="q3" value="d"> removing irrelevant hits</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. Why run the same query on a second database?</legend>
+        <label><input type="radio" name="q4" value="a"> faster results</label>
+        <label><input type="radio" name="q4" value="b"> coverage overlap between majors is partial</label>
+        <label><input type="radio" name="q4" value="c"> the first may be wrong</label>
+        <label><input type="radio" name="q4" value="d"> different PDFs of the same paper</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 11 · a three-round search audit trail</h2>
+    <p>Every query string, hit count per round, and the final corpus size — reproducible by another person.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — search audit trail</label>
+      <textarea class="dlv" id="dlv-input" rows="5"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>Use it to…</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../skills/02_literature_command/SKILL.md">Literature Command</a></td><td>systematic search protocol — the three-round discipline in production form</td></tr>
+      <tr><td><a href="../../research_paper_writing/06_TOOLS/README.md">Tools shelf</a></td><td>the literature-AI stack profiles with verified pricing</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../research_paper_writing/06_TOOLS/README.md">Tools shelf</a></td><td>literature tool profiles</td><td>Library shelf</td></tr>
+      <tr><td><a href="../../skills/02_literature_command/SKILL.md">Literature Command</a></td><td>search protocol</td><td>ARES skill</td></tr>
+      <tr><td>Lesson content basis</td><td>Mission §8 (Find and Read group spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-16</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-10.html">← Day 10</a>
+    <a class="btn btn-primary" href="day-12.html">Next: Day 12 — How to read a paper without drowning →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 11 · Find and Read · AI Research Universe · <a href="../../research_academy/curriculum/lessons/day-11.json">lesson record</a></p>
+</footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "c", "q2": "a", "q3": "d", "q4": "b"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) {
+      fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first.";
+      return;
+    }
+    var passed = window.ARESProgress.setScore("day-11", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed. The mastery chip above is now live." : "not yet passed (3/4 needed). Reread the section the missed question came from and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-11", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Deliverable saved on this device. Day 12 teaches triaging what you found." : "Nothing to save yet — write the deliverable first.";
+  });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var d = window.ARESProgress.get();
+    var rec = d.lessons["day-11"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

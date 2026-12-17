@@ -1,0 +1,143 @@
+{
+  "day": 44,
+  "id": "day-44",
+  "title": "Machine learning basics for research",
+  "group": "research-practice",
+  "group_name": "Research Practice",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "hold the researcher's map of ML: what is learned, what generalizes, what leaks",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-43"
+  ],
+  "next_title": "Data leakage in practice (Lab 06 companion)",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Modern research increasingly involves learned models — as instruments (Day 23), as subjects (Day 41's capstone), or as analysis tools. The researcher does not need to train them; the researcher needs the map: what 'learning' is (fitting parameters to a loss on data), what 'generalization' means (performing on data you did not fit), and what invalidates it (leakage — the Day 5 sandbox, now at full depth with Lab 06). This day is the map."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 5 (leakage's taxonomy); Day 23 (models as instruments). ML-specific math is kept to what the map needs."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The map's three provinces:",
+        {
+          "ul": [
+            "Learning = fitting: choose a model family, a loss, and an optimizer; parameters are set to minimize the loss on training data. Every 'AI' claim rides on this mechanical sentence.",
+            "Generalization = the bet that low training loss predicts low loss on new data — the split (train/validation/test) is the bet's referee; the bet fails when train and new-data differ systematically (distribution shift) or when the test leaks (below).",
+            "Leakage = any path by which test information reaches training: duplicated records, group structure (same patient in both splits), target-derived features, or time-order violations (fitting on the future). Each path produces high scores that mean nothing — Day 5 showed the mechanism; Lab 06 executes it with a real (CPU) experiment."
+          ]
+        },
+        "A researcher with this map can read any ML paper's evaluation section and see its bets — which is the actual literacy required, not the ability to build models."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The map applied to a hypothetical detection model (survey-response origin): family = logistic classifier; loss = cross-entropy; what generalizes = origin classification on NEW respondents, not on held-out rows of the SAME respondents — and the two differ exactly when rows share respondents across splits (the group-structure leak). The question the map forces: 'what unit does a new observation represent?' — answered before trusting any accuracy number."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "High test accuracy = validated model. Only if the split honored the unit of observation, the time order, and the group structure — accuracy is conditional on split validity, the whole Day-5 lesson.",
+        "More parameters = better learning. Parameters fit; generalization is governed by data and split validity — a big model overfits a small dataset faster.",
+        "Leakage is rare and exotic. Duplicated rows and group overlaps are the most common evaluation bugs in applied ML; they are quiet, high-scoring, and everywhere."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the evaluation-section read",
+      "body": "Take any ML paper (your Day-11 corpus or any). Read its evaluation section with the map: what family/loss (stated?), what split discipline (unit honored? time order?), what generalization claim follows. Write the one-sentence verdict: sound bet / conditional bet (named condition) / invalid bet (named leak). The verdict is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "ML-map literacy, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "b",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "Learning, mechanically, is…",
+        "opts": [
+          "intelligence emerging",
+          "fitting parameters to a loss on data",
+          "data cleaning",
+          "hardware acceleration"
+        ]
+      },
+      {
+        "q": "The generalization bet fails when…",
+        "opts": [
+          "the loss is high",
+          "train and new data differ systematically, or the test leaks",
+          "the model is small",
+          "the venue is minor"
+        ]
+      },
+      {
+        "q": "The group-structure leak is…",
+        "opts": [
+          "rare in practice",
+          "the same unit (patient/respondent) appearing in both splits — among the most common evaluation bugs",
+          "a hardware fault",
+          "a statistics error only"
+        ]
+      },
+      {
+        "q": "The map's forced question for any accuracy number is…",
+        "opts": [
+          "how many parameters?",
+          "what unit does a new observation represent — and was the split honored?",
+          "which GPU?",
+          "which venue?"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the evaluation-section verdict",
+    "desc": "One ML paper read with the map; the one-sentence verdict with its named condition or leak.",
+    "prompt": "evaluation verdict",
+    "feeds": "Day 45: leakage executed."
+  },
+  "skills": [
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "use": "results audits incl. ML evaluations"
+    },
+    {
+      "path": "website/pages/labs/lab-06.html",
+      "name": "Lab 06 (companion)",
+      "use": "the executed leakage experiment"
+    }
+  ],
+  "refs": [
+    {
+      "path": "website/pages/labs/lab-06.html",
+      "name": "Lab 06",
+      "role": "executed leakage experiment",
+      "type": "Laboratory"
+    },
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "role": "evaluation audit",
+      "type": "ARES skill"
+    }
+  ]
+}

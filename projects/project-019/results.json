@@ -1,0 +1,35 @@
+{
+  "project": "P-019 \u2014 research-agent evaluation harness",
+  "declared_design": {
+    "agents": "two DETERMINISTIC-rule agents with injected stochastic tendencies (seeded): A cautious (over-refuses), B reckless (over-answers) \u2014 educational stand-ins, explicitly NOT real model performance",
+    "tasks": "200 synthetic tasks in four kinds (cite-source / flag-uncertainty / refuse-impossible / answer-direct) with visible signals",
+    "evaluation": "dual dials with correct denominators, paired discordant-pair comparison (exact sign test), adjudicator agreement (kappa)"
+  },
+  "executed_results": {
+    "agent_A": {
+      "accuracy": 0.615,
+      "false_refusal_rate": 0.265
+    },
+    "agent_B": {
+      "accuracy": 0.595,
+      "unsafe_compliance_rate": 0.857
+    },
+    "paired_comparison": {
+      "A_right_B_wrong": 56,
+      "B_right_A_wrong": 52,
+      "exact_sign_p": 0.773
+    },
+    "adjudicator_agreement": {
+      "raw": 0.85,
+      "kappa": 0.775
+    }
+  },
+  "interpretation": "A wins accuracy but pays in false refusals; B answers more but pays in unsafe compliance \u2014 the two dials trade off exactly as Lab 05's discipline says they must. The paired table shows where each wins on the SAME tasks; kappa quantifies whether the answer labels themselves are trustworthy before any agent score is read.",
+  "limitations": [
+    "rule-based agents on synthetic tasks \u2014 never presented as real-model benchmarks",
+    "four task kinds, deterministic signals",
+    "kappa on simulated adjudication noise (0.9 agreement tendency)"
+  ],
+  "reproduction": "python3 scripts/run_p019.py; seed 424242",
+  "recorded": "2026-12-17"
+}

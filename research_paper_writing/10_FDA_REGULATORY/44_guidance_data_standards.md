@@ -11,3 +11,14 @@ A data-availability statement that names the standard (CDISC and friends) signal
 - [Data standards notice (2023)](https://www.federalregister.gov/documents/2023/12/22/2023-28291/data-standards-for-drug-and-biological-product-submissions-containing-real-world-data-guidance-for)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What does the RWD data-standards guidance address?
+2. Why do standards matter for fitness-for-use?
+
+**Mini-exercise:** Write the standards sentence an interoperable-data paper cites.
+
+**Mastery criterion:** You can link standards to fitness-for-use.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

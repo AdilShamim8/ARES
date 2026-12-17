@@ -13,3 +13,14 @@ When you cite a recent approval, cite the FDA announcement (or the Drugs@FDA let
 - [Severe aplastic anemia cellular therapy](https://www.fda.gov/news-events/press-announcements/fda-approves-first-cellular-therapy-treat-patients-severe-aplastic-anemia)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What were the December 2025 first-of-kind approvals per the lesson?
+2. Why does novelty demand careful citation?
+
+**Mini-exercise:** Write the precedent sentence for a novel-approval paper.
+
+**Mastery criterion:** You can cite novel approvals precisely.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

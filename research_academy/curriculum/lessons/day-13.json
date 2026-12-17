@@ -1,0 +1,146 @@
+{
+  "day": 13,
+  "id": "day-13",
+  "title": "Structured paper notes",
+  "group": "find-read",
+  "group_name": "Find and Read",
+  "difficulty": "beginner",
+  "duration_minutes": 40,
+  "objective": "capture papers in structured notes that synthesize instead of summarize",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-12"
+  ],
+  "next_title": "Reading matrices",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Six months into a project you will not remember why you saved a paper. A structured note is retrieval insurance: claim, method, evidence, limitation, relation to my question — each in its own field, each one sentence. Fifty structured notes become a research asset; fifty PDFs in a folder become archaeology."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 12's extractions — the raw material for the notes."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "One note per paper, five fields, no prose:",
+        {
+          "ul": [
+            "Claim: what the paper says it found, one sentence, their words.",
+            "Method: design + sample + analysis in one sentence.",
+            "Evidence: the key numbers with uncertainty, if stated.",
+            "Limitation: what the authors admit + what you noticed.",
+            "Relation: how it bears on MY question — supports, contradicts, extends, or measures."
+          ]
+        },
+        "The Relation field is the synthesis seed: when ten notes all say 'measures X but not Y', you have found a gap without ever writing a summary paragraph."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "Ten notes on the heuristic-evaluation corpus, Relation fields tallied: six 'measures detection accuracy on benchmarks', three 'measures human judgment', zero 'measures downstream survey contamination' — which is exactly the Day-4 gap. The gap surfaced from a column tally, not from reading harder. That is the punchline: structured notes make gaps visible mechanically."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Notes must be summaries. Summaries reproduce the paper; notes answer your question's needs — different documents entirely.",
+        "More detail is better. The five fields at one sentence each are the constraint that forces synthesis; a two-page note is a filing failure.",
+        "Notes are for others. They are for your future self, who has forgotten everything and is on a deadline."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · ten structured notes",
+      "desc": "",
+      "body": "Convert Day 12's ten extractions into five-field notes. Then tally the Relation field across all ten and write the one-sentence observation it produces. The notes + the tally sentence are the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "structured-note discipline, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "b",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "The Relation field exists to…",
+        "opts": [
+          "cite properly",
+          "connect the paper to YOUR question's needs",
+          "record the journal",
+          "summarize the abstract"
+        ]
+      },
+      {
+        "q": "A gap surfaces from structured notes most directly via…",
+        "opts": [
+          "reading them twice",
+          "tallying the Relation field across notes",
+          "better highlighting",
+          "longer summaries"
+        ]
+      },
+      {
+        "q": "The one-sentence-per-field constraint forces…",
+        "opts": [
+          "synthesis over reproduction",
+          "faster reading",
+          "shorter papers",
+          "fewer citations"
+        ]
+      },
+      {
+        "q": "Structured notes primarily serve…",
+        "opts": [
+          "reviewers",
+          "your future self on a deadline",
+          "the library",
+          "the authors"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "ten structured notes + relation tally",
+    "desc": "Five-field notes for ten papers plus the one-sentence observation the tally produces.",
+    "prompt": "structured notes + tally",
+    "feeds": "Day 14 aggregates them into a reading matrix."
+  },
+  "skills": [
+    {
+      "path": "skills/02_literature_command/SKILL.md",
+      "name": "Literature Command",
+      "use": "the note schema and synthesis discipline"
+    },
+    {
+      "path": "skills/09_citation_mastery/SKILL.md",
+      "name": "Citation Mastery",
+      "use": "provenance discipline for claims you extracted"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/02_literature_command/SKILL.md",
+      "name": "Literature Command",
+      "role": "note schema",
+      "type": "ARES skill"
+    },
+    {
+      "path": "research_paper_writing/03_BOOKS/README.md",
+      "name": "Books shelf",
+      "role": "writing-craft volumes incl. note practice",
+      "type": "Library shelf"
+    }
+  ]
+}

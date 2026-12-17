@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 9 · Journals, conferences, and their review models — Research Academy</title>
+<meta name="description" content="Day 9 of the Research Academy (Paper Types and Venues): read a venue's review model and predict how your paper will be judged">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-09.html" aria-current="page">Day 9</a>
+      <a href="day-10.html">Day 10 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a> › Paper Types and Venues › Day 9</p>
+
+<article class="lesson" data-progress-lesson="day-09">
+  <div class="lesson-head">
+    <span class="day-tag">Day 9 · Paper Types and Venues · ~45 min · Beginner</span>
+    <h1>Journals, conferences, and their review models</h1>
+    <p class="meta-row"><span><b>Objective:</b> read a venue's review model and predict how your paper will be judged.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-09','studied',!ARESProgress.get().lessons['day-09']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>Review is not a single thing. Single- vs double-blind, open review, editorial-only screening, no gate at all — each model checks your paper differently, weights different failure modes, and produces different reviewer behavior. Knowing the model lets you predict what will actually be contested before you submit, which revisions are worth making, and how to interpret the inevitable.</p>
+  </section>
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>Day 8 (the venue bundle). Your three-venue worksheet is the input.</p>
+  </section>
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>A review model is an answer to two design questions: who sees the author's identity, and whether the exchange is public. From those two answers most consequences follow:</p>
+    <ul><li>Single-blind (reviewer anonymous): the traditional journal model — reviewers speak freely, but status bias leaks in.</li><li>Double-blind: author identity hidden from reviewers; method fields fight identity bias, at the cost of authors having to write anonymized self-citations.</li><li>Open review (reports published with names): reviewers become accountable and kinder, reports become citable artifacts — but some decline to review at all.</li><li>Editorial-only / registered: the gate moves to the plan (Day 7's registered report) — acceptance before results, which kills publication bias at that venue.</li><li>Preprint + community: no gate; the check happens after publication, in citations and replications. Speed maximal, filtering minimal.</li></ul>
+  </section>
+  <section aria-labelledby="worked">
+    <h2 id="worked">Worked example (hypothetical, labeled as such)</h2>
+    <p>Continue Day 8's heuristic example. Under double-blind, the reviewers judge the evaluation section hardest — they cannot discount (or credit) the authors' identity, so the benchmark tables carry everything. Under open review at a methods venue, you would get a public report whose objections future readers can weigh. Under a registered-report venue, the whole question 'does the heuristic beat baseline X on data Y' would have been accepted in advance — your job is only to report it honestly, whatever the direction. Same paper, three different drafts: knowing the model changes what you write.</p>
+  </section>
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <p>Reviewers are neutral judges. They are busy researchers with incentives and moods; double-blind exists precisely because identity leaks, and open review exists precisely because anonymity misbehaves.</p>
+    <p>More reviewer rounds = better paper. Each round adds noise as well as signal; at some point you are polishing to the reviewers' taste, not the science.</p>
+    <p>A preprint is a publication. It is a timestamped claim with no gatekeeping; venues treat it variously — check each venue's policy before assuming.</p>
+  </section>
+  <section aria-labelledby="practice">
+    <h2 id="practice">Hands-on · read two venues' review pages</h2>
+    <p>From your Day-8 shortlist, open two venues' own review-policy pages. For each, record: blind model, number of rounds typical, reviewer count, whether reports are published, and the venue's stated scope sentence. Then write one prediction: 'under this model, the part of my paper most likely to be contested is …, because …'. The prediction is the deliverable — you will check it against the actual reviews later.</p>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: review-model mechanics, 3 of 4.</p>
+      <fieldset class="q"><legend>1. Double-blind review primarily exists to…</legend>
+        <label><input type="radio" name="q1" value="a"> protect reviewers from authors</label>
+        <label><input type="radio" name="q1" value="b"> suppress identity bias in judgment</label>
+        <label><input type="radio" name="q1" value="c"> make review faster</label>
+        <label><input type="radio" name="q1" value="d"> hide funding sources</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. In a registered report, acceptance happens…</legend>
+        <label><input type="radio" name="q2" value="a"> before data collection, on the plan</label>
+        <label><input type="radio" name="q2" value="b"> after two full review rounds</label>
+        <label><input type="radio" name="q2" value="c"> only post-publication</label>
+        <label><input type="radio" name="q2" value="d"> by community citation</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. A reviewer's report becomes a citable public artifact under…</legend>
+        <label><input type="radio" name="q3" value="a"> single-blind</label>
+        <label><input type="radio" name="q3" value="b"> double-blind</label>
+        <label><input type="radio" name="q3" value="c"> editorial screening</label>
+        <label><input type="radio" name="q3" value="d"> open review</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. A preprint's gatekeeping is…</legend>
+        <label><input type="radio" name="q4" value="a"> the same as a journal's</label>
+        <label><input type="radio" name="q4" value="b"> stricter, being first</label>
+        <label><input type="radio" name="q4" value="c"> none — the check is post-publication</label>
+        <label><input type="radio" name="q4" value="d"> editorial-only</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 9 · review-model map + contestation prediction</h2>
+    <p>For two venues: model facts from their own pages, plus your written prediction of what will be contested and why.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — review-model map and prediction</label>
+      <textarea class="dlv" id="dlv-input" rows="5"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>Use it to…</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../skills/07_journal_strategy/SKILL.md">Journal Strategy</a></td><td>reviewer-behavior guidance and cover-letter calibration to the model</td></tr>
+      <tr><td><a href="../../skills/06_quality_fortress/SKILL.md">Quality Fortress</a></td><td>pre-empting the contestations this lesson teaches you to predict</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../research_paper_writing/05_MENTORSHIP/README.md">Mentorship shelf</a></td><td>editors' and reviewers' perspectives on review</td><td>Library shelf</td></tr>
+      <tr><td><a href="../../skills/07_journal_strategy/SKILL.md">Journal Strategy skill</a></td><td>venue matrix</td><td>ARES skill</td></tr>
+      <tr><td>Lesson content basis</td><td>Mission §8 (Paper Types and Venues group spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-16</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-08.html">← Day 8</a>
+    <a class="btn btn-primary" href="day-10.html">Next: Day 10 — Preprints, open access, and the publishing contract →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 9 · Paper Types and Venues · AI Research Universe · <a href="../../research_academy/curriculum/lessons/day-09.json">lesson record</a></p>
+</footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "b", "q2": "a", "q3": "d", "q4": "c"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) {
+      fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first.";
+      return;
+    }
+    var passed = window.ARESProgress.setScore("day-09", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed. The mastery chip above is now live." : "not yet passed (3/4 needed). Reread the section the missed question came from and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-09", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Deliverable saved on this device. Day 10 completes the publishing-contract picture." : "Nothing to save yet — write the deliverable first.";
+  });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var d = window.ARESProgress.get();
+    var rec = d.lessons["day-09"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+{
+  "day": 47,
+  "id": "day-47",
+  "title": "Research ethics for the researcher",
+  "group": "research-practice",
+  "group_name": "Research Practice",
+  "difficulty": "beginner",
+  "duration_minutes": 40,
+  "objective": "consolidate the ethics: the researcher's own conduct across the full 50-day arc",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-46"
+  ],
+  "next_title": "The 50-day integration (capstone project assembly)",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Day 6 built the integrity foundation; every group since has carried its specific ethics — and the capstone (Days 41-43) walked straight into the newest ones: evaluating behavior systems honestly, labeling synthetic data loudly, and characterizing failures without cherry-picking. This day consolidates the researcher's whole ethical map in one place — because by now you have touched every part of it in practice, and the map is yours."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 6; the whole course's ethics moments (called out below)."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The ethics map, by course station:",
+        {
+          "ul": [
+            "Question & literature: honest gaps (Day 16's three legs), graded claims (Day 15), no invented sources — fabrication's home turf.",
+            "Design & analysis: pre-commitment (Day 18 / Lab 02's 4.6x), consent and sampling ethics (Day 22), instrument honesty (Day 23).",
+            "Data: permissions, provenance, FAIR stewardship (Day 36), participant privacy — Day 6's foundation, now with machinery.",
+            "Reporting: the ledger (Day 28), null results reported (the file drawer's cure), corrections owned publicly (Day 35).",
+            "Behavior evaluation (the capstone): synthetic labels (Days 41-43), dual denominators, no cherry-picked failure galleries (Day 46), never presenting synthetic numbers as system performance."
+          ]
+        },
+        "One thread through all stations: claims proportional to evidence, signed by name. That sentence is the course's ethics."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination study's ethics file, hypothetically, one line per station: gap honestly searched (trail deposited); analysis pre-registered (timestamped); panel participants consented under platform terms reviewed (Day 6's checklist applied); data FAIR with access-gated raw (Day 36); null-inflation results reported alongside positives (Day 28); corrections protocol public (Day 35); and the evaluation-adjacent claims labeled synthetic wherever they touch behavior data (Days 41-43). Seven lines — the whole map in one file, checkable."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Ethics is IRB paperwork. The paperwork is the record; the ethics is the conduct — Day 1's evidence criterion through Day 46's no-cherry-picking, none of which any form signs for you.",
+        "Early-career researchers can defer ethics to seniors. Every fabrication scandal started small and early; the map above is day-one equipment, not tenure equipment.",
+        "The capstone's synthetic honesty is overcautious. It is the exact same discipline as Day 15's certainty language — mislabeled synthetic numbers are the evaluation era's fabricated data."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · your ethics file",
+      "body": "Write your project's ethics file: one line per station above, each with its evidence pointer (where the trail/registration/consent/plan lives). Where a line is not yet real, write 'owed' with the plan — honest gaps over fake compliance. The ethics file is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "consolidated ethics map, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "a",
+      "c",
+      "b",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "The course's one-sentence ethics thread is…",
+        "opts": [
+          "publish or perish",
+          "claims proportional to evidence, signed by name",
+          "follow the IRB",
+          "cite generously"
+        ]
+      },
+      {
+        "q": "Mislabeled synthetic evaluation numbers are…",
+        "opts": [
+          "a style issue",
+          "the evaluation era's fabricated data",
+          "acceptable if small",
+          "the reviewer's problem"
+        ]
+      },
+      {
+        "q": "The ethics file's honest line for a missing control is…",
+        "opts": [
+          "omit the line",
+          "'owed' with the plan — honest gaps over fake compliance",
+          "cite a template",
+          "the advisor's signature"
+        ]
+      },
+      {
+        "q": "Lab 02's 4.6x lesson belongs to ethics because…",
+        "opts": [
+          "statistics is ethics",
+          "pre-commitment is an honesty mechanism — analysis plans included",
+          "peeking is illegal",
+          "reviewers require it"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "your ethics file",
+    "desc": "One line per ethics station, each with its evidence pointer or honest 'owed' plan.",
+    "prompt": "ethics file",
+    "feeds": "Day 48: the 50-day integration."
+  },
+  "skills": [
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "use": "the consolidated conduct discipline"
+    },
+    {
+      "path": "skills/11_interview_excellence/SKILL.md",
+      "name": "Interview Excellence",
+      "use": "participant-facing ethics for qualitative work"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "role": "conduct discipline",
+      "type": "ARES skill"
+    },
+    {
+      "path": "evaluators/RIGOR_RUBRIC.md",
+      "name": "Rigor rubric",
+      "role": "ethics axes",
+      "type": "ARES evaluator"
+    }
+  ]
+}

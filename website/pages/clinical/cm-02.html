@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bias and effect modification — Clinical Knowledge System</title>
+<meta name="description" content="the three systematic-error families and the one phenomenon that is not error at all — module CM-02 of the ARES clinical knowledge system (Epidemiology).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../styles/academy.css">
+<script src="../../components/progress.js" defer></script>
+<script src="../../components/theme.js" defer></script>
+<script src="../../components/labs.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Clinical">
+      <a href="academy.html">Academy</a>
+      <a href="clinical.html" aria-current="page">Clinical</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="portfolio.html">Portfolio</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+<main class="wrap">
+<p class="breadcrumb"><a href="clinical.html">Clinical knowledge system</a> › Epidemiology › CM-02</p>
+
+<article class="lesson" data-progress-lesson="cm-02">
+  <div class="lesson-head">
+    <span class="day-tag">CM-02 · Epidemiology · ~40 min · Beginner-friendly</span>
+    <h1>Bias and effect modification</h1>
+    <p class="meta-row"><span><b>Objective:</b> separate the three bias families from effect modification — and treat each differently.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('cm-02','studied',!ARESProgress.get().lessons['cm-02']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why"><h2 id="why">Why this matters</h2><p>Every observational finding carries a to-do list of doubts: selection, information, confounding — and one entry that is NOT a doubt: effect modification, where the effect genuinely differs across groups and averaging it is a reporting error. Misclassifying these four produces papers that 'correct' non-errors and miss real ones. This module makes each visibly operational on one synthetic world.</p></section>
+  <section aria-labelledby="prereq"><h2 id="prereq">Prerequisites</h2><p>CM-01 (measures).</p></section>
+
+  <section aria-labelledby="beginner"><h2 id="beginner">Level 1 · Beginner intuition</h2><p>Selection bias: the wrong people are in your data (who enters the study differs by group — clinic samples differ from populations). Information bias: the wrong measurements are in your data (an imprecise instrument misclassifies exposure or outcome — usually toward diluting real effects). Confounding: a third variable creates a spurious association through real arrows (module CM-08's backdoor, meet its epidemiology name). Effect modification: NONE of the above — the effect is genuinely different in different groups (the drug helps old patients, does nothing for young) — and the correct response is to REPORT both effects, not to adjust anything away.</p></section>
+  <section aria-labelledby="technical"><h2 id="technical">Level 2 · Technical understanding</h2><p>Selection: collider-conditioning in the flesh (CM-08's C) — sampling that depends on both exposure and outcome manufactures association. Information: non-differential misclassification of a binary exposure biases the OR toward 1 (attenuation); differential misclassification can bias anywhere — the direction depends on the error's structure. Confounding: the associational estimate differs from the causal one because a backdoor path is open (CM-08's machinery). Effect modification: stratum-specific estimates differ — a joint (interaction) term tests it; the 'average effect' is a choice of weights (marginal effects answer 'for the population as recruited'), not a fact of nature. Reporting rule: when modification is present, stratum estimates + a table of weights, never a bare pooled number.</p></section>
+  <section aria-labelledby="research"><h2 id="research">Level 3 · Research-level application</h2><p>This taxonomy is FDA lesson 73's checklist made operational — and the RWD guidance set (lessons 41-45) expects each doubt to have a named handling: selection → frame and sampling documentation (CM-03's cohort clauses), information → phenotype PPV (CM-03 again), confounding → the adjustment machinery (CM-09), modification → pre-specified subgroup analyses with interaction tests (NOT p-hacked post-hoc splits — Day 18's discipline). The one-sentence exam for a claimed finding: which of the four is each named number defending against, and where is it documented?</p></section>
+
+  <section aria-labelledby="worked"><h2 id="worked">Worked example (educational, labeled as such)</h2><p>One synthetic world, exposure→outcome true effect 0.50 constant (labeled educational): with selection (only the healthiest controls enter), the estimate reads ≈ 0.68; with 20% non-differential exposure misclassification, ≈ 0.40 (attenuated toward null); with confounding via Z, ≈ 0.90 (CM-08's backdoor); with effect modification INSTEAD of a constant effect (0.8 in one stratum, 0.2 in the other — a real, heterogenous truth), the pooled estimate ≈ 0.5 averages away a clinically decisive fact. The sandbox computes each corruption from the same seed.</p></section>
+
+  <section aria-labelledby="experiment"><h2 id="experiment">Interactive experiment · the bias-taxonomy sandbox</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">A seeded synthetic cohort (n=3000, constant true effect 0.50) where you toggle each corruption independently — selection (healthier controls enter), misclassification (20% exposure error), confounding (open backdoor) — and a modification mode where the TRUE effect is genuinely 0.8/0.2 across strata. The engine recomputes the estimate under each combination so the learner sees what each error does to the same world.</p>
+      <div class="widget-bar">
+        <label for="seed-cm-02">Seed</label><input id="seed-cm-02" type="number" value="60606" style="width:10em;">
+        <label><input type="checkbox" id="sel-b"> selection bias (healthy controls)</label>
+        <label><input type="checkbox" id="mis-b"> 20% exposure misclassification</label>
+        <label><input type="checkbox" id="conf-b"> confounding (open backdoor)</label>
+        <label><input type="checkbox" id="mod-b"> effect modification (truth = 0.8/0.2 by stratum)</label>
+        <button class="btn btn-primary" id="run-cm-02">Run</button>
+      </div>
+      <div class="tbl-scroll"><table class="tbl" id="out-cm-02"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
+      <div class="feedback" id="fb-cm-02" role="status" aria-live="polite"></div>
+      <p style="font-size:.85rem; color: var(--ink-soft);">Assumptions: synthetic cohort (labeled educational): binary exposure, continuous outcome; selection retains healthiest controls (outcome-dependent entry); non-differential misclassification flips the exposure label with p=0.2; confounding adds a backdoor Z→E, Z→Y; modification replaces the constant effect with stratum effects 0.8/0.2 (strata 60/40); OLS/mean-difference estimates — an educational simulation, not real patient data.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="miscon"><h2 id="miscon">Common mistakes</h2><ul><li>All bias is one thing called 'bias'. Selection, information, and confounding have different causes, different fixes, and different diagnostics — a selection bias cannot be adjusted away by covariates, and misclassification cannot be closed by a DAG.</li><li>Effect modification is confounding. Modification is heterogeneity of the true effect — a finding to report; confounding is a spurious addition to the estimate — an error to close. Averaging over modification loses clinical truth; adjusting for it erases the finding itself.</li><li>Misclassification always biases toward the null. NON-DIFFERENTIAL misclassification of a binary exposure attenuates; differential misclassification can bias in any direction — knowing which you have is the diagnostic step.</li><li>Big data retires these doubts. Volume reduces sampling noise and nothing else: selection, information, and confounding are systematic errors that n cannot see (Day 22's 'precisely-measured wrongness', now in clinical form).</li></ul></section>
+  <section aria-labelledby="assign"><h2 id="assign">Practical assignment</h2><p>Take any published observational result: classify each named adjustment/limitation into the four boxes (selection / information / confounding / modification) — then identify which of the four the paper did NOT address, and write the sentence you would add to its limitations. The four-box classification of a real paper is the assignment.</p></section>
+
+  <section aria-labelledby="assessment"><h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: the four-box separation, 3 of 4.</p>
+      <fieldset class="q"><legend>1. Only the healthiest controls enter the study. That is…</legend>
+        <label><input type="radio" name="q1" value="a"> confounding</label>
+        <label><input type="radio" name="q1" value="b"> information bias</label>
+        <label><input type="radio" name="q1" value="c"> selection bias</label>
+        <label><input type="radio" name="q1" value="d"> effect modification</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. An imprecise exposure instrument, non-differential, tends to…</legend>
+        <label><input type="radio" name="q2" value="a"> inflate the effect</label>
+        <label><input type="radio" name="q2" value="b"> attenuate the estimate toward the null</label>
+        <label><input type="radio" name="q2" value="c"> create modification</label>
+        <label><input type="radio" name="q2" value="d"> open a backdoor</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. The effect is genuinely 0.8 in one group and 0.2 in another. The correct response is…</legend>
+        <label><input type="radio" name="q3" value="a"> adjust it away</label>
+        <label><input type="radio" name="q3" value="b"> report both stratum estimates — it is a finding</label>
+        <label><input type="radio" name="q3" value="c"> increase n</label>
+        <label><input type="radio" name="q3" value="d"> exclude one stratum</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. Which bias family does increasing sample size NOT address?</legend>
+        <label><input type="radio" name="q4" value="a"> sampling noise</label>
+        <label><input type="radio" name="q4" value="b"> selection, information, and confounding — all systematic errors</label>
+        <label><input type="radio" name="q4" value="c"> missingness</label>
+        <label><input type="radio" name="q4" value="d"> none</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="fda"><h2 id="fda">Linked FDA lessons</h2><p>FDA lesson 73 IS this module's checklist in the library's own voice; lessons 41-45 (the RWD guidance set) expect each named doubt to have a documented handling — this module is where those handlings become computational.</p></section>
+
+  <section aria-labelledby="refs"><h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Access status</th></tr></thead>
+      <tbody><tr><td>FDA lessons 73, 41-45 (repository)</td><td>the bias checklist and the RWD frame</td><td>preserved library</td></tr><tr><td>B01 Real World Health Care Data Analysis (registry B01)</td><td>bias taxonomy in observational health data</td><td>Metadata verified</td></tr><tr><td>B03 Causal Inference for Data Science (registry B03)</td><td>confounding as the causal-graph problem</td><td>Metadata verified</td></tr></tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: original ARES teaching material</span><span>Reviewed 2026-12-17</span></p>
+  </section>
+</article>
+</main>
+<footer class="site-foot wrap"><p>CM-02 · Epidemiology · AI Research Universe · module record: <code>research_academy/clinical/modules/modules.json</code></p></footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "c", "q2": "b", "q3": "a", "q4": "d"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) { fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first."; return; }
+    var passed = window.ARESProgress.setScore("cm-02", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed." : "not yet passed (3/4 needed); reread the section the missed question came from.");
+  });
+
+  // the experiment
+  document.getElementById("run-cm-02").addEventListener("click", function () {
+  var seed = parseInt(document.getElementById("seed-cm-02").value, 10) || 1;
+  var sel = document.getElementById("sel-b").checked;
+  var mis = document.getElementById("mis-b").checked;
+  var conf = document.getElementById("conf-b").checked;
+  var mod = document.getElementById("mod-b").checked;
+  var rng = window.ARESLabs.mulberry32(seed);
+  var n = 3000, E = [], Y = [], Z = [], S = [], strata = [];
+  for (var i = 0; i < n; i++) {
+    var z = rng() < 0.5 ? 1 : 0;
+    var e0 = rng() < (conf ? (z ? 0.75 : 0.25) : 0.5) ? 1 : 0;
+    var str = rng() < 0.6 ? 1 : 0;
+    var eff = mod ? (str === 1 ? 0.8 : 0.2) : 0.5;
+    var y = eff * e0 + (conf ? 0.6 * z : 0) + window.ARESLabs.normalPair(rng)[0] * 0.8;
+    // selection: controls enter only if not too unhealthy
+    var keep = e0 === 1 ? true : (sel ? (y > 0.2 ? rng() < 0.4 : true) : true);
+    E.push(e0); Y.push(y); Z.push(z); S.push(keep ? 1 : 0); strata.push(str);
+  }
+  var aE = [], aY = [], aZ = [], aS = [];
+  for (var i2 = 0; i2 < n; i2++) { if (S[i2]) { aE.push(E[i2]); aY.push(Y[i2]); aZ.push(Z[i2]); aS.push(strata[i2]); } }
+  var mE = [];
+  for (var i3 = 0; i3 < aE.length; i3++) { mE.push(mis && rng() < 0.2 ? 1 - aE[i3] : aE[i3]); }
+  function diff(evs, yvs) {
+    var m1 = 0, n1 = 0, m0 = 0, n0 = 0;
+    for (var q = 0; q < yvs.length; q++) { if (evs[q] === 1) { m1 += yvs[q]; n1++; } else { m0 += yvs[q]; n0++; } }
+    return m1 / n1 - m0 / n0;
+  }
+  var naive = diff(mE, aY);
+  var adj = conf ? (function () {
+    // adjust Z: mean-diff within strata, weighted
+    var s1 = [], s1y = [], s0 = [], s0y = [];
+    for (var q2 = 0; q2 < aY.length; q2++) { if (aZ[q2] === 1) { s1.push(mE[q2]); s1y.push(aY[q2]); } else { s0.push(mE[q2]); s0y.push(aY[q2]); } }
+    var w1 = s1y.length / aY.length, w0 = s0y.length / aY.length;
+    return diff(s1, s1y) * w1 + diff(s0, s0y) * w0;
+  })() : null;
+  var strat1 = null, strat0 = null;
+  if (mod) {
+    var g1e = [], g1y = [], g0e = [], g0y = [];
+    for (var q3 = 0; q3 < aY.length; q3++) { if (aS[q3] === 1) { g1e.push(mE[q3]); g1y.push(aY[q3]); } else { g0e.push(mE[q3]); g0y.push(aY[q3]); } }
+    strat1 = diff(g1e, g1y); strat0 = diff(g0e, g0y);
+  }
+  var rows = [
+    ["Estimate (observed)", naive.toFixed(3), mod ? "averages over genuine 0.8/0.2 truths" : "truth 0.50"],
+    ["Z-adjusted (if confounding)", adj ? adj.toFixed(3) : "n/a", conf ? "closes the backdoor" : "no confounding toggled"],
+    ["Stratum 1 / 0 (if modification)", strat1 !== null ? strat1.toFixed(3) + " / " + strat0.toFixed(3) : "n/a", mod ? "the two truths the pooled number hides" : "no modification toggled"],
+    ["Sample kept", aY.length + "/" + n, sel ? "selection removed controls" : "no selection"]
+  ];
+  var tb = document.querySelector("#out-cm-02 tbody"); tb.innerHTML = "";
+  rows.forEach(function (r) { var tr = document.createElement("tr"); tr.innerHTML = "<td>" + r[0] + "</td><td><b>" + r[1] + "</b></td><td>" + r[2] + "</td>"; tb.appendChild(tr); });
+  var fb = document.getElementById("fb-cm-02");
+  fb.dataset.kind = "ok";
+  fb.textContent = "One world, four corruptions, four different numbers. Selection moves the estimate by changing WHO is counted; misclassification attenuates toward the null (non-differential); confounding is closed by adjustment; modification is not closed by anything — its two stratum truths are the finding. Toggle confounding + modification together and watch the adjusted pooled number still hide 0.8/0.2: that is why lesson 73's checklist has four entries, not three.";
+});
+})();
+</script>
+</body>
+</html>

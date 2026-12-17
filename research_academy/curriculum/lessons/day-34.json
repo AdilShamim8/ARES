@@ -1,0 +1,144 @@
+{
+  "day": 34,
+  "id": "day-34",
+  "title": "Peer review ethics: reviewing others",
+  "group": "publish-revise",
+  "group_name": "Publish and Revise",
+  "difficulty": "beginner",
+  "duration_minutes": 40,
+  "objective": "review as a responsibility: the report you would want to receive",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-33"
+  ],
+  "next_title": "Post-publication: corrections, retractions, and the record",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "You will spend far more of your career receiving reviews than writing papers — and eventually writing them. Reviewing well is the field's quality infrastructure: it is also where you learn fastest (reading hostilely is the highest-resolution reading there is). The ethics are sharp: confidentiality, conflicts of interest, and the line between critique and sabotage — the same integrity discipline, now on the reviewer's side of the table."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 32 (the system you are joining); Day 15 (the evidence-chain eye you will apply)."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The report's honest structure — the one you would want to receive:",
+        {
+          "ul": [
+            "Summary first: what the paper claims, in your words — proves you read it; the author learns whether their argument lands.",
+            "Major points: validity questions, ordered by severity — each tied to a specific location, each actionable.",
+            "Minor points: line-level fixes, batched at the end.",
+            "The recommendation is written for the editor, separately — the report's content is for the author; the two documents have different jobs."
+          ]
+        },
+        "Ethics mechanics: decline on conflicts (the Day-6 discipline applied outward), maintain confidentiality (unpublished work is not yours to use or share), review the paper that was submitted — not the paper you wish had been written, and never the author you wish had written it."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "A good report's first paragraph on a hypothetical submission: 'This paper claims X, tested by design Y, finding Z with uncertainty W. The central question is whether W supports the claim as stated.' Then major points: '1. The frame (Methods p. 9) appears to exclude [population] — this bounds the claims; 2. The instrument's criterion evidence (p. 12) is cited but not described — the reader cannot weigh it…' — each tied to location, each actionable. What the report does NOT contain: your counter-research program, your identity opinion of the authors, or your unrelated standards. Review the submitted paper."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "A harsh report proves rigor. Severity and validity are independent — Day 32 showed tone is mostly noise; your severity budget should go to location-tied validity questions.",
+        "Reviews are anonymous, so anything goes. The editor knows reviewer identities; anonymity moderates tone, it does not license it — and open review (Day 9) is ending the cover entirely.",
+        "You must be an expert to review. You must be competent to review the design and statistics you see; expertise-in-formation reviewers are how the pipeline renews — and the report above is writable by a careful beginner."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · write a real report skeleton",
+      "body": "Take any published paper (from your Day-11 corpus): write the summary-first report — claims in your words, two major points tied to locations, three minor points, and a separately-written one-line recommendation with its reasoning. The report skeleton is the deliverable — the mentorship shelf's review perspectives are the reference."
+    }
+  ],
+  "assessment": {
+    "criterion": "review ethics and structure, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "d",
+      "a",
+      "c"
+    ],
+    "questions": [
+      {
+        "q": "A report's first paragraph should…",
+        "opts": [
+          "state the paper's claims in the reviewer's words",
+          "list errors",
+          "recommend rejection",
+          "summarize the field"
+        ]
+      },
+      {
+        "q": "The report's content is written for…",
+        "opts": [
+          "the publisher",
+          "the author — the recommendation separately serves the editor",
+          "the public",
+          "the funder"
+        ]
+      },
+      {
+        "q": "Reviewing the paper 'you wish had been written' is…",
+        "opts": [
+          "thorough",
+          "an ethics failure — review the submitted paper",
+          "required for rigor",
+          "the editor's job"
+        ]
+      },
+      {
+        "q": "Confidentiality of unpublished work means…",
+        "opts": [
+          "citation allowed",
+          "not using or sharing it — it is not yours",
+          "sharing with co-authors is fine",
+          "discussing anonymously is fine"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "a real report skeleton",
+    "desc": "Summary-first report on a published paper, with located major and minor points and a separate recommendation.",
+    "prompt": "review report",
+    "feeds": "Day 35 handles what happens after publication."
+  },
+  "skills": [
+    {
+      "path": "skills/06_quality_fortress/SKILL.md",
+      "name": "Quality Fortress",
+      "use": "the 11-dimension audit is the reviewer's instrument"
+    },
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "use": "conflict and confidentiality discipline"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/06_quality_fortress/SKILL.md",
+      "name": "Quality Fortress",
+      "role": "conference-grade review discipline",
+      "type": "ARES skill"
+    },
+    {
+      "path": "research_paper_writing/05_MENTORSHIP/README.md",
+      "name": "Mentorship shelf",
+      "role": "reviewing perspectives",
+      "type": "Library shelf"
+    }
+  ]
+}

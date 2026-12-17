@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 16 · Turning literature into research questions — Research Academy</title>
+<meta name="description" content="Day 16 of the Research Academy (Literature and Questions): test an empty matrix cell for gap-worthiness before claiming it">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-16.html" aria-current="page">Day 16</a>
+      <a href="day-17.html">Day 17 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a> › Literature and Questions › Day 16</p>
+
+<article class="lesson" data-progress-lesson="day-16">
+  <div class="lesson-head">
+    <span class="day-tag">Day 16 · Literature and Questions · ~45 min · Beginner</span>
+    <h1>Turning literature into research questions</h1>
+    <p class="meta-row"><span><b>Objective:</b> test an empty matrix cell for gap-worthiness before claiming it.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-16','studied',!ARESProgress.get().lessons['day-16']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>Day 14's empty cells are candidates, not gaps. This day is the test: an empty cell becomes a gap only when (a) the question matters to someone, (b) it is answerable with means that exist, and (c) nobody has answered it — all three verified, not assumed. The difference between these two states is the difference between a contribution and a dead project.</p>
+  </section>
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>Days 11–15 (the whole Find and Read group) — the matrix and its grades are the input.</p>
+  </section>
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>The gap test, one question per leg:</p>
+    <ul><li>Matters: who changes what they do if the answer arrives? Name them. 'Everyone interested in X' is nobody.</li><li>Answerable: what evidence would settle it, and can you plausibly collect that evidence? (Day 1's evidence-criterion discipline, applied forward)</li><li>Open: has anyone answered it — searched how? Your Day-11 audit trail, pointed at the cell, is the proof of openness.</li></ul>
+    <p>An empty cell can fail any leg: impossible (no measure exists for it), pointless (nobody would act on it), or already-filled (the answer exists in an adjacent literature you have not searched — the most common failure). The gap narrative you will later write is exactly these three legs, in order.</p>
+  </section>
+  <section aria-labelledby="worked">
+    <h2 id="worked">Worked example (hypothetical, labeled as such)</h2>
+    <p>The survey-contamination cell, tested: matters — panel researchers and survey methodologists would change screening practice (nameable: they publish screening guidelines); answerable — a paired design on panel data with labeled AI-generated responses is feasible (Day 3's methods; the paired-comparison logic Day 24 extends); open — the Day-11 search trail shows zero direct studies, one adjacent (detection benchmarks — different question). It passes all three legs: a gap. The 'replication' cell from Day 14, tested: matters is weak (the original authors only), answerable yes, open yes — a methodological hole, not a contribution-shaped gap. Same test, different verdicts.</p>
+  </section>
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <p>Empty = novel. Novelty is what remains after the three legs pass; emptiness is just the starting signal.</p>
+    <p>A gap narrative is rhetoric. It is a verification claim — each leg cites the search that backs it, which is why Day 11's audit trail mattered.</p>
+    <p>Nobody has written about it = gap. 'About it' and 'answering it' differ; adjacent literatures frequently answer by implication.</p>
+  </section>
+  <section aria-labelledby="practice">
+    <h2 id="practice">Hands-on · test two cells</h2>
+    <p>Take your two most promising empty cells from Day 14. For each, write the three legs: the nameable who-changes-what, the evidence that would settle it, and the openness proof (which search, what coverage). Verdict: gap or not — with the failing leg named. Two tested verdicts are the deliverable.</p>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: gap-test logic, 3 of 4.</p>
+      <fieldset class="q"><legend>1. An empty matrix cell becomes a research gap only when…</legend>
+        <label><input type="radio" name="q1" value="a"> it looks interesting</label>
+        <label><input type="radio" name="q1" value="b"> it passes matters/answerable/open — all three, verified</label>
+        <label><input type="radio" name="q1" value="c"> no one has heard of it</label>
+        <label><input type="radio" name="q1" value="d"> a reviewer suggests it</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. The matters leg requires…</legend>
+        <label><input type="radio" name="q2" value="a"> a large literature</label>
+        <label><input type="radio" name="q2" value="b"> a nameable someone who changes what they do</label>
+        <label><input type="radio" name="q2" value="c"> funding availability</label>
+        <label><input type="radio" name="q2" value="d"> a theoretical framework</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. The most common gap-test failure is…</legend>
+        <label><input type="radio" name="q3" value="a"> impossibility of measurement</label>
+        <label><input type="radio" name="q3" value="b"> pointlessness</label>
+        <label><input type="radio" name="q3" value="c"> already answered in an adjacent literature</label>
+        <label><input type="radio" name="q3" value="d"> too small a cell</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. The openness leg is backed by…</legend>
+        <label><input type="radio" name="q4" value="a"> your confidence</label>
+        <label><input type="radio" name="q4" value="b"> the Day-11 search audit trail pointed at the cell</label>
+        <label><input type="radio" name="q4" value="c"> the matrix itself</label>
+        <label><input type="radio" name="q4" value="d"> peer opinion</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 16 · two tested gap verdicts</h2>
+    <p>For each cell: the three legs in one sentence each, the verdict, and the failing/named leg.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — two gap verdicts</label>
+      <textarea class="dlv" id="dlv-input" rows="5"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>Use it to…</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../skills/01_ideation/SKILL.md">Ideation Engine</a></td><td>the gap typology and novelty scoring — the production form of this day's test</td></tr>
+      <tr><td><a href="../../skills/02_literature_command/SKILL.md">Literature Command</a></td><td>the openness verification</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../skills/01_ideation/SKILL.md">Ideation Engine</a></td><td>gap typology</td><td>ARES skill</td></tr>
+      <tr><td><a href="../../evaluators/NOVELTY_SCORE_RUBRIC.md">Novelty rubric</a></td><td>gate >= 70 for gap claims</td><td>ARES evaluator</td></tr>
+      <tr><td>Lesson content basis</td><td>Mission §8 (Literature and Questions group spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-16</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-15.html">← Day 15</a>
+    <a class="btn btn-primary" href="day-17.html">Next: Day 17 — What makes a question researchable →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 16 · Literature and Questions · AI Research Universe · <a href="../../research_academy/curriculum/lessons/day-16.json">lesson record</a></p>
+</footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "c", "q2": "a", "q3": "d", "q4": "b"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) {
+      fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first.";
+      return;
+    }
+    var passed = window.ARESProgress.setScore("day-16", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed. The mastery chip above is now live." : "not yet passed (3/4 needed). Reread the section the missed question came from and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-16", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Deliverable saved on this device. Day 17 shapes the surviving gap into a researchable question." : "Nothing to save yet — write the deliverable first.";
+  });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var d = window.ARESProgress.get();
+    var rec = d.lessons["day-16"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

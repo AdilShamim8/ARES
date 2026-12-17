@@ -11,3 +11,14 @@ When comparing a generic to its originator, describe the bioequivalence basis ra
 - [GDUFA III](https://www.fda.gov/industry/generic-drug-user-fee-amendments/gdufa-iii)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What does GDUFA cover?
+2. Why do generics papers cite it?
+
+**Mini-exercise:** Write the generics-paper user-fee sentence.
+
+**Mastery criterion:** You can name GDUFA's scope.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

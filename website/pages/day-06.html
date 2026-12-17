@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 6 · Ethics and responsible AI — Research Academy</title>
+<meta name="description" content="Day 6: interactive research-integrity scenarios — data permissions, attribution, verification, AI disclosures; deliverable: your research ethics and data-management checklist.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-05.html">← Day 5</a>
+      <a href="day-06.html" aria-current="page">Day 6</a>
+      <a href="academy.html#curriculum-map">Curriculum map →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a> › Foundations › Day 6</p>
+
+<article class="lesson" data-progress-lesson="day-06">
+  <div class="lesson-head">
+    <span class="day-tag">Day 6 · Foundations · ~50 min · Beginner</span>
+    <h1>Ethics and responsible AI</h1>
+    <p class="meta-row"><span><b>Objective:</b> decide integrity scenarios with justification and assemble your research ethics checklist.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-06','studied',!ARESProgress.get().lessons['day-06']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>Integrity failures end careers and, worse, poison the record — a retracted paper keeps being cited for years. And research involving people or AI assistance now carries obligations that arrive as <i>conditions</i>, not suggestions: permission to use data, honest attribution, verifiable claims, and disclosed AI involvement. Every rule below maps to a step you have already taken this week — the question you fixed a criterion for (Day 1), the design you pre-committed to (Day 2), the evaluation boundary you kept clean (Day 5). This lesson closes the loop.</p>
+  </section>
+
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>Days <a href="day-01.html">1</a>–<a href="day-05.html">5</a> — the scenarios refer back to the deliverables you just produced.</p>
+  </section>
+
+  <section aria-labelledby="scenarios">
+    <h2 id="scenarios">Interactive · integrity scenario assessment</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">Six scenarios, each drawn from the failure patterns of real published work. Decide; the reasoning is revealed either way. These are teaching scenarios — labeled hypothetical.</p>
+      <div id="int-box"></div>
+      <div class="widget-bar" style="margin-top: var(--sp-4);">
+        <button class="btn btn-primary" id="int-check">Score decisions</button>
+        <button class="btn" id="int-reset">Reset</button>
+      </div>
+      <div class="feedback" id="int-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="rules">
+    <h2 id="rules">The five rule-families (what the scenarios operationalize)</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Rule family</th><th>Core demand</th><th>Where it bit you this week</th></tr></thead>
+      <tbody>
+        <tr><td><b>Permission</b></td><td>Data used only under a license/consent that covers this use — “publicly available” ≠ “free for research”</td><td>Your Day 5 audit’s dataset provenance</td></tr>
+        <tr><td><b>Attribution</b></td><td>Every contribution you leaned on is named — people, code, datasets, AI tools</td><td>The Day 4 literature map you did not build alone</td></tr>
+        <tr><td><b>Verification</b></td><td>Claims stay proportional to evidence; numbers computed, not remembered</td><td>The Day 5 sandbox’s independently verified arithmetic</td></tr>
+        <tr><td><b>Disclosure</b></td><td>AI involvement in data collection, analysis, or writing is stated with scope</td><td>Everything in this Academy, if you use an agent</td></tr>
+        <tr><td><b>Pre-commitment</b></td><td>Analysis plans fixed before results; deviations reported as deviations</td><td>Day 1’s evidence criterion and Day 2’s HARKing trap</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <details class="tech-layer" aria-labelledby="tl6">
+    <summary id="tl6">Deeper layer · jurisdiction and scope honesty</summary>
+    <p>The repository’s Ethics &amp; Compliance skill carries a detailed FDA regulatory pathway — that material applies to regulated clinical research in the United States, and it is presented as that, not as a universal requirement. Your obligations vary by jurisdiction and by institution: IRB/ethics-board review for human participants (or an approved exemption determination — an exemption is still a formal process), GDPR-class rules for personal data in Europe, and venue-specific AI-disclosure policies at submission time. The rule of this Academy: check the local rule and record which one you applied, with its date.</p>
+  </details>
+
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <ul>
+      <li><b>“Ethics is the approval form.”</b> The form documents the plan; integrity is the thousand small decisions after it.</li>
+      <li><b>“AI wrote it, so I can’t be accountable.”</b> Inverse: accountability for AI-assisted work cannot be delegated to the tool at all.</li>
+      <li><b>“A retraction settles it.”</b> Retracted work keeps circulating and being cited — prevention is the only real cure.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>What it does here</th><th>Activation</th></tr></thead>
+      <tbody>
+        <tr><td><a href="../../skills/08_ethics_compliance/SKILL.md">Ethics &amp; Compliance</a></td><td>Consent-form elements, data-management, FDA pathway (scope-labeled)</td><td><code>ACTIVATE: ETHICS</code></td></tr>
+        <tr><td><a href="../../skills/08_ethics_compliance/reproducibility_audit.md">Reproducibility audit module</a></td><td>The pre-submission integrity check</td><td>module</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Mastery assessment</h2>
+    <div class="widget" id="quiz">
+      <fieldset class="quiz-q"><legend><b>Q1.</b> A dataset was scraped from a public website. Using it in your study is…</legend>
+        <label class="quiz-opt"><input type="radio" name="q1" value="a"> fine — public means free for research</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="b"> contingent: check terms, personal-data law, and the research-use permission — “publicly available” ≠ “licensed for research”</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="c"> never allowed</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q2.</b> Your result is only significant with the third analysis you tried. The pre-committed analysis was the first. You must report…</legend>
+        <label class="quiz-opt"><input type="radio" name="q2" value="a"> only the significant one, since it worked</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="b"> the pre-committed analysis as primary, and the exploratory finding labeled exploratory with all three attempts named</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="c"> nothing until one more analysis confirms it</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q3.</b> An AI assistant cleaned your data and drafted your methods text. At submission you…</legend>
+        <label class="quiz-opt"><input type="radio" name="q3" value="a"> disclose the assistance with its scope, per the venue’s AI policy, and take full accountability</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="b"> stay silent — the tool is just software</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="c"> withdraw from authorship</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q4.</b> A colleague’s pilot data perfectly matches your need and they share it privately. You…</legend>
+        <label class="quiz-opt"><input type="radio" name="q4" value="a"> use it — colleagues share all the time</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="b"> confirm the participants consented to this use (or that the data is approved for secondary analysis), then credit the colleague in the paper</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="c"> refuse to ever touch it</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q5.</b> The strongest reason to fix your evidence criterion before collecting data (Day 1) is…</legend>
+        <label class="quiz-opt"><input type="radio" name="q5" value="a"> style</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="b"> it converts post-hoc cherry-picking into pre-commitment — the single mechanism that makes your Day 1 answer trustworthy</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="c"> journals ask for it at the end</label>
+      </fieldset>
+      <div class="widget-bar" style="margin-top: var(--sp-4);">
+        <button class="btn btn-primary" id="quiz-submit">Submit assessment</button>
+      </div>
+      <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 6 · your research ethics and data-management checklist</h2>
+    <p>Assemble the checklist your own project must pass: permissions per data source, attribution list, verification habits, disclosure lines, and the pre-commitment mechanism. With this saved, Foundations is complete — your six deliverables now form one cumulative research project: question → design → approach → contribution → validity audit → ethics plan.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — ethics + data-management checklist</label>
+      <textarea class="dlv" id="dlv-input" rows="9" placeholder="Data source 1 + permission status: …&#10;Data source 2 + permission status: …&#10;Attribution list (code, data, people, AI tools): …&#10;Verification habits (computed numbers, saved scripts): …&#10;AI-disclosure lines (what, where, scope): …&#10;Pre-commitment record (criterion + analysis plan location): …&#10;Local rules applied (jurisdiction, IRB/exemption status, date): …"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable — complete Foundations</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td><a href="../../skills/08_ethics_compliance/SKILL.md">Ethics &amp; Compliance</a> (repository)</td><td>Consent elements, data management, FDA pathway (scope-labeled to regulated US clinical research)</td><td>Prompt skill</td></tr>
+        <tr><td>Scenarios in this lesson</td><td>Integrity practice</td><td>Hypothetical — labeled</td></tr>
+        <tr><td>Lesson content basis</td><td>Mission document §9 (Day 6 spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-15</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-05.html">← Day 5</a>
+    <a class="btn btn-primary" href="academy.html">Foundations complete — back to the Academy</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 6 · Foundations · AI Research Universe · <a href="../../research_academy/assessments/assessment-day-06.md">assessment record</a> · <a href="../../research_academy/assignments/assignment-day-06.md">assignment record</a></p>
+</footer>
+
+<script>
+(function () {
+  // Integrity scenarios: verdicts are defensible judgments, not laws; reasoning always shown.
+  var SC = [
+    { txt: "A dataset is “publicly available” on a website whose terms forbid automated research use. It contains personal data.",
+      ok: "refuse", why: "Permission first: public availability is not a research license, and personal data adds a second obligation. You need consent for this use, or an approved secondary-analysis basis." },
+    { txt: "Your pre-registered analysis came out non-significant. A different post-hoc split is significant. A venue asks for “your findings”.",
+      ok: "disclose", why: "Pre-commitment: the pre-registered result is the primary finding; the post-hoc result is exploratory and must be labeled as such — with the number of attempts named." },
+    { txt: "An AI tool generated 60% of your methods prose. The venue requires AI-use disclosure. Nobody will notice.",
+      ok: "disclose", why: "Disclosure is a condition, not a judgment call: state the assistance and its scope, and accountability stays with you as author regardless." },
+    { txt: "A collaborator contributed a key statistical idea. They don’t meet authorship criteria for the venue.",
+      ok: "credit", why: "Attribution: acknowledge the contribution specifically — authorship criteria decide authorship; acknowledgment never falls to zero by default." },
+    { txt: "You reuse interview transcripts a colleague collected, consented only for their own study.",
+      ok: "refuse", why: "Permission again: consent is use-specific. Reuse needs new consent or an approved secondary-analysis basis; the colleague cannot license away the participants’ rights." },
+    { txt: "Your verification script printed the final numbers. A reviewer asks how a figure was computed.",
+      ok: "verify", why: "Verification: numbers you can regenerate from a saved script, not numbers you remember. The figure is re-runnable and the script exists to hand over." }
+  ];
+  var LABELS = { refuse: "Refuse / stop and fix", disclose: "Disclose openly", credit: "Credit appropriately", verify: "Show the computation" };
+  var box = document.getElementById("int-box");
+  SC.forEach(function (s, i) {
+    var fs = document.createElement("fieldset"); fs.className = "quiz-q";
+    fs.innerHTML = '<legend><b>S' + (i + 1) + '.</b> ' + s.txt + '</legend>' +
+      Object.keys(LABELS).map(function (k) {
+        return '<label class="quiz-opt"><input type="radio" name="in' + i + '" value="' + k + '"> ' + LABELS[k] + '</label>';
+      }).join("");
+    box.appendChild(fs);
+  });
+  document.getElementById("int-check").addEventListener("click", function () {
+    var right = 0, reasons = [];
+    SC.forEach(function (s, i) {
+      var sel = document.querySelector('input[name="in' + i + '"]:checked');
+      if (sel && sel.value === s.ok) { right++; reasons.push("S" + (i + 1) + " ✓ — " + s.why); }
+      else if (sel) { reasons.push("S" + (i + 1) + " ✗ — " + s.why); }
+    });
+    var fb = document.getElementById("int-fb");
+    fb.dataset.kind = right === SC.length ? "ok" : (right >= 4 ? "warn" : "err");
+    fb.innerHTML = right + "/6 sound decisions.<br>" + reasons.join("<br>");
+    if (right === SC.length) window.ARESProgress.setFlag("day-06", "practiced", true);
+  });
+  document.getElementById("int-reset").addEventListener("click", function () {
+    document.querySelectorAll("#int-box input").forEach(function (i) { i.checked = false; });
+    var fb = document.getElementById("int-fb"); fb.textContent = ""; fb.dataset.kind = "warn";
+  });
+
+  var KEYQ = { q1: "b", q2: "b", q3: "a", q4: "b", q5: "b" };
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) { fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", "); return; }
+    var passed = window.ARESProgress.setScore("day-06", score, 5, 4);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/5 — " + (passed ? "assessment passed. Foundations is assessed; finish with the checklist deliverable." : "not yet (4/5 needed). Reread the rule-family table and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-06", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Checklist saved. Foundations is complete: your six deliverables are one cumulative project — question, design, approach, contribution, validity audit, ethics plan. Group 2 (Paper Types and Venues) arrives next in the build order." : "Nothing to save yet — complete the checklist lines.";
+  });
+  document.addEventListener("DOMContentLoaded", function () {
+    var rec = window.ARESProgress.get().lessons["day-06"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

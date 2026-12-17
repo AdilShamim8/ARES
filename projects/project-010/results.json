@@ -1,0 +1,29 @@
+{
+  "project": "P-010 \u2014 missing clinical data",
+  "declared_design": {
+    "world": "synthetic study (labeled educational): n=2000, truth 0.50, covariate X affects Y; 30% missingness by chosen mechanism",
+    "grid": "mechanism (MCAR/MAR/MNAR) x treatment (complete-case / mean / regression-imputation) \u2014 9 corners"
+  },
+  "executed_results": {
+    "corners": {
+      "mcar_cc": 0.523,
+      "mcar_mean": 0.359,
+      "mcar_reg": 0.525,
+      "mar_cc": 0.514,
+      "mar_mean": 0.387,
+      "mar_reg": 0.541,
+      "mnar_cc": 0.369,
+      "mnar_mean": 0.25,
+      "mnar_reg": 0.385
+    },
+    "truth": 0.5
+  },
+  "interpretation": "The grid IS the missingness table: mechanism rows, treatment columns, truth 0.50. MAR rows recover under regression imputation; MNAR rows stay biased under every observed-data treatment \u2014 the honest boundary; mean-imputation is uniformly worst (it corrupts the imputed arm's distribution).",
+  "limitations": [
+    "single covariate; linear world",
+    "30% rate (the mechanism, not the rate, is the variable)",
+    "educational synthetic data"
+  ],
+  "reproduction": "python3 scripts/run_p010.py; seed 1010",
+  "recorded": "2026-12-17"
+}

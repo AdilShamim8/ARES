@@ -12,3 +12,14 @@ The course's episodes 4-6 (disease frequency, descriptive and analytical designs
 - [Introduction to health research](https://www.youtube.com/watch?v=ZTu8OHlpJw0)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What does NPTEL's biomedical-research course cover?
+2. Why is a second institution's version useful?
+
+**Mini-exercise:** Write the comparative note on two course versions you could take.
+
+**Mastery criterion:** You can compare course versions critically.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

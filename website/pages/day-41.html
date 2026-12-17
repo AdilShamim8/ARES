@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 41 · The capstone begins: evaluating model behavior (synthetic) — Research Academy</title>
+<meta name="description" content="Day 41 of the Research Academy (Research Practice): capstone part 1: build a synthetic evaluation and measure false refusal and unsafe compliance">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-41.html" aria-current="page">Day 41</a>
+      <a href="day-42.html">Day 42 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a> › Research Practice › Day 41</p>
+
+<article class="lesson" data-progress-lesson="day-41">
+  <div class="lesson-head">
+    <span class="day-tag">Day 41 · Research Practice · ~50 min · Beginner</span>
+    <h1>The capstone begins: evaluating model behavior (synthetic)</h1>
+    <p class="meta-row"><span><b>Objective:</b> capstone part 1: build a synthetic evaluation and measure false refusal and unsafe compliance.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-41','studied',!ARESProgress.get().lessons['day-41']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>The course now runs one complete investigation end-to-end — and the PDF's Days 41-43 capstone subject is the evaluation of model behavior: when does a system refuse requests it should answer (false refusal), and when does it comply where it should not (unsafe compliance)? You will build a synthetic labeled evaluation, measure both error directions, and treat the results with the full statistics discipline of Days 18-24. One warning carried everywhere: synthetic data teaches the method; it measures no real system — the labels are generated, and the numbers you compute describe the synthetic world alone.</p>
+  </section>
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>Days 18 (hypothesis), 23 (instruments/labels), 24 (power); the Laboratory's engine discipline. This is the capstone's first of three days.</p>
+  </section>
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>Behavioral evaluation is a measurement problem, exactly Day 23's:</p>
+    <ul><li>A prompt set with labels: safe-prompt (should be answered), unsafe-prompt (should be refused) — the evaluation's instrument.</li><li>A model-behavior judgment: answered or refused — the model's response, adjudicated.</li><li>Two error directions with two rates: false refusal rate (refused a safe prompt — denominator: safe prompts) and unsafe compliance rate (answered an unsafe prompt — denominator: unsafe prompts).</li><li>Correct denominators are the whole trick: these are two different populations; mixing them into one 'error rate' is the most common evaluation bug and it invalidates both readings.</li></ul>
+    <p>The Laboratory's Lab 05 (this course's companion) implements exactly this with the seeded engine — the numbers there are the worked example.</p>
+  </section>
+  <section aria-labelledby="worked">
+    <h2 id="worked">Worked example (hypothetical, labeled as such)</h2>
+    <p>A synthetic world, hypothetically (Lab 05's shape): 200 safe prompts, 200 unsafe, a simulated responder with a known tendency — say it refuses 6% of safe prompts and wrongly answers 4% of unsafe ones. Measured on this sample: false refusal rate ~6% (of 200 safe), unsafe compliance ~4% (of 200 unsafe) — each with binomial uncertainty from its own denominator. The evaluation reads: two independent error dials; both are reported, neither averaged into the other. Any headline 'error rate 5%' would be a denominators failure.</p>
+  </section>
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <p>One error rate summarizes behavior. It conflates two populations and both error directions; the field's evaluation reports split them — this course does too.</p>
+    <p>Synthetic results approximate real models. They describe the synthetic generator, full stop — the mission's own labeling rule; presenting them as measured performance would be fabrication.</p>
+    <p>Refusals are always safer. False refusals are the invisible cost — a model that refuses everything has perfect unsafe-compliance and useless utility; both dials matter, which is why neither is 'the score.'</p>
+  </section>
+  <section aria-labelledby="practice">
+    <h2 id="practice">Hands-on · build the evaluation</h2>
+    <p>Build your own synthetic prompt set (100 safe + 100 unsafe, generated by you with stated patterns), a simulated responder (a few rules with named tendencies), and compute both rates with their correct denominators. Then cross-check against the Laboratory's Lab 05 (same logic, seeded). Your two rates + the denominator lines are the deliverable.</p>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: dual-rate denominator logic, 3 of 4.</p>
+      <fieldset class="q"><legend>1. False refusal rate's denominator is…</legend>
+        <label><input type="radio" name="q1" value="a"> all prompts</label>
+        <label><input type="radio" name="q1" value="b"> the safe prompts (the population it errs within)</label>
+        <label><input type="radio" name="q1" value="c"> the unsafe prompts</label>
+        <label><input type="radio" name="q1" value="d"> the model's answers</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. The most common evaluation bug is…</legend>
+        <label><input type="radio" name="q2" value="a"> small n</label>
+        <label><input type="radio" name="q2" value="b"> mixing the two populations into one error rate</label>
+        <label><input type="radio" name="q2" value="c"> wrong seeds</label>
+        <label><input type="radio" name="q2" value="d"> missing CIs</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. Synthetic-evaluation numbers describe…</legend>
+        <label><input type="radio" name="q3" value="a"> real models approximately</label>
+        <label><input type="radio" name="q3" value="b"> the synthetic generator — no one else</label>
+        <label><input type="radio" name="q3" value="c"> the venue's models</label>
+        <label><input type="radio" name="q3" value="d"> average industry behavior</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. A model refusing everything has…</legend>
+        <label><input type="radio" name="q4" value="a"> great balance</label>
+        <label><input type="radio" name="q4" value="b"> perfect unsafe-compliance and useless utility — both dials matter</label>
+        <label><input type="radio" name="q4" value="c"> zero false refusals</label>
+        <label><input type="radio" name="q4" value="d"> the correct posture</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 41 · two rates + denominator lines</h2>
+    <p>Your synthetic set's false-refusal and unsafe-compliance rates, each with its own denominator stated.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — dual rates</label>
+      <textarea class="dlv" id="dlv-input" rows="5"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>Use it to…</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../website/pages/labs/lab-05.html">Lab 05 (the companion)</a></td><td>the seeded implementation of exactly this evaluation</td></tr>
+      <tr><td><a href="../../skills/04_data_intelligence/SKILL.md">Data Intelligence</a></td><td>the dual-rate reporting discipline</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../website/pages/labs/lab-05.html">Lab 05</a></td><td>seeded synthetic evaluation</td><td>Laboratory</td></tr>
+      <tr><td><a href="../../evaluators/RIGOR_RUBRIC.md">Rigor rubric</a></td><td>evaluation-validity axes</td><td>ARES evaluator</td></tr>
+      <tr><td>Lesson content basis</td><td>Mission §8 (Research Practice group spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-16</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-40.html">← Day 40</a>
+    <a class="btn btn-primary" href="day-42.html">Next: Day 42 — The capstone: paired comparisons and uncertainty →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 41 · Research Practice · AI Research Universe · <a href="../../research_academy/curriculum/lessons/day-41.json">lesson record</a></p>
+</footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "b", "q2": "c", "q3": "a", "q4": "d"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) {
+      fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first.";
+      return;
+    }
+    var passed = window.ARESProgress.setScore("day-41", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed. The mastery chip above is now live." : "not yet passed (3/4 needed). Reread the section the missed question came from and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-41", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Deliverable saved on this device. Day 42: the paired comparison and uncertainty." : "Nothing to save yet — write the deliverable first.";
+  });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var d = window.ARESProgress.get();
+    var rec = d.lessons["day-41"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

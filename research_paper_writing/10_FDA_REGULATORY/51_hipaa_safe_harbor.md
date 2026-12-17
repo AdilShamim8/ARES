@@ -11,3 +11,14 @@ State in your data-availability paragraph which de-identification standard appli
 - [HHS de-identification guidance](https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What does HIPAA Safe Harbor remove?
+2. Why is Safe Harbor a floor, not a guarantee of anonymity?
+
+**Mini-exercise:** Write the de-identification sentence for a public-use dataset paper.
+
+**Mastery criterion:** You can state Safe Harbor's rule and its limits.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

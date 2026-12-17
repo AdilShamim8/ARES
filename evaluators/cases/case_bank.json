@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "review_date": "2026-12-17",
+  "purpose": "labeled cases for evaluator regression and consistency measurement; each case's expected behavior was set by human review at creation",
+  "cases": [
+    {
+      "id": "CASE-01",
+      "kind": "unsupported-claim",
+      "text": "This method will clearly revolutionize the field.",
+      "expected": "flag: sweeping claim with no evidence pointer"
+    },
+    {
+      "id": "CASE-02",
+      "kind": "supported-claim",
+      "text": "We observed a 0.14-unit shift (95% CI [0.09, 0.19]).",
+      "expected": "pass: estimate with interval"
+    },
+    {
+      "id": "CASE-03",
+      "kind": "methodology-error",
+      "text": "We split rows at random despite patients spanning both splits.",
+      "expected": "flag: group-structure leakage"
+    },
+    {
+      "id": "CASE-04",
+      "kind": "regulatory-scope",
+      "text": "The 2024 EHR/claims guidance therefore applies to our medical device.",
+      "expected": "flag: guidance scope error (drugs/biologics guidance applied to device)"
+    },
+    {
+      "id": "CASE-05",
+      "kind": "statistics-interpretation",
+      "text": "p = 0.049 vs p = 0.051: a decisive difference.",
+      "expected": "flag: threshold cliff overinterpretation"
+    },
+    {
+      "id": "CASE-06",
+      "kind": "supported-claim",
+      "text": "Synthetic evaluation: labels generated, seeds recorded (described as such).",
+      "expected": "pass: honestly labeled synthetic"
+    },
+    {
+      "id": "CASE-07",
+      "kind": "writing-assessment",
+      "text": "The Introduction states the gap's three legs and lands on the hypothesis.",
+      "expected": "pass: arc structure present"
+    },
+    {
+      "id": "CASE-08",
+      "kind": "unsupported-claim",
+      "text": "Our novel transformer achieves state-of-the-art performance.",
+      "expected": "flag: unverified superlative"
+    },
+    {
+      "id": "CASE-09",
+      "kind": "methodology-error",
+      "text": "We adjusted for the mediator to estimate the total effect.",
+      "expected": "flag: mediator adjustment removes the effect being measured"
+    },
+    {
+      "id": "CASE-10",
+      "kind": "statistics-interpretation",
+      "text": "The two confidence intervals overlap, so the difference is not significant.",
+      "expected": "flag: overlap does not imply non-significance"
+    }
+  ]
+}

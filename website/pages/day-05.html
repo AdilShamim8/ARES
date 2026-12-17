@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 5 · Validity, bias and data leakage — Research Academy</title>
+<meta name="description" content="Day 5: the dataset-split sandbox — assign related records to train/validation/test, discover leakage, and see why an inflated score is meaningless.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-04.html">← Day 4</a>
+      <a href="day-05.html" aria-current="page">Day 5</a>
+      <a href="day-06.html">Day 6 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a> › Foundations › Day 5</p>
+
+<article class="lesson" data-progress-lesson="day-05">
+  <div class="lesson-head">
+    <span class="day-tag">Day 5 · Foundations · ~55 min · Beginner-intermediate</span>
+    <h1>Validity, bias and data leakage</h1>
+    <p class="meta-row"><span><b>Objective:</b> audit a dataset split for related records, and explain why an invalid evaluation makes a high score worthless.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-05','studied',!ARESProgress.get().lessons['day-05']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>Leakage is the quietest way to invalidate a study: the test set stops being new evidence the moment it shares information with the training set. The score can be 99% and mean nothing — because what you measured was memorization, not generalization. No downstream fix (better model, more data, fancier statistics) can repair an evaluation that was invalid at the split. This lesson's sandbox makes the failure visible with real computed numbers.</p>
+  </section>
+
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p><a href="day-02.html">Day 2</a> (design and variables). Everything here is machine-learning-shaped but the principle — related records must not straddle the evaluation boundary — applies to surveys (same person twice), trials (same clinic), and benchmark papers (same paper in train and test corpora).</p>
+  </section>
+
+  <section aria-labelledby="sandbox">
+    <h2 id="sandbox">Interactive · the dataset-split sandbox</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">Twelve records, four <b>groups</b> of related records (patients who share a household; the same object measured twice; near-duplicate entries; one genuinely independent record set). Assign each record to <b>train</b>, <b>val</b>, or <b>test</b> — then run the evaluation. The sandbox classifier and its numbers are a fixed simulation, stated honestly: this is a teaching model of leakage, not a real experiment.</p>
+      <div class="tbl-scroll"><table class="tbl" id="split-table">
+        <thead><tr><th>Record</th><th>Group</th><th>Assign</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <div class="widget-bar" style="margin-top: var(--sp-4);">
+        <button class="btn btn-primary" id="split-run">Run evaluation</button>
+        <button class="btn" id="split-audit">Audit leakage</button>
+        <button class="btn" id="split-random">Random split (control)</button>
+        <button class="btn" id="split-reset">Reset</button>
+      </div>
+      <div class="feedback" id="split-fb" role="status" aria-live="polite" style="min-height: 2.5em;"></div>
+      <div class="feedback" id="split-score" role="status" aria-live="polite" style="min-height: 2.5em; border-top: 1px solid var(--line); padding-top: var(--sp-3);"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="lesson-points">
+    <h2 id="lesson-points">What the sandbox teaches (the four leak types)</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Leak type</th><th>Mechanism</th><th>Sandbox symptom</th></tr></thead>
+      <tbody>
+        <tr><td><b>Row leakage</b></td><td>Same entity on both sides of the boundary</td><td>Household / duplicate records split across train and test</td></tr>
+        <tr><td><b>Group leakage</b></td><td>Related entities carry the answer between sides</td><td>Near-duplicate rows sharing the label across the boundary</td></tr>
+        <tr><td><b>Temporal leakage</b></td><td>Training on the future</td><td>Random split ignores the record dates (2026 records in train, 2025 in test)</td></tr>
+        <tr><td><b>Feature leakage</b></td><td>A variable encodes the answer</td><td>The “post_diagnosis” column — dropped from this sandbox, but named so you meet it</td></tr>
+      </tbody>
+    </table></div>
+    <p>The fix for the first two is the same discipline: <b>split by group, not by row</b>. The fix for the third is splitting by time. The fix for the fourth is designing features before you see labels. All three fixes are design decisions — made before any model runs.</p>
+  </section>
+
+  <details class="tech-layer" aria-labelledby="tl5">
+    <summary id="tl5">Deeper layer · the mathematics of the illusion</summary>
+    <p>A held-out record only contributes evidence of generalization if it is conditionally independent of the training set given the data-generating process. Related records violate that assumption: P(y|x) is nearly the same object on both sides, so the “test” estimate collapses toward resubstitution error — the model is graded on questions it has already seen the answers to. In the extreme (duplicates), the expected test accuracy approaches the training accuracy, and both are estimates of memorization, not of out-of-sample performance.</p>
+  </details>
+
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <ul>
+      <li><b>“A high held-out score proves validity.”</b> The score is conditional on the split. Invalid split → the number measures the wrong thing.</li>
+      <li><b>“More data fixes it.”</b> More related data widens the leak; the boundary, not the volume, is the problem.</li>
+      <li><b>“Shuffling before splitting is diligence.”</b> Shuffling actively destroys group and temporal structure — the two things the boundary exists to protect.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill / rubric</th><th>What it does here</th><th>Activation</th></tr></thead>
+      <tbody>
+        <tr><td><a href="../../skills/04_data_intelligence/SKILL.md">Data Intelligence</a></td><td>Split design and leakage checks on real pipelines</td><td><code>ACTIVATE: DATA</code></td></tr>
+        <tr><td><a href="../../evaluators/RIGOR_RUBRIC.md">Rigor rubric</a></td><td>Gate ≥ 75 — validity 25%, power &amp; inference 25%, reproducibility 20%…</td><td>evaluator</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Mastery assessment</h2>
+    <div class="widget" id="quiz">
+      <fieldset class="quiz-q"><legend><b>Q1.</b> The same patient appears in both train and test. This is…</legend>
+        <label class="quiz-opt"><input type="radio" name="q1" value="a"> fine if the rows are not identical</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="b"> row/group leakage — the boundary is invalid</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="c"> acceptable with 10,000 rows</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q2.</b> The correct unit to split on when records are related is…</legend>
+        <label class="quiz-opt"><input type="radio" name="q2" value="a"> the row</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="b"> the group (or entity)</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="c"> the feature</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q3.</b> A 99% test score with duplicates across the boundary most closely estimates…</legend>
+        <label class="quiz-opt"><input type="radio" name="q3" value="a"> out-of-sample generalization</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="b"> memorization — resubstitution error wearing a test-set costume</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="c"> label noise</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q4.</b> To evaluate a predictor meant for the future, the split must be…</legend>
+        <label class="quiz-opt"><input type="radio" name="q4" value="a"> by time — train on the past only</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="b"> random, for balance</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="c"> stratified by outcome</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q5.</b> Shuffling records before splitting a grouped dataset…</legend>
+        <label class="quiz-opt"><input type="radio" name="q5" value="a"> is a good practice for reproducibility</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="b"> actively destroys group structure and maximizes leakage</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="c"> has no effect on validity</label>
+      </fieldset>
+      <div class="widget-bar" style="margin-top: var(--sp-4);">
+        <button class="btn btn-primary" id="quiz-submit">Submit assessment</button>
+      </div>
+      <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 5 · dataset validity and leakage audit</h2>
+    <p>Audit a dataset you plan to use (or the sandbox itself): entity structure, split rule, leak risks across the four types, and the fix for each. This becomes the validity section of your eventual methods chapter.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — leakage audit</label>
+      <textarea class="dlv" id="dlv-input" rows="8" placeholder="Dataset: …&#10;Entities and related-record structure: …&#10;Split rule (by group / by time / by row — which and why): …&#10;Row/group leak risk + fix: …&#10;Temporal leak risk + fix: …&#10;Feature leak risk + fix: …"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td>Sandbox in this lesson</td><td>Teaches split validity</td><td><b>Simulation</b> — deterministic teaching model, labeled; not a real experiment</td></tr>
+        <tr><td><a href="../../evaluators/RIGOR_RUBRIC.md">Rigor rubric</a> (repository)</td><td>Validity and reproducibility axes</td><td>Prompt evaluator</td></tr>
+        <tr><td>Lesson content basis</td><td>Mission document §9 (Day 5 spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-15</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-04.html">← Day 4</a>
+    <a class="btn btn-primary" href="day-06.html">Next: Day 6 — Ethics and responsible AI →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 5 · Foundations · AI Research Universe · <a href="../../research_academy/assessments/assessment-day-05.md">assessment record</a> · <a href="../../research_academy/assignments/assignment-day-05.md">assignment record</a></p>
+</footer>
+
+<script>
+(function () {
+  // Sandbox data: 12 records, 4 relation groups + independent rows. y = the label; group = related-records id.
+  var RECS = [
+    { id: "r01", group: "H1 (household)", y: 1, date: 2025 }, { id: "r02", group: "H1 (household)", y: 1, date: 2025 },
+    { id: "r03", group: "H2 (household)", y: 0, date: 2025 }, { id: "r04", group: "H2 (household)", y: 0, date: 2026 },
+    { id: "r05", group: "D1 (duplicate)", y: 1, date: 2026 }, { id: "r06", group: "D1 (duplicate)", y: 1, date: 2026 },
+    { id: "r07", group: "D2 (duplicate)", y: 0, date: 2025 }, { id: "r08", group: "D2 (duplicate)", y: 0, date: 2026 },
+    { id: "r09", group: "— independent", y: 1, date: 2025 }, { id: "r10", group: "— independent", y: 0, date: 2026 },
+    { id: "r11", group: "— independent", y: 1, date: 2026 }, { id: "r12", group: "— independent", y: 0, date: 2025 }
+  ];
+  var assign = {}; RECS.forEach(function (r) { assign[r.id] = ""; });
+
+  var tb = document.querySelector("#split-table tbody");
+  RECS.forEach(function (r) {
+    var tr = document.createElement("tr");
+    tr.innerHTML = "<td><code>" + r.id + "</code> · y=" + r.y + " · " + r.date + "</td><td>" + r.group + "</td>";
+    var td = document.createElement("td");
+    var sel = document.createElement("select");
+    sel.setAttribute("aria-label", "Assign " + r.id);
+    ["", "train", "val", "test"].forEach(function (o) {
+      var op = document.createElement("option"); op.value = o; op.textContent = o || "—"; sel.appendChild(op);
+    });
+    sel.addEventListener("change", function () { assign[r.id] = sel.value; });
+    td.appendChild(sel); tr.appendChild(td); tb.appendChild(tr);
+  });
+
+  function buckets() {
+    var b = { train: [], val: [], test: [] };
+    RECS.forEach(function (r) { if (assign[r.id] && b[assign[r.id]]) b[assign[r.id]].push(r); });
+    return b;
+  }
+  function findLeaks(b) {
+    var links = [];
+    ["H1", "H2", "D1", "D2"].forEach(function (g) {
+      var inTrain = b.train.some(function (r) { return r.group.indexOf(g) === 0; });
+      var inEval = b.val.some(function (r) { return r.group.indexOf(g) === 0; }) || b.test.some(function (r) { return r.group.indexOf(g) === 0; });
+      if (inTrain && inEval) links.push(g);
+    });
+    var futureTrain = b.train.some(function (r) { return r.date === 2026; });
+    var pastTest = b.test.some(function (r) { return r.date === 2025; });
+    return { groupLinks: links, temporal: futureTrain && pastTest };
+  }
+  // The sandbox "classifier": memorizes train labels; a test record gets its train-side twin's label when linked, else the majority class.
+  // Honest model of leakage: linked records are effectively resubmitted training rows.
+  function evaluate() {
+    var b = buckets(); var fb = document.getElementById("split-fb"); var sc = document.getElementById("split-score");
+    if (b.train.length < 3 || b.test.length < 2) {
+      fb.dataset.kind = "warn"; fb.textContent = "Assign at least 3 train and 2 test records first.";
+      sc.textContent = ""; return null;
+    }
+    var maj = b.train.filter(function (r) { return r.y === 1; }).length > b.train.length / 2 ? 1 : 0;
+    var correct = 0;
+    b.test.forEach(function (t) {
+      var pred = maj;
+      ["H1","H2","D1","D2"].forEach(function (g) {
+        if (t.group.indexOf(g) === 0) {
+          var twin = b.train.filter(function (r) { return r.group.indexOf(g) === 0; })[0];
+          if (twin) pred = twin.y;   // leak: the twin carries the answer
+        }
+      });
+      if (pred === t.y) correct++;
+    });
+    var acc = Math.round(100 * correct / b.test.length);
+    var lk = findLeaks(b);
+    return { b: b, acc: acc, lk: lk, ntest: b.test.length };
+  }
+  document.getElementById("split-run").addEventListener("click", function () {
+    var fb = document.getElementById("split-fb"); var sc = document.getElementById("split-score");
+    var r = evaluate(); if (!r) return;
+    sc.dataset.kind = "ok";
+    sc.textContent = "Simulated test accuracy: " + r.acc + "%  (test n=" + r.ntest + "). Simulation — a teaching model, not a real experiment.";
+    fb.dataset.kind = "warn"; fb.textContent = "The number alone says nothing. Run the leakage audit to see what it is actually measuring.";
+  });
+  document.getElementById("split-audit").addEventListener("click", function () {
+    var fb = document.getElementById("split-fb"); var sc = document.getElementById("split-score");
+    var r = evaluate(); if (!r) return;
+    var lk = r.lk;
+    if (lk.groupLinks.length || lk.temporal) {
+      var parts = [];
+      if (lk.groupLinks.length) parts.push("related-record leakage across the boundary: groups " + lk.groupLinks.join(", ") + " (these test rows are near-copies of training rows — the accuracy estimates memorization)");
+      if (lk.temporal) parts.push("temporal leakage: 2026-dated records are in train while 2025-dated records are in test — you are training on the future");
+      fb.dataset.kind = "err";
+      fb.textContent = "AUDIT FAILED — " + parts.join("; ") + ".";
+      sc.dataset.kind = "err";
+      sc.textContent = "Simulated test accuracy " + r.acc + "% is INVALID as evidence of generalization. Fix the boundary (split by group, and by time), then rerun.";
+    } else {
+      fb.dataset.kind = "ok";
+      fb.textContent = "AUDIT PASSED — no related-record links across train/eval, and no train-future/test-past inversion. The accuracy is at least an honest estimate within this simulation's scope.";
+      sc.dataset.kind = "ok";
+      sc.textContent = "Simulated test accuracy: " + r.acc + "% — interpretable (in this toy model, low by design). The point: the same '99%' means everything after a valid split and nothing before it.";
+      window.ARESProgress.setFlag("day-05", "practiced", true);
+    }
+  });
+  document.getElementById("split-random").addEventListener("click", function () {
+    // The tempting default: shuffle rows. Deterministically scatters related rows across the boundary.
+    var order = ["train","train","train","train","val","val","test","test","test","train","val","test"];
+    RECS.forEach(function (r, i) { assign[r.id] = order[i]; });
+    document.querySelectorAll("#split-table select").forEach(function (s, i) { s.value = order[i]; });
+    var fb = document.getElementById("split-fb");
+    fb.dataset.kind = "warn";
+    fb.textContent = "Random split applied (rows shuffled to train/val/test). Run the audit to see what shuffling did to the related records…";
+  });
+  document.getElementById("split-reset").addEventListener("click", function () {
+    RECS.forEach(function (r) { assign[r.id] = ""; });
+    document.querySelectorAll("#split-table select").forEach(function (s) { s.value = ""; });
+    document.getElementById("split-fb").textContent = ""; document.getElementById("split-score").textContent = "";
+  });
+
+  var KEYQ = { q1: "b", q2: "b", q3: "b", q4: "a", q5: "b" };
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) { fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", "); return; }
+    var passed = window.ARESProgress.setScore("day-05", score, 5, 4);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/5 — " + (passed ? "assessment passed." : "not yet (4/5 needed). Reread the four-leak table and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-05", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Audit saved. Day 6 closes Foundations: the ethics and integrity rules that govern everything above." : "Nothing to save yet — complete the audit lines.";
+  });
+  document.addEventListener("DOMContentLoaded", function () {
+    var rec = window.ARESProgress.get().lessons["day-05"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

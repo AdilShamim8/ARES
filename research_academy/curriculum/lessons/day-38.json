@@ -1,0 +1,143 @@
+{
+  "day": 38,
+  "id": "day-38",
+  "title": "Research careers and communities",
+  "group": "research-practice",
+  "group_name": "Research Practice",
+  "difficulty": "beginner",
+  "duration_minutes": 35,
+  "objective": "understand the researcher's world: roles, communities, and how work gets recognized",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-37"
+  ],
+  "next_title": "Working with advisors and collaborators",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Research is a social career: you will succeed or stall mostly on skills you already carry (question-craft, evidence discipline) — but partly on communities you join, roles you understand, and credit that flows in patterns you learn to read. This day is the map of that world: academia, industry labs, and the open-source-research middle — plus what each values and what recognition actually measures."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "The whole course to here; this group is the practice of the life, not more technique."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Three worlds, three currencies:",
+        {
+          "ul": [
+            "Academia: the tenure-and-teaching world — currencies: peer-reviewed papers, grants, teaching; cadence: years; risk: long horizons with thin safety nets.",
+            "Industry/government labs: research with a mission — currencies: impact, patents, systems; cadence: quarters; risk: priorities shift with business.",
+            "Open/independent research: the FOSS-adjacent middle this repository itself models — currencies: working artifacts, reproducible releases, community trust; cadence: releases; risk: no institution catches you."
+          ]
+        },
+        "Recognition in all three: citations, invitations, and replication — and the Day-34 lesson applies everywhere: the record is the career. Community norms differ, integrity discipline travels intact."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "A career-shaped decision, hypothetically: the contamination study's author weighs three post-graduation paths. Academia: the paper becomes a grant's pilot section (long horizon, teaching rewards). A mission lab: the study becomes a screening tool shipped inside a product (quarters, impact currency). The open middle: the study becomes a maintained dataset + benchmark release (release cadence, trust currency). Same study, three shapes — the question is which cadence and risk profile fits the researcher, not which world is 'better.'"
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Research careers are a pyramid with one path. Three worlds with different currencies and risk profiles; switching is normal and the skills transfer (the course itself is world-portable).",
+        "Recognition = citations. Citations are one signal; invitations to review, replications of your work, and use of your tools are recognition the citation database never sees.",
+        "Solo brilliance is the model. The lone-genius myth again (Day 1's misconception, at career scale): modern research is collaborative by construction — the next day's subject."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the world map",
+      "body": "For each of the three worlds, write: which of your skills from this course is most valued there, which is least, and one community you could actually join this year (a mailing list, a reading group, an open project — name it specifically). The three-row world map is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "research-world literacy, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "b",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "The three research worlds' currencies most closely match…",
+        "opts": [
+          "money, power, fame",
+          "papers+grants / mission impact / working artifacts+trust",
+          "teaching, patents, books",
+          "citations only in all three"
+        ]
+      },
+      {
+        "q": "Recognition the citation database misses includes…",
+        "opts": [
+          "grants",
+          "review invitations, replications, tool adoption",
+          "textbooks",
+          "salaries"
+        ]
+      },
+      {
+        "q": "Switching research worlds mid-career is…",
+        "opts": [
+          "rare and damaging",
+          "normal — the skills transfer",
+          "impossible after tenure",
+          "only for industry"
+        ]
+      },
+      {
+        "q": "The lone-genius model of research is…",
+        "opts": [
+          "accurate for physics",
+          "a myth at career scale — modern research is collaborative",
+          "the open-source model",
+          "required for novelty"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the three-row world map",
+    "desc": "Per world: most/least valued of your skills, and one joinable community named.",
+    "prompt": "world map",
+    "feeds": "Day 39: the people you will work with."
+  },
+  "skills": [
+    {
+      "path": "skills/11_interview_excellence/SKILL.md",
+      "name": "Interview Excellence",
+      "use": "fieldwork and collaboration communication"
+    },
+    {
+      "path": "skills/10_impact_amplifier/SKILL.md",
+      "name": "Impact Amplifier",
+      "use": "communicating across the three worlds"
+    }
+  ],
+  "refs": [
+    {
+      "path": "research_paper_writing/00_GETTING_STARTED/README.md",
+      "name": "Getting-started shelf",
+      "role": "onboarding-to-practice materials",
+      "type": "Library shelf"
+    },
+    {
+      "path": "research_paper_writing/05_MENTORSHIP/README.md",
+      "name": "Mentorship shelf",
+      "role": "the researcher's craft life",
+      "type": "Library shelf"
+    }
+  ]
+}

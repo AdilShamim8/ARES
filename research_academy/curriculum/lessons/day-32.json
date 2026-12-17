@@ -1,0 +1,144 @@
+{
+  "day": 32,
+  "id": "day-32",
+  "title": "Understanding peer review",
+  "group": "publish-revise",
+  "group_name": "Publish and Revise",
+  "difficulty": "beginner",
+  "duration_minutes": 40,
+  "objective": "read the review process as a system: who decides what, and when",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-31"
+  ],
+  "next_title": "Responding to reviewers",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Peer review is not a quality oracle — it is a social process with known failure modes (Day 9's review models) and known reading patterns. A researcher who knows the process — what the editor does with the reports, what a 'major revisions' decision actually means, what reviewers are asked to score — experiences the same reviews with less damage and uses them better. The system is legible; this day reads it."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 31's submission (the process starts where submission ends)."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The decision pipeline:",
+        {
+          "ul": [
+            "Editor-in-chief / managing editor: scope + checklist triage — the desk (Day 31).",
+            "Associate editor: picks reviewers, weighs their reports, writes the decision letter — the person your response actually persuades.",
+            "Reviewers (2-4): score against criteria — novelty, soundness, clarity, relevance — with wildly different investment levels.",
+            "The decision vocabulary: accept (rare), minor revisions (numbers and prose — a win), major revisions (another full round, still alive), reject-and-resubmit (a new submission with history), reject (dead at this venue)."
+          ]
+        },
+        "What reports are NOT: consensus statements. They are individual documents, often mutually contradictory — the editor knows this, and 'reviewers disagree' usually means the AE weighs the disagreement themselves."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "A major-revisions letter arrives on the contamination paper: Reviewer 1 (methodologist, invested) demands frame-bias quantification; Reviewer 2 (brief) doubts novelty; Reviewer 3 (careful) fixes a statistics error in your CI computation. Reading the system: R1's demand is a real improvement (Day 22's frame audit, deepened); R2's doubt is addressed by pointing at the Day-16 trail, not by new experiments; R3 is right and you fix it with thanks. The response letter's structure (Day 33) sorts these by type — not by reviewer."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Reviewers decide. The editor decides; reviewers inform — the AE reads the reports against each other and against the journal's needs.",
+        "'Major revisions' is a polite rejection. It is an invitation with a cost: most major-revision papers that address reviews seriously are accepted at that venue.",
+        "A hostile review is a personal judgment. Tone correlates with reviewer fatigue and anonymity model (Day 9), not with your worth; the content is all that transfers."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · annotate a decision letter",
+      "body": "Take any decision letter you can access (or the mentorship shelf's examples): for each comment, tag it — methodological demand / novelty doubt / correctness fix / scope question / tone noise. Then rank: which tags drive the next revision, which get a pointed reply, which get an editor note. The tagged letter is the deliverable — Day 33's response is built from exactly these tags."
+    }
+  ],
+  "assessment": {
+    "criterion": "review-system literacy, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "c",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "The decision is made by…",
+        "opts": [
+          "the reviewers by vote",
+          "the editor, informed by the reports",
+          "the impact factor",
+          "the publisher"
+        ]
+      },
+      {
+        "q": "'Major revisions' means…",
+        "opts": [
+          "a polite rejection",
+          "an invitation with a cost — another full round, still alive",
+          "minor copyedits",
+          "a new journal"
+        ]
+      },
+      {
+        "q": "Mutually contradictory reports usually…",
+        "opts": [
+          "mean rejection",
+          "mean the AE weighs the disagreement themselves",
+          "require new experiments",
+          "prove reviewer incompetence"
+        ]
+      },
+      {
+        "q": "A reviewer's tone mostly signals…",
+        "opts": [
+          "your paper's worth",
+          "reviewer investment and the anonymity model",
+          "the venue's ranking",
+          "your career prospects"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the tagged decision letter",
+    "desc": "Every comment tagged by type and ranked for the response's structure.",
+    "prompt": "tagged letter",
+    "feeds": "Day 33 writes the response."
+  },
+  "skills": [
+    {
+      "path": "skills/07_journal_strategy/SKILL.md",
+      "name": "Journal Strategy",
+      "use": "reviewer-response mastery"
+    },
+    {
+      "path": "skills/06_quality_fortress/SKILL.md",
+      "name": "Quality Fortress",
+      "use": "pre-empting review-type objections before submission"
+    }
+  ],
+  "refs": [
+    {
+      "path": "research_paper_writing/05_MENTORSHIP/README.md",
+      "name": "Mentorship shelf",
+      "role": "reviewers' and editors' perspectives",
+      "type": "Library shelf"
+    },
+    {
+      "path": "skills/07_journal_strategy/SKILL.md",
+      "name": "Journal Strategy",
+      "role": "response craft",
+      "type": "ARES skill"
+    }
+  ]
+}

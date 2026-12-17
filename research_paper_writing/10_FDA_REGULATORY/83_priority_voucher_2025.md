@@ -12,3 +12,14 @@ Incentive-policy analyses should cite the announcement and the fee-setting notic
 - [FY2027 voucher fee](https://www.federalregister.gov/documents/2026/09/10/2026-18464/fee-rate-for-using-a-priority-review-voucher-in-fiscal-year-2027)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What is the National Priority Review Voucher pilot?
+2. Why are vouchers contested policy?
+
+**Mini-exercise:** Write the balanced sentence describing voucher policy debate.
+
+**Mastery criterion:** You can describe policy controversies neutrally.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

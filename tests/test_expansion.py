@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+"""Consistency suite for the expansion's new content: the project catalog
+(20 projects, statuses, executed results files exist and contain the
+required keys), the clinical modules (9 records, pages on disk, FDA links
+valid lesson numbers), the registries (11 books / 12 regulatory / 17
+datasets / 24 concepts), and the FDA practice blocks (all 100 lessons
+carry one). Exits nonzero on failure."""
+import json, os, re, sys
+
+errors = []
+
+# 1. Project catalog
+cat = json.load(open("research_academy/projects/catalog.json"))
+projects = cat["first_20"]
+if len(projects) != 20:
+    errors.append(f"catalog first_20 has {len(projects)} projects")
+if cat["target_total"] != 100:
+    errors.append(f"target_total {cat['target_total']} != 100")
+for p in projects:
+    d = f"projects/project-{p['num']:03d}"
+    if not os.path.exists(f"{d}/README.md"):
+        errors.append(f"{d}: missing README")
+    if p["status"] == "executed-and-verified":
+        if not os.path.exists(f"{d}/results.json"):
+            errors.append(f"{d}: executed status but no results.json")
+        else:
+            r = json.load(open(f"{d}/results.json"))
+            for key in ("recorded", "reproduction"):
+                if key not in r:
+                    errors.append(f"{d}: results.json missing '{key}'")
+    if p["status"] not in ("executed-and-verified", "template-complete"):
+        errors.append(f"{p['id']}: unknown status {p['status']}")
+if cat["counts"]["executed-and-verified"] != sum(1 for p in projects if p["status"] == "executed-and-verified"):
+    errors.append("catalog counts.executed-and-verified mismatch")
+
+# 2. Clinical modules
+mods = json.load(open("research_academy/clinical/modules/modules.json"))["modules"]
+if len(mods) != 9:
+    errors.append(f"clinical modules: {len(mods)} != 9")
+lesson_files = set(os.listdir("research_paper_writing/10_FDA_REGULATORY"))
+for m in mods:
+    mid = m["id"].split("-")[1]
+    if not os.path.exists(f"website/pages/clinical/cm-{mid}.html"):
+        errors.append(f"{m['id']}: missing page cm-{mid}.html")
+    for lesson in m.get("fda_lessons", []):
+        n = int(lesson.split("-")[1])
+        if not any(f.startswith(f"{n:02d}_") for f in lesson_files):
+            errors.append(f"{m['id']}: FDA lesson {n} does not exist")
+
+# 3. Registries
+books = json.load(open("research_library/sources/books/registry.json"))["books"]
+if len(books) != 11:
+    errors.append(f"book registry: {len(books)} != 11")
+for b in books:
+    if not b.get("access_status") or not b.get("verification_urls"):
+        errors.append(f"{b['id']}: missing access_status or verification_urls")
+    if "Authorized full text" in b["access_status"]:
+        errors.append(f"{b['id']}: claims full-text review — not permitted")
+reg = json.load(open("research_library/sources/regulatory/registry.json"))["sources"]
+if len(reg) != 12:
+    errors.append(f"regulatory registry: {len(reg)} != 12")
+ds = json.load(open("research_library/sources/datasets/registry.json"))["datasets"]
+if len(ds) != 17:
+    errors.append(f"dataset registry: {len(ds)} != 17")
+for d in ds:
+    if "CREDENTIALED" in d["access_tier"] or "credentialed" in d["access_tier"].lower():
+        if d["id"] != "DS-MIMIC-PHYSIONET":
+            errors.append(f"{d['id']}: credentialed tier outside the MIMIC record")
+concepts = json.load(open("research_library/concepts/registry.json"))["concepts"]
+if len(concepts) != 24:
+    errors.append(f"concept registry: {len(concepts)} != 24")
+tm = json.load(open("research_library/references/traceability_matrix.json"))["matrix"]
+if len(tm) != 11:
+    errors.append(f"traceability matrix: {len(tm)} != 11 rows")
+
+# 4. FDA practice blocks: all 100
+DIR = "research_paper_writing/10_FDA_REGULATORY"
+with_practice = 0
+for f in os.listdir(DIR):
+    if f == "README.md" or not f.endswith(".md"):
+        continue
+    if "## Practice" in open(os.path.join(DIR, f), encoding="utf-8").read():
+        with_practice += 1
+if with_practice != 100:
+    errors.append(f"FDA practice blocks: {with_practice}/100 lessons carry one")
+
+# 5. site pages exist
+for page in ("fda.html", "clinical.html", "projects.html", "portfolio.html"):
+    if not os.path.exists(f"website/pages/{page}"):
+        errors.append(f"missing site page {page}")
+
+if errors:
+    print("FAILURES:")
+    for e in errors:
+        print(" -", e)
+    sys.exit(1)
+print(f"expansion consistency PASS: 20 projects (17 executed with records), 9 clinical modules with pages, "
+      f"11 books + 12 regulatory + 17 datasets + 24 concepts + 11 matrix rows, 100/100 FDA practice blocks, "
+      f"site pages present")

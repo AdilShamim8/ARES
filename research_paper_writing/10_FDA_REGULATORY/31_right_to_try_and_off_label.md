@@ -11,3 +11,14 @@ Off-label prescribing in your study's baseline data is worth reporting explicitl
 - [Expanded access hub (Right to Try, off-label sections)](https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. How do Right to Try and off-label use differ from the trial pathway?
+2. Why must a paper not conflate them with approved use?
+
+**Mini-exercise:** Write one sentence distinguishing RTT/off-label from approved indications.
+
+**Mastery criterion:** You can keep the three categories separate in prose.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

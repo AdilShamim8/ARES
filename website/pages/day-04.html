@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 4 · Novelty and scientific contribution — Research Academy</title>
+<meta name="description" content="Day 4: distinguish novelty, significance, and scientific contribution; locate a research gap with a preliminary literature investigation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-03.html">← Day 3</a>
+      <a href="day-04.html" aria-current="page">Day 4</a>
+      <a href="day-05.html">Day 5 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a> › Foundations › Day 4</p>
+
+<article class="lesson" data-progress-lesson="day-04">
+  <div class="lesson-head">
+    <span class="day-tag">Day 4 · Foundations · ~50 min · Beginner</span>
+    <h1>Novelty and scientific contribution</h1>
+    <p class="meta-row"><span><b>Objective:</b> state a candidate contribution and support it with a literature investigation that shows the gap is real.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-04','studied',!ARESProgress.get().lessons['day-04']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>“New to me” is not “new to science.” Most rejected manuscripts are not wrong — they are redundant: the contribution was already published and the authors never checked. The defense is a gap argument: a documented search showing where the field stops and your question begins. Reviewers forgive modest scope far more easily than they forgive a gap that turns out to be filled.</p>
+  </section>
+
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p><a href="day-01.html">Day 1</a> (question + evidence criterion) and <a href="day-03.html">Day 3</a> (approach).</p>
+  </section>
+
+  <section aria-labelledby="cards">
+    <h2 id="cards">Three different claims — the distinction that saves manuscripts</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Claim</th><th>Means</th><th>Bar</th><th>Fails as</th></tr></thead>
+      <tbody>
+        <tr><td><b>Novelty</b></td><td>Nobody has published this specific thing</td><td>A search that did not find it</td><td>“Unpublished” ≠ “novel” — maybe it was tried and failed</td></tr>
+        <tr><td><b>Significance</b></td><td>The answer changes what people do or believe</td><td>A named audience whose decisions would move</td><td>Novel + inconsequential = footnote</td></tr>
+        <tr><td><b>Contribution</b></td><td>The paper adds a durable artifact: method, evidence, or synthesis</td><td>The artifact is stated in one sentence</td><td>“We studied X” is a topic, not a contribution</td></tr>
+      </tbody>
+    </table></div>
+    <p>One sentence test — can you complete: <i>“After reading this paper, the field can now ____ , which it previously could not.”</i> If the blank needs a paragraph, the contribution is not yet formulated.</p>
+  </section>
+
+  <section aria-labelledby="practice">
+    <h2 id="practice">Interactive · research-gap explorer</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">A literature map of one small field — 12 papers (hypothetical, labeled) plotted by <b>method</b> (rows) and <b>setting</b> (columns). Every paper occupies a cell; gaps are empty cells with demand. Click any cell to see its evidence state.</p>
+      <div class="tbl-scroll"><table class="tbl" id="gap-table" role="grid" aria-label="Literature map: rows are methods, columns are settings">
+        <thead><tr><th></th><th>University</th><th>Hospital</th><th>Industry lab</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <div class="feedback" id="gap-fb" role="status" aria-live="polite" style="min-height: 3em;">Click a cell.</div>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="gap-verdict">Show the gap analysis</button>
+      </div>
+    </div>
+  </section>
+
+  <details class="tech-layer" aria-labelledby="tl4">
+    <summary id="tl4">Deeper layer · how a search becomes evidence of a gap</summary>
+    <p>A reviewable gap argument names the databases, the search strings, the date window, and the inclusion rule — then reports what the search returned <i>and what it excluded</i>. “I looked around and found nothing” is a hunch. The difference is reproducibility: another person can rerun your search. The repository’s Literature Command skill operationalizes exactly this discipline (systematic search → screening → synthesis), and the Citation Mastery skill adds the pre-submission check on the supporting/contrasting split of your load-bearing references (rule 11).</p>
+  </details>
+
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <ul>
+      <li><b>“A gap is an empty cell.”</b> Only an empty cell <i>with a reason to matter</i> — nobody needs a census of under-water basket-weaving studies. Demand, not just absence.</li>
+      <li><b>“My paper is the first to combine A and B.”</b> Combination novelty is the weakest kind; it holds only if the combination answers something neither part could.</li>
+      <li><b>“Significance is measured in citations later.”</b> It is designed in up front: name the audience whose behavior your result would change.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>What it does here</th><th>Activation</th></tr></thead>
+      <tbody>
+        <tr><td><a href="../../skills/01_ideation/SKILL.md">Ideation Engine</a></td><td>Quantified novelty assessment + contribution mapping of your candidate</td><td><code>ACTIVATE: IDEATION</code></td></tr>
+        <tr><td><a href="../../skills/02_literature_command/SKILL.md">Literature Command</a></td><td>Systematic search that turns the gap into documented evidence</td><td><code>ACTIVATE: LITERATURE</code></td></tr>
+        <tr><td><a href="../../evaluators/NOVELTY_SCORE_RUBRIC.md">Novelty rubric</a></td><td>Gate ≥ 70: conceptual/methodological/empirical/translational/synthesis axes</td><td>evaluator</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Mastery assessment</h2>
+    <div class="widget" id="quiz">
+      <fieldset class="quiz-q"><legend><b>Q1.</b> “We are the first to combine A and B” is weak because…</legend>
+        <label class="quiz-opt"><input type="radio" name="q1" value="a"> combinations are never publishable</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="b"> combination novelty holds only if the combination answers something neither part could</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="c"> reviewers dislike novelty</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q2.</b> An empty cell in the literature map is a genuine gap only when…</legend>
+        <label class="quiz-opt"><input type="radio" name="q2" value="a"> it is very large</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="b"> there is demand — a reason the answer matters</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="c"> nobody else wants it</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q3.</b> A gap argument becomes reviewable evidence when…</legend>
+        <label class="quiz-opt"><input type="radio" name="q3" value="a"> databases, search strings, date window, and inclusion rules are named so the search is reproducible</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="b"> the author feels confident</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="c"> it cites ten references</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q4.</b> “We studied remote work” is a topic, not a contribution, because…</legend>
+        <label class="quiz-opt"><input type="radio" name="q4" value="a"> remote work is outdated</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="b"> it does not state the durable artifact the field gains — the one-sentence blank cannot be filled</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="c"> topics need more than three words</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q5.</b> The one-sentence contribution test reads…</legend>
+        <label class="quiz-opt"><input type="radio" name="q5" value="a"> “After reading this paper, the field can now ____ , which it previously could not.”</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="b"> “This paper is interesting and well-written.”</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="c"> “This paper uses our method.”</label>
+      </fieldset>
+      <div class="widget-bar" style="margin-top: var(--sp-4);">
+        <button class="btn btn-primary" id="quiz-submit">Submit assessment</button>
+      </div>
+      <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 4 · candidate contribution + gap evidence</h2>
+    <p>State your candidate contribution, fill the one-sentence test, and record the preliminary literature investigation: where you searched, with what terms, what you found, and where the field stops. This feeds Days 11–20, which teach the full literature phase.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — contribution + literature investigation</label>
+      <textarea class="dlv" id="dlv-input" rows="9" placeholder="Candidate contribution (one sentence): …&#10;One-sentence test: After this paper, the field can now ____ …&#10;Search record — databases: …&#10;Search strings: …&#10;Date window: …&#10;What was found (and where it stops): …&#10;Why the empty cell has demand: …"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td><a href="../../skills/02_literature_command/SKILL.md">Literature Command</a> (repository)</td><td>Systematic search discipline behind the gap evidence</td><td>Prompt skill</td></tr>
+        <tr><td>Literature map in this lesson</td><td>Gap-hunting practice</td><td>Hypothetical — labeled</td></tr>
+        <tr><td>Lesson content basis</td><td>Mission document §9 (Day 4 spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-15</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-03.html">← Day 3</a>
+    <a class="btn btn-primary" href="day-05.html">Next: Day 5 — Validity, bias and data leakage →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 4 · Foundations · AI Research Universe · <a href="../../research_academy/assessments/assessment-day-04.md">assessment record</a> · <a href="../../research_academy/assignments/assignment-day-04.md">assignment record</a></p>
+</footer>
+
+<script>
+(function () {
+  // Literature map: 3 methods x 3 settings. Cell state: filled-2 (saturated), filled-1 (partial), empty-demand, empty-nodemand
+  var CELL = {
+    "survey|uni": { n: 3, state: "full", note: "3 survey papers — saturated; reading them is background, not a gap." },
+    "survey|hosp": { n: 1, state: "partial", note: "1 survey (hospital) — partial: replication/extension room, weak novelty." },
+    "survey|ind": { n: 0, state: "empty", note: "No survey of industry labs — but industry staff are reachable by survey; demand is arguable." },
+    "interview|uni": { n: 2, state: "full", note: "2 interview studies (university) — established." },
+    "interview|hosp": { n: 0, state: "gap", note: "ZERO interview studies in hospitals, where staff are understudied and decisions are high-stakes — empty cell WITH demand: the classic real gap." },
+    "interview|ind": { n: 1, state: "partial", note: "1 interview study (industry) — thin but present." },
+    "experiment|uni": { n: 2, state: "full", note: "2 experiments (university) — saturated." },
+    "experiment|hosp": { n: 0, state: "empty", note: "No experiments in hospitals — but hospital ethics approval for randomized work is slow and the question may not need it; absence may be FOR a reason, not a gap." },
+    "experiment|ind": { n: 1, state: "gap", note: "Only 1 experiment (industry) despite the field repeatedly calling for causal evidence — empty cell WITH stated demand: the second real gap." }
+  };
+  var tb = document.querySelector("#gap-table tbody");
+  var methods = ["survey", "interview", "experiment"];
+  var settings = ["uni", "hosp", "ind"];
+  methods.forEach(function (m) {
+    var tr = document.createElement("tr");
+    var th = document.createElement("td"); th.innerHTML = "<b>" + m + "</b>"; tr.appendChild(th);
+    settings.forEach(function (s) {
+      var c = CELL[m + "|" + s];
+      var td = document.createElement("td");
+      td.textContent = c.n ? "▨ " + c.n + " paper" + (c.n > 1 ? "s" : "") : "· empty";
+      td.setAttribute("role", "gridcell");
+      td.style.cursor = "pointer";
+      td.setAttribute("tabindex", "0");
+      td.setAttribute("data-cell", m + "|" + s);
+      if (c.state === "gap") td.style.background = "var(--terracotta-soft)";
+      if (c.state === "full") td.style.background = "var(--primary-tint)";
+      tr.appendChild(td);
+    });
+    tb.appendChild(tr);
+  });
+  document.querySelectorAll("[data-cell]").forEach(function (cell) {
+    function show() {
+      var c = CELL[cell.getAttribute("data-cell")];
+      var fb = document.getElementById("gap-fb");
+      fb.dataset.kind = c.state === "gap" ? "ok" : (c.state === "empty" ? "warn" : "ok");
+      fb.textContent = cell.getAttribute("data-cell") + " — " + c.note;
+    }
+    cell.addEventListener("click", show);
+    cell.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(); } });
+  });
+  document.getElementById("gap-verdict").addEventListener("click", function () {
+    var fb = document.getElementById("gap-fb");
+    fb.dataset.kind = "ok";
+    fb.innerHTML = "Gap analysis: two cells have demand — <b>interview × hospital</b> (zero studies, high-stakes understudied population) and <b>experiment × industry</b> (one study vs repeated calls for causal evidence). One empty cell (survey × industry) lacks a demand argument, and one (experiment × hospital) has a plausible reason for its absence. A real gap = absence + demand + feasibility. The strongest of the two depends on your access — which is a Day 6 ethics constraint, not a literature fact.";
+    window.ARESProgress.setFlag("day-04", "practiced", true);
+  });
+
+  var KEYQ = { q1: "b", q2: "b", q3: "a", q4: "b", q5: "a" };
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) { fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", "); return; }
+    var passed = window.ARESProgress.setScore("day-04", score, 5, 4);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/5 — " + (passed ? "assessment passed." : "not yet (4/5 needed). Reread the three-claims table and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-04", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Contribution + search record saved. Day 5 tests whether your evaluation design can actually be trusted." : "Nothing to save yet — fill the one-sentence test and the search record.";
+  });
+  document.addEventListener("DOMContentLoaded", function () {
+    var rec = window.ARESProgress.get().lessons["day-04"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

@@ -11,3 +11,14 @@ If your dataset's data-sharing arrangements are still being negotiated, note in 
 - [Patient-level data RFI (Nov 2026)](https://www.federalregister.gov/documents/2026/11/12/2026-22996/patient-level-data-for-drugs-and-biological-products-submissions-containing-real-world-data-and)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What is the 2026 patient-level-data RFI about?
+2. Why is an RFI not a requirement?
+
+**Mini-exercise:** Write the sentence distinguishing a request for information from a rule.
+
+**Mastery criterion:** You can keep RFIs separate from requirements.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

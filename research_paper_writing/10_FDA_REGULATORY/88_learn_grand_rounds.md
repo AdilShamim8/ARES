@@ -12,3 +12,14 @@ Grand Rounds sessions on your method area are citable as viewed lectures in a re
 - [CDRH RWE session](https://www.youtube.com/watch?v=GTCbnrtfaZ0)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What do FDA Grand Rounds present?
+2. Why are they research-grade learning?
+
+**Mini-exercise:** Write the note taking one Grand Rounds topic to its research question.
+
+**Mastery criterion:** You can convert talks into research questions.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

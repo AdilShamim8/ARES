@@ -1,0 +1,143 @@
+{
+  "day": 35,
+  "id": "day-35",
+  "title": "Post-publication: corrections, retractions, and the record",
+  "group": "publish-revise",
+  "group_name": "Publish and Revise",
+  "difficulty": "beginner",
+  "duration_minutes": 35,
+  "objective": "maintain a published paper: errata, corrections, and what the record owes",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-34"
+  ],
+  "next_title": "Research data management and sharing",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Publication is not the end of the paper's life — it is the start of its accountability. Errors discovered post-publication (by you or by others) have a graduated vocabulary: erratum (publisher's transcription error), corrigendum (your error, small), correction notice (your error, substantive, with re-analysis), retraction (invalid — the paper leaves the citable record, with the retraction notice remaining). Knowing this ladder — and climbing it promptly — is the integrity discipline at its most public."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 34's review ethics (others reading your work hostilely is how errors surface)."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The correction decision:",
+        {
+          "ul": [
+            "Does the error change the result? No -> corrigendum (fix the record's spelling/labeling). Yes but re-analysis holds -> correction notice with the re-analysis. Yes and the conclusion no longer holds -> retraction — self-retraction before someone else forces it is the difference between integrity and scandal.",
+            "Who found it matters not at all: a reader's email, a replicator's failure, your own re-check — the response is the same ladder, and speed is part of the ethics.",
+            "The record's architecture: retracted papers stay online with the retraction notice attached — the record remembers everything; that is the point of the record."
+          ]
+        },
+        "The mission's own hierarchy applies one last time: verify before extend, correct before defend — a retracted study cited as current is the record's failure mode."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "Six months post-publication, you re-run the contamination analysis with a new release of the labeling adjudication and the CI shifts beyond your reported bound. The ladder: the result changes -> correction notice; you recompute, the direction holds, the magnitude updates -> you write the corrigendum/correction with the recomputation quoted, notify the editor, and (the modern discipline) post the updated analysis alongside the original on the preprint. The one unethical move: discovering it and hoping nobody notices — the field's trust machinery exists because most people, most of the time, climb the ladder on their own."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "A correction damages the career. Unaddressed errors damage the career; corrections are read as integrity evidence — the retraction notices that stain careers are the forced ones.",
+        "Retracted papers vanish. They persist with the notice attached — the record remembers; pretending otherwise is citing-zombie-literature, a Day-15 grading failure.",
+        "Silent post-publication edits fix small things. Version-of-record edits are publisher-gated for exactly this reason; your own silent fixes are invisible to the record — which makes them nothing."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the correction protocol",
+      "body": "For your manuscript-in-progress, write the post-publication protocol now: who monitors (you, when, on what trigger — new data releases, replication attempts), the ladder thresholds you will apply, and the contact chain (editor, preprint host). One paragraph, written before publication — the pre-commitment discipline (Day 5) extended past acceptance. The protocol is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "post-publication record logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "a",
+      "d",
+      "b"
+    ],
+    "questions": [
+      {
+        "q": "An error that changes the conclusion's validity calls for…",
+        "opts": [
+          "an erratum",
+          "a correction notice or retraction, depending on re-analysis",
+          "silence",
+          "a new paper"
+        ]
+      },
+      {
+        "q": "A self-retraction before being forced is…",
+        "opts": [
+          "career damage",
+          "integrity evidence — the difference between correction and scandal",
+          "rare and suspicious",
+          "the editor's decision only"
+        ]
+      },
+      {
+        "q": "Retracted papers, post-retraction…",
+        "opts": [
+          "vanish",
+          "persist online with the notice attached — the record remembers",
+          "become preprints",
+          "transfer to the funder"
+        ]
+      },
+      {
+        "q": "Silent post-publication edits by authors are…",
+        "opts": [
+          "fine for small things",
+          "invisible to the record — they fix nothing",
+          "the publisher's job",
+          "allowed on preprints only"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the correction protocol",
+    "desc": "Monitoring triggers, ladder thresholds, contact chain — written before publication.",
+    "prompt": "correction protocol",
+    "feeds": "Day 36 moves to data stewardship."
+  },
+  "skills": [
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "use": "the record-integrity discipline"
+    },
+    {
+      "path": "skills/10_impact_amplifier/SKILL.md",
+      "name": "Impact Amplifier",
+      "use": "communicating corrections without spin"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "role": "record integrity",
+      "type": "ARES skill"
+    },
+    {
+      "path": "research_paper_writing/09_SOURCE_VERIFICATION/README.md",
+      "name": "Source-verification shelf",
+      "role": "the provenance discipline extended to the record",
+      "type": "Library shelf"
+    }
+  ]
+}

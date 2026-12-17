@@ -1,0 +1,144 @@
+{
+  "day": 29,
+  "id": "day-29",
+  "title": "The discussion's contract",
+  "group": "write-paper",
+  "group_name": "Write the Paper",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "interpret honestly: what it means, what it limits, what it opens",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-28"
+  ],
+  "next_title": "The seven-sentence abstract",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "The Discussion is where the paper finally gets to interpret — and where most papers lose their honesty: meaning creeps beyond evidence, limitations become a formulaic paragraph nobody reads, and the future-work section becomes a wish list. The discussion's contract: every interpretive claim traceable to a ledger row (Day 28), every limitation bound to a design choice (Days 21-24), every implication defensible in scope (Day 16's three legs, applied to your own claims)."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 28's swept ledger — interpretation interprets the ledger, nothing else."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Four moves, in order:",
+        {
+          "ul": [
+            "Answer the question: did the hypothesis hold, at what magnitude, with what uncertainty — one paragraph mirroring the ledger's core row.",
+            "Locate it: how it fits the settled/contested map from Day 19 — does it confirm a cluster, adjudicate a disagreement, or fill the gap exactly as proposed?",
+            "Limit it: design-choice to limitation mapping — frame errors (Day 22), instrument ceilings (Day 23), power boundaries (Day 24), each named with its direction, not as boilerplate.",
+            "Open it: what this evidence licenses next — the same three-leg test applied forward (matters/answerable/open) — a research agenda, not a wish list."
+          ]
+        },
+        "The four moves are the funnel reversed: the paper ends where the next paper's introduction begins."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination discussion in four sentences (moves in order): 'AI-generated responses shifted item means by 0.14 units [0.09, 0.19] — the hypothesis held, with the effect's size bounded' / 'This adjudicates the contested detection-benchmark disagreement at the level that matters — conclusions — and fills the proposed gap' / 'Limits: panel frames over-recruit motivated responders (frame direction stated); kappa bounded label purity; the design detects item-level, not respondent-level, effects' / 'Next: whether conclusion-level contamination generalizes beyond panels — matters (methodologists act), answerable (field designs), open (Day-11 trail)'. Four sentences, four contracts."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Interpretation is where you finally get to speculate. The uncertainty hierarchy (Day 15's grade discipline) applies to your own prose: established / finding / interpretation / speculation, each labeled by its language.",
+        "Limitations are the obligatory humility paragraph. A limitation unconnected to a design choice is a decoration; connected ones are the reader's map of where not to over-trust you.",
+        "The discussion restates the introduction backwards. It answers the introduction — the four moves are new content (magnitude, location, bounds, openings), not a recap."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · the four-move draft",
+      "body": "Write your Discussion's four moves, each traceable: the answer's numbers must exist in your ledger; the location must name the Day-19 station; each limitation must name its design choice and direction; each next-step must pass the three-leg test. The four-move draft is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "discussion-contract logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "b",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "Every interpretive claim must trace to…",
+        "opts": [
+          "a citation",
+          "a ledger row (Day 28)",
+          "the abstract",
+          "the reviewer's expectations"
+        ]
+      },
+      {
+        "q": "A real limitation names…",
+        "opts": [
+          "a design choice and its bias direction",
+          "a generic apology",
+          "the funding",
+          "future technology"
+        ]
+      },
+      {
+        "q": "The four moves are…",
+        "opts": [
+          "intro, methods, results, refs",
+          "answer, locate, limit, open",
+          "why, how, what, who",
+          "stakes, settled, contested, gap"
+        ]
+      },
+      {
+        "q": "The 'open it' move is a…",
+        "opts": [
+          "wish list",
+          "research agenda — next studies passing the three-leg test",
+          "funding pitch",
+          "restatement of results"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "four-move discussion draft",
+    "desc": "Answer/locate/limit/open — each sentence traceable to ledger, map, design choice, or three-leg test.",
+    "prompt": "discussion draft",
+    "feeds": "Day 30 compresses everything into the abstract."
+  },
+  "skills": [
+    {
+      "path": "skills/05_writing_excellence/SKILL.md",
+      "name": "Writing Excellence",
+      "use": "discussion-defense discipline"
+    },
+    {
+      "path": "skills/06_quality_fortress/SKILL.md",
+      "name": "Quality Fortress",
+      "use": "the pre-submission audit that checks this contract"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/05_writing_excellence/SKILL.md",
+      "name": "Writing Excellence",
+      "role": "discussion discipline",
+      "type": "ARES skill"
+    },
+    {
+      "path": "evaluators/CLARITY_ANALYZER.md",
+      "name": "Clarity analyzer",
+      "role": "clarity gate for the manuscript",
+      "type": "ARES evaluator"
+    }
+  ]
+}

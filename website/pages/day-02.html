@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 2 · Scientific method — Research Academy</title>
+<meta name="description" content="Day 2: operate the observation-hypothesis-test-revision cycle; identify independent variables, dependent variables, controls, and confounders. Deliverable: an initial experimental design.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-01.html">← Day 1</a>
+      <a href="day-02.html" aria-current="page">Day 2</a>
+      <a href="day-03.html">Day 3 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a> › Foundations › Day 2</p>
+
+<article class="lesson" data-progress-lesson="day-02">
+  <div class="lesson-head">
+    <span class="day-tag">Day 2 · Foundations · ~50 min · Beginner</span>
+    <h1>Scientific method</h1>
+    <p class="meta-row"><span><b>Objective:</b> operate the method cycle on a real question and name every variable in your design.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-02','studied',!ARESProgress.get().lessons['day-02']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>The method is not a ritual — it is an error-correction machine. Its cycle exists because humans are confirmation-seeking engines: we naturally look for evidence that we are right. The cycle forces the opposite — the test must be able to say “no” before you are allowed to believe “yes.” Your Day 1 question now needs a design that could refute it.</p>
+  </section>
+
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p><a href="day-01.html">Day 1</a> — bring your saved research question and evidence criterion; this lesson designs the test for it.</p>
+  </section>
+
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>A study is a conversation with reality: you propose (hypothesis), reality answers (data), and you either revise or gain confidence — never both at once. Three roles make the answer trustworthy: the thing you deliberately vary, the thing you measure, and the things you deliberately hold still. Confounders are the fourth role, the one you failed to hold still.</p>
+
+    <div class="widget" aria-label="Interactive: the method cycle">
+      <h3>Interactive · The method cycle</h3>
+      <p style="font-size:.9rem; color: var(--ink-soft);">Press “step” to walk one full cycle. Watch how the hypothesis survives or dies at the test — and what happens when it is quietly edited instead.</p>
+      <svg viewBox="0 0 420 260" role="img" aria-label="Cycle diagram: observation to hypothesis to prediction to test to revision, returning to observation" style="max-width: 420px;">
+        <g fill="none" stroke="currentColor" stroke-width="2" color="var(--primary-soft)">
+          <path d="M210,40 a95,95 0 0 1 82,47" marker-end="url(#a2)"/>
+          <path d="M300,140 a95,95 0 0 1 -45,82" marker-end="url(#a2)"/>
+          <path d="M210,235 a95,95 0 0 1 -82,-47" marker-end="url(#a2)"/>
+          <path d="M120,140 a95,95 0 0 1 45,-82" marker-end="url(#a2)"/>
+        </g>
+        <defs><marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="currentColor"/></marker></defs>
+        <g font-family="var(--font-head)" font-size="13" text-anchor="middle" fill="var(--primary)">
+          <rect x="150" y="18" width="120" height="34" rx="8" fill="var(--primary-tint)"/><text x="210" y="39" id="cyc-obs">observation</text>
+          <rect x="305" y="123" width="120" height="34" rx="8" fill="var(--primary-tint)"/><text x="365" y="144" id="cyc-hyp">hypothesis</text>
+          <rect x="150" y="213" width="120" height="34" rx="8" fill="var(--primary-tint)"/><text x="210" y="234" id="cyc-test">test</text>
+          <rect x="5" y="123" width="120" height="34" rx="8" fill="var(--primary-tint)"/><text x="65" y="144" id="cyc-rev">revision</text>
+        </g>
+      </svg>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="cyc-step">Step the cycle</button>
+        <button class="btn" id="cyc-reset">Reset</button>
+      </div>
+      <div class="feedback" id="cyc-fb" role="status" aria-live="polite">A hypothesis enters the cycle only when it is risky — able to fail today’s test.</div>
+    </div>
+  </section>
+
+  <section aria-labelledby="practice">
+    <h2 id="practice">Interactive · variable sorter — the confounder hunt</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">One study, seven factors. Assign each to its correct role. The study: <i>“Does a daily 20-minute walk change reported focus in office workers compared to no walk?”</i></p>
+      <div class="tbl-scroll"><table class="tbl" id="sorter-table">
+        <thead><tr><th>Factor</th><th>Role</th></tr></thead>
+        <tbody>
+          <tr><td>Whether the participant walks (assigned)</td><td><select data-sort="1"><option value="">choose…</option><option>independent variable</option><option>dependent variable</option><option>control</option><option>confounder</option></select></td></tr>
+          <tr><td>Reported focus score (measured daily)</td><td><select data-sort="2"><option value="">choose…</option><option>independent variable</option><option>dependent variable</option><option>control</option><option>confounder</option></select></td></tr>
+          <tr><td>Same sleep-quantity eligibility screen for all participants</td><td><select data-sort="3"><option value="">choose…</option><option>independent variable</option><option>dependent variable</option><option>control</option><option>confounder</option></select></td></tr>
+          <tr><td>Some participants already exercise heavily outside the study</td><td><select data-sort="4"><option value="">choose…</option><option>independent variable</option><option>dependent variable</option><option>control</option><option>confounder</option></select></td></tr>
+          <tr><td>Walk route kept identical (time of day, location)</td><td><select data-sort="5"><option value="">choose…</option><option>independent variable</option><option>dependent variable</option><option>control</option><option>confounder</option></select></td></tr>
+          <tr><td>Caffeine intake varies freely and also affects focus</td><td><select data-sort="6"><option value="">choose…</option><option>independent variable</option><option>dependent variable</option><option>control</option><option>confounder</option></select></td></tr>
+          <tr><td>Focus scale administered at the same hour daily</td><td><select data-sort="7"><option value="">choose…</option><option>independent variable</option><option>dependent variable</option><option>control</option><option>confounder</option></select></td></tr>
+        </tbody>
+      </table></div>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="sorter-check">Check assignments</button>
+      </div>
+      <div class="feedback" id="sorter-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <details class="tech-layer" aria-labelledby="tl2">
+    <summary id="tl2">Deeper layer · randomization vs. matching vs. nothing</summary>
+    <p>Controls fix what you can list; randomization protects against what you cannot list — it converts unknown confounders into noise that statistical inference can price. Matching handles known confounders in small samples but cannot create balance on unlisted ones. Doing neither leaves confounding as a rival explanation, and no analysis downstream can remove it. This is why the Rigor rubric weights design before statistics.</p>
+  </details>
+
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <ul>
+      <li><b>“A significant p-value proves the hypothesis.”</b> It says a pattern exists under assumptions; rival explanations must be designed out first.</li>
+      <li><b>“Controls are bureaucracy.”</b> A control is a comparison that gives the result meaning — without a no-walk group, “walkers improved” is weather, hype, or regression to the mean.</li>
+      <li><b>“The method is linear.”</b> It is a loop: revision is a legitimate outcome, not a failure — <i>secretly</i> revising after results are known (HARKing) is the failure.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>What it does here</th><th>Activation</th></tr></thead>
+      <tbody>
+        <tr><td><a href="../../skills/03_methodology_architect/SKILL.md">Methodology Architect</a></td><td>Design review: alignment of question, design, measures, analysis</td><td><code>ACTIVATE: METHODOLOGY</code></td></tr>
+        <tr><td><a href="../../evaluators/RIGOR_RUBRIC.md">Rigor rubric</a></td><td>Gate for design validity (25%) and power/inference (25%)</td><td>evaluator ≥ 75</td></tr>
+        <tr><td><a href="../../workflows/REPLICATION_STUDY.md">Replication workflow</a></td><td>Pre-registration discipline for designs</td><td>workflow doc</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Mastery assessment</h2>
+    <div class="widget" id="quiz">
+      <fieldset class="quiz-q"><legend><b>Q1.</b> In the walk/focus study, reported focus score is…</legend>
+        <label class="quiz-opt"><input type="radio" name="q1" value="a"> the independent variable</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="b"> the dependent variable</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="c"> a control</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q2.</b> Caffeine intake that varies freely and also affects focus is a…</legend>
+        <label class="quiz-opt"><input type="radio" name="q2" value="a"> confounder</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="b"> control</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="c"> dependent variable</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q3.</b> Why randomize when you could match on known variables?</legend>
+        <label class="quiz-opt"><input type="radio" name="q3" value="a"> Randomization is cheaper</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="b"> Randomization also balances confounders you failed to list</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="c"> Matching is no longer accepted</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q4.</b> Editing the hypothesis after seeing results and reporting it as if it were the plan all along is…</legend>
+        <label class="quiz-opt"><input type="radio" name="q4" value="a"> good revision practice</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="b"> HARKing — an integrity failure Day 6 will grade</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="c"> a journal requirement</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q5.</b> A study without any control condition can still show “improvement” because of…</legend>
+        <label class="quiz-opt"><input type="radio" name="q5" value="a"> regression to the mean and expectancy, among rivals</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="b"> too few participants only</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="c"> nothing — improvement proves the effect</label>
+      </fieldset>
+      <div class="widget-bar" style="margin-top: var(--sp-4);">
+        <button class="btn btn-primary" id="quiz-submit">Submit assessment</button>
+      </div>
+      <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 2 · your initial experimental design</h2>
+    <p>Turn your Day 1 question into a design: name the independent variable, dependent variable, at least two controls, the confounder you most fear, and how you will neutralize it (screening, holding constant, randomizing, or measuring-and-adjusting).</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — initial experimental design</label>
+      <textarea class="dlv" id="dlv-input" rows="8" placeholder="Research question (from Day 1): …&#10;Independent variable: …&#10;Dependent variable: …&#10;Controls (≥2): …&#10;Most-feared confounder + neutralization: …"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td><a href="../../skills/03_methodology_architect/SKILL.md">Methodology Architect</a> (repository)</td><td>Design-alignment discipline</td><td>Prompt skill</td></tr>
+        <tr><td>Walk/focus study in this lesson</td><td>Teaches variable roles</td><td>Hypothetical — labeled</td></tr>
+        <tr><td>Lesson content basis</td><td>Mission document §9 (Day 2 spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-15</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-01.html">← Day 1</a>
+    <a class="btn btn-primary" href="day-03.html">Next: Day 3 — Research approaches →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 2 · Foundations · AI Research Universe · <a href="../../research_academy/assessments/assessment-day-02.md">assessment record</a> · <a href="../../research_academy/assignments/assignment-day-02.md">assignment record</a></p>
+</footer>
+
+<script>
+(function () {
+  // Cycle stepper — deterministic teaching sequence
+  var CYCLE = [
+    { sel: "#cyc-obs", txt: "OBSERVATION: a pattern worth explaining is noticed (or your Day 1 question is asked)." },
+    { sel: "#cyc-hyp", txt: "HYPOTHESIS: a risky, testable proposal is stated — including what would refute it." },
+    { sel: "#cyc-test", txt: "TEST: data arrives under the design you specified. The hypothesis is falsifiable, so this can end it." },
+    { sel: "#cyc-rev", txt: "REVISION: outcome recorded BEFORE looking at data. Survived → sharpen and retest; failed → revise the hypothesis openly. Editing it secretly instead is HARKing." }
+  ];
+  var i = 0;
+  var ids = { "#cyc-obs": "observation", "#cyc-hyp": "hypothesis", "#cyc-test": "test", "#cyc-rev": "revision" };
+  function paint() {
+    document.querySelectorAll("svg rect").forEach(function (r) { r.setAttribute("fill", "var(--primary-tint)"); });
+    var fb = document.getElementById("cyc-fb");
+    if (i === 0) { fb.dataset.kind = "warn"; fb.textContent = "A hypothesis enters the cycle only when it is risky — able to fail today’s test."; return; }
+    var step = CYCLE[i - 1];
+    var el = document.querySelector(step.sel);
+    if (el) el.parentElement.querySelector("rect").setAttribute("fill", "var(--terracotta-soft)");
+    fb.dataset.kind = "ok"; fb.textContent = step.txt;
+    if (i === CYCLE.length) { window.ARESProgress.setFlag("day-02", "practiced", true); }
+  }
+  document.getElementById("cyc-step").addEventListener("click", function () { i = (i + 1) % (CYCLE.length + 1); paint(); });
+  document.getElementById("cyc-reset").addEventListener("click", function () { i = 0; paint(); });
+
+  // Variable sorter — transparent key
+  var KEY2 = { "1": "independent variable", "2": "dependent variable", "3": "control", "4": "confounder", "5": "control", "6": "confounder", "7": "control" };
+  document.getElementById("sorter-check").addEventListener("click", function () {
+    var right = 0, wrong = [];
+    document.querySelectorAll("#sorter-table select").forEach(function (s) {
+      var k = s.getAttribute("data-sort");
+      if (s.value === KEY2[k]) { right++; s.style.borderColor = ""; }
+      else { wrong.push(s.closest("tr").cells[0].textContent.trim().slice(0, 30) + "…"); s.style.borderColor = "var(--danger)"; }
+    });
+    var fb = document.getElementById("sorter-fb");
+    fb.dataset.kind = wrong.length ? "warn" : "ok";
+    fb.textContent = right + "/7 correct. " + (wrong.length ? "Re-check: " + wrong.join("; ") : "All roles assigned correctly — the confounder hunt is the skill that saves studies.");
+    if (right === 7) window.ARESProgress.setFlag("day-02", "practiced", true);
+  });
+
+  // Quiz
+  var KEYQ = { q1: "b", q2: "a", q3: "b", q4: "b", q5: "a" };
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) { fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", "); return; }
+    var passed = window.ARESProgress.setScore("day-02", score, 5, 4);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/5 — " + (passed ? "assessment passed." : "not yet (4/5 needed). Reread the misconception list and retake.");
+  });
+
+  // Deliverable
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-02", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Design saved. Day 3 will check that the design fits the approach your question actually needs." : "Nothing to save yet — complete all five design lines.";
+  });
+  document.addEventListener("DOMContentLoaded", function () {
+    var rec = window.ARESProgress.get().lessons["day-02"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+{
+  "day": 16,
+  "id": "day-16",
+  "title": "Turning literature into research questions",
+  "group": "literature-questions",
+  "group_name": "Literature and Questions",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "test an empty matrix cell for gap-worthiness before claiming it",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-15"
+  ],
+  "next_title": "What makes a question researchable",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Day 14's empty cells are candidates, not gaps. This day is the test: an empty cell becomes a gap only when (a) the question matters to someone, (b) it is answerable with means that exist, and (c) nobody has answered it — all three verified, not assumed. The difference between these two states is the difference between a contribution and a dead project."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Days 11–15 (the whole Find and Read group) — the matrix and its grades are the input."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The gap test, one question per leg:",
+        {
+          "ul": [
+            "Matters: who changes what they do if the answer arrives? Name them. 'Everyone interested in X' is nobody.",
+            "Answerable: what evidence would settle it, and can you plausibly collect that evidence? (Day 1's evidence-criterion discipline, applied forward)",
+            "Open: has anyone answered it — searched how? Your Day-11 audit trail, pointed at the cell, is the proof of openness."
+          ]
+        },
+        "An empty cell can fail any leg: impossible (no measure exists for it), pointless (nobody would act on it), or already-filled (the answer exists in an adjacent literature you have not searched — the most common failure). The gap narrative you will later write is exactly these three legs, in order."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The survey-contamination cell, tested: matters — panel researchers and survey methodologists would change screening practice (nameable: they publish screening guidelines); answerable — a paired design on panel data with labeled AI-generated responses is feasible (Day 3's methods; the paired-comparison logic Day 24 extends); open — the Day-11 search trail shows zero direct studies, one adjacent (detection benchmarks — different question). It passes all three legs: a gap. The 'replication' cell from Day 14, tested: matters is weak (the original authors only), answerable yes, open yes — a methodological hole, not a contribution-shaped gap. Same test, different verdicts."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Empty = novel. Novelty is what remains after the three legs pass; emptiness is just the starting signal.",
+        "A gap narrative is rhetoric. It is a verification claim — each leg cites the search that backs it, which is why Day 11's audit trail mattered.",
+        "Nobody has written about it = gap. 'About it' and 'answering it' differ; adjacent literatures frequently answer by implication."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · test two cells",
+      "body": "Take your two most promising empty cells from Day 14. For each, write the three legs: the nameable who-changes-what, the evidence that would settle it, and the openness proof (which search, what coverage). Verdict: gap or not — with the failing leg named. Two tested verdicts are the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "gap-test logic, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "c",
+      "a",
+      "d",
+      "b"
+    ],
+    "questions": [
+      {
+        "q": "An empty matrix cell becomes a research gap only when…",
+        "opts": [
+          "it looks interesting",
+          "it passes matters/answerable/open — all three, verified",
+          "no one has heard of it",
+          "a reviewer suggests it"
+        ]
+      },
+      {
+        "q": "The matters leg requires…",
+        "opts": [
+          "a large literature",
+          "a nameable someone who changes what they do",
+          "funding availability",
+          "a theoretical framework"
+        ]
+      },
+      {
+        "q": "The most common gap-test failure is…",
+        "opts": [
+          "impossibility of measurement",
+          "pointlessness",
+          "already answered in an adjacent literature",
+          "too small a cell"
+        ]
+      },
+      {
+        "q": "The openness leg is backed by…",
+        "opts": [
+          "your confidence",
+          "the Day-11 search audit trail pointed at the cell",
+          "the matrix itself",
+          "peer opinion"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "two tested gap verdicts",
+    "desc": "For each cell: the three legs in one sentence each, the verdict, and the failing/named leg.",
+    "prompt": "two gap verdicts",
+    "feeds": "Day 17 shapes the surviving gap into a researchable question."
+  },
+  "skills": [
+    {
+      "path": "skills/01_ideation/SKILL.md",
+      "name": "Ideation Engine",
+      "use": "the gap typology and novelty scoring — the production form of this day's test"
+    },
+    {
+      "path": "skills/02_literature_command/SKILL.md",
+      "name": "Literature Command",
+      "use": "the openness verification"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/01_ideation/SKILL.md",
+      "name": "Ideation Engine",
+      "role": "gap typology",
+      "type": "ARES skill"
+    },
+    {
+      "path": "evaluators/NOVELTY_SCORE_RUBRIC.md",
+      "name": "Novelty rubric",
+      "role": "gate >= 70 for gap claims",
+      "type": "ARES evaluator"
+    }
+  ]
+}

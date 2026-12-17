@@ -12,3 +12,14 @@ Cite the final (2023) version, not the 2021 draft, and cite it by title and dock
 - [Draft notice (2021)](https://www.federalregister.gov/documents/2021/12/09/2021-26640/considerations-for-the-use-of-real-world-data-and-real-world-evidence-to-support-regulatory)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What does the 2023 umbrella RWD/RWE guidance address?
+2. Why is it 'umbrella'?
+
+**Mini-exercise:** Write the sentence positioning the umbrella guidance relative to product-specific ones.
+
+**Mastery criterion:** You can place the umbrella guidance in the hierarchy.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

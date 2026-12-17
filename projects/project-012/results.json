@@ -1,0 +1,29 @@
+{
+  "project": "P-012 \u2014 confounding and Simpson's paradox",
+  "declared_design": {
+    "world": "synthetic (labeled educational): Part A \u2014 Z confounds T and Y with true effect 0; Part B \u2014 two hospitals with severity-confounded treatment and severity-driven survival",
+    "preregistered_expectations": "Part A: naive shows a ghost effect, adjustment recovers ~0. Part B: aggregate difference opposes at least one stratum's sign"
+  },
+  "executed_results": {
+    "ghost_effect": {
+      "true_effect": 0.0,
+      "naive_estimate": 0.814,
+      "adjusted_estimate": 0.077,
+      "ghost_size": 0.814
+    },
+    "simpson_reversal": {
+      "aggregate_treated_minus_untreated": -0.12,
+      "hospital_A_stratum_difference": 0.305,
+      "hospital_B_stratum_difference": 0.197,
+      "reversal": true
+    }
+  },
+  "interpretation": "Part A: a null truth read as an effect (ghost 0.814) until stratification closes the backdoor \u2014 the same lesson as Lab 04's ghost (0.509 -> 0.070). Part B: the aggregate difference flips against the strata \u2014 'which hospital' is a confounder of the treatment-survival association, and pooling mixes the populations into a number neither hospital owns.",
+  "limitations": [
+    "linear/monotone synthetic worlds",
+    "stratification by quintiles (finer strata converge further)",
+    "educational \u2014 never real-patient data"
+  ],
+  "reproduction": "python3 scripts/run_p012.py; seed 2026",
+  "recorded": "2026-12-17"
+}

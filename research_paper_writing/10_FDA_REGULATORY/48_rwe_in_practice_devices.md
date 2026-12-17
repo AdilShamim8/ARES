@@ -12,3 +12,14 @@ Cite these two papers when arguing what RWE can and cannot support — one is a 
 - [Mullane et al., Pragmat Obs Res 2024](https://doi.org/10.2147/POR.S499248)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What made the two read-worthy RWE studies read-worthy per the lesson?
+2. Why does the lesson hold them up?
+
+**Mini-exercise:** Find one RWE study and write the one-sentence judgment of its fitness-for-use chain.
+
+**Mastery criterion:** You can evaluate an RWE study's evidence chain.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

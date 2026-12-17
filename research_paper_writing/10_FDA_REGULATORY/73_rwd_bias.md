@@ -11,3 +11,14 @@ Name the bias that most threatens your design in the limitations, and the design
 - [ICH M14 notice](https://www.federalregister.gov/documents/2026/03/04/2026-04253/m14-general-principles-on-planning-designing-analyzing-and-reporting-of-non-interventional-studies)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. Name the classic RWD biases.
+2. Why is 'believe your effect' the last step?
+
+**Mini-exercise:** For a claimed RWD effect, write the bias checklist you'd run first.
+
+**Mastery criterion:** You can run the RWD bias check before believing an effect.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

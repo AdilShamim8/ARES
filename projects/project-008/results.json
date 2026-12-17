@@ -1,0 +1,48 @@
+{
+  "project": "P-008 \u2014 clinical cohort construction",
+  "declared_design": {
+    "world": "synthetic records (labeled educational): N=5000, ground-truth RR 1.30; phenotype detection and immortal-time structure per corner",
+    "protocol": "the four definitional corners (outcome definition x exposure definition) from IDENTICAL record-generating truth"
+  },
+  "executed_results": {
+    "corners": {
+      "code_all": {
+        "RR": 1.16,
+        "nT": 2537,
+        "nU": 2463,
+        "outcome": "code-alone (PPV~0.65)",
+        "exposure": "all users (immortal-time)"
+      },
+      "code_init": {
+        "RR": 1.13,
+        "nT": 2185,
+        "nU": 2534,
+        "outcome": "code-alone (PPV~0.65)",
+        "exposure": "initiators + 180d washout"
+      },
+      "hard_all": {
+        "RR": 1.19,
+        "nT": 2537,
+        "nU": 2463,
+        "outcome": "code+procedure (PPV~0.85)",
+        "exposure": "all users (immortal-time)"
+      },
+      "hard_init": {
+        "RR": 1.26,
+        "nT": 2185,
+        "nU": 2534,
+        "outcome": "code+procedure (PPV~0.85)",
+        "exposure": "initiators + 180d washout"
+      }
+    },
+    "truth_RR": 1.3
+  },
+  "interpretation": "Four defensible protocols, four different RRs from the same records \u2014 the corner table IS the pre-specified sensitivity analysis: a finding robust across corners is robust to definitions; one living at a corner is a definitional artifact. Immortal-time dilutes toward the null; loose phenotyping adds false positives that dilute; washout removes unknowable-history patients.",
+  "limitations": [
+    "synthetic single-world (real drift compounds)",
+    "no CI per corner (the deltas dwarf sampling noise)",
+    "two axes only \u2014 index-date alignment is the third, stated in CM-03"
+  ],
+  "reproduction": "python3 scripts/run_p008.py; seed 818",
+  "recorded": "2026-12-17"
+}

@@ -1,0 +1,144 @@
+{
+  "day": 45,
+  "id": "day-45",
+  "title": "Data leakage in practice (Lab 06 companion)",
+  "group": "research-practice",
+  "group_name": "Research Practice",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "run the executed leakage experiment and read its real results",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-44"
+  ],
+  "next_title": "Interpreting model behavior, mistakes and all",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "Day 5 let you feel leakage in a sandbox; this day makes you run it for real: an executed, seeded, CPU-friendly experiment — the same synthetic dataset under two split disciplines, the honest split and the leaking split — with actual computed accuracies, actual CIs, and actual conclusions recorded. The mission's rule: execute the experiment before publishing numerical findings; this day and its Laboratory companion (Lab 06) do exactly that, and the numbers are what they are."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 44 (the map); Day 5 (the taxonomy). The experiment's design follows directly."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "The experiment's skeleton (Lab 06 executes it):",
+        {
+          "ul": [
+            "Synthetic dataset with group structure: records generated in units (e.g., respondents each producing multiple rows) with a stated signal and noise level — declared synthetic, seeded.",
+            "Condition A (honest): split by unit — no unit's rows cross splits; the test measures new-unit performance, what the claim wants.",
+            "Condition B (leaking): split rows at random — units straddle the splits; the model memorizes unit idiosyncrasies that persist into the test rows.",
+            "Metric with uncertainty: accuracy (or loss) with intervals over seeds; the delta A-vs-B is the leakage effect — the experiment's finding."
+          ]
+        },
+        "Expected direction, stated as a hypothesis BEFORE running (Day 18's discipline): B > A, because the leaked structure is real information the model is free to use — and the experiment measures by how much, under these declared conditions."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (the actual experiment, results as executed)",
+      "body": "Lab 06 runs exactly this design on CPU (NumPy logistic classifier, no frameworks). Its recorded results — accuracies, intervals, the leakage delta, seed lists, runtimes — are the worked example, and this page links them rather than restating numbers that belong to the record. The finding's shape: the honest split's accuracy measures new-unit generalization; the leaking split's accuracy is systematically higher; the gap IS the leakage effect under these conditions — an educational measurement of a synthetic world, labeled as such, never a benchmark claim about real datasets."
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Leakage is hypothetical until it happens to you. It is the default failure of careless splits — the experiment shows the effect exists by construction in any data with unit structure.",
+        "A big leakage delta proves the model is bad. It proves the split answered a different question; the model is fine, the evaluation is wrong.",
+        "Running it once is enough. Multi-seed intervals are the standard; a single split is one draw (Lab 01's lesson, applied to experiment design)."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · read the record, then vary it",
+      "body": "Read Lab 06's recorded results end-to-end (design, seeds, numbers, limitations). Then vary one parameter in the live lab (unit size, signal strength, or noise) and record your own observation in a two-sentence note: what you varied, what moved. The note is the deliverable — evidence you operated the experiment, not just read it."
+    }
+  ],
+  "assessment": {
+    "criterion": "executed-experiment literacy, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "b",
+      "c",
+      "a",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "In Condition B (random row split with unit structure), the accuracy is systematically higher because…",
+        "opts": [
+          "the model is better tuned",
+          "unit idiosyncrasies persist across splits — real leaked information",
+          "the data is cleaner",
+          "the metric changes"
+        ]
+      },
+      {
+        "q": "The hypothesis for the experiment is stated…",
+        "opts": [
+          "after seeing results",
+          "before running — Day 18's discipline",
+          "by the venue",
+          "in the discussion only"
+        ]
+      },
+      {
+        "q": "A single split's result is…",
+        "opts": [
+          "sufficient",
+          "one draw — multi-seed intervals are the standard",
+          "always wrong",
+          "the benchmark"
+        ]
+      },
+      {
+        "q": "The experiment's finding is best described as…",
+        "opts": [
+          "a real-world benchmark",
+          "an educational measurement of a declared synthetic world",
+          "proof about production models",
+          "a venue claim"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the variation note",
+    "desc": "One parameter varied in Lab 06, the observed movement, two sentences.",
+    "prompt": "variation note",
+    "feeds": "Day 46: interpreting behavior."
+  },
+  "skills": [
+    {
+      "path": "website/pages/labs/lab-06.html",
+      "name": "Lab 06",
+      "use": "the executed experiment you operate"
+    },
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "use": "results audits for ML experiments"
+    }
+  ],
+  "refs": [
+    {
+      "path": "website/pages/labs/lab-06.html",
+      "name": "Lab 06",
+      "role": "executed leakage experiment with recorded results",
+      "type": "Laboratory"
+    },
+    {
+      "path": "skills/04_data_intelligence/SKILL.md",
+      "name": "Data Intelligence",
+      "role": "audit discipline",
+      "type": "ARES skill"
+    }
+  ]
+}

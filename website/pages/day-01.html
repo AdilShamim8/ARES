@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 1 · What is scientific research? — Research Academy</title>
+<meta name="description" content="Day 1 of the Research Academy: distinguish learning, engineering, and research; turn a vague problem into an answerable research question with an evidence criterion.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-01.html" aria-current="page">Day 1</a>
+      <a href="day-02.html">Day 2 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a> › Foundations › Day 1</p>
+
+<article class="lesson" data-progress-lesson="day-01">
+  <div class="lesson-head">
+    <span class="day-tag">Day 1 · Foundations · ~45 min · Beginner</span>
+    <h1>What is scientific research?</h1>
+    <p class="meta-row"><span><b>Objective:</b> turn a vague problem into an answerable research question with an evidence criterion.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-01','studied',!ARESProgress.get().lessons['day-01']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>Almost every failed research project fails at the question, not the method. A vague question (“is AI dangerous?”) cannot be answered by any experiment, so no amount of analysis afterward can save it. Day 1 trains the single move that separates research from opinion: converting something you wonder about into something evidence can decide.</p>
+  </section>
+
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>None. This is the first lesson of the curriculum.</p>
+  </section>
+
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>Three activities look identical from the outside — reading, building, investigating — but they are governed by different success criteria. <b>Learning</b> succeeds when you can reproduce what is known. <b>Engineering</b> succeeds when the thing you built works. <b>Research</b> succeeds only when the question you posed is settled <i>by evidence that could have gone the other way</i>. That last clause is the whole secret: evidence that cannot surprise you cannot convince anyone.</p>
+
+    <div class="widget" aria-label="Interactive: the question-to-evidence pipeline">
+      <h3>Interactive · The question-to-evidence pipeline</h3>
+      <p style="font-size:.9rem; color: var(--ink-soft);">Click any stage to see what belongs there and what goes wrong when it is skipped. This is the diagram the whole Academy is built around.</p>
+      <div class="widget-bar">
+        <button class="btn" data-stage="curiosity" aria-pressed="false">1 · Curiosity</button>
+        <button class="btn" data-stage="question" aria-pressed="false">2 · Question</button>
+        <button class="btn" data-stage="evidence" aria-pressed="false">3 · Evidence criterion</button>
+        <button class="btn" data-stage="answer" aria-pressed="false">4 · Answer</button>
+      </div>
+      <div class="feedback" id="pipeline-fb" role="status" aria-live="polite">Select a stage.</div>
+      <svg viewBox="0 0 640 120" role="img" aria-label="Pipeline diagram: curiosity flows into question, question into evidence criterion, evidence criterion into answer" style="margin-top: var(--sp-3);">
+        <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="currentColor"/></marker></defs>
+        <g fill="none" stroke="currentColor" stroke-width="2" color="var(--primary-soft)" marker-end="url(#arr)">
+          <path d="M20,60 L130,60"/><path d="M190,60 L300,60"/><path d="M370,60 L480,60"/><path d="M545,60 L600,60"/>
+        </g>
+        <g font-family="var(--font-head)" font-size="13" text-anchor="middle" fill="var(--primary)">
+          <rect x="30" y="38" width="100" height="44" rx="8" fill="var(--primary-tint)"/><text x="80" y="64">curiosity</text>
+          <rect x="140" y="38" width="100" height="44" rx="8" fill="var(--primary-tint)"/><text x="190" y="64">question</text>
+          <rect x="310" y="38" width="120" height="44" rx="8" fill="var(--primary-tint)"/><text x="370" y="64">evidence</text>
+          <rect x="500" y="38" width="80" height="44" rx="8" fill="var(--primary-tint)"/><text x="540" y="64">answer</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <details class="tech-layer" aria-labelledby="tl1">
+    <summary id="tl1">Deeper layer · what makes a question scientifically answerable</summary>
+    <p>An answerable question is <b>falsifiable</b> (some possible observation would refute it), <b>bounded</b> (names its population, setting, and comparison), and <b>decisive</b> (specifies, before data collection, which result counts as support). Operationalization — translating the question into measurable variables — is the step where most beginners quietly reintroduce vagueness; you will meet it formally in Day 2.</p>
+  </details>
+
+  <section aria-labelledby="worked">
+    <h2 id="worked">Worked example (hypothetical, labeled as such)</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Vague wonder</th><th>Answerable version</th><th>Evidence criterion</th></tr></thead>
+      <tbody>
+        <tr><td>“Is AI feedback useful?”</td><td>“Does AI-generated feedback on first drafts raise acceptance rates of the revised drafts in an undergraduate writing course?”</td><td>Random assignment; two raters blinded to condition; pre-registered primary comparison; acceptance = both raters ≥ threshold.</td></tr>
+        <tr><td>“Do people trust AI?”</td><td>“Does disclosing AI authorship change stated willingness to follow a summary’s recommendation?”</td><td>Within-subject experiment; ≥ 80% power for the pre-specified effect; primary endpoint fixed before collection.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <ul>
+      <li><b>“Research is reading a lot.”</b> Reading is input. Research is producing an answer with stated uncertainty.</li>
+      <li><b>“A precise-sounding question is answerable.”</b> “By how much does mindfulness improve focus (as measured by focus)” is circular, not scientific.</li>
+      <li><b>“The evidence criterion can be chosen after seeing results.”</b> That converts research into justification; it is the first integrity failure Day 6 will grade.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="practice">
+    <h2 id="practice">Hands-on · build your research question</h2>
+    <div class="widget">
+      <p class="meta-row" style="margin-bottom: var(--sp-3);">The builder checks your question in real time. Nothing is sent anywhere; it stays on your device.</p>
+      <label for="rq-input" style="font-family: var(--font-head); font-size:.9rem;">Your research question</label>
+      <textarea class="dlv" id="rq-input" rows="3" placeholder="e.g. Does X change Y in population P compared to C?"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="rq-check">Check question</button>
+        <button class="btn" id="rq-clear">Clear</button>
+      </div>
+      <div class="feedback" id="rq-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <p>After attempting the assignment yourself, the repository’s own skills can critique your work (in a Claude/agent environment per <a href="../../AGENT_INSTALL_PROTOCOL.md">the install protocol</a>):</p>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>What it does here</th><th>Activation</th></tr></thead>
+      <tbody>
+        <tr><td><a href="../../skills/01_ideation/SKILL.md">Ideation Engine</a></td><td>Quantified novelty assessment of your candidate question</td><td><code>ACTIVATE: IDEATION</code></td></tr>
+        <tr><td><a href="../../skills/02_literature_command/SKILL.md">Literature Command</a></td><td>Systematic search to check the question is actually open</td><td><code>ACTIVATE: LITERATURE</code></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Five questions, one correct answer each; 4/5 passes. Answers are scored on your device only.</p>
+    <div class="widget" id="quiz">
+      <fieldset class="quiz-q"><legend><b>Q1.</b> What most clearly separates research from learning?</legend>
+        <label class="quiz-opt"><input type="radio" name="q1" value="a"> Reading more sources than a student would</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="b"> Producing an answer settled by evidence that could have gone the other way</label>
+        <label class="quiz-opt"><input type="radio" name="q1" value="c"> Using statistics in the write-up</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q2.</b> Which question is answerable as written?</legend>
+        <label class="quiz-opt"><input type="radio" name="q2" value="a"> Is AI good for society?</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="b"> Does adding a worked example to each exercise change completion rates in an intro programming course?</label>
+        <label class="quiz-opt"><input type="radio" name="q2" value="c"> Why are people irrational?</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q3.</b> An evidence criterion must be fixed…</legend>
+        <label class="quiz-opt"><input type="radio" name="q3" value="a"> after collecting data, when you know what is significant</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="b"> before data collection, including what result would refute the claim</label>
+        <label class="quiz-opt"><input type="radio" name="q3" value="c"> by the journal at submission</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q4.</b> “Do students learn better with more feedback?” is weak mainly because…</legend>
+        <label class="quiz-opt"><input type="radio" name="q4" value="a"> it is too long a study</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="b"> “better” and “more” are unoperationalized — no measurable comparison exists</label>
+        <label class="quiz-opt"><input type="radio" name="q4" value="c"> feedback studies are unfashionable</label>
+      </fieldset>
+      <fieldset class="quiz-q"><legend><b>Q5.</b> In the pipeline diagram, the stage most often skipped by beginners is…</legend>
+        <label class="quiz-opt"><input type="radio" name="q5" value="a"> curiosity</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="b"> the evidence criterion</label>
+        <label class="quiz-opt"><input type="radio" name="q5" value="c"> the answer</label>
+      </fieldset>
+      <div class="widget-bar" style="margin-top: var(--sp-4);">
+        <button class="btn btn-primary" id="quiz-submit">Submit assessment</button>
+      </div>
+      <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 1 · your testable research question</h2>
+    <p>Refine your question from the builder until it passes the checks, add one sentence of evidence criterion, and save. This artifact becomes Day 2’s input — the course is one cumulative project.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — question + evidence criterion</label>
+      <textarea class="dlv" id="dlv-input" rows="5" placeholder="Question: …&#10;Evidence criterion: …"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td><a href="../../research_paper_writing/THE_WRITING_ROADMAP.md">THE_WRITING_ROADMAP</a> (repository)</td><td>Question-formulation conventions from the verified courses/books</td><td>Educational reference</td></tr>
+        <tr><td>Worked examples in this lesson</td><td>Demonstrate the craft</td><td>Hypothetical — labeled, not real findings</td></tr>
+        <tr><td>Lesson content basis</td><td>Mission document §9 (Day 1 spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-15</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <span></span>
+    <a class="btn btn-primary" href="day-02.html">Next: Day 2 — Scientific method →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 1 · Foundations · AI Research Universe · <a href="../../research_academy/assessments/assessment-day-01.md">assessment record</a> · <a href="../../research_academy/assignments/assignment-day-01.md">assignment record</a></p>
+</footer>
+
+<script>
+(function () {
+  // Pipeline stage explainer
+  var stages = {
+    curiosity: "Curiosity is free-form — anything you wonder about. It cannot be wrong, but it also cannot be tested yet.",
+    question: "The question narrows curiosity into something bounded: a population, a comparison, and a measurable outcome. If any of the three is missing, nothing downstream can fix it.",
+    evidence: "The evidence criterion decides, BEFORE data, what result would count as support and what would count as refutation. Skipping this stage is the most common beginner failure — it is what turns research into cherry-picking.",
+    answer: "The answer is only as strong as the criterion that produced it: it arrives with stated uncertainty and the conditions under which it would not hold."
+  };
+  document.querySelectorAll("[data-stage]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.querySelectorAll("[data-stage]").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+      b.setAttribute("aria-pressed", "true");
+      var fb = document.getElementById("pipeline-fb");
+      fb.dataset.kind = "ok"; fb.textContent = stages[b.dataset.stage];
+    });
+  });
+
+  // Question builder checks (transparent criteria, no magic)
+  var RULES = [
+    { re: /\b(does|do|is|are|will|would|can)\b/i, tip: "Use a testable verb form (does/is/can) — not 'why' alone." },
+    { re: /\b(vs\.?|versus|compared to|than|between)\b|difference|change|effect|impact/i, tip: "Name a comparison — a question without a contrast has no evidence that could refute it." },
+    { re: /\b(in|among|across|for)\b\s+([a-z]+ ){0,4}(students|participants|patients|users|papers|repositories|courses|teams|models|datasets|labs|authors)\b/i, tip: "Bound the population — 'students', 'papers', 'models' etc." },
+    { re: /\b(rate|score|accuracy|time|frequency|proportion|number|percent|count|performance|completion|acceptance|latency|throughput|recall|precision)\b/i, tip: "Name a measurable outcome — a quantity that can be counted or scored." }
+  ];
+  function checkQ() {
+    var v = document.getElementById("rq-input").value.trim();
+    var fb = document.getElementById("rq-fb");
+    if (!v) { fb.dataset.kind = "warn"; fb.textContent = "Type a question first — vague is fine as a starting point."; return; }
+    var hits = 0, tips = [];
+    RULES.forEach(function (r) { if (r.re.test(v)) hits++; else tips.push(r.tip); });
+    if (hits === RULES.length) {
+      fb.dataset.kind = "ok"; fb.textContent = "Passes all four checks (testable verb · comparison · bounded population · measurable outcome). Keep the evidence criterion for the deliverable below.";
+      window.ARESProgress.setFlag("day-01", "practiced", true);
+    } else {
+      fb.dataset.kind = "warn";
+      fb.textContent = hits + "/4 checks pass. To strengthen: " + tips.join(" ");
+    }
+  }
+  document.getElementById("rq-check").addEventListener("click", checkQ);
+  document.getElementById("rq-clear").addEventListener("click", function () {
+    document.getElementById("rq-input").value = "";
+    var fb = document.getElementById("rq-fb"); fb.dataset.kind = "warn"; fb.textContent = "";
+  });
+
+  // Quiz — criterion-referenced, scored locally
+  var KEYQ = { q1: "b", q2: "b", q3: "b", q4: "b", q5: "b" };
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) {
+      fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all five first.";
+      return;
+    }
+    var passed = window.ARESProgress.setScore("day-01", score, 5, 4);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/5 — " + (passed ? "assessment passed. The mastery chip above is now live." : "not yet passed (4/5 needed). Reread the section the missed question came from and retake — retrieval practice, not memorization.");
+  });
+
+  // Deliverable
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-01", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Deliverable saved on this device. It feeds Day 2 — your question becomes the design you will build." : "Nothing to save yet — write the question plus its evidence criterion.";
+  });
+
+  // Restore saved text on load
+  document.addEventListener("DOMContentLoaded", function () {
+    var d = window.ARESProgress.get();
+    var rec = d.lessons["day-01"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

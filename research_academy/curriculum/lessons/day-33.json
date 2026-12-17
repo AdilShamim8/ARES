@@ -1,0 +1,144 @@
+{
+  "day": 33,
+  "id": "day-33",
+  "title": "Responding to reviewers",
+  "group": "publish-revise",
+  "group_name": "Publish and Revise",
+  "difficulty": "beginner",
+  "duration_minutes": 45,
+  "objective": "write a response that addresses every point honestly — including disagreement",
+  "review_date": "2026-12-16",
+  "version": "1.0.0",
+  "content_status": "mission-spec-original",
+  "prerequisites": [
+    "day-32"
+  ],
+  "next_title": "Peer review ethics: reviewing others",
+  "sections": [
+    {
+      "id": "why",
+      "title": "Why this matters",
+      "body": "The response letter is the second paper you write for the same study — and the one that decides acceptance. Its discipline: every comment gets a response, responses are sorted by substance not by reviewer, changes are quoted with page/line numbers, and disagreement is allowed — stated respectfully with evidence, never dodged. Editors trust authors whose responses look like science; they reject authors whose responses look like evasion."
+    },
+    {
+      "id": "prereq",
+      "title": "Prerequisites",
+      "body": "Day 32's tagged letter — the response is built from the tags."
+    },
+    {
+      "id": "intuition",
+      "title": "The intuition first",
+      "body": [
+        "Response-letter mechanics:",
+        {
+          "ul": [
+            "Comment-response pairs: paste each comment (verbatim, numbered), then the response — reviewers see their words answered, not paraphrased into something answerable.",
+            "The three response types: change (made, quoted with location), clarify (added, quoted), disagree (respectfully, with evidence — the reviewer may be wrong and saying so with reasons is legitimate).",
+            "The summary table: first page, every comment one row — type, location, disposition. Editors triage responses by this table.",
+            "Tone discipline: thank reviewers for content, never perform gratitude for noise — Day 32's tags (methodological demand / novelty doubt / correctness fix) each get their response type."
+          ]
+        },
+        "The letter's hidden function: it demonstrates to the editor how you handle being wrong — the same integrity the Day-6 discipline built."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example (hypothetical, labeled as such)",
+      "body": "The contamination response, three comment types from Day 32's example: R1's frame-bias demand -> change: 'We added the frame-bias quantification to Methods (p. 14, lines 3-18) and its direction to Limitations (p. 22).' R2's novelty doubt -> clarify: 'The gap's search trail is now supplement Table S1; it documents three-round coverage as Day-11-style audit.' R3's CI error -> change: 'Corrected — we thank the reviewer; the recomputation shifts no conclusions (Results p. 17).' And one respectful disagreement if it exists: 'We disagree that X is required, because [evidence]; we have noted this as a limitation instead (p. 22).'"
+    },
+    {
+      "id": "miscon",
+      "title": "Common misconceptions",
+      "body": [
+        "Agree with everything to be accepted. Chronic agreement reads as weakness and produces worse papers; targeted disagreement with evidence is what editors trust — the journal-strategy skill's response mastery is built on it.",
+        "Respond to reviewers one by one. Cluster by substance (Day 32's tags): the same demand from two reviewers gets one response, twice-pointed.",
+        "Quotes of changes are optional. They are the letter's currency — the editor checks dispositions against them; unquoted claims of change are uncheckable."
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Hands-on · draft the response",
+      "body": "From your tagged letter, write the response: summary table first, then each comment-response pair with its type (change/clarify/disagree), each change quoted with location. Where you disagree, write the evidence sentence. The response draft is the deliverable."
+    }
+  ],
+  "assessment": {
+    "criterion": "response-letter discipline, 3 of 4",
+    "pass_score": 3,
+    "key": [
+      "a",
+      "c",
+      "b",
+      "d"
+    ],
+    "questions": [
+      {
+        "q": "Every comment gets…",
+        "opts": [
+          "agreement",
+          "a response — change, clarify, or evidence-backed disagreement",
+          "a citation",
+          "silence if rude"
+        ]
+      },
+      {
+        "q": "Changes are quoted with…",
+        "opts": [
+          "no location",
+          "page/line numbers — checkable currency",
+          "the reviewer's name",
+          "the abstract"
+        ]
+      },
+      {
+        "q": "Respectful disagreement in a response letter is…",
+        "opts": [
+          "career suicide",
+          "legitimate when stated with evidence",
+          "only for senior authors",
+          "never acceptable"
+        ]
+      },
+      {
+        "q": "The summary table exists for…",
+        "opts": [
+          "length limits",
+          "the editor's triage — every comment's disposition at a glance",
+          "the reviewers' egos",
+          "the publisher"
+        ]
+      }
+    ]
+  },
+  "deliverable": {
+    "title": "the response draft",
+    "desc": "Summary table + comment-response pairs with types, quoted changes, and evidenced disagreement.",
+    "prompt": "response letter",
+    "feeds": "Day 34 switches sides: you as reviewer."
+  },
+  "skills": [
+    {
+      "path": "skills/07_journal_strategy/SKILL.md",
+      "name": "Journal Strategy",
+      "use": "reviewer-response mastery — this day's production form"
+    },
+    {
+      "path": "skills/08_ethics_compliance/SKILL.md",
+      "name": "Ethics & Compliance",
+      "use": "conflict-of-interest and honesty discipline in responses"
+    }
+  ],
+  "refs": [
+    {
+      "path": "skills/07_journal_strategy/SKILL.md",
+      "name": "Journal Strategy",
+      "role": "response craft",
+      "type": "ARES skill"
+    },
+    {
+      "path": "research_paper_writing/05_MENTORSHIP/README.md",
+      "name": "Mentorship shelf",
+      "role": "reviewers' and editors' perspectives",
+      "type": "Library shelf"
+    }
+  ]
+}

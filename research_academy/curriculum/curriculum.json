@@ -1,0 +1,1952 @@
+{
+  "program": "AI Research Universe — Research Academy",
+  "version": "1.0.0",
+  "generated_from": "mission document sections 8 and 9 (Days 1-6 fully specified); Days 7-50 titles recorded as reference-only placeholders per Milestone 3's explicit reference-only lesson distinction",
+  "review_date": "2026-12-15",
+  "groups": [
+    {
+      "id": "foundations",
+      "name": "Foundations",
+      "days": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "paper-types-venues",
+      "name": "Paper Types and Venues",
+      "days": [
+        7,
+        10
+      ]
+    },
+    {
+      "id": "find-read",
+      "name": "Find and Read",
+      "days": [
+        11,
+        15
+      ]
+    },
+    {
+      "id": "literature-questions",
+      "name": "Literature and Questions",
+      "days": [
+        16,
+        20
+      ]
+    },
+    {
+      "id": "design-analysis",
+      "name": "Design and Analysis",
+      "days": [
+        21,
+        24
+      ]
+    },
+    {
+      "id": "write-paper",
+      "name": "Write the Paper",
+      "days": [
+        25,
+        30
+      ]
+    },
+    {
+      "id": "publish-revise",
+      "name": "Publish and Revise",
+      "days": [
+        31,
+        37
+      ]
+    },
+    {
+      "id": "research-practice",
+      "name": "Research Practice",
+      "days": [
+        38,
+        50
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "day": 1,
+      "id": "day-01",
+      "title": "What is scientific research?",
+      "group": "foundations",
+      "difficulty": "beginner",
+      "objectives": [
+        "Distinguish learning, engineering, and research",
+        "Turn a vague problem into an answerable research question"
+      ],
+      "prerequisites": [],
+      "duration_minutes": 45,
+      "interaction": "question-to-evidence diagram",
+      "deliverable": {
+        "id": "dlv-1",
+        "type": "research-question",
+        "name": "A testable research question with an evidence criterion"
+      },
+      "assessment": "assessment-day-01",
+      "related_skills": [
+        "skills/01_ideation/",
+        "skills/02_literature_command/"
+      ],
+      "related_evaluators": [
+        "evaluators/NOVELTY_SCORE_RUBRIC.md"
+      ],
+      "references": [
+        {
+          "title": "How to Write a Lot / The Craft of Research conventions on research questions",
+          "note": "library proxy while PDF is unavailable",
+          "url": "research_paper_writing/THE_WRITING_ROADMAP.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-01.html",
+      "review_date": "2026-12-15",
+      "version": "1.0.0"
+    },
+    {
+      "day": 2,
+      "id": "day-02",
+      "title": "Scientific method",
+      "group": "foundations",
+      "difficulty": "beginner",
+      "objectives": [
+        "Operate the observation-hypothesis-test-revision cycle",
+        "Identify independent variables, dependent variables, controls, confounders"
+      ],
+      "prerequisites": [
+        "day-01"
+      ],
+      "duration_minutes": 50,
+      "interaction": "method cycle simulator + variable sorter",
+      "deliverable": {
+        "id": "dlv-2",
+        "type": "experimental-design",
+        "name": "An initial experimental design"
+      },
+      "assessment": "assessment-day-02",
+      "related_skills": [
+        "skills/03_methodology_architect/"
+      ],
+      "related_evaluators": [
+        "evaluators/RIGOR_RUBRIC.md"
+      ],
+      "references": [
+        {
+          "title": "Methodology Architect skill (repository)",
+          "url": "skills/03_methodology_architect/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-02.html",
+      "review_date": "2026-12-15",
+      "version": "1.0.0"
+    },
+    {
+      "day": 3,
+      "id": "day-03",
+      "title": "Research approaches",
+      "group": "foundations",
+      "difficulty": "beginner",
+      "objectives": [
+        "Compare quantitative, qualitative, and mixed-methods approaches",
+        "Choose and justify a methodology for a scenario"
+      ],
+      "prerequisites": [
+        "day-01"
+      ],
+      "duration_minutes": 45,
+      "interaction": "approach comparison cards + scenario chooser",
+      "deliverable": {
+        "id": "dlv-3",
+        "type": "methodology-selection",
+        "name": "A methodology selection with rationale"
+      },
+      "assessment": "assessment-day-03",
+      "related_skills": [
+        "skills/03_methodology_architect/",
+        "skills/11_interview_excellence/"
+      ],
+      "related_evaluators": [
+        "evaluators/QUALITATIVE_RIGOR_RUBRIC.md"
+      ],
+      "references": [
+        {
+          "title": "Interview Excellence skill (repository)",
+          "url": "skills/11_interview_excellence/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-03.html",
+      "review_date": "2026-12-15",
+      "version": "1.0.0"
+    },
+    {
+      "day": 4,
+      "id": "day-04",
+      "title": "Novelty and scientific contribution",
+      "group": "foundations",
+      "difficulty": "beginner",
+      "objectives": [
+        "Distinguish novelty, significance, and scientific contribution",
+        "Locate a research gap with a preliminary literature investigation"
+      ],
+      "prerequisites": [
+        "day-01",
+        "day-03"
+      ],
+      "duration_minutes": 50,
+      "interaction": "research-gap explorer",
+      "deliverable": {
+        "id": "dlv-4",
+        "type": "candidate-contribution",
+        "name": "A candidate contribution supported by a literature investigation"
+      },
+      "assessment": "assessment-day-04",
+      "related_skills": [
+        "skills/01_ideation/",
+        "skills/02_literature_command/",
+        "skills/07_journal_strategy/"
+      ],
+      "related_evaluators": [
+        "evaluators/NOVELTY_SCORE_RUBRIC.md"
+      ],
+      "references": [
+        {
+          "title": "Ideation Engine skill (repository)",
+          "url": "skills/01_ideation/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-04.html",
+      "review_date": "2026-12-15",
+      "version": "1.0.0"
+    },
+    {
+      "day": 5,
+      "id": "day-05",
+      "title": "Validity, bias and data leakage",
+      "group": "foundations",
+      "difficulty": "beginner-intermediate",
+      "objectives": [
+        "Recognize data leakage and invalid evaluation",
+        "Audit a dataset split for related records"
+      ],
+      "prerequisites": [
+        "day-02"
+      ],
+      "duration_minutes": 55,
+      "interaction": "dataset split sandbox (leakage discovery)",
+      "deliverable": {
+        "id": "dlv-5",
+        "type": "validity-audit",
+        "name": "A dataset validity and leakage audit"
+      },
+      "assessment": "assessment-day-05",
+      "related_skills": [
+        "skills/04_data_intelligence/"
+      ],
+      "related_evaluators": [
+        "evaluators/RIGOR_RUBRIC.md"
+      ],
+      "references": [
+        {
+          "title": "Rigor rubric — reproducibility and baseline-fairness axes (repository)",
+          "url": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-05.html",
+      "review_date": "2026-12-15",
+      "version": "1.0.0"
+    },
+    {
+      "day": 6,
+      "id": "day-06",
+      "title": "Ethics and responsible AI",
+      "group": "foundations",
+      "difficulty": "beginner",
+      "objectives": [
+        "Apply data permissions, attribution, verification, and AI-disclosure rules",
+        "Decide integrity scenarios with justification"
+      ],
+      "prerequisites": [
+        "day-01"
+      ],
+      "duration_minutes": 50,
+      "interaction": "integrity scenario assessment",
+      "deliverable": {
+        "id": "dlv-6",
+        "type": "ethics-checklist",
+        "name": "A research ethics and data-management checklist"
+      },
+      "assessment": "assessment-day-06",
+      "related_skills": [
+        "skills/08_ethics_compliance/"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "title": "Ethics & Compliance skill — consent elements and AI disclosure (repository)",
+          "url": "skills/08_ethics_compliance/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-06.html",
+      "review_date": "2026-12-15",
+      "version": "1.0.0"
+    },
+    {
+      "day": 7,
+      "id": "day-07",
+      "title": "The kinds of papers researchers write",
+      "group": "paper-types-venues",
+      "difficulty": "beginner",
+      "objectives": [
+        "recognize the main paper genres and choose the right one for your contribution"
+      ],
+      "prerequisites": [
+        "day-01",
+        "day-04"
+      ],
+      "duration_minutes": 40,
+      "interaction": "genre classification exercise (in-text)",
+      "deliverable": "contribution genre + rationale",
+      "assessment": "4-question genre classification, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/01_ideation/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "THE_WRITING_ROADMAP",
+          "path": "research_paper_writing/THE_WRITING_ROADMAP.md"
+        },
+        {
+          "name": "Courses shelf",
+          "path": "research_paper_writing/01_COURSES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-07.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 8,
+      "id": "day-08",
+      "title": "Choosing where to submit: venue types and their contracts",
+      "group": "paper-types-venues",
+      "difficulty": "beginner",
+      "objectives": [
+        "compare venue types by what they actually demand, and shortlist venues for your contribution"
+      ],
+      "prerequisites": [
+        "day-04",
+        "day-07"
+      ],
+      "duration_minutes": 45,
+      "interaction": "venue-contract worksheet (in-text)",
+      "deliverable": "three-venue contract worksheet + shortlist with rationale",
+      "assessment": "4-question venue-contract quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Courses shelf",
+          "path": "research_paper_writing/01_COURSES/README.md"
+        },
+        {
+          "name": "Journal Strategy skill",
+          "path": "skills/07_journal_strategy/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-08.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 9,
+      "id": "day-09",
+      "title": "Journals, conferences, and their review models",
+      "group": "paper-types-venues",
+      "difficulty": "beginner",
+      "objectives": [
+        "read a venue's review model and predict how your paper will be judged"
+      ],
+      "prerequisites": [
+        "day-08"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "review-model map + contestation prediction",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        },
+        {
+          "name": "Journal Strategy skill",
+          "path": "skills/07_journal_strategy/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-09.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 10,
+      "id": "day-10",
+      "title": "Preprints, open access, and the publishing contract",
+      "group": "paper-types-venues",
+      "difficulty": "beginner",
+      "objectives": [
+        "decide your access model and rights before submission — not after acceptance"
+      ],
+      "prerequisites": [
+        "day-09"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "access plan (preprint + target + self-archive rights)",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/08_ethics_compliance/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Tools shelf",
+          "path": "research_paper_writing/06_TOOLS/README.md"
+        },
+        {
+          "name": "Getting-started shelf",
+          "path": "research_paper_writing/00_GETTING_STARTED/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-10.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 11,
+      "id": "day-11",
+      "title": "Search tools and databases",
+      "group": "find-read",
+      "difficulty": "beginner",
+      "objectives": [
+        "build a real literature search: databases, operators, and a search you can defend"
+      ],
+      "prerequisites": [
+        "day-10"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "a three-round search audit trail",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/02_literature_command/SKILL.md",
+        "research_paper_writing/06_TOOLS/README.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Tools shelf",
+          "path": "research_paper_writing/06_TOOLS/README.md"
+        },
+        {
+          "name": "Literature Command",
+          "path": "skills/02_literature_command/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-11.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 12,
+      "id": "day-12",
+      "title": "How to read a paper without drowning",
+      "group": "find-read",
+      "difficulty": "beginner",
+      "objectives": [
+        "triage papers by depth (skim / read / deep-read) and extract exactly what you need"
+      ],
+      "prerequisites": [
+        "day-11"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "triaged corpus + extraction notes",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "research_paper_writing/02_VIDEO_COURSES/README.md",
+        "skills/02_literature_command/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Video-course shelf",
+          "path": "research_paper_writing/02_VIDEO_COURSES/README.md"
+        },
+        {
+          "name": "Section guides",
+          "path": "research_paper_writing/07_SECTION_GUIDES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-12.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 13,
+      "id": "day-13",
+      "title": "Structured paper notes",
+      "group": "find-read",
+      "difficulty": "beginner",
+      "objectives": [
+        "capture papers in structured notes that synthesize instead of summarize"
+      ],
+      "prerequisites": [
+        "day-12"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "ten structured notes + relation tally",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/02_literature_command/SKILL.md",
+        "skills/09_citation_mastery/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Literature Command",
+          "path": "skills/02_literature_command/SKILL.md"
+        },
+        {
+          "name": "Books shelf",
+          "path": "research_paper_writing/03_BOOKS/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-13.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 14,
+      "id": "day-14",
+      "title": "Reading matrices: seeing the field as a table",
+      "group": "find-read",
+      "difficulty": "beginner",
+      "objectives": [
+        "aggregate structured notes into a matrix that shows what is known and what is missing"
+      ],
+      "prerequisites": [
+        "day-13"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "reading matrix + three pattern sentences",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/02_literature_command/SKILL.md",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Literature Command",
+          "path": "skills/02_literature_command/SKILL.md"
+        },
+        {
+          "name": "Section guides",
+          "path": "research_paper_writing/07_SECTION_GUIDES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-14.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 15,
+      "id": "day-15",
+      "title": "Reading critically: what to believe and why",
+      "group": "find-read",
+      "difficulty": "beginner",
+      "objectives": [
+        "grade a paper's credibility by its evidence chain, not its venue"
+      ],
+      "prerequisites": [
+        "day-14"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "three credibility chains with grades",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/09_citation_mastery/SKILL.md",
+        "skills/02_literature_command/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Citation Mastery",
+          "path": "skills/09_citation_mastery/SKILL.md"
+        },
+        {
+          "name": "Source-verification shelf",
+          "path": "research_paper_writing/09_SOURCE_VERIFICATION/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-15.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 16,
+      "id": "day-16",
+      "title": "Turning literature into research questions",
+      "group": "literature-questions",
+      "difficulty": "beginner",
+      "objectives": [
+        "test an empty matrix cell for gap-worthiness before claiming it"
+      ],
+      "prerequisites": [
+        "day-15"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "two tested gap verdicts",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/01_ideation/SKILL.md",
+        "skills/02_literature_command/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Ideation Engine",
+          "path": "skills/01_ideation/SKILL.md"
+        },
+        {
+          "name": "Novelty rubric",
+          "path": "evaluators/NOVELTY_SCORE_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-16.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 17,
+      "id": "day-17",
+      "title": "What makes a question researchable",
+      "group": "literature-questions",
+      "difficulty": "beginner",
+      "objectives": [
+        "sharpen a gap into a question that specifies population, comparison, and outcome"
+      ],
+      "prerequisites": [
+        "day-16"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "question anatomy + the sentence",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/01_ideation/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        },
+        {
+          "name": "Courses shelf",
+          "path": "research_paper_writing/01_COURSES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-17.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 18,
+      "id": "day-18",
+      "title": "From question to hypothesis",
+      "group": "literature-questions",
+      "difficulty": "beginner",
+      "objectives": [
+        "write a directional, falsifiable hypothesis with a stated analysis before any data"
+      ],
+      "prerequisites": [
+        "day-17"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "three-clause hypothesis",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        },
+        {
+          "name": "THE_WRITING_ROADMAP",
+          "path": "research_paper_writing/THE_WRITING_ROADMAP.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-18.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 19,
+      "id": "day-19",
+      "title": "Literature reviews that argue",
+      "group": "literature-questions",
+      "difficulty": "beginner",
+      "objectives": [
+        "write a synthesis review where the literature becomes the argument for your gap"
+      ],
+      "prerequisites": [
+        "day-18"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the four-paragraph review skeleton",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/02_literature_command/SKILL.md",
+        "skills/05_writing_excellence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Literature Command",
+          "path": "skills/02_literature_command/SKILL.md"
+        },
+        {
+          "name": "Section guides",
+          "path": "research_paper_writing/07_SECTION_GUIDES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-19.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 20,
+      "id": "day-20",
+      "title": "Research proposals: the first full artifact",
+      "group": "literature-questions",
+      "difficulty": "beginner",
+      "objectives": [
+        "assemble the proposal: gap, question, hypothesis, design sketch, and the contribution it promises"
+      ],
+      "prerequisites": [
+        "day-19"
+      ],
+      "duration_minutes": 50,
+      "interaction": "in-text exercise",
+      "deliverable": "the locked five-section proposal",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/01_ideation/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        },
+        {
+          "name": "Getting-started shelf",
+          "path": "research_paper_writing/00_GETTING_STARTED/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-20.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 21,
+      "id": "day-21",
+      "title": "Research designs",
+      "group": "design-analysis",
+      "difficulty": "beginner",
+      "objectives": [
+        "match the question's shape to a design family that can answer it"
+      ],
+      "prerequisites": [
+        "day-20"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the design table",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        },
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-21.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 22,
+      "id": "day-22",
+      "title": "Sampling and recruitment",
+      "group": "design-analysis",
+      "difficulty": "beginner",
+      "objectives": [
+        "choose a sampling frame that matches the population your question named"
+      ],
+      "prerequisites": [
+        "day-21"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "frame audit + claims sentence",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/11_interview_excellence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        },
+        {
+          "name": "Interview Excellence",
+          "path": "skills/11_interview_excellence/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-22.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 23,
+      "id": "day-23",
+      "title": "Measurement and instruments",
+      "group": "design-analysis",
+      "difficulty": "beginner",
+      "objectives": [
+        "choose or build a measure with demonstrated validity and reliability"
+      ],
+      "prerequisites": [
+        "day-22"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "instrument dossier",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/04_data_intelligence/SKILL.md",
+        "skills/11_interview_excellence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Data Intelligence",
+          "path": "skills/04_data_intelligence/SKILL.md"
+        },
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-23.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 24,
+      "id": "day-24",
+      "title": "Power and sample size: the Lab 03 connection",
+      "group": "design-analysis",
+      "difficulty": "beginner",
+      "objectives": [
+        "size the study before running it — the arithmetic behind every 'n per group' you will ever write"
+      ],
+      "prerequisites": [
+        "day-23"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "power plan + Lab 03 verification",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 03",
+          "path": "website/pages/labs/lab-03.html"
+        },
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-24.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 25,
+      "id": "day-25",
+      "title": "Paper anatomy and the IMRAD logic",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "read the paper shape as an argument machine before writing your own"
+      ],
+      "prerequisites": [
+        "day-24"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "section map + writing-order plan",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/05_writing_excellence/SKILL.md",
+        "research_paper_writing/THE_WRITING_ROADMAP.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "THE_WRITING_ROADMAP",
+          "path": "research_paper_writing/THE_WRITING_ROADMAP.md"
+        },
+        {
+          "name": "Section guides",
+          "path": "research_paper_writing/07_SECTION_GUIDES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-25.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 26,
+      "id": "day-26",
+      "title": "The introduction's arc",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "write an introduction that lands the reader at your hypothesis wanting it tested"
+      ],
+      "prerequisites": [
+        "day-25"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "five-station introduction draft",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/05_writing_excellence/SKILL.md",
+        "skills/02_literature_command/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Writing Excellence",
+          "path": "skills/05_writing_excellence/SKILL.md"
+        },
+        {
+          "name": "Video-course shelf",
+          "path": "research_paper_writing/02_VIDEO_COURSES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-26.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 27,
+      "id": "day-27",
+      "title": "Methods that a stranger could redo",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "write methods whose procedures, measures, and analyses another researcher could execute"
+      ],
+      "prerequisites": [
+        "day-26"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "Methods draft passing the stranger test",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/05_writing_excellence/SKILL.md",
+        "skills/03_methodology_architect/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Writing Excellence",
+          "path": "skills/05_writing_excellence/SKILL.md"
+        },
+        {
+          "name": "Section guides",
+          "path": "research_paper_writing/07_SECTION_GUIDES/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-27.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 28,
+      "id": "day-28",
+      "title": "Results: numbers with uncertainty",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "report what was found with uncertainty attached, and nothing else"
+      ],
+      "prerequisites": [
+        "day-27"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the swept ledger",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/04_data_intelligence/SKILL.md",
+        "skills/05_writing_excellence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Data Intelligence",
+          "path": "skills/04_data_intelligence/SKILL.md"
+        },
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-28.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 29,
+      "id": "day-29",
+      "title": "The discussion's contract",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "interpret honestly: what it means, what it limits, what it opens"
+      ],
+      "prerequisites": [
+        "day-28"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "four-move discussion draft",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/05_writing_excellence/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Writing Excellence",
+          "path": "skills/05_writing_excellence/SKILL.md"
+        },
+        {
+          "name": "Clarity analyzer",
+          "path": "evaluators/CLARITY_ANALYZER.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-29.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 30,
+      "id": "day-30",
+      "title": "The seven-sentence abstract",
+      "group": "write-paper",
+      "difficulty": "beginner",
+      "objectives": [
+        "compress the whole paper into the document most people will actually read"
+      ],
+      "prerequisites": [
+        "day-29"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "the swept abstract",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/05_writing_excellence/SKILL.md",
+        "skills/09_citation_mastery/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Writing Excellence",
+          "path": "skills/05_writing_excellence/SKILL.md"
+        },
+        {
+          "name": "THE_WRITING_ROADMAP",
+          "path": "research_paper_writing/THE_WRITING_ROADMAP.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-30.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 31,
+      "id": "day-31",
+      "title": "Cover letters and submission mechanics",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "submit: the cover letter, the checklist, and the mechanics that prevent avoidable desk outcomes"
+      ],
+      "prerequisites": [
+        "day-30"
+      ],
+      "duration_minutes": 35,
+      "interaction": "in-text exercise",
+      "deliverable": "four-sentence cover letter + checked checklist",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/08_ethics_compliance/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Journal Strategy",
+          "path": "skills/07_journal_strategy/SKILL.md"
+        },
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-31.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 32,
+      "id": "day-32",
+      "title": "Understanding peer review",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "read the review process as a system: who decides what, and when"
+      ],
+      "prerequisites": [
+        "day-31"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "the tagged decision letter",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        },
+        {
+          "name": "Journal Strategy",
+          "path": "skills/07_journal_strategy/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-32.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 33,
+      "id": "day-33",
+      "title": "Responding to reviewers",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "write a response that addresses every point honestly — including disagreement"
+      ],
+      "prerequisites": [
+        "day-32"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the response draft",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/07_journal_strategy/SKILL.md",
+        "skills/08_ethics_compliance/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Journal Strategy",
+          "path": "skills/07_journal_strategy/SKILL.md"
+        },
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-33.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 34,
+      "id": "day-34",
+      "title": "Peer review ethics: reviewing others",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "review as a responsibility: the report you would want to receive"
+      ],
+      "prerequisites": [
+        "day-33"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "a real report skeleton",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/06_quality_fortress/SKILL.md",
+        "skills/08_ethics_compliance/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Quality Fortress",
+          "path": "skills/06_quality_fortress/SKILL.md"
+        },
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-34.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 35,
+      "id": "day-35",
+      "title": "Post-publication: corrections, retractions, and the record",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "maintain a published paper: errata, corrections, and what the record owes"
+      ],
+      "prerequisites": [
+        "day-34"
+      ],
+      "duration_minutes": 35,
+      "interaction": "in-text exercise",
+      "deliverable": "the correction protocol",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/08_ethics_compliance/SKILL.md",
+        "skills/10_impact_amplifier/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Ethics & Compliance",
+          "path": "skills/08_ethics_compliance/SKILL.md"
+        },
+        {
+          "name": "Source-verification shelf",
+          "path": "research_paper_writing/09_SOURCE_VERIFICATION/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-35.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 36,
+      "id": "day-36",
+      "title": "Research data management and sharing",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "steward your data: FAIR storage, licensing, and a sharing plan others can follow"
+      ],
+      "prerequisites": [
+        "day-35"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "the checked data plan",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/08_ethics_compliance/SKILL.md",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Ethics & Compliance",
+          "path": "skills/08_ethics_compliance/SKILL.md"
+        },
+        {
+          "name": "Source-verification shelf",
+          "path": "research_paper_writing/09_SOURCE_VERIFICATION/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-36.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 37,
+      "id": "day-37",
+      "title": "Open science and reproducibility",
+      "group": "publish-revise",
+      "difficulty": "beginner",
+      "objectives": [
+        "practice the open-science stack: pre-registration, materials, code, and what reproducibility actually means"
+      ],
+      "prerequisites": [
+        "day-36"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "stack audit + open-science paragraph",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/08_ethics_compliance/SKILL.md",
+        "skills/10_impact_amplifier/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 02",
+          "path": "website/pages/labs/lab-02.html"
+        },
+        {
+          "name": "Ethics & Compliance",
+          "path": "skills/08_ethics_compliance/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-37.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 38,
+      "id": "day-38",
+      "title": "Research careers and communities",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "understand the researcher's world: roles, communities, and how work gets recognized"
+      ],
+      "prerequisites": [
+        "day-37"
+      ],
+      "duration_minutes": 35,
+      "interaction": "in-text exercise",
+      "deliverable": "the three-row world map",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/11_interview_excellence/SKILL.md",
+        "skills/10_impact_amplifier/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Getting-started shelf",
+          "path": "research_paper_writing/00_GETTING_STARTED/README.md"
+        },
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-38.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 39,
+      "id": "day-39",
+      "title": "Working with advisors and collaborators",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "work with people: advisor relations, collaboration contracts, and credit"
+      ],
+      "prerequisites": [
+        "day-38"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "one six-line collaboration contract",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/11_interview_excellence/SKILL.md",
+        "skills/08_ethics_compliance/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Mentorship shelf",
+          "path": "research_paper_writing/05_MENTORSHIP/README.md"
+        },
+        {
+          "name": "Ethics & Compliance",
+          "path": "skills/08_ethics_compliance/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-39.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 40,
+      "id": "day-40",
+      "title": "Research project management",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "manage a study like a project: milestones, risks, and the timeline that survives contact with reality"
+      ],
+      "prerequisites": [
+        "day-39"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "the honest timeline",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/10_impact_amplifier/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Getting-started shelf",
+          "path": "research_paper_writing/00_GETTING_STARTED/README.md"
+        },
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-40.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 41,
+      "id": "day-41",
+      "title": "The capstone begins: evaluating model behavior (synthetic)",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "capstone part 1: build a synthetic evaluation and measure false refusal and unsafe compliance"
+      ],
+      "prerequisites": [
+        "day-40"
+      ],
+      "duration_minutes": 50,
+      "interaction": "in-text exercise",
+      "deliverable": "two rates + denominator lines",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "website/pages/labs/lab-05.html",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 05",
+          "path": "website/pages/labs/lab-05.html"
+        },
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-41.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 42,
+      "id": "day-42",
+      "title": "The capstone: paired comparisons and uncertainty",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "capstone part 2: compare two systems on the same prompt set — paired, with uncertainty you can defend"
+      ],
+      "prerequisites": [
+        "day-41"
+      ],
+      "duration_minutes": 50,
+      "interaction": "in-text exercise",
+      "deliverable": "paired table + two-sentence verdict",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "website/pages/labs/lab-05.html",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 05",
+          "path": "website/pages/labs/lab-05.html"
+        },
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-42.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 43,
+      "id": "day-43",
+      "title": "The capstone: annotation agreement and reporting",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "capstone part 3: measure label agreement (kappa), document the evaluation, and write the report honestly"
+      ],
+      "prerequisites": [
+        "day-42"
+      ],
+      "duration_minutes": 50,
+      "interaction": "in-text exercise",
+      "deliverable": "the complete capstone report",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/04_data_intelligence/SKILL.md",
+        "skills/05_writing_excellence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 05",
+          "path": "website/pages/labs/lab-05.html"
+        },
+        {
+          "name": "Qualitative rigor rubric",
+          "path": "evaluators/QUALITATIVE_RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-43.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 44,
+      "id": "day-44",
+      "title": "Machine learning basics for research",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "hold the researcher's map of ML: what is learned, what generalizes, what leaks"
+      ],
+      "prerequisites": [
+        "day-43"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the evaluation-section verdict",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/04_data_intelligence/SKILL.md",
+        "website/pages/labs/lab-06.html"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 06",
+          "path": "website/pages/labs/lab-06.html"
+        },
+        {
+          "name": "Data Intelligence",
+          "path": "skills/04_data_intelligence/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-44.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 45,
+      "id": "day-45",
+      "title": "Data leakage in practice (Lab 06 companion)",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "run the executed leakage experiment and read its real results"
+      ],
+      "prerequisites": [
+        "day-44"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the variation note",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "website/pages/labs/lab-06.html",
+        "skills/04_data_intelligence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 06",
+          "path": "website/pages/labs/lab-06.html"
+        },
+        {
+          "name": "Data Intelligence",
+          "path": "skills/04_data_intelligence/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-45.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 46,
+      "id": "day-46",
+      "title": "Interpreting model behavior, mistakes and all",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "read behavior like a researcher: failure cases, error structure, and honest characterization"
+      ],
+      "prerequisites": [
+        "day-45"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "grouped failure structure + hypothesis",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/04_data_intelligence/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Lab 05",
+          "path": "website/pages/labs/lab-05.html"
+        },
+        {
+          "name": "Data Intelligence",
+          "path": "skills/04_data_intelligence/SKILL.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-46.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 47,
+      "id": "day-47",
+      "title": "Research ethics for the researcher",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "consolidate the ethics: the researcher's own conduct across the full 50-day arc"
+      ],
+      "prerequisites": [
+        "day-46"
+      ],
+      "duration_minutes": 40,
+      "interaction": "in-text exercise",
+      "deliverable": "your ethics file",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/08_ethics_compliance/SKILL.md",
+        "skills/11_interview_excellence/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Ethics & Compliance",
+          "path": "skills/08_ethics_compliance/SKILL.md"
+        },
+        {
+          "name": "Rigor rubric",
+          "path": "evaluators/RIGOR_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-47.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 48,
+      "id": "day-48",
+      "title": "The 50-day integration: capstone project assembly",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "wire the 50 days into one project: the accumulated artifacts become the complete portfolio"
+      ],
+      "prerequisites": [
+        "day-47"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the locked chain set",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/01_ideation/SKILL.md",
+        "skills/10_impact_amplifier/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "The portfolio tool",
+          "path": "website/pages/portfolio.html"
+        },
+        {
+          "name": "curriculum.json",
+          "path": "research_academy/curriculum/curriculum.json"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-48.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 49,
+      "id": "day-49",
+      "title": "Independent research beyond the course",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "plan the next study yourself: from idea to pre-registration without the course's scaffolding"
+      ],
+      "prerequisites": [
+        "day-48"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the unscaffolded pre-registration package",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/03_methodology_architect/SKILL.md",
+        "skills/01_ideation/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "Methodology Architect",
+          "path": "skills/03_methodology_architect/SKILL.md"
+        },
+        {
+          "name": "Novelty rubric",
+          "path": "evaluators/NOVELTY_SCORE_RUBRIC.md"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-49.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    },
+    {
+      "day": 50,
+      "id": "day-50",
+      "title": "The 50-day close: what you now are",
+      "group": "research-practice",
+      "difficulty": "beginner",
+      "objectives": [
+        "close the course: what you carry, what you owe, and the first study that is fully yours"
+      ],
+      "prerequisites": [
+        "day-49"
+      ],
+      "duration_minutes": 45,
+      "interaction": "in-text exercise",
+      "deliverable": "the close-out",
+      "assessment": "4-question quiz, pass 3/4",
+      "related_skills": [
+        "skills/10_impact_amplifier/SKILL.md",
+        "skills/06_quality_fortress/SKILL.md"
+      ],
+      "related_evaluators": [],
+      "references": [
+        {
+          "name": "The portfolio",
+          "path": "website/pages/portfolio.html"
+        },
+        {
+          "name": "Skills Registry",
+          "path": "website/pages/skills.html"
+        }
+      ],
+      "content_status": "mission-spec-original",
+      "implementation_status": "interactive",
+      "page": "website/pages/day-50.html",
+      "review_date": "2026-12-16",
+      "version": "1.0.0"
+    }
+  ],
+  "reference_only_days": {
+    "note": "Day numbers preserved from the mission's eight curriculum groups; titles for days 7-50 are provisional group-level placeholders (not fabricated lesson content) until the source PDF is supplied.",
+    "groups": [
+      "Paper Types and Venues (Days 7-10)",
+      "Find and Read (Days 11-15)",
+      "Literature and Questions (Days 16-20)",
+      "Design and Analysis (Days 21-24)",
+      "Write the Paper (Days 25-30)",
+      "Publish and Revise (Days 31-37)",
+      "Research Practice (Days 38-50, includes the Days 41-43 capstone)"
+    ]
+  }
+}

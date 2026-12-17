@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 01 · Sampling distributions & uncertainty — Research Laboratory</title>
+<meta name="description" content="Lab 01: draw samples from a seeded population, watch the sampling distribution of the mean emerge, and learn what a single study's p-value actually tells you.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../styles/academy.css">
+<script src="../../components/labs.js"></script>
+<script src="../../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Laboratory">
+      <a href="../academy.html">Academy</a>
+      <a href="../skills.html">Skills</a>
+      <a href="lab-index.html" aria-current="page">Lab</a>
+      <a href="../frontier.html">Frontier</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="lab-01.html">01</a>
+      <a href="lab-02.html">02 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="lab-index.html">Laboratory</a> › Lab 01</p>
+
+<article class="lesson">
+  <div class="lesson-head">
+    <span class="day-tag">Lab 01 · Laboratory · ~25 min · after Day 2</span>
+    <h1>Sampling distributions and uncertainty</h1>
+    <p class="meta-row"><span><b>Type:</b> executable simulation — seeded, deterministic, reproducible</span></p>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">The question this lab answers</h2>
+    <p>Every study is one draw from an invisible cloud of "the studies you could have run." Day 2's cycle tested one hypothesis with one sample — but what would the <i>same</i> experiment have shown if reality had handed you a different sample? This lab lets you draw again and again from a fixed population, watch the sampling distribution of the mean emerge, and see exactly why one p-value is a noisy summary of one draw — not a verdict on the hypothesis.</p>
+  </section>
+
+  <section aria-labelledby="exp1">
+    <h2 id="exp1">Experiment 1 · one study at a time</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">Population: normal, mean 0, σ=1. Your study: two groups of 30, true effect 0.5. Press draw — each press is one full study you "ran." The numbers are computed live in your browser from the seeded RNG (mulberry32); the same seed always reproduces the same numbers.</p>
+      <div class="widget-bar">
+        <label for="seed-input">Seed</label>
+        <input id="seed-input" type="number" value="20261215" min="1" max="99999999" style="width: 9em;">
+        <button class="btn btn-primary" id="draw-once">Draw one study</button>
+        <button class="btn" id="draw-once-newseed">Random seed &amp; draw</button>
+      </div>
+      <div class="tbl-scroll"><table class="tbl" id="trial-table">
+        <thead><tr><th>#</th><th>Group 1 mean (sd)</th><th>Group 2 mean (sd)</th><th>t</th><th>p (two-sided)</th><th>Significant at 0.05?</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <div class="feedback" id="trial-fb" role="status" aria-live="polite">Draw a few studies with the same seed to confirm determinism, then with different seeds to see the noise. Reference check: seed 20261215 gives t ≈ −1.26, p ≈ 0.207 — the same numbers as <a href="https://github.com/AdilShamim8/ARES/blob/main/scripts/lab_check_lab01.js">scripts/lab_check_lab01.js</a>.</div>
+    </div>
+  </section>
+
+  <section aria-labelledby="exp2">
+    <h2 id="exp2">Experiment 2 · the cloud of possible studies</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">Run 200 studies at once (n=30 per group, effect as set). The histogram is the <b>sampling distribution of the mean difference</b> — the thing one study reports one point of.</p>
+      <div class="widget-bar">
+        <label for="eff-input">True effect</label>
+        <input id="eff-input" type="number" value="0.5" step="0.1" style="width: 6em;">
+        <button class="btn btn-primary" id="draw-200">Run 200 studies</button>
+      </div>
+      <svg id="cloud-svg" viewBox="0 0 640 200" role="img" aria-label="Histogram of 200 simulated mean differences" style="background: var(--paper-raise); border: 1px solid var(--line); border-radius: var(--radius-sm); margin-top: var(--sp-3);"></svg>
+      <div class="tbl-scroll"><table class="tbl" id="cloud-stats">
+        <thead><tr><th>Statistic across 200 studies</th><th>Value (computed)</th></tr></thead>
+        <tbody>
+          <tr><td>Mean of mean-differences</td><td id="cs-mean">—</td></tr>
+          <tr><td>SD of mean-differences (the standard error, empirically)</td><td id="cs-sd">—</td></tr>
+          <tr><td>Theoretical SE = σ·√(2/30)</td><td id="cs-theo">—</td></tr>
+          <tr><td>Studies significant at 0.05</td><td id="cs-sig">—</td></tr>
+          <tr><td>Empirical power (fraction significant)</td><td id="cs-power">—</td></tr>
+        </tbody>
+      </table></div>
+      <div class="feedback" id="cloud-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="so-what">
+    <h2 id="so-what">What you should have observed</h2>
+    <ul>
+      <li><b>Same seed, same study.</b> Determinism is what makes an experiment reproducible — the whole point of Day 5's audit and this Laboratory.</li>
+      <li><b>Different seeds, different p-values.</b> With a real effect of 0.5 and n=30, some draws are significant and some are not — the p-value is a property of the <i>draw</i>, not just of reality.</li>
+      <li><b>The empirical SD ≈ the theoretical SE.</b> The "standard error" in your methods chapter is the spread of that cloud — simulation makes it visible instead of formulaic.</li>
+      <li><b>Empirical power ≈ 50%</b> (measured 51.5% at the seeded 200-study run). At these settings about half the studies of a true effect fail to detect it — the pre-registration power plan (Day 2 / Methodology Architect) exists precisely because of what you just watched.</li>
+    </ul>
+  </section>
+
+  <details class="tech-layer" aria-labelledby="tl1">
+    <summary id="tl1">Deeper layer · what "p" measured here</summary>
+    <p>The two-sided p-value is P(|T| ≥ observed t | repeated sampling under the null of zero effect) — computed via the normal approximation to Welch's t with Welch–Satterthwaite df (Zelen &amp; Severo's algorithm for the tail, |error| &lt; 7.5e-8 — teaching-grade, stated, not hidden). The canonical checks hold: p(1.96) = 0.049996 ≈ 0.05, p(2.576) = 0.009995 ≈ 0.01.</p>
+  </details>
+
+  <section aria-labelledby="lab-refs">
+    <h2 id="lab-refs">Reproducibility record</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Artefact</th><th>Where</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td>Reference implementation (Node)</td><td><code>scripts/lab_check_lab01.js</code></td><td>Same seed → same numbers, verified</td></tr>
+        <tr><td>Engine (seeded RNG, statistics)</td><td><code>website/components/labs.js</code></td><td>Browser + Node dual-environment</td></tr>
+        <tr><td>Population model</td><td>Normal(0,1), two groups of 30, effect 0.5</td><td>Simulation — declared</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Reviewed 2026-12-15</span><span>Version 1.0.0</span><span>All displayed numbers computed in-page</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lab navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="lab-index.html">← Lab index</a>
+    <a class="btn btn-primary" href="lab-02.html">Next: Lab 02 — p-values and optional stopping →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Lab 01 · Research Laboratory · AI Research Universe · every number computed live from the seeded engine</p>
+</footer>
+
+<script>
+(function () {
+  var L = window.ARESLabs;
+  var n = 0;
+
+  function fmt(x, d) { return (x === null || isNaN(x)) ? "—" : x.toFixed(d === undefined ? 3 : d); }
+
+  document.getElementById("draw-once").addEventListener("click", function () {
+    var seed = parseInt(document.getElementById("seed-input").value, 10) || 1;
+    var r = L.runTrial(seed, 30, 0.5);
+    n += 1;
+    var tb = document.querySelector("#trial-table tbody");
+    var tr = document.createElement("tr");
+    var sig = r.p < 0.05;
+    tr.innerHTML = "<td>" + n + "</td><td>" + fmt(r.mean1) + " (" + fmt(r.sd1) + ")</td><td>" + fmt(r.mean2) + " (" + fmt(r.sd2) + ")</td><td>" + fmt(r.t) + "</td><td>" + fmt(r.p, 4) + "</td><td>" + (sig ? "<b style='color: var(--ok)'>yes</b>" : "no") + "</td>";
+    tb.appendChild(tr);
+    var fb = document.getElementById("trial-fb");
+    fb.dataset.kind = sig ? "ok" : "warn";
+    fb.textContent = "Study " + n + ": difference " + fmt(r.mean2 - r.mean1) + ", t=" + fmt(r.t) + ", p=" + fmt(r.p, 4) + " — " + (sig ? "significant THIS draw." : "not significant THIS draw (a true effect of 0.5 exists — the draw was unlucky).");
+  });
+
+  document.getElementById("draw-once-newseed").addEventListener("click", function () {
+    var s = Math.floor(Math.random() * 99999999) + 1;
+    document.getElementById("seed-input").value = s;
+    document.getElementById("draw-once").click();
+  });
+
+  document.getElementById("draw-200").addEventListener("click", function () {
+    var eff = parseFloat(document.getElementById("eff-input").value) || 0;
+    var diffs = [], sigCount = 0;
+    for (var s = 0; s < 200; s++) {
+      var r = L.runTrial(20261215 + s * 7919, 30, eff);
+      diffs.push(r.mean2 - r.mean1);
+      if (r.p < 0.05) sigCount++;
+    }
+    var m = L.mean(diffs), sdv = L.sd(diffs);
+    document.getElementById("cs-mean").textContent = fmt(m);
+    document.getElementById("cs-sd").textContent = fmt(sdv);
+    document.getElementById("cs-theo").textContent = fmt(Math.sqrt(2 / 30));
+    document.getElementById("cs-sig").textContent = sigCount + " / 200";
+    document.getElementById("cs-power").textContent = (sigCount / 2) + "%";
+
+    // histogram of diffs into the svg
+    var lo = Math.min.apply(null, diffs), hi = Math.max.apply(null, diffs);
+    var bins = 24, w = (hi - lo) || 1, counts = new Array(bins).fill(0);
+    diffs.forEach(function (d) { counts[Math.min(bins - 1, Math.floor((d - lo) / w * bins))]++; });
+    var maxC = Math.max.apply(null, counts);
+    var svg = document.getElementById("cloud-svg");
+    var bars = counts.map(function (c, i) {
+      var bw = 640 / bins;
+      var h = c / maxC * 150;
+      return '<rect x="' + (i * bw + 2) + '" y="' + (180 - h) + '" width="' + (bw - 4) + '" height="' + h + '" fill="var(--primary-soft)" opacity="0.85"/>';
+    }).join("");
+    svg.innerHTML = bars + '<line x1="0" y1="180" x2="640" y2="180" stroke="var(--line-strong)" stroke-width="1"/>' +
+      '<text x="8" y="196" font-size="11" fill="var(--ink-faint)" font-family="var(--font-head)">' + fmt(lo) + '</text>' +
+      '<text x="560" y="196" font-size="11" fill="var(--ink-faint)" font-family="var(--font-head)">' + fmt(hi) + '</text>';
+
+    var fb = document.getElementById("cloud-fb");
+    fb.dataset.kind = "ok";
+    fb.textContent = "200 studies drawn. Mean difference " + fmt(m) + " (true " + eff + "), empirical SE " + fmt(sdv) + " vs theoretical " + fmt(Math.sqrt(2 / 30)) + ". Empirical power " + (sigCount / 2) + "% — roughly what a power calculation predicts for effect 0.5 at n=30 (Lab 03 computes it properly).";
+  });
+})();
+</script>
+</body>
+</html>

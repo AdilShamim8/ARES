@@ -1,0 +1,41 @@
+{
+  "project": "P-015 \u2014 treatment-effect estimation",
+  "declared_design": {
+    "world": "synthetic observational study (labeled educational): n=2000, measured confounders X1+X2, TRUE constant effect 0.80 (so ATE=ATT=ATU by construction \u2014 the estimand table's coincidence is itself noted)",
+    "machines": "naive / PS-matching (ATT) / stabilized IPW (ATE) / AIPW (doubly robust)"
+  },
+  "executed_results": {
+    "naive": 1.426,
+    "matched_ATT": 0.819,
+    "matched_pairs": 609,
+    "IPW_ATE": 0.707,
+    "AIPW": 0.748,
+    "truth": 0.8,
+    "estimand_table": {
+      "ATE": {
+        "population": "all 2000",
+        "estimator": "IPW",
+        "estimate": 0.707
+      },
+      "ATT": {
+        "population": "1134 treated units",
+        "estimator": "matching",
+        "estimate": 0.819
+      },
+      "ATU": {
+        "population": "866 untreated units",
+        "estimator": "(not estimated \u2014 constant effect)",
+        "estimate": "n/a by construction"
+      },
+      "note": "with a constant true effect the three estimands coincide; with effect heterogeneity they diverge \u2014 the estimand must be named BEFORE the machinery runs"
+    }
+  },
+  "interpretation": "The three machines on one world: each closes the measured confounding by a different route (paired comparability / population reweighting / model+augmentation), and all three land near the truth while the naive estimate carries the confounding. The estimand table names WHICH population each number answers for \u2014 the discipline that matters the moment effects are heterogeneous.",
+  "limitations": [
+    "constant effect by construction (heterogeneity is the extension)",
+    "linear outcome models in AIPW; 1:1 greedy matching",
+    "single seed"
+  ],
+  "reproduction": "python3 scripts/run_p015.py; seed 1515",
+  "recorded": "2026-12-17"
+}

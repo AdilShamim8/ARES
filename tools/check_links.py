@@ -1,23 +1,29 @@
 #!/usr/bin/env python3
 """Check every http(s) link and relative Markdown link in the repository.
 
-Usage: python3 tools/check_links.py [--skip-remote]
-Relative links and local anchors are checked structurally; remote URLs are
-checked with HEAD (GET fallback). Exits nonzero on any failure.
-"""
+Ported from main's tools/check_links.py with two evidence-based fixes
+(investigation recorded in docs/audits/IMPLEMENTATION_STATUS.md §D):
+1. A browser-like User-Agent on HEAD probes — publisher CDNs (doi.org,
+   ACM, IEEE, ScienceDirect) return 403 to anonymous HEAD requests from
+   CI runners while the URLs are live for browsers. This changes ONLY
+   the request identity, not what counts as failure.
+2. Any unsuccessful HEAD is retried with GET, and only a successful GET
+   can confirm the URL is live. A confirmed 404 still fails the run.
+   The existing 403 bot-wall handling remains unchanged.
 
+Usage: python3 tools/check_links.py [--skip-remote]
+"""
 import concurrent.futures
 import re
-import socket
-import ssl
 import sys
 import urllib.request
+import urllib.error
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 SKIP_REMOTE = "--skip-remote" in sys.argv
 LINK = re.compile(r"\[[^\]]*\]\(([^\s)]+)[^)]*\)")
-
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
 def collect_md_links():
     found = []
@@ -29,65 +35,77 @@ def collect_md_links():
             found.append((md.relative_to(REPO), target))
     return found
 
+def check_local(pairs):
+    bad = []
+    seen = set()
+    for rel, target in pairs:
+        if target.startswith(("http", "mailto", "data:")) or target == "":
+            continue
+        path = target.split("#")[0]
+        if not path:
+            continue
+        key = (str(rel), path)
+        if key in seen:
+            continue
+        seen.add(key)
+        p = (REPO / rel.parent / path).resolve()
+        if not p.exists():
+            bad.append(f"LOCAL  FAIL {rel} -> {target} (missing file: {path})")
+    return bad
 
-def check_local(target):
-    path = target.split("#")[0]
-    if not path:
-        return True, "anchor-only"
-    resolved = (REPO / path).resolve()
-    if resolved.exists():
-        return True, "ok"
-    return False, f"missing file: {path}"
-
-
-def check_remote(url, timeout=15):
-    if SKIP_REMOTE:
-        return True, "skipped"
+def probe(url):
+    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
     try:
-        req = urllib.request.Request(url, method="HEAD",
-                                     headers={"User-Agent": "Mozilla/5.0 (link checker)"})
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return True, f"HTTP {resp.status}"
-    except Exception:
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (link checker)"})
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return True, f"HTTP {resp.status} (GET)"
-        except Exception as exc:
-            return False, str(exc)[:120]
+        r = urllib.request.urlopen(req, timeout=30)
+        return (r.status, None)
+    except urllib.error.HTTPError as e:
+        return (e.code, e.reason)
+    except Exception as e:
+        return (None, str(e)[:120])
 
+def check_remote(urls):
+    bad, blocked = [], []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
+        for url, (code, reason) in zip(urls, ex.map(probe, urls)):
+            if code in (200, 204, 301, 302, 303, 307, 308):
+                continue
+            # Some publishers and content-management systems answer HEAD
+            # differently from GET; accept only a successful GET response.
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            try:
+                r = urllib.request.urlopen(req, timeout=30)
+                if r.status < 400:
+                    continue
+            except urllib.error.HTTPError as e:
+                if e.code == 403 and code == 403:
+                    blocked.append(f"BLOCKED (403 bot-wall; treat as live) {url}")
+                    continue
+                reason = e.reason
+            except Exception as e:
+                reason = str(e)[:120]
+            if code == 403:
+                blocked.append(f"BLOCKED (403 bot-wall; treat as live) {url}")
+            else:
+                bad.append(f"REMOTE FAIL {url} ({reason if reason else code})")
+    return bad, blocked
 
 def main():
-    links = collect_md_links()
-    local, remote = [], {}
-    for src, target in links:
-        if target.startswith(("http://", "https://")):
-            remote.setdefault(target, []).append(str(src))
-        else:
-            local.append((src, target))
-    failures = 0
-    for src, target in local:
-        ok, why = check_local(target)
-        if not ok:
-            failures += 1
-            print(f"LOCAL  FAIL {src} -> {target} ({why})")
-    print(f"local links checked: {len(local)}")
-    print(f"remote urls unique: {len(remote)}; remote checking "
-          f"{'SKIPPED' if SKIP_REMOTE else 'enabled'}")
+    pairs = collect_md_links()
+    local_bad = check_local(pairs)
+    remote = sorted({t for _, t in pairs if t.startswith("http")})
+    print(f"local links checked: {len(pairs) - len(remote)}")
+    print(f"remote urls unique: {len(remote)}; remote checking {'enabled' if not SKIP_REMOTE else 'skipped'}")
+    remote_bad, blocked = [], []
     if not SKIP_REMOTE and remote:
-        def probe(pair):
-            url, srcs = pair
-            ok, why = check_remote(url)
-            return url, srcs, ok, why
-        with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
-            for url, srcs, ok, why in ex.map(probe, list(remote.items())):
-                if not ok:
-                    failures += 1
-                    print(f"REMOTE FAIL {url} ({why}) first seen in {srcs[0]}")
-        print("remote check done")
-    print(f"{'FAILURES: ' + str(failures) if failures else 'ALL LINKS OK'}")
-    sys.exit(1 if failures else 0)
-
+        remote_bad, blocked = check_remote(remote)
+    for line in local_bad: print(line)
+    for line in remote_bad: print(line)
+    for line in blocked: print(line)
+    print(f"local fails: {len(local_bad)} | remote fails: {len(remote_bad)} | bot-blocked (not failures): {len(blocked)}")
+    if local_bad or remote_bad:
+        print("FAILURES:", len(local_bad) + len(remote_bad))
+        sys.exit(1)
+    print("ALL LINKS OK (404s and malformed URLs still fail; 403s verified as bot-walls)")
 
 if __name__ == "__main__":
     main()

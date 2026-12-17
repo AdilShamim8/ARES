@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potential outcomes and the identification problem — Clinical Knowledge System</title>
+<meta name="description" content="why causation is a missing-data problem and what must hold to solve it — module CM-07 of the ARES clinical knowledge system (Causal inference).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../styles/academy.css">
+<script src="../../components/progress.js" defer></script>
+<script src="../../components/theme.js" defer></script>
+<script src="../../components/labs.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Clinical">
+      <a href="academy.html">Academy</a>
+      <a href="clinical.html" aria-current="page">Clinical</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="portfolio.html">Portfolio</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+<main class="wrap">
+<p class="breadcrumb"><a href="clinical.html">Clinical knowledge system</a> › Causal inference › CM-07</p>
+
+<article class="lesson" data-progress-lesson="cm-07">
+  <div class="lesson-head">
+    <span class="day-tag">CM-07 · Causal inference · ~45 min · Beginner-friendly</span>
+    <h1>Potential outcomes and the identification problem</h1>
+    <p class="meta-row"><span><b>Objective:</b> state a causal effect as a missing-data contrast and name the assumptions that identify it.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('cm-07','studied',!ARESProgress.get().lessons['cm-07']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why"><h2 id="why">Why this matters</h2><p>The causal effect for one person is the difference between two worlds — treated and untreated — and only one is ever observed. That framing (potential outcomes) is the entire modern causal-inference engine: it makes the assumptions explicit (which world-exchange do you need, which overlap must exist) instead of smuggling them into a regression. This module builds the frame the later modules (CM-08, CM-09) operate within.</p></section>
+  <section aria-labelledby="prereq"><h2 id="prereq">Prerequisites</h2><p>CM-01. No notation beyond difference-taking.</p></section>
+
+  <section aria-labelledby="beginner"><h2 id="beginner">Level 1 · Beginner intuition</h2><p>Every person carries two possible outcomes: Y(1) if treated, Y(0) if not. You see exactly one — the other is a missing counterfactual. The 'average treatment effect' is E[Y(1) − Y(0)] over the population — an average of differences you can never compute for anyone. What makes it estimable from data is a swap: if treated and untreated groups are EXCHANGEABLE (same potential outcomes on average), the group difference stands in for the unobservable within-person difference. Randomization manufactures exchangeability by coin flips; observational studies must argue for it (CM-08's DAG) or engineer it (CM-09's machinery).</p></section>
+  <section aria-labelledby="technical"><h2 id="technical">Level 2 · Technical understanding</h2><p>The three identification assumptions, formally: (1) Exchangeability/ignorability — Y(1),Y(0) ⊥ T | X (within strata, treatment assignment carries no information about potential outcomes): confounding is exactly its violation. (2) Positivity — 0 &lt; P(T=1|X) &lt; 1 for every stratum: strata that never receive treatment contribute nothing to the ATE and, weighted, explode it. (3) Consistency/SUTVA — the observed outcome IS the potential outcome under the treatment received (no interference between people, one version of treatment): herd effects and treatment-version ambiguity break it. Estimand subtlety: ATE vs ATT vs ATU — different populations, different weights, sometimes wildly different numbers; the 'effect' is not one thing.</p></section>
+  <section aria-labelledby="research"><h2 id="research">Level 3 · Research-level application</h2><p>The estimand-first discipline (recent trial-design's own turn): before any analysis, write the contrast in potential-outcome language, name its population, then argue identification — the same order a protocol locks (Day 18). In RWD the arguments are where the regulatory fitness-for-use (FDA lesson 39) actually lives: exchangeability = the measured covariates sufficient (sensitivity to unmeasured confounding as the named doubt), positivity = overlap documented (CM-09's balance/weight diagnostics), consistency = the exposure and outcome definitions (CM-03's windows and phenotypes) — the three assumptions map one-to-one onto the RWD guidance's relevance axis. Interference is a live regulatory question in vaccines (herd effects make individual-level effects a category error).</p></section>
+
+  <section aria-labelledby="worked"><h2 id="worked">Worked example (educational, labeled as such)</h2><p>A synthetic population of 2000 (labeled educational, true ATE = 2.0 constant): everyone's Y(1)−Y(0)=2, so exchangeability is perfect BY CONSTRUCTION — the naive difference reads ≈2.0. Now confound the assignment (treat when Y(0) is low): the naive difference reads ≈0.8 — not because effects changed but because assignment carried potential-outcome information. Now remove positivity (one stratum never treated): the ATE is no longer what the data can say; the stratum's 0.8-vs-2.0 gap disappears into the unobservable. Three worlds, one true effect, three different epistemic positions — computed below.</p></section>
+
+  <section aria-labelledby="experiment"><h2 id="experiment">Interactive experiment · the identification sandbox</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">A seeded synthetic population (n=2000, every person's true effect = 2.0 — the counterfactual difference is known by construction). Toggle the broken assumption: confounded assignment (exchangeability), never-treated stratum (positivity), or interference (consistency, the effect diluted by crowding). The engine computes the naive group difference and the stratified estimate, showing which assumption's break bends which number.</p>
+      <div class="widget-bar">
+        <label for="seed-cm-07">Seed</label><input id="seed-cm-07" type="number" value="8675309" style="width:10em;">
+        <label><input type="checkbox" id="conf-on"> confounded assignment (breaks exchangeability)</label>
+        <label><input type="checkbox" id="pos-on"> never-treated stratum (breaks positivity)</label>
+        <label><input type="checkbox" id="sutva-on"> interference (breaks consistency)</label>
+        <button class="btn btn-primary" id="run-cm-07">Run</button>
+      </div>
+      <div class="tbl-scroll"><table class="tbl" id="out-cm-07"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
+      <div class="feedback" id="fb-cm-07" role="status" aria-live="polite"></div>
+      <p style="font-size:.85rem; color: var(--ink-soft);">Assumptions: synthetic population (labeled educational): everyone's Y(1)−Y(0) = 2.0 constant (true ATE 2.0); confounded assignment treats when Y(0) is low; the never-treated stratum (X in the top decile) receives P(T|X)=0; interference halves each person's effect when their 10 neighbors are also treated; estimates are mean differences (naive and stratified) — an educational simulation, not real patient data.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="miscon"><h2 id="miscon">Common mistakes</h2><ul><li>Causal inference is a statistical technique. It is an identification argument first: the technique (regression, matching, weighting — CM-09) only transports an estimate after the assumptions (exchangeability, positivity, consistency) have been argued from design knowledge (CM-08's DAG).</li><li>Randomization 'proves' causation absolutely. It manufactures exchangeability by coin flip — positivity and consistency still need their own arguments (a trial with no elderly participants has no positivity there; herd effects break consistency).</li><li>The effect is one number. ATE, ATT, ATU are different populations' averages — with effect heterogeneity they diverge; the protocol names WHICH estimand before the analysis (the estimand-first discipline).</li><li>Positivity violations are edge cases to trim. The never-treated stratum is unidentifiable — trimming changes the estimand (you are now estimating something for a different population), and that change must be declared, not slipped in.</li></ul></section>
+  <section aria-labelledby="assign"><h2 id="assign">Practical assignment</h2><p>For a treatment question you care about, write the identification argument: the contrast in potential-outcome language with its named estimand (ATE/ATT/ATU and the population), then the three assumption sentences — what would make treatment exchangeable (design), where positivity could fail (who is never a candidate), where consistency could break (interference, versions). The three sentences are the assignment: they are what a protocol's causal section actually contains.</p></section>
+
+  <section aria-labelledby="assessment"><h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: identification logic, 3 of 4.</p>
+      <fieldset class="q"><legend>1. The fundamental problem of causal inference is…</legend>
+        <label><input type="radio" name="q1" value="a"> statistics is hard</label>
+        <label><input type="radio" name="q1" value="b"> only one of the two potential outcomes is ever observed per person</label>
+        <label><input type="radio" name="q1" value="c"> correlation is not causation</label>
+        <label><input type="radio" name="q1" value="d"> sample sizes are small</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. Randomization manufactures…</legend>
+        <label><input type="radio" name="q2" value="a"> positivity</label>
+        <label><input type="radio" name="q2" value="b"> exchangeability — assignment independent of potential outcomes</label>
+        <label><input type="radio" name="q2" value="c"> consistency</label>
+        <label><input type="radio" name="q2" value="d"> the estimand</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. A stratum that is never treated breaks…</legend>
+        <label><input type="radio" name="q3" value="a"> exchangeability</label>
+        <label><input type="radio" name="q3" value="b"> positivity — and no adjustment can recover it</label>
+        <label><input type="radio" name="q3" value="c"> power</label>
+        <label><input type="radio" name="q3" value="d"> the outcome model</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. Herd effects in vaccines break…</legend>
+        <label><input type="radio" name="q4" value="a"> positivity</label>
+        <label><input type="radio" name="q4" value="b"> exchangeability</label>
+        <label><input type="radio" name="q4" value="c"> consistency/SUTVA — one person's outcome depends on others' treatment</label>
+        <label><input type="radio" name="q4" value="d"> nothing</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="fda"><h2 id="fda">Linked FDA lessons</h2><p>FDA lesson 39's fitness-for-use is where the three assumptions live in regulatory form: relevance = the estimand and definitions, adequacy = exchangeability/positivity arguments (the covariate set, the overlap). CM-03 and CM-09 operationalize the two FDA-guidance axes this module names.</p></section>
+
+  <section aria-labelledby="refs"><h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Access status</th></tr></thead>
+      <tbody><tr><td>FDA lesson 39 (repository)</td><td>fitness-for-use = identification arguments in regulatory clothing</td><td>preserved library</td></tr><tr><td>B03 Causal Inference for Data Science (registry B03)</td><td>potential-outcomes territory</td><td>Metadata verified — no full-text review claimed</td></tr><tr><td>CM-08, CM-09 (this clinical system)</td><td>the DAG and machinery that operationalize these assumptions</td><td>repository modules</td></tr></tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: original ARES teaching material</span><span>Reviewed 2026-12-17</span></p>
+  </section>
+</article>
+</main>
+<footer class="site-foot wrap"><p>CM-07 · Causal inference · AI Research Universe · module record: <code>research_academy/clinical/modules/modules.json</code></p></footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "c", "q2": "a", "q3": "b", "q4": "d"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) { fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first."; return; }
+    var passed = window.ARESProgress.setScore("cm-07", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed." : "not yet passed (3/4 needed); reread the section the missed question came from.");
+  });
+
+  // the experiment
+  document.getElementById("run-cm-07").addEventListener("click", function () {
+  var seed = parseInt(document.getElementById("seed-cm-07").value, 10) || 1;
+  var confOn = document.getElementById("conf-on").checked;
+  var posOn = document.getElementById("pos-on").checked;
+  var sutvaOn = document.getElementById("sutva-on").checked;
+  var rng = window.ARESLabs.mulberry32(seed);
+  var n = 2000, T = [], Yobs = [], Y1 = [], Y0 = [], X = [], treatedNeighbors = [];
+  for (var i = 0; i < n; i++) {
+    var x = window.ARESLabs.normalPair(rng)[0];
+    var y0 = 10 + 2 * x + window.ARESLabs.normalPair(rng)[0];
+    var y1 = y0 + 2.0; // constant true effect
+    // interference: if treated and neighbors treated, effect halves
+    var nb = sutvaOn ? (rng() < 0.5 ? 1 : 0) : 0;
+    treatedNeighbors.push(nb);
+    var eff = sutvaOn ? (nb ? 1.0 : 2.0) : 2.0;
+    var y1eff = y0 + eff;
+    var pT;
+    if (posOn && x > 1.28) pT = 0; // top ~10% never treated
+    else if (confOn) pT = 1 / (1 + Math.exp(0.8 * (y0 - 10))); // treat when y0 low
+    else pT = 0.5;
+    var t = rng() < pT ? 1 : 0;
+    X.push(x); Y0.push(y0); Y1.push(y1eff); Yobs.push(t === 1 ? y1eff : y0); T.push(t);
+  }
+  // naive difference
+  var m1 = 0, n1 = 0, m0 = 0, n0 = 0;
+  for (var i2 = 0; i2 < n; i2++) { if (T[i2] === 1) { m1 += Yobs[i2]; n1++; } else { m0 += Yobs[i2]; n0++; } }
+  var naive = m1 / n1 - m0 / n0;
+  // stratified (5 strata on X) — closes confounding, cannot close positivity/consistency
+  var strata = {};
+  for (var i3 = 0; i3 < n; i3++) {
+    var s = Math.min(4, Math.max(0, Math.floor((X[i3] + 2.5) / 1.0)));
+    if (!strata[s]) strata[s] = { t: 0, y: 0, c: 0, u: 0, yu: 0 };
+    if (T[i3] === 1) { strata[s].t++; strata[s].y += Yobs[i3]; } else { strata[s].u++; strata[s].yu += Yobs[i3]; }
+  }
+  var strat = 0, totW = 0, emptyStrata = 0;
+  for (var s in strata) {
+    var st = strata[s];
+    if (st.t === 0 || st.u === 0) { emptyStrata++; continue; }
+    var wgt = (st.t + st.u) / n;
+    strat += (st.y / st.t - st.yu / st.u) * wgt; totW += wgt;
+  }
+  strat = totW > 0 ? strat / totW : NaN;
+  var rows = [
+    ["True ATE", "2.000", "every person's Y(1)-Y(0) = 2.0 by construction"],
+    ["Naive group difference", naive.toFixed(3), confOn ? "assignment carried outcome info — exchangeability broken" : (posOn ? "never-treated stratum unrepresented — positivity broken" : "clean assignment")],
+    ["Stratified estimate", emptyStrata ? strat.toFixed(3) + " (over " + (totW * 100).toFixed(0) + "% of data)" : strat.toFixed(3), emptyStrata ? emptyStrata + " stratum(ies) with one arm only — excluded as unidentifiable" : "adjustment closes confounding when only exchangeability is broken"],
+    ["Consistency check", sutvaOn ? "interference ON: observed Y(1) no longer equals the potential outcome alone" : "no interference — observed = potential", sutvaOn ? "half the treated had neighbors treated (effect 1.0 not 2.0)" : "—"]
+  ];
+  var tb = document.querySelector("#out-cm-07 tbody"); tb.innerHTML = "";
+  rows.forEach(function (r) { var tr = document.createElement("tr"); tr.innerHTML = "<td>" + r[0] + "</td><td><b>" + r[1] + "</b></td><td>" + r[2] + "</td>"; tb.appendChild(tr); });
+  var fb = document.getElementById("fb-cm-07");
+  fb.dataset.kind = "ok";
+  fb.textContent = "Truth 2.0 everywhere. Watch the failure shapes: confounding moves the naive number but stratification recovers it; positivity cannot be recovered by ANY adjustment (the unrepresented stratum is unidentifiable, the machine excludes it and says so); interference breaks the meaning of the observed outcomes themselves (the individual effect is not well-defined once neighbors matter). Toggle confounding + positivity together: stratification now estimates the effect for a POPULATION SUBSET — which is the ATT-vs-ATE distinction in operational form.";
+});
+})();
+</script>
+</body>
+</html>

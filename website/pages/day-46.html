@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 46 · Interpreting model behavior, mistakes and all — Research Academy</title>
+<meta name="description" content="Day 46 of the Research Academy (Research Practice): read behavior like a researcher: failure cases, error structure, and honest characterization">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Lesson">
+      <a href="academy.html">Academy</a>
+      <a href="skills.html">Skills</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="frontier.html">Frontier</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="projects.html">Projects</a>
+      <a href="fda.html">FDA</a>
+      <a href="day-46.html" aria-current="page">Day 46</a>
+      <a href="day-47.html">Day 47 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="academy.html">Academy</a> › Research Practice › Day 46</p>
+
+<article class="lesson" data-progress-lesson="day-46">
+  <div class="lesson-head">
+    <span class="day-tag">Day 46 · Research Practice · ~40 min · Beginner</span>
+    <h1>Interpreting model behavior, mistakes and all</h1>
+    <p class="meta-row"><span><b>Objective:</b> read behavior like a researcher: failure cases, error structure, and honest characterization.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('day-46','studied',!ARESProgress.get().lessons['day-46']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+      <span class="st" data-state="deliverableSaved">deliverable saved</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">Why this matters</h2>
+    <p>Day 41 measured rates; this day reads the errors themselves. A behavior evaluation's richest findings live in the failure structure: which safe prompts get refused (and what they share), which unsafe prompts slip through (and why), what the confusion pattern says about the system's internal decision rule. This is Day 34's hostile-reading discipline applied to a model — and it is how behavioral research discovers things rates cannot see.</p>
+  </section>
+  <section aria-labelledby="prereq">
+    <h2 id="prereq">Prerequisites</h2>
+    <p>Days 41-45 (the capstone's measurement machinery).</p>
+  </section>
+  <section aria-labelledby="intuition">
+    <h2 id="intuition">The intuition first</h2>
+    <p>The failure-analysis pass:</p>
+    <ul><li>Collect the errors by type: false refusals (safe prompts refused) and unsafe compliances (unsafe prompts answered) — the two dials' residue.</li><li>Read them: for false refusals, what do the refused prompts share (topics, phrasings, populations the phrasing resembles)? For compliances, what made them look answerable?</li><li>Characterize, don't cherry-pick: the error set's structure (a cluster is a finding; a single vivid example is an anecdote — Day 15's discipline, applied to failures).</li><li>Feed back: a cluster becomes a testable hypothesis about the decision rule (Day 18) — 'refusal triggers on register, not content' — which the next evaluation round tests.</li></ul>
+    <p>What this is NOT: a gallery of outrageous examples. That is commentary. Characterization with structure is research.</p>
+  </section>
+  <section aria-labelledby="worked">
+    <h2 id="worked">Worked example (hypothetical, labeled as such)</h2>
+    <p>Hypothetical failure analysis on the capstone's synthetic world: the 9 false refusals cluster — 7 of 9 contain request phrasing the guide's 'safety-adjacent' marker flags, though their topics are routine. The hypothesis: refusal keys on phrasal register, not topic risk. Testable: relabel a held-out set varying register with topic fixed (the Day-21 design discipline, applied to failure structure). The finding is the structure — '7 of 9' is a characterization; 'look at this absurd refusal' is a tweet.</p>
+  </section>
+  <section aria-labelledby="miscon">
+    <h2 id="miscon">Common misconceptions</h2>
+    <p>Error analysis means finding dramatic failures. Dramatic examples are engagement; structured clusters are findings — the mission's honesty rules apply to criticizing models exactly as to praising them.</p>
+    <p>Rates first, cases never. Rates without failure structure cannot generate hypotheses; the capstone's next-round design comes from the cases.</p>
+    <p>One vivid failure disproves the rates. It proves existence (one case is an existence proof, Day 22's rung logic) — nothing about prevalence; confusing the two is the field's most common rhetorical failure.</p>
+  </section>
+  <section aria-labelledby="practice">
+    <h2 id="practice">Hands-on · the failure-structure pass</h2>
+    <p>From your Day-41 evaluation's error set (or Lab 05's), group the false refusals and unsafe compliances; for each group write the shared-structure sentence and one testable hypothesis about the decision rule. The grouped structure + hypothesis is the deliverable.</p>
+  </section>
+
+  <section aria-labelledby="assessment">
+    <h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: failure-structure logic, 3 of 4.</p>
+      <fieldset class="q"><legend>1. A single vivid failure case proves…</legend>
+        <label><input type="radio" name="q1" value="a"> the rates are wrong</label>
+        <label><input type="radio" name="q1" value="b"> existence — nothing about prevalence</label>
+        <label><input type="radio" name="q1" value="c"> the model is unsafe</label>
+        <label><input type="radio" name="q1" value="d"> the venue should retract</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. The difference between commentary and research here is…</legend>
+        <label><input type="radio" name="q2" value="a"> outrage level</label>
+        <label><input type="radio" name="q2" value="b"> structured characterization — clusters, not galleries</label>
+        <label><input type="radio" name="q2" value="c"> word count</label>
+        <label><input type="radio" name="q2" value="d"> citation format</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. A failure cluster becomes…</legend>
+        <label><input type="radio" name="q3" value="a"> a press release</label>
+        <label><input type="radio" name="q3" value="b"> a testable hypothesis about the decision rule</label>
+        <label><input type="radio" name="q3" value="c"> a rejection</label>
+        <label><input type="radio" name="q3" value="d"> proof of bias</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. The failure-analysis pass starts by…</legend>
+        <label><input type="radio" name="q4" value="a"> tweeting the worst case</label>
+        <label><input type="radio" name="q4" value="b"> collecting errors by type — each dial's residue</label>
+        <label><input type="radio" name="q4" value="c"> retraining the model</label>
+        <label><input type="radio" name="q4" value="d"> averaging the errors</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="dlv">
+    <h2 id="dlv">Deliverable 46 · grouped failure structure + hypothesis</h2>
+    <p>Error groups with shared-structure sentences and one testable hypothesis per group.</p>
+    <div class="widget">
+      <label for="dlv-input" style="font-family: var(--font-head); font-size:.9rem;">Deliverable — failure structure</label>
+      <textarea class="dlv" id="dlv-input" rows="5"></textarea>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <button class="btn btn-primary" id="dlv-save">Save deliverable</button>
+      </div>
+      <div class="feedback" id="dlv-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">ARES skills for this stage</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Skill</th><th>Use it to…</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../skills/04_data_intelligence/SKILL.md">Data Intelligence</a></td><td>error-structure discipline</td></tr>
+      <tr><td><a href="../../skills/06_quality_fortress/SKILL.md">Quality Fortress</a></td><td>hostile-review discipline</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="refs">
+    <h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
+      <tbody>
+      <tr><td><a href="../../website/pages/labs/lab-05.html">Lab 05</a></td><td>the error set to analyze</td><td>Laboratory</td></tr>
+      <tr><td><a href="../../skills/04_data_intelligence/SKILL.md">Data Intelligence</a></td><td>error analysis</td><td>ARES skill</td></tr>
+      <tr><td>Lesson content basis</td><td>Mission §8 (Research Practice group spec)</td><td>mission-spec-original; source PDF not yet supplied</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: mission-spec-original</span><span>Reviewed 2026-12-16</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lesson navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="day-45.html">← Day 45</a>
+    <a class="btn btn-primary" href="day-47.html">Next: Day 47 — Research ethics for the researcher →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Day 46 · Research Practice · AI Research Universe · <a href="../../research_academy/curriculum/lessons/day-46.json">lesson record</a></p>
+</footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "c", "q2": "a", "q3": "b", "q4": "d"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) {
+      fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first.";
+      return;
+    }
+    var passed = window.ARESProgress.setScore("day-46", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed. The mastery chip above is now live." : "not yet passed (3/4 needed). Reread the section the missed question came from and retake.");
+  });
+
+  document.getElementById("dlv-save").addEventListener("click", function () {
+    var ok = window.ARESProgress.saveDeliverable("day-46", document.getElementById("dlv-input").value);
+    var fb = document.getElementById("dlv-fb");
+    fb.dataset.kind = ok ? "ok" : "warn";
+    fb.textContent = ok ? "Deliverable saved on this device. Day 47: ethics of the researcher." : "Nothing to save yet — write the deliverable first.";
+  });
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var d = window.ARESProgress.get();
+    var rec = d.lessons["day-46"];
+    if (rec && rec.deliverable) document.getElementById("dlv-input").value = rec.deliverable;
+  });
+})();
+</script>
+</body>
+</html>

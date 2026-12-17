@@ -1,0 +1,47 @@
+{
+  "project": "P-016 \u2014 research-data privacy audit",
+  "declared_design": {
+    "data": "5,000 synthetic clinical-style records (labeled educational): age, 3-digit zip prefix, gender, admit month, length of stay, coarse diagnosis code; direct identifiers never present",
+    "procedure": "for each quasi-identifier subset of size 2-5, count records unique on that combination (k-anonymity violation); full-record uniqueness",
+    "question": "where does identifiability live once names are gone \u2014 and how fast does it grow with QI-set size?"
+  },
+  "executed_results": {
+    "worst_pair": {
+      "qi_set": [
+        "age",
+        "zip3"
+      ],
+      "unique_records": 4611,
+      "rate": 0.9222
+    },
+    "worst_triple": {
+      "qi_set": [
+        "age",
+        "zip3",
+        "dx_code"
+      ],
+      "unique_records": 4992,
+      "rate": 0.9984
+    },
+    "all_six_fields": {
+      "unique_records": 5000,
+      "distinct_combos": 5000,
+      "rate": 1.0
+    },
+    "qi2_mean_rate": 0.2319,
+    "qi5_max_rate": 1.0,
+    "interpretation": "even the strongest pair of quasi-identifiers isolates individuals; by 5 QIs the worst set isolates a large fraction; names were never the story"
+  },
+  "routing_decision": {
+    "safe_harbor": "16 identifier categories removed (incl. 3-digit zip with population thresholds, ages >89 grouped) \u2014 the floor, checklist-executable",
+    "expert_determination": "when a release needs finer grain than Safe Harbor allows, a statistician documents re-identification risk with measures like these \u2014 the small-cell problem this project quantifies",
+    "rule_demonstrated": "removing names is not anonymization: the direct identifier was never present in the QI analysis and identifiability still exists through attribute combinations"
+  },
+  "limitations": [
+    "synthetic records \u2014 real distributions (zip population skew, admission seasonality) change rates, not the mechanism",
+    "k-anonymity is one privacy property (not l-diversity / t-closeness, the stated extensions)",
+    "no attempt at actual re-identification \u2014 the measurement itself is the pedagogy"
+  ],
+  "reproduction": "python3 scripts/run_p016.py; seed 4242",
+  "recorded": "2026-12-17"
+}

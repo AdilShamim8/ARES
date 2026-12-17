@@ -12,3 +12,14 @@ Report your NCT number in the abstract of a trial paper, and make sure the regis
 - [ClinicalTrials.gov](https://clinicaltrials.gov/)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What does 42 CFR Part 11 require?
+2. Where is the registry the law points to?
+
+**Mini-exercise:** Write the registration paragraph for a trial manuscript (registry ID + Part 11 basis).
+
+**Mastery criterion:** You can state what registration requires and cite the law.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

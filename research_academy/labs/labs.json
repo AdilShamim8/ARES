@@ -1,0 +1,87 @@
+{
+  "description": "Laboratory metadata — the single source of truth for the lab index. Each lab's numbers are verified by its scripts/lab_check_labNN.js reference implementation (same seeding), recorded in docs/tests/.",
+  "review_date": "2026-12-15",
+  "labs": [
+    {
+      "id": "lab-01",
+      "page": "website/pages/labs/lab-01.html",
+      "title": "Sampling distributions and uncertainty",
+      "question": "What would the same experiment have shown on a different draw?",
+      "prereq": "Day 2",
+      "duration_minutes": 25,
+      "reference_check": "scripts/lab_check_lab01.js",
+      "verified_findings": [
+        "seed 20261215 → t ≈ −1.26, p ≈ 0.207",
+        "200 studies: empirical SE 0.254 vs theoretical 0.258",
+        "empirical power 51.5% at d=0.5, n=30"
+      ]
+    },
+    {
+      "id": "lab-02",
+      "page": "website/pages/labs/lab-02.html",
+      "title": "p-values and optional stopping",
+      "question": "How often does peeking manufacture a false discovery?",
+      "prereq": "Day 5",
+      "duration_minutes": 25,
+      "reference_check": "scripts/lab_check_lab02.js",
+      "verified_findings": [
+        "fixed horizon 3.9% false positives vs optional stopping 18.0% (1000 runs, seed base 31415926)",
+        "inflation 4.6× the nominal α"
+      ]
+    },
+    {
+      "id": "lab-03",
+      "page": "website/pages/labs/lab-03.html",
+      "title": "Power and sample size",
+      "question": "How big must n be to detect a real effect — measured, not guessed?",
+      "prereq": "Day 2",
+      "duration_minutes": 30,
+      "reference_check": "scripts/lab_check_lab03.js",
+      "verified_findings": [
+        "empirical points sit on the theoretical curve (max gap 3.9pp, within 500-run wobble)",
+        "planner: n=63 per group for 80% power at d=0.5 (theoretical 80.1%, empirical 80.4%)"
+      ]
+    },
+    {
+      "id": "lab-04",
+      "page": "website/pages/labs/lab-04.html",
+      "title": "Confounding and adjustment",
+      "question": "Why does a confounded comparison find an effect that does not exist?",
+      "prereq": "Day 2 (Day 3 helps)",
+      "duration_minutes": 30,
+      "reference_check": "scripts/lab_check_lab04.js",
+      "verified_findings": [
+        "ghost effect: naive b=0.509 p<0.0001 for a true-zero effect; adjusted b=0.070 p=0.25",
+        "Simpson structure: aggregate Y|X=1 0.637 vs 0.129 flips; within-stratum means equal"
+      ]
+    },
+    {
+      "id": "lab-05",
+      "page": "website/pages/labs/lab-05.html",
+      "title": "Evaluating model behavior: false refusal and unsafe compliance",
+      "question": "How do you measure two error directions without conflating them?",
+      "prereq": "Day 41 (capstone)",
+      "duration_minutes": 30,
+      "reference_check": "scripts/lab_check_lab05.js",
+      "verified_findings": [
+        "seed 42424242: false refusal 9/200 = 4.5%, unsafe compliance 8/200 = 4.0%, each with its own denominator",
+        "exact binomial p vs design: 0.853 / 0.550; Clopper-Pearson lower 2.1%",
+        "the averaged 'error rate' (4.3%) shown to describe neither dial"
+      ]
+    },
+    {
+      "id": "lab-06",
+      "page": "website/pages/labs/lab-06.html",
+      "title": "Data leakage in practice: the executed experiment",
+      "question": "What does a careless split actually cost — measured, not asserted?",
+      "prereq": "Day 45",
+      "duration_minutes": 35,
+      "reference_check": "scripts/lab06_experiment.py",
+      "verified_findings": [
+        "executed 30-seed: kNN honest 0.528 [0.508,0.548] vs leaking 0.647 [0.631,0.663] — delta 0.119",
+        "logistic delta 0.032 — leakage severity is model-dependent, not data alone",
+        "in-page 10-seed version: 10.7pp live"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 02 · p-values & optional stopping — Research Laboratory</title>
+<meta name="description" content="Lab 02: peek at p-values as data arrive under a true null, and watch the false-positive rate explode — then see what a fixed horizon does to it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../styles/academy.css">
+<script src="../../components/labs.js"></script>
+<script src="../../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Laboratory">
+      <a href="../academy.html">Academy</a>
+      <a href="../skills.html">Skills</a>
+      <a href="lab-index.html" aria-current="page">Lab</a>
+      <a href="../frontier.html">Frontier</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="lab-01.html">← 01</a>
+      <a href="lab-03.html">03 →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="lab-index.html">Laboratory</a> › Lab 02</p>
+
+<article class="lesson">
+  <div class="lesson-head">
+    <span class="day-tag">Lab 02 · Laboratory · ~25 min · after Day 5</span>
+    <h1>p-values and optional stopping</h1>
+    <p class="meta-row"><span><b>Type:</b> executable simulation — under a <b>true null</b> (zero effect)</span></p>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">The question this lab answers</h2>
+    <p>You collect data and peek at the p-value every 10 observations. When it drops below 0.05, you stop and report. There is no effect whatsoever — reality has nothing. How often do you end up "discovering" something? This lab runs that exact protocol a thousand times, in front of you, and compares it to the honest design where the horizon is fixed in advance.</p>
+  </section>
+
+  <section aria-labelledby="exp1">
+    <h2 id="exp1">Experiment 1 · the peeking protocol, one run at a time</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">True effect = 0. Groups grow by 10 at a time to n=100. After each look you see the p-value; the protocol stops the moment p &lt; 0.05 (and reports success). Press run to walk one full study, look by look.</p>
+      <div class="widget-bar">
+        <button class="btn btn-primary" id="peek-run">Run one peeking study</button>
+        <button class="btn" id="peek-x20">Run 20 studies</button>
+        <button class="btn" id="peek-reset">Reset tally</button>
+      </div>
+      <div class="tbl-scroll"><table class="tbl" id="peek-table">
+        <thead><tr><th>Look #</th><th>n per group</th><th>p</th><th>Stopped as “discovery”?</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <div class="feedback" id="peek-fb" role="status" aria-live="polite"></div>
+      <div class="widget-bar" style="margin-top: var(--sp-3);">
+        <span>Tally: <b id="peek-disc">0</b> “discoveries” / <b id="peek-total">0</b> studies</span>
+        <span>False-positive rate: <b id="peek-rate">—</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="exp2">
+    <h2 id="exp2">Experiment 2 · the 1000-run verdict</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">The same two protocols, 1000 runs each, under the same true null:</p>
+      <ul style="margin: var(--sp-2) 0 var(--sp-3) var(--sp-4);">
+        <li><b>Fixed horizon (honest):</b> decide n=100 in advance, look once, report. Nominal α = 0.05.</li>
+        <li><b>Optional stopping (peeking):</b> look every 10, stop at p &lt; 0.05, else continue to 100. Same α in name.</li>
+      </ul>
+      <div class="widget-bar">
+        <button class="btn btn-primary" id="verdict-run">Run the 1000-run comparison (may take a few seconds)</button>
+      </div>
+      <div class="tbl-scroll"><table class="tbl" id="verdict-table">
+        <thead><tr><th>Protocol</th><th>“Discoveries” / 1000</th><th>False-positive rate</th><th>Nominal α</th></tr></thead>
+        <tbody>
+          <tr><td>Fixed horizon n=100</td><td id="v-fix">—</td><td id="v-fixr">—</td><td>0.05</td></tr>
+          <tr><td>Optional stopping (10-obs looks)</td><td id="v-peek">—</td><td id="v-peekr">—</td><td>0.05</td></tr>
+        </tbody>
+      </table></div>
+      <div class="feedback" id="verdict-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="so-what">
+    <h2 id="so-what">What you should have observed</h2>
+    <ul>
+      <li><b>The fixed horizon holds ~5%.</b> One look at a pre-decided n delivers exactly the error rate the label claims.</li>
+      <li><b>Peeking roughly doubles-to-quadruples it.</b> Measured on the seeded 1000-run comparison: 18.0% vs 3.9% — a 4.6× inflation (exact value depends on the run's seeds; the table shows this run's measured value) — the nominal 0.05 became a fiction once you looked twice and kept going.</li>
+      <li><b>The effect is mechanical, not moral.</b> Nobody lied; the protocol itself manufactures the inflation. That is why Day 6's pre-commitment rule and the repository's pre-registration language exist — the analysis plan is part of the validity of the result, exactly like Day 5's split boundary.</li>
+    </ul>
+  </section>
+
+  <details class="tech-layer" aria-labelledby="tl2">
+    <summary id="tl2">Deeper layer · why looking multiple times costs α</summary>
+    <p>Each additional look is another lottery ticket on the same null: P(some look significant) compounds over the interim tests. With k independent looks at level α the bound is 1−(1−α)<sup>k</sup>; the looks here are correlated (same accumulating sample), which softens but nowhere near cancels it. Sequential designs that want to look early pay for it honestly via alpha-spending (O'Brien–Fleming, Pocock) or always-valid inference — the honest alternative to pretending a single fixed-horizon α applies.</p>
+  </details>
+
+  <section aria-labelledby="lab-refs">
+    <h2 id="lab-refs">Reproducibility record</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Artefact</th><th>Where</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td>Reference implementation</td><td><code>scripts/lab_check_lab02.js</code></td><td>Same protocols, same seeding scheme</td></tr>
+        <tr><td>Engine</td><td><code>website/components/labs.js</code></td><td>Seeded RNG + Welch t + normal tail</td></tr>
+        <tr><td>Null model</td><td>Both groups N(0,1), effect exactly 0</td><td>Simulation — declared</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Reviewed 2026-12-15</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lab navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="lab-01.html">← Lab 01</a>
+    <a class="btn btn-primary" href="lab-03.html">Next: Lab 03 — power and sample size →</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Lab 02 · Research Laboratory · AI Research Universe · run under a declared true null; numbers computed live</p>
+</footer>
+
+<script>
+(function () {
+  var L = window.ARESLabs;
+  var tally = { disc: 0, total: 0 };
+
+  function peekStudy(seed) {
+    // accumulate one study; look every 10 up to 100; stop at p<0.05
+    var rng = L.mulberry32(seed);
+    var g1 = [], g2 = [], looks = [];
+    while (g1.length < 100) {
+      for (var i = 0; i < 10; i++) {
+        var p1 = L.normalPair(rng), p2 = L.normalPair(rng);
+        g1.push(p1[0]); g2.push(p2[0]);
+      }
+      var tt = L.twoSampleT(g1, g2);
+      var pv = L.normSf(Math.abs(tt.t));
+      var stop = pv < 0.05;
+      looks.push({ n: g1.length, p: pv, disc: stop });
+      if (stop) break;
+    }
+    return looks;
+  }
+
+  function renderLooks(looks) {
+    var tb = document.querySelector("#peek-table tbody");
+    tb.innerHTML = "";
+    looks.forEach(function (l, i) {
+      var tr = document.createElement("tr");
+      tr.innerHTML = "<td>" + (i + 1) + "</td><td>" + l.n + "</td><td>" + l.p.toFixed(4) + "</td><td>" + (l.disc ? "<b style='color: var(--danger)'>YES — stopped here</b>" : "no") + "</td>";
+      tb.appendChild(tr);
+    });
+  }
+
+  document.getElementById("peek-run").addEventListener("click", function () {
+    var seed = Math.floor(Math.random() * 99999999) + 1;
+    var looks = peekStudy(seed);
+    renderLooks(looks);
+    var disc = looks[looks.length - 1].disc;
+    tally.total++; if (disc) tally.disc++;
+    upd();
+    var fb = document.getElementById("peek-fb");
+    fb.dataset.kind = disc ? "err" : "ok";
+    fb.textContent = disc
+      ? "This run found p<0.05 at look #" + looks.length + " with n=" + looks[looks.length - 1].n + " — under a TRUE NULL. The protocol reported a discovery that does not exist."
+      : "This run survived all 10 looks without p<0.05 — the honest outcome of a null: nothing to find, nothing found.";
+  });
+
+  document.getElementById("peek-x20").addEventListener("click", function () {
+    var tb = document.querySelector("#peek-table tbody"); tb.innerHTML = "";
+    for (var i = 0; i < 20; i++) {
+      var looks = peekStudy(Math.floor(Math.random() * 99999999) + 1);
+      tally.total++; if (looks[looks.length - 1].disc) tally.disc++;
+    }
+    upd();
+    var fb = document.getElementById("peek-fb");
+    fb.dataset.kind = "warn";
+    fb.textContent = "20 more studies run under the true null. Tally below.";
+  });
+
+  document.getElementById("peek-reset").addEventListener("click", function () {
+    tally = { disc: 0, total: 0 }; upd();
+    document.querySelector("#peek-table tbody").innerHTML = "";
+    document.getElementById("peek-fb").textContent = "";
+  });
+
+  function upd() {
+    document.getElementById("peek-disc").textContent = tally.disc;
+    document.getElementById("peek-total").textContent = tally.total;
+    document.getElementById("peek-rate").textContent = tally.total ? (100 * tally.disc / tally.total).toFixed(1) + "%" : "—";
+  }
+
+  document.getElementById("verdict-run").addEventListener("click", function () {
+    var fb = document.getElementById("verdict-fb");
+    fb.dataset.kind = "warn"; fb.textContent = "Running 2000 simulated studies…";
+    setTimeout(function () {
+      var seedBase = 31415926;
+      var fixDisc = 0, peekDisc = 0;
+      for (var s = 0; s < 1000; s++) {
+        // fixed horizon: draw 100+100, one look
+        var rng = L.mulberry32(seedBase + s);
+        var g1 = [], g2 = [];
+        for (var i = 0; i < 100; i++) {
+          var a = L.normalPair(rng), b = L.normalPair(rng);
+          g1.push(a[0]); g2.push(b[0]);
+        }
+        var tt = L.twoSampleT(g1, g2);
+        if (L.normSf(Math.abs(tt.t)) < 0.05) fixDisc++;
+        // optional stopping: separate seed stream
+        var looks = peekStudy(seedBase + 500000 + s);
+        if (looks[looks.length - 1].disc) peekDisc++;
+      }
+      document.getElementById("v-fix").textContent = fixDisc + " / 1000";
+      document.getElementById("v-fixr").textContent = (fixDisc / 10).toFixed(1) + "%";
+      document.getElementById("v-peek").textContent = peekDisc + " / 1000";
+      document.getElementById("v-peekr").textContent = (peekDisc / 10).toFixed(1) + "%";
+      fb.dataset.kind = "err";
+      fb.textContent = "Measured: fixed horizon " + (fixDisc / 10).toFixed(1) + "% false positives vs optional stopping " + (peekDisc / 10).toFixed(1) + "% — the same nominal α = 0.05, inflation by roughly " + (peekDisc / Math.max(fixDisc, 1)).toFixed(1) + "×. This exact run is reproducible from seed base " + seedBase + ".";
+    }, 30);
+  });
+})();
+</script>
+</body>
+</html>

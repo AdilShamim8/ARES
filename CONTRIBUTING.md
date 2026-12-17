@@ -1,34 +1,52 @@
-# Contributing to ARES
+# Contributing to ARES / AI Research Universe
 
-Thank you for considering a contribution. ARES is a curated system — its value is that every claim traces to a verified source — so contributions are welcome, under the rules that keep that true.
+**Scope of this guide:** the repository contains two products — the ARES research system (skills, evaluators, workflows, templates, examples, the writing library) and the AI Research Universe learning platform (Research Academy, and later the Laboratory and Frontier). Both are governed by the same discipline: claims must be true, counts must be derived, and sources must be recorded.
 
-## The two contribution types
+## Contribution types
 
-**1. Fixes and corrections** — a broken link, a stale price, a number that drifted from its source: open an issue or a pull request naming the file, the claim, and the corrected source URL with its read date. Corrections that restate a fact *must* cite the primary source, not a blog or aggregator.
+**Fixes and corrections** should identify the file, claim, corrected primary-source URL, and read date. **New material** should be checked against existing coverage, define terms for beginners, follow the repository's house format, and verify external facts against primary sources at contribution time. Label examples as hypothetical, simulated, or executed; identify dataset access tiers. FDA pages that block automated clients should be verified against archived captures of the exact URL, with that method stated.
 
-**2. New material** — a new skill module, tool profile, course profile, or FDA-library lesson. Before writing:
-- Check it is not already covered (search the repo; the FDA library indexes itself in `research_paper_writing/10_FDA_REGULATORY/README.md`).
-- Follow the house format: what it is in plain language first, then *why it matters for the manuscript*, then verified sources with a stated read date.
-- Verify every external fact against a primary source **at contribution time**, and say the date. fda.gov pages block automated clients — verify via archived captures of the exact URL and say so, the way the FDA library does.
+## Before you change anything
 
-## Style rules (short)
+1. Read `docs/audits/PRODUCT_AUDIT.md` (what the repository actually is) and `docs/audits/PRESERVATION_INVENTORY.md` (what may never be deleted or moved).
+2. Run the checks so you have a clean baseline:
 
-- Beginner-first: define every term on first use; one idea per lesson; short sentences.
-- Every external claim carries its source URL; no unverifiable numbers, ever.
-- Practice examples are labeled hypothetical; real-world data is labeled with its dataset and access tier.
-- Markdown, no build step: files render on GitHub as-is.
+```bash
+python3 scripts/validate_html.py          # HTML tag balance (site + academy pages)
+python3 tests/test_links.py               # 704+ Markdown links, 114+ HTML links
+python3 tests/test_academy.py             # curriculum ↔ pages ↔ records consistency
+python3 scripts/audit_counts.py           # verified asset counts (single source of truth)
+```
+
+3. Branch from `main` for anything larger than a typo fix. Never force-push, never rewrite history others may have built on, never use destructive Git commands on shared branches.
+
+## The five contribution rules
+
+1. **Counts are derived, never hand-maintained.** If your change adds or removes files, rerun `scripts/audit_counts.py` and update claims from its output. The v3.0–v3.4 history contains three separate waves of stale-number defects — this rule exists because of them.
+2. **No unsourced claims.** Every external fact (price, statistic, rating, date, module count) carries a source and a read date, following the convention in `research_paper_writing/09_SOURCE_VERIFICATION/`. For Academy content, record the source in the lesson's References table and its `content_status` in `research_academy/curriculum/curriculum.json`.
+3. **Label the epistemic status of every example.** Hypothetical, simulation, or executed-result — the label lives with the content (see Day 5's sandbox for the pattern). Never present illustrative values as measured performance.
+4. **Preserve contracts.** Skill activation commands (`ACTIVATE: NAME`), evaluator thresholds, and every path under `skills/`, `evaluators/`, `workflows/`, `templates/`, `examples/`, `research_paper_writing/` are load-bearing for existing users. Additive changes are welcome; relocations need a redirect and a cross-reference sweep.
+5. **Test what you shipped.** Content-only changes still need `test_links.py` green (a moved file breaks deep links). Anything touching `website/` needs `validate_html.py` plus, for interactive features, a smoke check in the style of `scripts/smoke_academy.py`, with results recorded in `docs/tests/`.
+
+## Curriculum content specifically
+
+- Lesson pages live in `website/pages/`; their metadata lives in `research_academy/curriculum/curriculum.json` (the single source of truth — update it first, then the page). `tests/test_academy.py` fails if the two drift.
+- Assessment answer keys must match the record files; the generator `scripts/generate_academy_records.py` keeps them aligned.
+- A lesson is not "implemented" until its `implementation_status` is `interactive` in the curriculum JSON — never mark a placeholder page as built, and never leave a built page unmarked.
+- Learner data is device-local by design. Do not add accounts, analytics, or third-party network requests to the core learning experience.
+
+## Reporting problems
+
+Open an issue with: the file, the exact claim or behavior, and — for factual corrections — the correcting source. Corrections to published facts are treated as P0 (scientific correctness first, per the priority ladder in the product docs).
 
 ## Pull-request checklist
 
-- [ ] Every new external fact has a verified source URL and read date
+- [ ] Every new external fact has a verified primary-source URL and read date
 - [ ] No claim duplicates existing coverage without adding something
-- [ ] Internal links are relative and resolve from the repo root
-- [ ] Counts you touch (file counts, table rows) match the files as merged
+- [ ] Internal links are relative and resolve from the repository root
+- [ ] Counts you touch match the files as merged
+- [ ] Markdown and static pages render without introducing an unnecessary build step
 
-## Reporting a broken link or stale fact
+## Licensing
 
-Open an issue titled `stale: <file>` with the file, the line, the claim, and (if you have it) the corrected source. The link checker sweeps the repo on a schedule, but human reports are faster and always welcome.
-
-## License
-
-By contributing you agree your contribution is released under the repository's MIT license.
+Code and original content are MIT (see `LICENSE`). Third-party sources referenced by the repository keep their own licenses; cite, never copy protected material. Educational references to external sites are links, not reproductions.

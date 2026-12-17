@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 04 · Confounding & adjustment — Research Laboratory</title>
+<meta name="description" content="Lab 04: a world where X and Y are causally unrelated but both driven by Z — watch the naive estimate find an 'effect', and adjustment kill it. Then see Simpson's paradox.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../styles/academy.css">
+<script src="../../components/labs.js"></script>
+<script src="../../components/theme.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Laboratory">
+      <a href="../academy.html">Academy</a>
+      <a href="../skills.html">Skills</a>
+      <a href="lab-index.html" aria-current="page">Lab</a>
+      <a href="../frontier.html">Frontier</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="lab-03.html">← 03</a>
+      <a href="lab-index.html">Index →</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+
+<main class="wrap">
+<p class="breadcrumb"><a href="lab-index.html">Laboratory</a> › Lab 04</p>
+
+<article class="lesson">
+  <div class="lesson-head">
+    <span class="day-tag">Lab 04 · Laboratory · ~30 min · after Day 2 (Day 3 helps)</span>
+    <h1>Confounding and adjustment</h1>
+    <p class="meta-row"><span><b>Type:</b> executable simulation — structural, seeded</span></p>
+  </div>
+
+  <section aria-labelledby="why">
+    <h2 id="why">The question this lab answers</h2>
+    <p>Day 2 named confounders as the variable you failed to hold still. This lab builds a world where that failure happens by accident: X (say, coffee drinking) and Y (say, publication count) share a common cause Z (say, hours in the department). X does <b>nothing</b> to Y — the true effect is exactly zero. The naive comparison of X against Y will still find a strong "effect," every time. Then you adjust for Z in one click and watch the effect die. That is what a confounder is, mechanically, and why adjustment works.</p>
+  </section>
+
+  <section aria-labelledby="exp1">
+    <h2 id="exp1">Experiment 1 · the naive estimate finds a ghost</h2>
+    <div class="widget">
+      <svg viewBox="0 0 360 130" role="img" aria-label="Causal diagram: Z points to X and to Y; there is no arrow from X to Y" style="max-width: 380px; margin-bottom: var(--sp-3);">
+        <defs><marker id="a4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="currentColor"/></marker></defs>
+        <g fill="none" stroke="currentColor" stroke-width="2" color="var(--primary-soft)" marker-end="url(#a4)">
+          <path d="M120,35 L200,30"/><path d="M120,95 L200,100"/><path d="M95,55 L95,75"/>
+        </g>
+        <g font-family="var(--font-head)" font-size="15" text-anchor="middle" fill="var(--primary)">
+          <rect x="55" y="35" width="90" height="44" rx="8" fill="var(--primary-tint)"/><text x="100" y="62">Z (hours)</text>
+          <rect x="205" y="15" width="90" height="44" rx="8" fill="var(--primary-tint)"/><text x="250" y="42">X (coffee)</text>
+          <rect x="205" y="85" width="90" height="44" rx="8" fill="var(--primary-tint)"/><text x="250" y="112">Y (papers)</text>
+        </g>
+        <text x="150" y="128" font-size="12" fill="var(--danger)" font-family="var(--font-head)">X → Y: NO arrow exists (true effect = 0)</text>
+      </svg>
+      <p style="font-size:.9rem; color: var(--ink-soft);">Structural truth: Z ~ N(0,1); X = 0.8·Z + noise; Y = 0.8·Z + noise. X→Y effect is exactly zero. n = 300. Compare the naive X–Y regression against the Z-adjusted one — both computed live, coefficient and p shown.</p>
+      <div class="widget-bar">
+        <button class="btn btn-primary" id="ghost-run">Draw the world &amp; estimate both ways</button>
+        <span>Naive “effect”: <b id="ghost-b">—</b></span>
+        <span>Adjusted effect: <b id="ghost-badj">—</b></span>
+      </div>
+      <div class="tbl-scroll"><table class="tbl" id="ghost-table">
+        <thead><tr><th>Estimator</th><th>Coefficient</th><th>p (two-sided)</th><th>Reads as…</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <div class="feedback" id="ghost-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="exp2">
+    <h2 id="exp2">Experiment 2 · Simpson's paradox, manufactured before your eyes</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">Same structure, discrete: Z ∈ {0,1} with X much more common when Z=1, and Y higher when Z=1. A treatment X that does nothing appears <i>harmful</i> in aggregate and <i>neutral</i> within every stratum — the aggregate table and the stratified table disagree. Numbers computed live from the seeded draws.</p>
+      <div class="widget-bar">
+        <button class="btn btn-primary" id="simp-run">Generate the two tables</button>
+      </div>
+      <div class="tbl-scroll"><table class="tbl" id="simp-agg">
+        <thead><tr><th>Aggregate</th><th>n</th><th>Y mean</th></tr></thead><tbody></tbody></table></div>
+      <div class="tbl-scroll"><table class="tbl" id="simp-strat">
+        <thead><tr><th>Within stratum</th><th>n</th><th>Y mean (X=0)</th><th>Y mean (X=1)</th></tr></thead><tbody></tbody></table></div>
+      <div class="feedback" id="simp-fb" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="so-what">
+    <h2 id="so-what">What you should have observed</h2>
+    <ul>
+      <li><b>The naive coefficient is large and "significant"</b> — a real p-value on an effect that does not exist. Significance is a property of the estimate, not of the world.</li>
+      <li><b>Adjustment collapses it to ~0.</b> Conditioning on Z severs the back-door path X ← Z → Y. That single fact is the entire logic behind "control variables" in your methods chapter — and the reason Day 2 told you to <i>design</i> confounders away rather than statistically patch them later: adjustment only works for the Z you measured and modeled correctly.</li>
+      <li><b>Simpson's reversal needs imbalance.</b> The aggregate table flipped because X was much more common in the high-Y stratum. Aggregate data answers questions no one asked.</li>
+    </ul>
+  </section>
+
+  <details class="tech-layer" aria-labelledby="tl4">
+    <summary id="tl4">Deeper layer · what adjustment is doing</summary>
+    <p>The naive coefficient on X is β̂ = Cov(X,Y)/Var(X), and with Y = 0.8·Z + ε, Cov(X,Y) = Cov(0.8·Z + ν, 0.8·Z + ε) = 0.64·Var(Z) ≠ 0 — the ghost lives in the covariance through Z. The multiple regression Y ~ X + Z partials Z out of both X and Y first; the X coefficient is then Cov(X̃, Ỹ)/Var(X̃) over residualized variables, which has expectation exactly 0 here. This is why regression "controls" work — and why controlling for a <i>collider</i> (a common effect of X and Y) does the opposite and <i>creates</i> association: which variables are safe to condition on is a graph question, not a p-value question.</p>
+  </details>
+
+  <section aria-labelledby="lab-refs">
+    <h2 id="lab-refs">Reproducibility record</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Artefact</th><th>Where</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td>Reference implementation</td><td><code>scripts/lab_check_lab04.js</code></td><td>Same structure + seeding, verified</td></tr>
+        <tr><td>Engine</td><td><code>website/components/labs.js</code></td><td>Seeded RNG + regression</td></tr>
+        <tr><td>Structural model</td><td>Z→X, Z→Y (linear, Gaussian noise), true X→Y = 0</td><td>Simulation — declared</td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta-row"><span>Reviewed 2026-12-15</span><span>Version 1.0.0</span></p>
+  </section>
+
+  <nav class="card" aria-label="Lab navigation" style="display:flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-3);">
+    <a class="btn" href="lab-03.html">← Lab 03</a>
+    <a class="btn btn-primary" href="lab-index.html">Back to the Laboratory index</a>
+  </nav>
+</article>
+</main>
+
+<footer class="site-foot wrap">
+  <p>Lab 04 · Research Laboratory · AI Research Universe · the ghost effect and its death are both computed live</p>
+</footer>
+
+<script>
+(function () {
+  var L = window.ARESLabs;
+
+  function ols(ys, xs) { // simple coefficient for simple regression
+    var mx = L.mean(xs), my = L.mean(ys);
+    var cov = 0, vx = 0, vy = 0;
+    for (var i = 0; i < xs.length; i++) {
+      cov += (xs[i] - mx) * (ys[i] - my);
+      vx += (xs[i] - mx) * (xs[i] - mx);
+      vy += (ys[i] - my) * (ys[i] - my);
+    }
+    var b = cov / vx;
+    var se = Math.sqrt((vy / (xs.length - 2)) / vx); // classic SE under normality
+    var p = L.normSf(Math.abs(b / se));
+    return { b: b, se: se, p: p };
+  }
+  function residuals(vs, of) { // residualize vs on of
+    var r = ols(vs, of);
+    return vs.map(function (v, i) { return v - r.b * of[i]; });
+  }
+
+  document.getElementById("ghost-run").addEventListener("click", function () {
+    var rng = L.mulberry32(161803399);
+    var n = 300, Z = [], X = [], Y = [];
+    for (var i = 0; i < n; i++) {
+      var z = L.normalPair(rng)[0];
+      var x = 0.8 * z + L.normalPair(rng)[0];
+      var y = 0.8 * z + L.normalPair(rng)[0];
+      Z.push(z); X.push(x); Y.push(y);
+    }
+    var naive = ols(Y, X);
+    // adjusted: residualize Y on Z, X on Z, then regress
+    var yr = residuals(Y, Z), xr = residuals(X, Z);
+    var adj = ols(yr, xr);
+
+    var tb = document.querySelector("#ghost-table tbody"); tb.innerHTML = "";
+    [["Naive: Y ~ X", naive, "an effect that does not exist — significant"], ["Adjusted: Y ~ X + Z", adj, "~0: the truth this world was built with"]].forEach(function (row) {
+      var e = row[1];
+      var tr = document.createElement("tr");
+      tr.innerHTML = "<td>" + row[0] + "</td><td>" + e.b.toFixed(3) + "</td><td>" + e.p.toFixed(4) + "</td><td>" + row[2] + "</td>";
+      tb.appendChild(tr);
+    });
+    document.getElementById("ghost-b").textContent = naive.b.toFixed(3) + " (p=" + naive.p.toFixed(4) + ")";
+    document.getElementById("ghost-badj").textContent = adj.b.toFixed(3) + " (p=" + adj.p.toFixed(4) + ")";
+    var fb = document.getElementById("ghost-fb");
+    fb.dataset.kind = "err";
+    fb.textContent = "The naive estimate found β = " + naive.b.toFixed(3) + " at p = " + naive.p.toFixed(4) + " for an effect that is exactly zero in this world. After adjusting for Z: β = " + adj.b.toFixed(3) + " (p = " + adj.p.toFixed(4) + "). The ghost died. Seed 161803399, n=300 — reproduce it in scripts/lab_check_lab04.js.";
+  });
+
+  document.getElementById("simp-run").addEventListener("click", function () {
+    var rng = L.mulberry32(141421356);
+    var n = 400, rows = [];
+    for (var i = 0; i < n; i++) {
+      var z = rng() < 0.5 ? 0 : 1;           // stratum
+      var x = z === 1 ? (rng() < 0.85 ? 1 : 0) : (rng() < 0.25 ? 1 : 0); // X common in Z=1
+      var y = 0.8 * z + L.normalPair(rng)[0] * 0.4 + 0.25 * x * 0; // Y depends on Z only; X does nothing
+      rows.push({ z: z, x: x, y: y });
+    }
+    function agg() {
+      var a = rows.filter(function (r) { return r.x === 0; }), b = rows.filter(function (r) { return r.x === 1; });
+      return { n0: a.length, m0: L.mean(a.map(function (r) { return r.y; })), n1: b.length, m1: L.mean(b.map(function (r) { return r.y; })) };
+    }
+    var A = agg();
+    var ta = document.querySelector("#simp-agg tbody"); ta.innerHTML = "";
+    ta.innerHTML = "<tr><td>X=0</td><td>" + A.n0 + "</td><td>" + A.m0.toFixed(3) + "</td></tr><tr><td>X=1</td><td>" + A.n1 + "</td><td>" + A.m1.toFixed(3) + "</td></tr>";
+
+    var ts = document.querySelector("#simp-strat tbody"); ts.innerHTML = "";
+    [0, 1].forEach(function (z) {
+      var sub = rows.filter(function (r) { return r.z === z; });
+      var s0 = sub.filter(function (r) { return r.x === 0; }), s1 = sub.filter(function (r) { return r.x === 1; });
+      var tr = document.createElement("tr");
+      tr.innerHTML = "<td>Z=" + z + "</td><td>" + sub.length + "</td><td>" + L.mean(s0.map(function (r) { return r.y; })).toFixed(3) + "</td><td>" + L.mean(s1.map(function (r) { return r.y; })).toFixed(3) + "</td>";
+      ts.appendChild(tr);
+    });
+    var flip = (A.m1 > A.m0);
+    var fb = document.getElementById("simp-fb");
+    fb.dataset.kind = "warn";
+    fb.textContent = "Aggregate: X=1 group has mean Y " + A.m1.toFixed(3) + " vs " + A.m0.toFixed(3) + " — X looks " + (flip ? "“better”" : "“worse”") + " in aggregate. Within each stratum the two X groups have essentially equal means (differences are pure noise — X does nothing to Y in this world). The aggregate comparison answered a question that does not exist: within-stratum is the honest read. Seed 141421356, n=400.";
+  });
+})();
+</script>
+</body>
+</html>

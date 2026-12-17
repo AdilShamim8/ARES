@@ -11,3 +11,14 @@ Videos are context, not citations — cite the FDA page or guidance the video ex
 - [FDA YouTube channel](https://www.youtube.com/@US_FDA)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What does FDA's own YouTube channel offer researchers?
+2. Why is a primary-channel video still educational, not regulatory text?
+
+**Mini-exercise:** Watch one FDA explain video and write the two-sentence summary with its educational label.
+
+**Mastery criterion:** You can use official videos as learning, labeled.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

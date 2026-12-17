@@ -13,3 +13,14 @@ Before citing any accelerated-approval product's benefit, check its current stat
 - [Ocaliva withdrawal](https://www.federalregister.gov/documents/2025/11/24/2025-20767/intercept-pharmaceuticals-inc-et-al-withdrawal-of-approval-of-new-drug-application-for-ocaliva)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What do accelerated-approval withdrawals demonstrate?
+2. Why is accountability part of the system's credibility?
+
+**Mini-exercise:** Write the sentence a withdrawn-indication discussion uses.
+
+**Mastery criterion:** You can handle withdrawals honestly.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

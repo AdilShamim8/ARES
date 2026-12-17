@@ -12,3 +12,14 @@ SBIA sessions on IND meetings and application types are excellent background whe
 - [2025 SBIA webinars (playlist)](https://www.youtube.com/playlist?list=PLey4Qe-Uxcxa5NzgN2UeQcHqklugEvBje)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+## Practice
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. Which FDA webinar series does the lesson name?
+2. Why do webinars round out a learning plan?
+
+**Mini-exercise:** Write the final learning-plan line with one webinar series included.
+
+**Mastery criterion:** You can complete a learning plan honestly.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*

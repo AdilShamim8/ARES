@@ -1,0 +1,355 @@
+{
+  "version": "1.0.0",
+  "review_date": "2026-12-17",
+  "target_distribution": {
+    "scientific-research-foundation": {
+      "name": "Scientific research foundation",
+      "target": 10
+    },
+    "statistics-probability": {
+      "name": "Statistics and probability",
+      "target": 15
+    },
+    "clinical-biostatistics": {
+      "name": "Clinical research and biostatistics",
+      "target": 15
+    },
+    "rwd-evidence": {
+      "name": "Real-world data and evidence",
+      "target": 15
+    },
+    "causal-inference": {
+      "name": "Causal inference",
+      "target": 10
+    },
+    "privacy-regulatory": {
+      "name": "Privacy and regulatory science",
+      "target": 10
+    },
+    "ai-research-engineering": {
+      "name": "AI research engineering",
+      "target": 10
+    },
+    "research-agents-evals": {
+      "name": "Research-agent and evaluation",
+      "target": 10
+    },
+    "writing-capstone": {
+      "name": "Scientific writing and capstone",
+      "target": 5
+    }
+  },
+  "target_total": 100,
+  "first_20": [
+    {
+      "id": "P-001",
+      "num": 1,
+      "title": "Research question development",
+      "cat": "scientific-research-foundation",
+      "status": "executed-and-verified",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "How do you turn curiosity into a question whose answer changes what someone does?",
+      "relies": [
+        "Academy D1/D16-18",
+        "FDA-98/99"
+      ],
+      "one_liner": "the question-development instrument: population/comparison/outcome commitments with an evidence criterion"
+    },
+    {
+      "id": "P-002",
+      "num": 2,
+      "title": "Scientific hypothesis testing",
+      "cat": "statistics-probability",
+      "status": "executed-and-verified",
+      "level": "beginner",
+      "duration": "~3h",
+      "question": "How does a hypothesis survive honest testing — and how often does noise look like discovery?",
+      "relies": [
+        "Academy D2/D18",
+        "Lab 02",
+        "CM-06"
+      ],
+      "one_liner": "the three-clause hypothesis + the pre-registered test, executed on a seeded synthetic experiment with the multiplicity counter live"
+    },
+    {
+      "id": "P-003",
+      "num": 3,
+      "title": "Literature search and evidence matrix",
+      "cat": "scientific-research-foundation",
+      "status": "template-complete",
+      "level": "beginner",
+      "duration": "~4h",
+      "question": "How do you build a search trail another person can rerun, and a matrix that shows the gap?",
+      "relies": [
+        "Academy D11-14",
+        "skills/02"
+      ],
+      "one_liner": "the three-round search + the reading matrix (results land in the matrix; the audit trail IS the method)"
+    },
+    {
+      "id": "P-004",
+      "num": 4,
+      "title": "Dataset quality audit",
+      "cat": "rwd-evidence",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "Does a dataset meet fitness-for-use — relevance, reliability, provenance — before anyone analyzes it?",
+      "relies": [
+        "FDA-50/70/72",
+        "CM-03"
+      ],
+      "one_liner": "the fitness-for-use audit executed on a synthetic claims-like dataset with declared defects"
+    },
+    {
+      "id": "P-005",
+      "num": 5,
+      "title": "Sampling and uncertainty",
+      "cat": "statistics-probability",
+      "status": "executed-and-verified",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "How does sampling noise scale, and what does an estimate's interval actually promise?",
+      "relies": [
+        "Lab 01",
+        "CM-05",
+        "B08"
+      ],
+      "one_liner": "the sampling experiment: SE theory vs empirical spread across seeds, the √n law measured"
+    },
+    {
+      "id": "P-006",
+      "num": 6,
+      "title": "Confidence interval explorer",
+      "cat": "statistics-probability",
+      "status": "executed-and-verified",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "What does a 95% interval mean over repetition — and where do the naive formulas break?",
+      "relies": [
+        "CM-05",
+        "B05/B08"
+      ],
+      "one_liner": "the coverage machine as a project: counts, proportions (Wilson), the two classic misreadings tested"
+    },
+    {
+      "id": "P-007",
+      "num": 7,
+      "title": "Statistical power analysis",
+      "cat": "statistics-probability",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "What n does a question need before anyone recruits a single unit?",
+      "relies": [
+        "Lab 03",
+        "CM-06"
+      ],
+      "one_liner": "the four-ingredient power plan verified against the measured curve; the expensive-non-answer lesson"
+    },
+    {
+      "id": "P-008",
+      "num": 8,
+      "title": "Clinical cohort construction",
+      "cat": "clinical-biostatistics",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "How do definitional clauses (washout, initiators, phenotyping) move a cohort's estimate?",
+      "relies": [
+        "CM-03",
+        "FDA-41/42"
+      ],
+      "one_liner": "the definitional-window experiment as a project: four corners, four estimates, one truth — the sensitivity table written"
+    },
+    {
+      "id": "P-009",
+      "num": 9,
+      "title": "Synthetic EHR analysis",
+      "cat": "rwd-evidence",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What does an EHR-shaped dataset actually support — and what does its provenance limit?",
+      "relies": [
+        "CM-03",
+        "FDA-42/50",
+        "DS-SYNTHEA"
+      ],
+      "one_liner": "a synthetic EHR-shaped world analyzed with cohort clauses; the provenance paragraph decides what claims survive"
+    },
+    {
+      "id": "P-010",
+      "num": 10,
+      "title": "Missing clinical data",
+      "cat": "clinical-biostatistics",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "Why data are missing — the mechanism — decides what any treatment of it does to the estimate.",
+      "relies": [
+        "CM-04",
+        "FDA-72"
+      ],
+      "one_liner": "the MCAR/MAR/MNAR sandbox as a project: nine corners executed, the missingness table written"
+    },
+    {
+      "id": "P-011",
+      "num": 11,
+      "title": "Survival analysis",
+      "cat": "clinical-biostatistics",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "How do you compare time-to-event under censoring — and keep the tail honest?",
+      "relies": [
+        "CM-06",
+        "FDA-61 (SEER context)"
+      ],
+      "one_liner": "KM curves, medians, numbers-at-risk, and the proportional-hazards caveat, executed on synthetic times"
+    },
+    {
+      "id": "P-012",
+      "num": 12,
+      "title": "Confounding and Simpson's paradox",
+      "cat": "causal-inference",
+      "status": "executed-and-verified",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "How does a third variable manufacture and destroy associations — and when does aggregation reverse them?",
+      "relies": [
+        "Lab 04",
+        "CM-02/08"
+      ],
+      "one_liner": "the ghost effect measured (0.509→0.070) plus the Simpson reversal constructed from scratch"
+    },
+    {
+      "id": "P-013",
+      "num": 13,
+      "title": "Interactive causal graphs",
+      "cat": "causal-inference",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "Why does drawing your assumptions beat adjusting by convention?",
+      "relies": [
+        "CM-08",
+        "B03"
+      ],
+      "one_liner": "the adjustment-set sandbox as a project: confounder/mediator/collider corners with the DAG predicting every number"
+    },
+    {
+      "id": "P-014",
+      "num": 14,
+      "title": "Propensity score matching",
+      "cat": "causal-inference",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "How does one score per person buy balance — and what does it never see?",
+      "relies": [
+        "CM-09",
+        "FDA-73"
+      ],
+      "one_liner": "the PS machinery executed: naive vs matched, the balance table before outcomes, overlap declared"
+    },
+    {
+      "id": "P-015",
+      "num": 15,
+      "title": "Treatment-effect estimation",
+      "cat": "causal-inference",
+      "status": "executed-and-verified",
+      "level": "advanced",
+      "duration": "~4h",
+      "question": "What do the three machines (matching/weighting/DR) recover on the same world — and when do they disagree honestly?",
+      "relies": [
+        "CM-09",
+        "CM-07"
+      ],
+      "one_liner": "all three estimators on one seeded world + the estimand table (ATE/ATT/ATU) written"
+    },
+    {
+      "id": "P-016",
+      "num": 16,
+      "title": "Research-data privacy audit",
+      "cat": "privacy-regulatory",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "Where does a dataset's identifiability actually live — beyond name removal?",
+      "relies": [
+        "FDA-51/52/65",
+        "B04",
+        "CM-04"
+      ],
+      "one_liner": "quasi-identifier combinations demonstrated on synthetic records; Safe Harbor vs Expert Determination routed; 'removing names ≠ anonymous' measured"
+    },
+    {
+      "id": "P-017",
+      "num": 17,
+      "title": "FDA RWE evidence assessment",
+      "cat": "privacy-regulatory",
+      "status": "template-complete",
+      "level": "intermediate",
+      "duration": "~4h",
+      "question": "Does an RWE claim's evidence chain meet the guidance set's fitness-for-use bar?",
+      "relies": [
+        "FDA-37-50",
+        "CM-03/09"
+      ],
+      "one_liner": "the RWE assessment protocol: data-source fitness, definitions, bias handling, and the regulatory paragraph"
+    },
+    {
+      "id": "P-018",
+      "num": 18,
+      "title": "Small transformer implementation",
+      "cat": "ai-research-engineering",
+      "status": "executed-and-verified",
+      "level": "advanced",
+      "duration": "~6h",
+      "question": "What does building attention from matrices teach that reading about it cannot?",
+      "relies": [
+        "B09 (registry)",
+        "Academy D44"
+      ],
+      "one_liner": "an original CPU-scale implementation: tokenization by character, scaled dot-product attention, one-layer transformer, trained a few steps — executed with recorded loss curves"
+    },
+    {
+      "id": "P-019",
+      "num": 19,
+      "title": "Research-agent evaluation harness",
+      "cat": "research-agents-evals",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~4h",
+      "question": "How do you measure an agent's research capability without pretending it's a real model benchmark?",
+      "relies": [
+        "Lab 05",
+        "B11/B10 (registry)",
+        "Academy D41-46"
+      ],
+      "one_liner": "a deterministic evaluation harness for rule-based research agents on synthetic tasks — dual denominators, paired comparison, agreement; results recorded"
+    },
+    {
+      "id": "P-020",
+      "num": 20,
+      "title": "Reproducible scientific manuscript",
+      "cat": "writing-capstone",
+      "status": "template-complete",
+      "level": "capstone",
+      "duration": "~8h",
+      "question": "Can one artifact carry question-to-manuscript with every link checkable?",
+      "relies": [
+        "Academy D19-30",
+        "Portfolio"
+      ],
+      "one_liner": "the manuscript skeleton as a reproducible package: the five chains, the honesty labels, the reproduction path"
+    }
+  ],
+  "counts": {
+    "executed-and-verified": 17,
+    "template-complete": 3
+  },
+  "honesty": "status is per-project; 'executed-and-verified' means results recorded this session; 'template-complete' means the protocol exists and the learner executes it"
+}

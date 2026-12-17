@@ -1,0 +1,26 @@
+{
+  "project": "P-013 \u2014 interactive causal graphs",
+  "declared_design": {
+    "dag": "Z->T, Z->Y (confounder); T->M->Y (mediator); T->C<-Y (collider); true total effect = 0.70 (0.50 direct + 0.20 mediated), direct = 0.50",
+    "procedure": "OLS under four adjustment sets on n=4000; the DAG predicts every cell before the regression runs"
+  },
+  "executed_results": {
+    "adjustment_estimates": {
+      "none": 1.239,
+      "Z": 0.697,
+      "C": -0.611,
+      "ZM": 0.476
+    },
+    "truth_total": 0.7,
+    "truth_direct": 0.5,
+    "n": 4000
+  },
+  "interpretation": "Adjust-Z recovers the total effect; adjust-Z+M recovers the direct effect (a different question); adjust-C (the collider) is badly biased both ways; naive carries the confounding. The discipline: the DAG predicted each cell's neighborhood before any regression ran \u2014 that is the diagram's job.",
+  "limitations": [
+    "linear-Gaussian world (labeled educational)",
+    "single seed at n=4000 (verify across seeds at scale \u2014 the CM-08 sandbox does this live)",
+    "no CIs per cell"
+  ],
+  "reproduction": "python3 scripts/run_p013.py; seed 1313",
+  "recorded": "2026-12-17"
+}
