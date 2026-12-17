@@ -12,3 +12,17 @@ A gene- or cell-therapy manuscript should say licensed (BLA, PHS Act), not appro
 - [CBER BLA process](https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/biologics-license-applications-bla-process-cber)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+
+## Practice
+
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What does CBER review?
+2. Why do biologics follow a different licensing route than drugs?
+
+**Mini-exercise:** For a gene-therapy study, write which center and application type the paper names.
+
+**Mastery criterion:** You can distinguish CBER's scope from CDER's.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*
+

@@ -11,3 +11,17 @@ Describe Phase 1 endpoints as safety and pharmacokinetics; the moment a Phase 1 
 - [Step 3: Clinical research](https://www.fda.gov/patients/drug-development-process/step-3-clinical-research)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+
+## Practice
+
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. What is Phase 1's primary question?
+2. Why is 'is it safe' the first question?
+
+**Mini-exercise:** Write the aims sentence a Phase-1 manuscript states.
+
+**Mastery criterion:** You can state Phase 1's purpose precisely.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*
+

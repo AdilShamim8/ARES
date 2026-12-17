@@ -12,3 +12,17 @@ A biomedical introduction that names where the paper sits on this five-step map 
 - [Drug development hub](https://www.fda.gov/drugs/development-approval-process-drugs)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
+
+## Practice
+
+**Retrieval practice** (answer from memory, then check against the concept section above):
+
+1. Name the five steps of drug development in order.
+2. Why does a Phase-2 paper not claim pivotal evidence?
+
+**Mini-exercise:** Map any clinical paper you can find to its pipeline stage in one sentence.
+
+**Mastery criterion:** You can place any study in the pipeline from memory.
+
+*Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*
+
