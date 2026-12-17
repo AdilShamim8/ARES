@@ -1,0 +1,57 @@
+{
+  "project": "P-002 \u2014 scientific hypothesis testing",
+  "declared_design": {
+    "hypothesis": {
+      "direction": "the intervention increases the endpoint by a beneficial shift (mechanism: practice-effect)",
+      "falsifier": "observed difference at or below 0 \u2014 the pre-registered threshold",
+      "analysis": "two-sample comparison at alpha=0.05 (primary endpoint ONLY), n=100/arm, primary declared before data"
+    },
+    "world": "synthetic two-arm study (labeled educational): true difference 0.30, n=100/arm, sigma=1"
+  },
+  "executed_results": {
+    "primary": {
+      "difference": 0.356,
+      "t": 2.52,
+      "p": 0.0118,
+      "ci95": [
+        0.079,
+        0.633
+      ]
+    },
+    "secondary_multiplicity": {
+      "null_endpoints_tested": 20,
+      "significant_by_chance": 1,
+      "family_error_rate_at_20": 0.642,
+      "observed": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "interpretation": "The primary endpoint answers the three-clause hypothesis with its CI carrying the honest report. The 20 null secondaries produced 1 'significant' results by chance alone against the theory's expectation 1 \u2014 every one of them a false discovery if reported uncorrected. Pre-registration is what keeps the primary's p meaning what it says.",
+  "limitations": [
+    "synthetic world (educational)",
+    "z-based intervals",
+    "20 secondaries is small \u2014 real exploratory analyses run far more"
+  ],
+  "reproduction": "python3 scripts/run_p002.py; seed 20261217",
+  "recorded": "2026-12-17"
+}
