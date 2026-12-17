@@ -1,0 +1,39 @@
+{
+  "project": "P-011 \u2014 survival analysis",
+  "declared_design": {
+    "world": "synthetic two-arm time-to-event (labeled educational): exponential medians 11 vs 8 months, n=250/arm, administrative censoring 6-24 months + 30% extra loss-to-follow-up",
+    "statistics": "Kaplan-Meier medians, numbers at risk at 6/12/18/24 months, log-rank (Mantel-Haenszel V), plus a deliberate PH-violating arm"
+  },
+  "executed_results": {
+    "km_median_intervention": 18.5,
+    "km_median_control": 9.9,
+    "numbers_at_risk_intervention": {
+      "6": 169,
+      "12": 86,
+      "18": 25,
+      "24": 0
+    },
+    "numbers_at_risk_control": {
+      "6": 150,
+      "12": 48,
+      "18": 17,
+      "24": 0
+    },
+    "logrank_chi2": 10.01,
+    "logrank_z": 3.16,
+    "logrank_p": 0.0016,
+    "ph_violating_world": {
+      "logrank_chi2": 12.27,
+      "logrank_p": 0.0005,
+      "note": "the same log-rank p summarizes a world whose hazards cross \u2014 a single HR misleads"
+    }
+  },
+  "interpretation": "Medians with numbers-at-risk at declared times (the tail honesty rule); the log-rank p summarizes the whole comparison; the PH-violating arm shows what the p cannot say \u2014 the hazards' SHAPE \u2014 which is why curves are reported, not only their test.",
+  "limitations": [
+    "exponential times (Weibull shapes differ)",
+    "administrative + independent censoring (informative censoring is CM-04's territory)",
+    "educational synthetic data"
+  ],
+  "reproduction": "python3 scripts/run_p011.py; seed 1111",
+  "recorded": "2026-12-17"
+}
