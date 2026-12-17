@@ -1,74 +1,50 @@
-# AI Research Excellence System (ARES)
+# ARES — AI Research Universe
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Release-v3.4%20(December%2010%2C%202026)-0052CC?style=for-the-badge&logo=git&logoColor=white" alt="Release Version" />
-  <img src="https://img.shields.io/badge/Engine-ARIA%20v3.3-4B0082?style=for-the-badge&logo=openai&logoColor=white" alt="ARIA v3.3" />
+  <img src="https://img.shields.io/badge/Release-v4.2--dev%20(research--universe%20branch)-0052CC?style=for-the-badge&logo=git&logoColor=white" alt="Release Version" />
   <img src="https://img.shields.io/badge/License-MIT-28A745?style=for-the-badge&logo=open-source-initiative&logoColor=white" alt="MIT License" />
-  <img src="https://img.shields.io/badge/Compatibility-Claude%203.5%20%7C%203.7%20%7C%204-D97706?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Compatibility" />
-  <img src="https://img.shields.io/badge/Agent%20Install-AGENT__INSTALL__PROTOCOL-7C3AED?style=for-the-badge&logo=robloxstudio&logoColor=white" alt="Agent Install Protocol" />
-  <img src="https://img.shields.io/badge/Provenance-Empirical%20DOIs%20%26%20Real%20Data-10B981?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Empirical Data Provenance" />
-  <img src="https://img.shields.io/badge/Evaluators-5%20Engines%20(4%20Quant%20%2B%201%20Qual)-7C3AED?style=for-the-badge&logo=speedtest&logoColor=white" alt="5 Evaluators" />
+  <img src="https://img.shields.io/badge/Website-adilshamim8.github.io%2FARES-1B4332?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" />
 </p>
 
-> **ARES is a complete AI-powered operating system for research papers** — a set of battle-tested prompts, skills, evaluators, templates, and workflows that take you from a raw idea to a submission-ready manuscript for *Nature*, *Science*, *Cell*, *NEJM*, *NeurIPS*, *ICML*, *ICLR*, *IEEE*, and *ACM*. No plugins. No setup scripts. Just Markdown files that work with any capable LLM.
+> **An open-source learning and research environment** for understanding scientific research, AI engineering, clinical research, real-world evidence and regulatory science through practical experiments — a 50-day Research Academy, a 100-lesson FDA library, a clinical knowledge system with live experiments, six verified laboratories, and a 100-project laboratory (first 20 built, 17 executed with recorded results). Learn by doing: every experiment is seeded, every number is recorded, every claim is labeled for what it is.
 
-> **New (v3.5):** a beginner-first [FDA & real-world-data library](research_paper_writing/10_FDA_REGULATORY/README.md) — 100 short lessons on the FDA's rules for clinical research and real-world data, every fact verified against primary sources on 11 December 2026, with the learning resources (FDA's own videos, verified courses) linked lesson by lesson. A scheduled [link checker](tools/check_links.py) keeps every link in the repo verified weekly.
+**[→ Open the website](https://adilshamim8.github.io/ARES/)** · **[→ Start Day 1](https://adilshamim8.github.io/ARES/website/pages/day-01.html)** · **[→ The FDA Academy](https://adilshamim8.github.io/ARES/website/pages/fda.html)** *(the deployed site shows the v3.5 library; the full platform above is on the development branch — see [Current status](#current-implementation-status))*
 
----
+## What is ARES?
 
-## Table of Contents
+ARES began as an AI-assisted research-writing system (the v1–v3 era below: 11 skills, 5 evaluators, workflows, templates) and has grown into a **learning and research environment** — the [AI Research Universe](https://adilshamim8.github.io/ARES/) — that teaches the research process itself:
 
-1. [What Is ARES?](#what-is-ares)
-2. [Why Does ARES Exist?](#why-does-ares-exist)
-3. [The System Map (Visual Overview)](#the-system-map-visual-overview)
-4. [Beginner's Step-by-Step Guide](#beginners-step-by-step-guide)
-5. [Repository Architecture](#repository-architecture)
-6. [The 11 Research Skills](#the-11-research-skills)
-7. [Quantitative Evaluator Suite (0–100 Rubrics)](#quantitative-evaluator-suite-0100-rubrics)
-8. [Conference-Grade Expert Paper Review (Skill 06)](#conference-grade-expert-paper-review-skill-06)
-9. [Production Workflows](#production-workflows)
-10. [Walkthrough Examples & Real-World Provenance](#walkthrough-examples--real-world-provenance)
-11. [How the Real-World Datasets Are Collected & Verified](#how-the-real-world-datasets-are-collected--verified)
-12. [The Research Paper Writing Learning Library](#the-research-paper-writing-learning-library)
-13. [Publisher & Venue Templates](#publisher--venue-templates)
-14. [Skill Combination & Activation Matrix](#skill-combination--activation-matrix)
-15. [ARIA Cognitive Architecture & Quality Floor](#aria-cognitive-architecture--quality-floor)
-16. [Claude Desktop & Claude Projects Setup](#claude-desktop--claude-projects-setup)
-17. [Version History](#version-history)
-18. [Author & Community](#author--community)
-19. [Citation](#citation)
-
----
-
-## What Is ARES?
-
-**ARES = AI Research Excellence System.** It is a repository of **240+ modular Markdown documents** that turn a general-purpose AI assistant (Claude, or any capable LLM) into a disciplined research partner. Each file is a *prompt engine* with a precise job:
-
-| Layer | What it does | Example |
+| Environment | What it is | Where |
 |:---|:---|:---|
-| **1 Master Prompt** | Installs the "ARIA" cognitive engine | `MASTER_PROMPT.md` |
-| **11 Skills** | Executed one at a time, on command | Ideation, Writing, Quality Fortress, Interview Excellence… |
-| **5 Evaluators** | Score your manuscript 0–100 | Novelty, Rigor, Clarity, Impact, Qualitative Rigor |
-| **5 Workflows** | End-to-end pipelines with timetables | 28-week full paper, 30-day rapid, interview study |
-| **7 Templates** | Venue-exact formatting blueprints | Nature, Science, NeurIPS, IEEE… |
-| **5 Examples** | Full worked papers with real datasets | CS, biomedical, social science, interdisciplinary, qualitative |
+| **Research Academy** | The complete 50-day curriculum, all interactive — each lesson with a criterion assessment and a cumulative-project deliverable | [`website/pages/academy.html`](website/pages/academy.html) |
+| **FDA Academy** | The 100-lesson FDA & real-world-data library, now with practice blocks (retrieval questions + exercises + mastery criteria) | [`research_paper_writing/10_FDA_REGULATORY/`](research_paper_writing/10_FDA_REGULATORY/README.md) · [site page](website/pages/fda.html) |
+| **Clinical Knowledge System** | 9 interactive modules across epidemiology, real-world evidence, biostatistics, causal inference — each with a live seeded experiment | [site page](website/pages/clinical.html) |
+| **Research Laboratory** | 6 experiments with independent reference implementations reproducing every number | [`website/pages/labs/lab-index.html`](website/pages/labs/lab-index.html) |
+| **Project Laboratory** | The 100-project catalog: first 20 built — 17 executed and verified, 3 learner-executed protocols | [site page](website/pages/projects.html) · [`projects/`](projects/) |
+| **Research Portfolio** | Your cumulative project assembled from device-local deliverables, with export | [`website/pages/portfolio.html`](website/pages/portfolio.html) |
+| **The original ARES** | 11 skills, 5 evaluators, 5 workflows, 7 templates, 5 examples, the 148-file writing library — preserved byte-for-byte | [`skills/`](skills/) · [`evaluators/`](evaluators/) · [the library](research_paper_writing/) |
 
-**In one sentence:** *you paste the master prompt into your AI assistant once, then walk through skills and evaluators like stations on an assembly line until your paper is ready for submission.*
+## Who is it for, and what can I learn?
 
----
+- **Complete beginners** — no research background, no medical knowledge, minimal programming: the Academy starts at "what is a question?" and builds to an independently designed study.
+- **Clinical and FDA-curious** — the FDA library + clinical system teach the regulatory and methodological layers together (what the agency says, and the statistics it presupposes).
+- **AI researchers and engineers** — methodology first, then ML experiments (data leakage executed, a small transformer built and trained), research-agent evaluation, and the evaluator discipline.
 
-## Pick Your Path (60 seconds)
+**Do you need programming experience?** No — all site learning runs in a browser. The executed projects' code (Python, CPU-friendly, seeded) is for when you want to *see* the numbers reproduced.
 
-| Your situation | Start here |
-|:---|:---|
-| 🆕 **Never written a paper** | The [12-step program](research_paper_writing/00_GETTING_STARTED/00_START_HERE.md) — eight weeks part-time, an exit test gates every step |
-| ⏰ **In a hurry (30 minutes)** | [Quick start](research_paper_writing/00_GETTING_STARTED/03_quick_start_30_minutes.md) — one session, first artifact in hand |
-| 🏥 **Clinical / health research, FDA rules unclear** | The new [FDA & real-world-data library](research_paper_writing/10_FDA_REGULATORY/README.md) — 100 beginner lessons, verified sources |
-| 📄 **Have data, need the paper** | [THE_WRITING_ROADMAP.md](research_paper_writing/THE_WRITING_ROADMAP.md) + the [tools matrix](research_paper_writing/06_TOOLS/06_tool_comparison_matrix.md) |
-| 🧪 **Draft done — review it** | [Quality Fortress](skills/06_quality_fortress/SKILL.md) + the [evaluators](#quantitative-evaluator-suite-0100-rubrics) |
-| 🎓 **Want a full curriculum by career stage** | [Learning paths](research_paper_writing/08_LEARNING_PATHS/README.md) — undergrad to PhD, ESL, clinical, CS, sprint |
+## Three entry paths
 
----
+### Path A — Complete beginner
+
+Start with scientific reasoning and the 50-day Research Academy: [Day 1 — What is scientific research?](https://adilshamim8.github.io/ARES/website/pages/day-01.html). Do the deliverables — the course is one cumulative project, and your saved artifacts become the portfolio.
+
+### Path B — Clinical and FDA researcher
+
+Start with the existing FDA curriculum and its clinical prerequisites: [the FDA Academy](website/pages/fda.html) → the [Clinical Knowledge System](website/pages/clinical.html) (the methodological layer the FDA lessons presuppose) → the [dataset lessons](research_paper_writing/10_FDA_REGULATORY/README.md) with their access tiers.
+
+### Path C — AI researcher and engineer
+
+Start with research methodology, AI experiments and research-agent evaluation: [the Academy's method core](website/pages/academy.html) (Days 1–24) → [Lab 06 — the executed data-leakage experiment](website/pages/labs/lab-06.html) → [Project 018 — the small transformer](projects/project-018/README.md) → [Project 019 — the evaluation harness](projects/project-019/README.md).
 
 ## Why Does ARES Exist?
 
@@ -512,6 +488,22 @@ Every activation runs the **ARIA 5-Step Cognitive Architecture** before producin
 3. Follow with your research objective and skill triggers.
 
 For API deployments, memory optimization, troubleshooting, and the verified journal quick-reference: [`SETUP.md`](SETUP.md).
+
+---
+
+## Current implementation status
+
+**Where things stand (2026-12-17, verified from the repository tree):**
+
+- The 50-day Academy is **complete: all 50 lessons interactive** (honest label: `mission-spec-original` — the 50-day source PDF was never supplied to this repository; lessons are built to the mission specification, with a source-fidelity audit pending that PDF's arrival).
+- The FDA library's **100 lessons each carry a practice block** (retrieval questions, exercise, mastery criterion) — added 2026-12-17, grounded in each lesson's own content.
+- The clinical system's 9 modules are **interactive with live experiments**; every module's numbers were independently verified at construction.
+- The project laboratory: **20 of the staged 100** — 17 executed and verified (results in `projects/*/results.json`, seeds fixed, one-command reproduction), 3 honest learner-executed protocols.
+- 6 laboratories, each with a reference implementation reproducing its numbers; CI runs the full stack (HTML validation, 1373+ HTML links, local+remote links, curriculum consistency, graph validation, lab references, browser smoke).
+- **Deployed site**: the v3.5 library release (main branch). The full platform above lives on the `research-universe` branch under an open draft PR — **not merged, not deployed** pending owner approval.
+- **Known limitations, stated**: the 50-day PDF absent (content honestly labeled); no O'Reilly full-text access in the development workspace (the book registry records honest access statuses); performance (Lighthouse) unmeasured until the platform is deployed.
+
+**Counts (derived from the tree, not hand-maintained):** 486 Markdown documents · library 248 content files (148 writing + 100 FDA) · 11 skills (54 files) · 5 evaluators · 5 workflows · 7 templates · 5 examples · 50 lessons · 9 clinical modules · 6 labs · 20 projects (17 executed).
 
 ---
 
