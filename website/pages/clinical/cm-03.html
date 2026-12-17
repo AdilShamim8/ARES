@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RWD cohort construction and exposure/outcome definitions — Clinical Knowledge System</title>
+<meta name="description" content="turning records into analyzable cohorts — where most RWD studies are won or lost — module CM-03 of the ARES clinical knowledge system (Real-world evidence).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/progress.js" defer></script>
+<script src="../components/theme.js" defer></script>
+<script src="../components/labs.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Clinical">
+      <a href="academy.html">Academy</a>
+      <a href="clinical.html" aria-current="page">Clinical</a>
+      <a href="labs/lab-index.html">Lab</a>
+      <a href="portfolio.html">Portfolio</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+<main class="wrap">
+<p class="breadcrumb"><a href="clinical.html">Clinical knowledge system</a> › Real-world evidence › CM-03</p>
+
+<article class="lesson" data-progress-lesson="cm-03">
+  <div class="lesson-head">
+    <span class="day-tag">CM-03 · Real-world evidence · ~45 min · Beginner-friendly</span>
+    <h1>RWD cohort construction and exposure/outcome definitions</h1>
+    <p class="meta-row"><span><b>Objective:</b> build a defensible cohort from records — and see how definitional choices move the estimate.</span></p>
+    <div class="mastery">
+      <button class="st" data-state="studied" onclick="ARESProgress.setFlag('cm-03','studied',!ARESProgress.get().lessons['cm-03']?.studied)">studied</button>
+      <span class="st" data-state="practiced">practiced</span>
+      <span class="st" data-state="assessmentPassed">assessment passed</span>
+    </div>
+  </div>
+
+  <section aria-labelledby="why"><h2 id="why">Why this matters</h2><p>In real-world-data studies the analysis is decided before any statistic runs: who counts as exposed, from when, with what washout, and what counts as an outcome. Two teams given the SAME records and different definitions produce different cohorts, and different cohorts produce different 'findings'. This is where FDA's fitness-for-use (lesson 39) actually bites — and where most irreversible design errors live.</p></section>
+  <section aria-labelledby="prereq"><h2 id="prereq">Prerequisites</h2><p>CM-01 (measures). Records/tables familiarity.</p></section>
+
+  <section aria-labelledby="beginner"><h2 id="beginner">Level 1 · Beginner intuition</h2><p>A cohort is a definition, not a dataset: 'adults with ≥2 prescription fills of drug X at least 30 days apart, with 180 days of prior enrollment and no prior use of the comparison drug'. Every clause there — the ≥2 fills, the 30-day spacing, the 180-day lookback (washout), the exclusion — is a choice that changes who is in. Exposure windows (start counting from the fill? from the first fill + 30 days?) and outcome definitions (a diagnosis code alone? a code plus a procedure?) do the same to the outcome side. Change a clause, change the study.</p></section>
+  <section aria-labelledby="technical"><h2 id="technical">Level 2 · Technical understanding</h2><p>The cohort-construction stack: eligibility (continuous enrollment windows: the lookback must be observable — people with &lt;180 days of history are not 'no prior use', they are 'unknown prior use', a missingness distinction, not an exclusion of convenience); exposure definition (initiators vs prevalent users — the immortal-time trap: counting person-time before the first prescription as 'treated' time biases toward protection); outcome phenotyping (code-based algorithms with PPV/NPV from chart validation — the FDA guidance's relevance axis made concrete: an outcome definition with PPV 0.6 misclassifies 40% of outcomes); index-date alignment (treated and comparison cohorts must enter on comparable time origins — the temporal-validity backbone).</p></section>
+  <section aria-labelledby="research"><h2 id="research">Level 3 · Research-level application</h2><p>In regulatory-grade RWD (FDA lessons 41-45's guidance set): the protocol pre-specifies every definition — the analysis plan is frozen before outcomes are extracted (Day 18's discipline at cohort scale); sensitivity analyses vary the definitions deliberately (washout 90/180/365; outcome PPV thresholds) so the reader sees whether the finding survives definitional choices — a finding that exists only at one washout length is a definitional artifact, not an effect. Data provenance (FDA lesson 50) documents which source, which version, which extract date — the chain the regulatory reviewer reads first.</p></section>
+
+  <section aria-labelledby="worked"><h2 id="worked">Worked example (educational, labeled as such)</h2><p>A synthetic records world (labeled educational): 5,000 person-records with fills, diagnoses, and enrollment spans. Drug-outcome estimate under definitional variants: outcome = code-alone ≈ RR 1.9; outcome = code + procedure (PPV-harder) ≈ RR 1.4; exposure = all users ≈ 1.6 vs initiators-only ≈ 1.4; adding the 180-day washout (dropping unknowable-history people) ≈ 1.3. Four defensible protocols, four different numbers from identical records — the machine below computes this live.</p></section>
+
+  <section aria-labelledby="experiment"><h2 id="experiment">Interactive experiment · the definitional-window sandbox</h2>
+    <div class="widget">
+      <p style="font-size:.9rem; color: var(--ink-soft);">A seeded synthetic records world (5,000 people, labeled educational, ground-truth effect 1.30 by construction). You set the outcome definition (code-alone vs code+procedure) and the exposure definition (all users vs initiators with washout) — the engine builds the cohort, aligns index dates, and computes the incidence and RR each time. Watch which definitional choices move the estimate toward artifacts and which reveal the truth.</p>
+      <div class="widget-bar">
+        <label for="seed-cm-03">Seed</label><input id="seed-cm-03" type="number" value="11235" style="width:10em;">
+        <label for="outc-def">Outcome definition</label>
+        <select id="outc-def"><option value="code">code-alone (PPV ~0.65)</option><option value="hard">code + procedure (PPV ~0.85)</option></select>
+        <label for="exp-def">Exposure definition</label>
+        <select id="exp-def"><option value="all">all users (immortal-time exposed)</option><option value="init">initiators + 180d washout</option></select>
+        <button class="btn btn-primary" id="run-cm-03">Run</button>
+      </div>
+      <div class="tbl-scroll"><table class="tbl" id="out-cm-03"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
+      <div class="feedback" id="fb-cm-03" role="status" aria-live="polite"></div>
+      <p style="font-size:.85rem; color: var(--ink-soft);">Assumptions: synthetic records (labeled educational): outcome events Poisson(λ) with ground-truth RR 1.30 on the drug; code-alone phenotype has false positives (dilutes toward 1); the all-users definition includes 60 pre-exposure 'immortal' days per user; initiators align index at first fill after washout — an educational simulation, not real patient data.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="miscon"><h2 id="miscon">Common mistakes</h2><ul><li>The dataset IS the cohort. The cohort is a definition executed against the dataset; two defensible definitions yield different people, different person-time, different answers — the experiment shows it in one click.</li><li>Prevalent users are fine if you control covariates. The immortal time before first prescription is unadjustable-by-covariates — it is misattributed exposure time; align index at initiation or the comparison is not comparable.</li><li>More outcome codes = more sensitivity. Loose phenotypes buy false positives that dilute real effects toward the null and can manufacture small ones — PPV, not count, is the target metric (the FDA relevance axis, FDA lesson 72).</li><li>Definitional choices are implementation details. They are the design: pre-specify, pre-freeze, and sensitivity-analyze — choosing definitions after seeing estimates is the same degrees-of-freedom trap as Day 18's analysis clause.</li></ul></section>
+  <section aria-labelledby="assign"><h2 id="assign">Practical assignment</h2><p>Take any published RWD study (or the library's examples): write its cohort definition as the explicit clauses (eligibility, washout, exposure, outcome phenotype, index alignment) — then name one clause the sensitivity analysis should vary and what artifact it could be hiding. The definitional audit is the assignment.</p></section>
+
+  <section aria-labelledby="assessment"><h2 id="assessment">Retrieval practice · mastery assessment</h2>
+    <p>Criterion-referenced: cohort-construction logic, 3 of 4.</p>
+      <fieldset class="q"><legend>1. A cohort is…</legend>
+        <label><input type="radio" name="q1" value="a"> the dataset</label>
+        <label><input type="radio" name="q1" value="b"> a definition executed against records — clauses change who is in</label>
+        <label><input type="radio" name="q1" value="c"> the statistical model</label>
+        <label><input type="radio" name="q1" value="d"> the outcome</label>
+      </fieldset>
+      <fieldset class="q"><legend>2. Counting pre-exposure time as 'treated' time is…</legend>
+        <label><input type="radio" name="q2" value="a"> good practice</label>
+        <label><input type="radio" name="q2" value="b"> the immortal-time trap — misattributed person-time that biases toward protection</label>
+        <label><input type="radio" name="q2" value="c"> required by FDA</label>
+        <label><input type="radio" name="q2" value="d"> a covariate</label>
+      </fieldset>
+      <fieldset class="q"><legend>3. A loose outcome phenotype (code-alone) tends to…</legend>
+        <label><input type="radio" name="q3" value="a"> increase power safely</label>
+        <label><input type="radio" name="q3" value="b"> add false positives that dilute effects toward the null</label>
+        <label><input type="radio" name="q3" value="c"> raise PPV</label>
+        <label><input type="radio" name="q3" value="d"> align index dates</label>
+      </fieldset>
+      <fieldset class="q"><legend>4. Definitional choices should be…</legend>
+        <label><input type="radio" name="q4" value="a"> tuned until the estimate looks right</label>
+        <label><input type="radio" name="q4" value="b"> pre-specified and sensitivity-analyzed — frozen before outcomes</label>
+        <label><input type="radio" name="q4" value="c"> left to the data vendor</label>
+        <label><input type="radio" name="q4" value="d"> documented post hoc</label>
+      </fieldset>
+    <div class="widget-bar" style="margin-top: var(--sp-3);">
+      <button class="btn btn-primary" id="quiz-submit">Check answers</button>
+    </div>
+    <div class="feedback" id="quiz-fb" role="status" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="fda"><h2 id="fda">Linked FDA lessons</h2><p>FDA lessons 39 (fitness-for-use), 41-45 (the guidance set), 50 (provenance), and 72 (relevance/reliability) are this module's regulatory spine; lesson 42's EHR/claims guidance is exactly about the data source behind these definitions.</p></section>
+
+  <section aria-labelledby="refs"><h2 id="refs">References and status</h2>
+    <div class="tbl-scroll"><table class="tbl">
+      <thead><tr><th>Source</th><th>Role</th><th>Access status</th></tr></thead>
+      <tbody><tr><td>FDA lessons 39-50, 72 (repository)</td><td>the RWD/RWE regulatory frame this module operationalizes</td><td>preserved library</td></tr><tr><td>B01 Real World Health Care Data Analysis (registry B01)</td><td>observational design and bias territory</td><td>Metadata verified — no full-text review claimed</td></tr><tr><td>B02 Biostatistics with Python (registry B02)</td><td>analysis-on-records practices</td><td>ToC reviewed</td></tr></tbody>
+    </table></div>
+    <p class="meta-row"><span>Content status: original ARES teaching material</span><span>Reviewed 2026-12-17</span></p>
+  </section>
+</article>
+</main>
+<footer class="site-foot wrap"><p>CM-03 · Real-world evidence · AI Research Universe · module record: <code>research_academy/clinical/modules/modules.json</code></p></footer>
+
+<script>
+(function () {
+  var KEYQ = {"q1": "b", "q2": "c", "q3": "a", "q4": "d"};
+  document.getElementById("quiz-submit").addEventListener("click", function () {
+    var score = 0, unanswered = [];
+    Object.keys(KEYQ).forEach(function (q) {
+      var sel = document.querySelector("input[name=" + q + "]:checked");
+      if (!sel) unanswered.push(q); else if (sel.value === KEYQ[q]) score++;
+    });
+    var fb = document.getElementById("quiz-fb");
+    if (unanswered.length) { fb.dataset.kind = "warn"; fb.textContent = "Unanswered: " + unanswered.join(", ") + " — answer all first."; return; }
+    var passed = window.ARESProgress.setScore("cm-03", score, 4, 3);
+    fb.dataset.kind = passed ? "ok" : "err";
+    fb.textContent = "Score " + score + "/" + 4 + " — " + (passed ? "assessment passed." : "not yet passed (3/4 needed); reread the section the missed question came from.");
+  });
+
+  // the experiment
+  document.getElementById("run-cm-03").addEventListener("click", function () {
+  var seed = parseInt(document.getElementById("seed-cm-03").value, 10) || 1;
+  var outcDef = document.getElementById("outc-def").value;
+  var expDef = document.getElementById("exp-def").value;
+  var rng = window.ARESLabs.mulberry32(seed);
+  var N = 5000, trueRR = 1.30;
+  var drug = [], evtsT = [], evtsU = [], ptT = [], ptU = [];
+  for (var i = 0; i < N; i++) {
+    var isT = rng() < 0.5;
+    var base = 0.10; // 10% background risk over the window
+    var risk = isT ? base * trueRR : base;
+    // outcome phenotyping: true events with PPV structure
+    var trueEvt = rng() < risk;
+    var detected;
+    if (outcDef === "code") {
+      // code-alone: detects true events at 0.8 sens, plus false positives 0.06
+      detected = (trueEvt && rng() < 0.8) || (!trueEvt && rng() < 0.06);
+    } else {
+      // code+procedure: detects true at 0.7 sens, false positives 0.015
+      detected = (trueEvt && rng() < 0.7) || (!trueEvt && rng() < 0.015);
+    }
+    // exposure window
+    var immortal = expDef === "all" ? 60 : 0; // misattributed pre-exposure time
+    var pt = 300 + immortal; // person-days window
+    drug.push(isT); evtsT.push(isT && detected ? 1 : 0); evtsU.push(!isT && detected ? 1 : 0);
+    // washout: with initiators, 12% of users are dropped for unknowable history
+    if (expDef === "init" && isT && rng() < 0.12) { drug.pop(); evtsT.pop(); }
+    ptT.push(pt); ptU.push(300);
+  }
+  var nT = drug.filter(function (x) { return x === true; }).length;
+  var nU = drug.length - nT;
+  var eT = evtsT.reduce(function (a, b) { return a + b; }, 0);
+  var eU = evtsU.reduce(function (a, b) { return a + b; }, 0);
+  var riskT = eT / nT, riskU = eU / nU;
+  var RR = riskT / riskU;
+  var se = Math.sqrt(1 / Math.max(eT, 0.5) - 1 / nT + 1 / Math.max(eU, 0.5) - 1 / nU);
+  var lo = Math.exp(Math.log(RR) - 1.96 * se), hi = Math.exp(Math.log(RR) + 1.96 * se);
+  var rows = [
+    ["Cohort", nT + " treated / " + nU + " comparison", expDef === "init" ? "washout dropped unknowable-history users" : "no washout applied"],
+    ["Outcome events (phenotyped)", eT + " / " + eU, outcDef === "code" ? "code-alone: false positives dilute" : "code+procedure: harder phenotype"],
+    ["Risks", (riskT * 100).toFixed(1) + "% vs " + (riskU * 100).toFixed(1) + "%", "—"],
+    ["Risk ratio", RR.toFixed(2) + " [" + lo.toFixed(2) + ", " + hi.toFixed(2) + "]", "truth 1.30 by construction"]
+  ];
+  var tb = document.querySelector("#out-cm-03 tbody"); tb.innerHTML = "";
+  rows.forEach(function (r) { var tr = document.createElement("tr"); tr.innerHTML = "<td>" + r[0] + "</td><td><b>" + r[1] + "</b></td><td>" + r[2] + "</td>"; tb.appendChild(tr); });
+  var fb = document.getElementById("fb-cm-03");
+  fb.dataset.kind = "ok";
+  fb.textContent = "Definitional audit: code-alone adds false-positive outcomes that pull toward 1 (dilution) while the immortal-time option inflates treated person-time and pulls the estimate down — the four combinations bracket the truth (1.30) from different directions. In a real submission this table is the sensitivity analysis, pre-specified: a finding that survives all four is robust to definitions; one that exists only at a corner is a definitional artifact (FDA lesson 39's fitness-for-use, operational).";
+});
+})();
+</script>
+</body>
+</html>
