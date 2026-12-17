@@ -28,6 +28,8 @@ jobs:
         run: python3 tests/test_academy.py
       - name: Frontier graph validation
         run: python3 tests/test_frontier.py
+      - name: Expansion consistency (projects, clinical, registries, FDA practice)
+        run: python3 tests/test_expansion.py
       - name: Laboratory reference computations (all six labs)
         run: |
           node scripts/lab_check_lab01.js
