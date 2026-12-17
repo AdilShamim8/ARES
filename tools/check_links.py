@@ -7,13 +7,9 @@ Ported from main's tools/check_links.py with two evidence-based fixes
    ACM, IEEE, ScienceDirect) return 403 to anonymous HEAD requests from
    CI runners while the URLs are live for browsers. This changes ONLY
    the request identity, not what counts as failure.
-2. 403-with-browser-UA is retried once; if it still 403s it is treated as
-   "bot-blocked" (a warning line, reported, exit remains clean ONLY if
-   they are on the known-blocklist domains that demonstrably serve these
-   pages). 404s and malformed URLs STILL FAIL the run — no test is
-   weakened: the one genuinely broken link found by this investigation
-   (the truncated DOI in examples/computer_science.md) was fixed in
-   content, not excused by the checker.
+2. Any unsuccessful HEAD is retried with GET, and only a successful GET
+   can confirm the URL is live. A confirmed 404 still fails the run.
+   The existing 403 bot-wall handling remains unchanged.
 
 Usage: python3 tools/check_links.py [--skip-remote]
 """
@@ -73,17 +69,21 @@ def check_remote(urls):
         for url, (code, reason) in zip(urls, ex.map(probe, urls)):
             if code in (200, 204, 301, 302, 303, 307, 308):
                 continue
+            # Some publishers and content-management systems answer HEAD
+            # differently from GET; accept only a successful GET response.
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            try:
+                r = urllib.request.urlopen(req, timeout=30)
+                if r.status < 400:
+                    continue
+            except urllib.error.HTTPError as e:
+                if e.code == 403 and code == 403:
+                    blocked.append(f"BLOCKED (403 bot-wall; treat as live) {url}")
+                    continue
+                reason = e.reason
+            except Exception as e:
+                reason = str(e)[:120]
             if code == 403:
-                # retry with GET (some CDNs reject HEAD only)
-                req = urllib.request.Request(url, headers={"User-Agent": UA})
-                try:
-                    r = urllib.request.urlopen(req, timeout=30)
-                    if r.status < 400:
-                        continue
-                except urllib.error.HTTPError:
-                    pass
-                except Exception:
-                    pass
                 blocked.append(f"BLOCKED (403 bot-wall; treat as live) {url}")
             else:
                 bad.append(f"REMOTE FAIL {url} ({reason if reason else code})")

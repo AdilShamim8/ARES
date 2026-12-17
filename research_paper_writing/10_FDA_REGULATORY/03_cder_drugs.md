@@ -12,9 +12,7 @@ The approval-standard sentence — benefits outweighing risks for the intended p
 - [Development and approval process (drugs)](https://www.fda.gov/drugs/development-approval-process-drugs)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
-
 ## Practice
-
 **Retrieval practice** (answer from memory, then check against the concept section above):
 
 1. What does CDER review?
@@ -25,4 +23,3 @@ The approval-standard sentence — benefits outweighing risks for the intended p
 **Mastery criterion:** You can name CDER's scope and its manuscript sentence.
 
 *Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*
-

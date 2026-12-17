@@ -8,7 +8,9 @@
 
 > **An open-source learning and research environment** for understanding scientific research, AI engineering, clinical research, real-world evidence and regulatory science through practical experiments — a 50-day Research Academy, a 100-lesson FDA library, a clinical knowledge system with live experiments, six verified laboratories, and a 100-project laboratory (first 20 built, 17 executed with recorded results). Learn by doing: every experiment is seeded, every number is recorded, every claim is labeled for what it is.
 
-**[→ Open the website](https://adilshamim8.github.io/ARES/)** · **[→ Start Day 1](https://adilshamim8.github.io/ARES/website/pages/day-01.html)** · **[→ The FDA Academy](https://adilshamim8.github.io/ARES/website/pages/fda.html)** *(the deployed site shows the v3.5 library; the full platform above is on the development branch — see [Current status](#current-implementation-status))*
+**[→ Open the website](https://adilshamim8.github.io/ARES/)** · **[→ Start Day 1](website/pages/day-01.html)** · **[→ The FDA Academy](website/pages/fda.html)** *(the full platform is not deployed yet; the live site shows the v3.5 library — see [Current status](#current-implementation-status))*
+
+> **FDA & real-world-data library:** 100 beginner-first lessons with primary-source references and practice blocks. A scheduled [link checker](tools/check_links.py) checks repository links weekly.
 
 ## What is ARES?
 
@@ -36,7 +38,7 @@ ARES began as an AI-assisted research-writing system (the v1–v3 era below: 11 
 
 ### Path A — Complete beginner
 
-Start with scientific reasoning and the 50-day Research Academy: [Day 1 — What is scientific research?](https://adilshamim8.github.io/ARES/website/pages/day-01.html). Do the deliverables — the course is one cumulative project, and your saved artifacts become the portfolio.
+Start with scientific reasoning and the 50-day Research Academy: [Day 1 — What is scientific research?](website/pages/day-01.html). Do the deliverables — the course is one cumulative project, and your saved artifacts become the portfolio.
 
 ### Path B — Clinical and FDA researcher
 

@@ -12,9 +12,7 @@ Give the IND number in your trial-reporting paragraph; the 30-day safety review 
 - [IND application](https://www.fda.gov/drugs/types-applications/investigational-new-drug-ind-application)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
-
 ## Practice
-
 **Retrieval practice** (answer from memory, then check against the concept section above):
 
 1. What is the IND and when is it required?
@@ -25,4 +23,3 @@ Give the IND number in your trial-reporting paragraph; the 30-day safety review 
 **Mastery criterion:** You can state what the IND enables and when it's needed.
 
 *Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*
-

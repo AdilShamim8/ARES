@@ -2,6 +2,10 @@
 
 **Scope of this guide:** the repository contains two products — the ARES research system (skills, evaluators, workflows, templates, examples, the writing library) and the AI Research Universe learning platform (Research Academy, and later the Laboratory and Frontier). Both are governed by the same discipline: claims must be true, counts must be derived, and sources must be recorded.
 
+## Contribution types
+
+**Fixes and corrections** should identify the file, claim, corrected primary-source URL, and read date. **New material** should be checked against existing coverage, define terms for beginners, follow the repository's house format, and verify external facts against primary sources at contribution time. Label examples as hypothetical, simulated, or executed; identify dataset access tiers. FDA pages that block automated clients should be verified against archived captures of the exact URL, with that method stated.
+
 ## Before you change anything
 
 1. Read `docs/audits/PRODUCT_AUDIT.md` (what the repository actually is) and `docs/audits/PRESERVATION_INVENTORY.md` (what may never be deleted or moved).
@@ -34,6 +38,14 @@ python3 scripts/audit_counts.py           # verified asset counts (single source
 ## Reporting problems
 
 Open an issue with: the file, the exact claim or behavior, and — for factual corrections — the correcting source. Corrections to published facts are treated as P0 (scientific correctness first, per the priority ladder in the product docs).
+
+## Pull-request checklist
+
+- [ ] Every new external fact has a verified primary-source URL and read date
+- [ ] No claim duplicates existing coverage without adding something
+- [ ] Internal links are relative and resolve from the repository root
+- [ ] Counts you touch match the files as merged
+- [ ] Markdown and static pages render without introducing an unnecessary build step
 
 ## Licensing
 

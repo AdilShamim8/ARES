@@ -12,9 +12,7 @@ State the license route in one sentence of your regulatory paragraph — it orie
 - [Therapeutic biologics applications (BLA)](https://www.fda.gov/drugs/types-applications/therapeutic-biologics-applications-bla)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
-
 ## Practice
-
 **Retrieval practice** (answer from memory, then check against the concept section above):
 
 1. What does the PHS Act Section 351 cover?
@@ -25,4 +23,3 @@ State the license route in one sentence of your regulatory paragraph — it orie
 **Mastery criterion:** You can pick the right statute for biologics licensing.
 
 *Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*
-

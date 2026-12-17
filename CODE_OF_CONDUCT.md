@@ -1,8 +1,14 @@
 # Code of Conduct — ARES / AI Research Universe
 
+## Our pledge
+
+We are committed to a harassment-free experience for everyone, regardless of level, background, language, institution, or any other characteristic. This repository exists to help beginners especially — the people easiest to make feel unwelcome — and our standard reflects that.
+
 ## Our standard
 
 We hold this project to one standard: claims must be true, and people must be treated with respect. Both halves are enforced.
+
+Positive behavior includes asking beginner questions without apology, answering them without condescension, crediting sources precisely, disagreeing about content rather than people, and assuming good faith.
 
 ## Scope
 
@@ -18,13 +24,14 @@ This conduct applies to the repository, its issues, its pull-request discussion,
 ## Unacceptable behavior
 
 - Harassment, personal attacks, or discriminatory conduct of any kind.
-- Publishing others' private information.
+- Unwelcome attention, dismissiveness toward participants, or conduct inappropriate in a professional research setting.
+- Publishing others' private information without consent.
 - Deliberate misinformation: fabricated data, invented sources, or claims of work that was not done.
 - Sabotage of the verification infrastructure (tests, links) to make a broken change pass.
 
 ## Enforcement
 
-Report violations through a GitHub issue marked "conduct:" addressed to the maintainers, or directly to the repository owner. Reports are reviewed and answered within 7 days. All reports are kept confidential.
+Report violations through a GitHub issue marked "conduct:" addressed to the maintainers, or directly to the repository owner through the GitHub contact links in the README. Reports are reviewed and answered within 7 days. Reports are kept confidential.
 
 ## Attribution
 

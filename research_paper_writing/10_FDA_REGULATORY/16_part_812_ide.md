@@ -11,9 +11,7 @@ Device-trial papers state the IDE number and the risk category; the category det
 - [21 CFR Part 812](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-812)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
-
 ## Practice
-
 **Retrieval practice** (answer from memory, then check against the concept section above):
 
 1. What is the IDE's device-side role?
@@ -24,4 +22,3 @@ Device-trial papers state the IDE number and the risk category; the category det
 **Mastery criterion:** You can map IND->drugs and IDE->devices without confusion.
 
 *Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*
-

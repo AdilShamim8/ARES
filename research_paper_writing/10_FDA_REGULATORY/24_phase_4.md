@@ -11,9 +11,7 @@ Post-market surveillance commitments are citable facts about a drug's evidence l
 - [Drug development hub](https://www.fda.gov/drugs/development-approval-process-drugs)
 
 *Verified 11 December 2026. Re-check any fact at the primary source before it carries weight in a submission; see [`../09_SOURCE_VERIFICATION/`](../09_SOURCE_VERIFICATION/).*
-
 ## Practice
-
 **Retrieval practice** (answer from memory, then check against the concept section above):
 
 1. What happens in Phase 4?
@@ -24,4 +22,3 @@ Post-market surveillance commitments are citable facts about a drug's evidence l
 **Mastery criterion:** You can state Phase 4's purpose.
 
 *Practice block added 2026-12-17 (the expansion mission's Milestone 3); questions are grounded in this lesson's own content and make no new regulatory claims.*
-
