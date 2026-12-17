@@ -1,0 +1,328 @@
+{
+  "registry_version": "1.0.0",
+  "review_date": "2026-12-17",
+  "concepts": [
+    {
+      "id": "scientific-reasoning",
+      "name": "Scientific Reasoning",
+      "book_sources": [
+        "B06"
+      ],
+      "repository_target": "Academy D1-D2",
+      "project_ids": [
+        "P-001"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "research-questions",
+      "name": "Research Questions",
+      "book_sources": [
+        "B06"
+      ],
+      "repository_target": "Academy D1, D16-D17",
+      "project_ids": [
+        "P-001"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "literature-evaluation",
+      "name": "Literature Evaluation",
+      "book_sources": [
+        "B06"
+      ],
+      "repository_target": "Academy D11-D15",
+      "project_ids": [
+        "P-003"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "experimental-design",
+      "name": "Experimental Design",
+      "book_sources": [
+        "B08"
+      ],
+      "repository_target": "Academy D21-D24",
+      "project_ids": [
+        "P-002"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "probability-and-statistics",
+      "name": "Probability And Statistics",
+      "book_sources": [
+        "B08",
+        "B05"
+      ],
+      "repository_target": "M4 modules; Lab 01-03",
+      "project_ids": [
+        "P-005",
+        "P-006"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "bias-and-confounding",
+      "name": "Bias And Confounding",
+      "book_sources": [
+        "B01",
+        "B03"
+      ],
+      "repository_target": "Lab 04; M4 confounding module; FDA-73",
+      "project_ids": [
+        "P-012"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "causal-reasoning",
+      "name": "Causal Reasoning",
+      "book_sources": [
+        "B03",
+        "B01"
+      ],
+      "repository_target": "M4 causal modules; P-013/014/015",
+      "project_ids": [
+        "P-013",
+        "P-014",
+        "P-015"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "data-quality",
+      "name": "Data Quality",
+      "book_sources": [
+        "B01",
+        "B02"
+      ],
+      "repository_target": "FDA-72; P-004",
+      "project_ids": [
+        "P-004"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "research-ethics",
+      "name": "Research Ethics",
+      "book_sources": [
+        "B04"
+      ],
+      "repository_target": "Academy D6; FDA-75; D47",
+      "project_ids": [
+        "P-016"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "privacy",
+      "name": "Privacy",
+      "book_sources": [
+        "B04"
+      ],
+      "repository_target": "FDA-51/52/74; privacy module",
+      "project_ids": [
+        "P-016"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "reproducibility",
+      "name": "Reproducibility",
+      "book_sources": [
+        "B06"
+      ],
+      "repository_target": "Academy D37; P-020",
+      "project_ids": [
+        "P-020"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "scientific-communication",
+      "name": "Scientific Communication",
+      "book_sources": [
+        "B06"
+      ],
+      "repository_target": "Academy D25-D30",
+      "project_ids": [
+        "P-020"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "ai-evaluation",
+      "name": "Ai Evaluation",
+      "book_sources": [
+        "B11"
+      ],
+      "repository_target": "Lab 05; D41-D46; P-019",
+      "project_ids": [
+        "P-019"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "regulatory-science",
+      "name": "Regulatory Science",
+      "book_sources": [
+        "B01"
+      ],
+      "repository_target": "FDA library (all 100)",
+      "project_ids": [
+        "P-017"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "real-world-evidence",
+      "name": "Real World Evidence",
+      "book_sources": [
+        "B01"
+      ],
+      "repository_target": "FDA-37-D50; M4 RWE module",
+      "project_ids": [
+        "P-008",
+        "P-009"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "survival-analysis",
+      "name": "Survival Analysis",
+      "book_sources": [
+        "B02",
+        "B01"
+      ],
+      "repository_target": "M4 survival module; P-011",
+      "project_ids": [
+        "P-011"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "observational-design",
+      "name": "Observational Design",
+      "book_sources": [
+        "B01"
+      ],
+      "repository_target": "M4 epidemiology module",
+      "project_ids": [
+        "P-008"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "missing-data",
+      "name": "Missing Data",
+      "book_sources": [
+        "B02"
+      ],
+      "repository_target": "M4 missing-data module; P-010",
+      "project_ids": [
+        "P-010"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "de-identification",
+      "name": "De Identification",
+      "book_sources": [
+        "B04"
+      ],
+      "repository_target": "FDA-51/52; privacy module",
+      "project_ids": [
+        "P-016"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "propensity-scores",
+      "name": "Propensity Scores",
+      "book_sources": [
+        "B03",
+        "B01"
+      ],
+      "repository_target": "M4 causal module; P-014",
+      "project_ids": [
+        "P-014"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "transformer-architecture",
+      "name": "Transformer Architecture",
+      "book_sources": [
+        "B09"
+      ],
+      "repository_target": "P-018 (original small implementation)",
+      "project_ids": [
+        "P-018"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "agent-capabilities",
+      "name": "Agent Capabilities",
+      "book_sources": [
+        "B10"
+      ],
+      "repository_target": "skills library framing; P-019",
+      "project_ids": [
+        "P-019"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "differential-privacy",
+      "name": "Differential Privacy",
+      "book_sources": [
+        "B04"
+      ],
+      "repository_target": "privacy module",
+      "project_ids": [
+        "P-016"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    },
+    {
+      "id": "tokenization-attention",
+      "name": "Tokenization Attention",
+      "book_sources": [
+        "B09"
+      ],
+      "repository_target": "P-018",
+      "project_ids": [
+        "P-018"
+      ],
+      "source_note": "Book sources are topic-area mappings (books at metadata/ToC access level — no full-text review claimed)",
+      "review_date": "2026-12-17"
+    }
+  ]
+}
