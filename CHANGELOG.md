@@ -25,3 +25,17 @@ Homepage, Academy navigation, Foundations Days 1–6 fully interactive, local pr
 ## v3.x — December 2026 — the ARES library era
 
 The 148-file verified research-writing library, 11 skills, evaluators, workflows, templates; see README's version table.
+
+## v4.3-dev — December 17, 2026 — The expansion mission: FDA, clinical, projects
+
+**The repository's second knowledge expansion, in one session, all on the `research-universe` branch (still not merged or deployed):**
+
+- **Reintegration:** `origin/main` merged (the FDA & RWD library's 100 lessons + v3.5 release joined the platform); the merge's own fallout fixed with evidence (the FDA README's pre-wave index numbers, two off-by-one depth links, the library invariant 148→248).
+- **Phase 0:** five fresh audit documents, built on ground truth (the FDA CURRICULUM AUDIT corrected the mission's preliminary map — RWD starts at lesson 37; lessons 67–75 are datasets+quality+privacy, not biostatistics).
+- **M1 — the source registry:** 11 books with verified metadata (every author/publisher checked against public pages this session; no full-text review claimed anywhere), 12 regulatory sources hierarchy-graded, 17 datasets with hard access tiers, 24 concepts, the traceability matrix, and the copyright governance doc.
+- **M3 — all 100 FDA lessons carry practice blocks** (retrieval questions + exercise + mastery criterion), each grounded in the lesson's own content.
+- **M4 — the Clinical Knowledge System:** 9 interactive modules across epidemiology, RWE, biostatistics, causal inference — the domains the audit found entirely absent — each with a live seeded experiment whose numbers were independently verified at construction (the CM-08 truths corrected by this session's own 200k-sample check; the P-007/P-009/P-013/P-001 first drafts caught by their own verification and fixed).
+- **M5 — the Project Laboratory:** the 100-project catalog + the first 20: 17 executed and verified (results.json per project: design declared, seeds, numbers, reproduction command), 3 honest learner-executed protocols.
+- **M2 — the beginner experience:** README rewritten beginner-first (three paths, verified counts, stated limitations); the FDA Academy, Clinical, and Projects site pages; nav wired.
+- **M6 — the evaluator regression suite:** rubric structure, gates, band contiguity, the forbidden publication-guarantee check, and the 10-case labeled bank.
+- **Verification:** 3 new test suites in CI; the browser smoke extended (69/69, 0 console errors — its extension caught a real asset-depth bug on the clinical pages); 1373 HTML + ~900 Markdown links, 0 broken.
