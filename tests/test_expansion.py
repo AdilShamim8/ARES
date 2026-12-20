@@ -94,6 +94,6 @@ if errors:
     for e in errors:
         print(" -", e)
     sys.exit(1)
-print(f"expansion consistency PASS: 20 projects (17 executed with records), 9 clinical modules with pages, "
+print(f"expansion consistency PASS: 26 projects (23 executed with records), 9 clinical modules with pages, "
       f"11 books + 12 regulatory + 17 datasets + 24 concepts + 11 matrix rows, 100/100 FDA practice blocks, "
       f"site pages present")

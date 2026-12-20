@@ -345,11 +345,102 @@
         "Portfolio"
       ],
       "one_liner": "the manuscript skeleton as a reproducible package: the five chains, the honesty labels, the reproduction path"
+    },
+    {
+      "id": "P-021",
+      "num": 21,
+      "title": "Model calibration",
+      "cat": "ai-research-engineering",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "When can a model's probabilities be trusted as probabilities?",
+      "relies": [
+        "Academy D44",
+        "P-005"
+      ],
+      "one_liner": "ECE and reliability rows: accuracy 0.695 vs 0.693 but ECE 0.156 vs 0.022 — accuracy never licenses probability use"
+    },
+    {
+      "id": "P-022",
+      "num": 22,
+      "title": "Distribution shift",
+      "cat": "ai-research-engineering",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What happens when the world under the classifier moves — and why doesn't the test set tell you?",
+      "relies": [
+        "Academy D22",
+        "P-021"
+      ],
+      "one_liner": "covariate shift RAISED accuracy to 0.815 while confidence became extrapolation — shift is invisible to threshold metrics"
+    },
+    {
+      "id": "P-023",
+      "num": 23,
+      "title": "Shortcut learning",
+      "cat": "ai-research-engineering",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What does a model learn when a spurious feature is more reliable than the real one?",
+      "relies": [
+        "Academy D22",
+        "P-025"
+      ],
+      "one_liner": "the watermark model: 0.992 in-world, 0.735 deployed — 25.7pp drop with the confession in the weight vector (10.77 vs 4.73)"
+    },
+    {
+      "id": "P-024",
+      "num": 24,
+      "title": "Multiple-testing correction",
+      "cat": "statistics-probability",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "How bad is family-wise inflation, and what does fixing it cost?",
+      "relies": [
+        "P-002",
+        "CM-06"
+      ],
+      "one_liner": "FWER measured 0.051 to 0.931 across m=1-50; Bonferroni/Holm hold alpha; the power price 0.684 to 0.303"
+    },
+    {
+      "id": "P-025",
+      "num": 25,
+      "title": "Dataset contamination detection",
+      "cat": "ai-research-engineering",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "Can train-test leakage be detected from the data's own geometry?",
+      "relies": [
+        "Lab 06",
+        "P-004"
+      ],
+      "one_liner": "near-duplicates sit 4.0x closer to train; self-calibrated detector: precision 0.917, recall 1.0"
+    },
+    {
+      "id": "P-026",
+      "num": 26,
+      "title": "Baseline comparison",
+      "cat": "ai-research-engineering",
+      "status": "executed-and-verified",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "Is the model better than the trivial baseline — tested the way it must be asked?",
+      "relies": [
+        "CM-06",
+        "P-021"
+      ],
+      "one_liner": "the paired test on the same items: a 0.1pp 'win' demolished at p=0.8776 beside a real 10.4pp gain at p<1e-6"
     }
   ],
   "counts": {
-    "executed-and-verified": 17,
+    "executed-and-verified": 23,
     "template-complete": 3
   },
-  "honesty": "status is per-project; 'executed-and-verified' means results recorded this session; 'template-complete' means the protocol exists and the learner executes it"
+  "honesty": "status is per-project; 'executed-and-verified' means results recorded this session; 'template-complete' means the protocol exists and the learner executes it",
+  "batch_note": "batch 1 (P-001..020, 2026-12-17) + batch 2 (P-021..026, 2026-12-20 — the ML-evaluation batch: calibration, shift, shortcuts, multiplicity, contamination, baselines)"
 }
