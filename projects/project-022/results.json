@@ -1,0 +1,29 @@
+{
+  "project": "P-022 \u2014 Distribution shift",
+  "declared_design": {
+    "training": "synthetic logistic world (labeled educational): N=3000, p(y|x) = sigmoid(1.2*x1 + 0.8*x2); logistic model fit by Newton",
+    "shifts": "A in-distribution holdout; B covariate shift (x1 +1.5sd, p(y|x) law unchanged \u2014 accuracy should hold, confidence inflates off-support); C label shift (base rate 0.5 -> 0.85, same per-class x law)"
+  },
+  "executed_results": {
+    "A_in_distribution": {
+      "accuracy": 0.747,
+      "mean_confidence_on_true": 0.641
+    },
+    "B_covariate_shift": {
+      "accuracy": 0.815,
+      "mean_confidence_on_true": 0.737
+    },
+    "C_label_shift": {
+      "accuracy": 0.74,
+      "mean_confidence_on_true": 0.658
+    }
+  },
+  "interpretation": "Under covariate shift the model's LAW is unchanged (accuracy holds) but its inputs sit off the training support \u2014 confidence is computed in a region with no training data, and any degradation hides from a fixed-threshold metric until the shift is large. Under label shift the base rate itself changes: the same p(y|x) produces a different confusion structure at the 0.5 threshold. Both worlds are invisible to 'test-set accuracy' culture because the test set is exactly what moved.",
+  "limitations": [
+    "synthetic logistic world (educational)",
+    "no reweighting/importance-correction applied (the fix, and the extension)",
+    "one shift magnitude per type"
+  ],
+  "reproduction": "python3 scripts/run_p022.py; seed 2222",
+  "recorded": "2026-12-20"
+}
