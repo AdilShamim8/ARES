@@ -1,0 +1,31 @@
+{
+  "project": "P-026 \u2014 Baseline comparison",
+  "declared_design": {
+    "world": "synthetic imbalanced binary world (70/30, one predictor with modest 0.5-sd signal \u2014 labeled educational)",
+    "comparison": "a fitted logistic model vs the majority-class baseline on the SAME test items; paired discordant-pair sign test (exact); plus the balanced-world coin ceiling"
+  },
+  "executed_results": {
+    "model_accuracy": 0.715,
+    "majority_baseline_accuracy": 0.713,
+    "improvement_pp": 0.1,
+    "discordant_pairs_model_right": 22,
+    "discordant_pairs_baseline_right": 20,
+    "exact_sign_p": 0.8776,
+    "coin_ceiling_balanced_world": 0.471,
+    "strong_signal_cell": {
+      "model_accuracy": 0.791,
+      "majority_baseline_accuracy": 0.687,
+      "improvement_pp": 10.4,
+      "discordant_pairs": "256-100",
+      "exact_sign_p": 0.0
+    }
+  },
+  "interpretation": "Two cells, two lessons. WEAK signal (0.5 sd): the model beats the majority baseline by 0.1pp on 1500 items, and the paired test (discordant pairs 22-20, exact p=0.8776) confirms the gain is not noise BECAUSE both models answered the same items. The unpaired habit \u2014 comparing two accuracies from different test sets \u2014 cannot make that claim. The coin-ceiling row is the silent trap: on a balanced binary world an 'accuracy 0.5' model equals a coin; accuracy numbers only mean something relative to the class base rate.",
+  "limitations": [
+    "one predictor, one world (ROC/AUC comparisons and cost-sensitive baselines are extensions)",
+    "majority baseline only (the field's trivial baseline set also includes predict-the-mean/prior)",
+    "synthetic labels"
+  ],
+  "reproduction": "python3 scripts/run_p026.py; seed 2626",
+  "recorded": "2026-12-20"
+}
