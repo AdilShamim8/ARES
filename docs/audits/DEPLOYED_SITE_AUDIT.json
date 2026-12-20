@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-20",
+  "target": "https://adilshamim8.github.io/ARES",
+  "engine": "chromium via playwright (CDP metrics; axe-core WCAG 2A/AA)",
+  "pages": [
+    {
+      "page": "homepage",
+      "url": "https://adilshamim8.github.io/ARES/",
+      "http": 200,
+      "wall_seconds": 0.89,
+      "dom_nodes": 887,
+      "transfer_kb_approx": 0,
+      "axe_violations": 1,
+      "axe_impact": [
+        "serious"
+      ],
+      "axe_rule_ids": [
+        "color-contrast"
+      ]
+    },
+    {
+      "page": "academy day-01",
+      "url": "https://adilshamim8.github.io/ARES/website/pages/day-01.html",
+      "http": 200,
+      "wall_seconds": 1.11,
+      "dom_nodes": 252,
+      "transfer_kb_approx": 6.0,
+      "axe_violations": 0,
+      "axe_impact": [],
+      "axe_rule_ids": []
+    },
+    {
+      "page": "academy index",
+      "url": "https://adilshamim8.github.io/ARES/website/pages/academy.html",
+      "http": 200,
+      "wall_seconds": 0.79,
+      "dom_nodes": 180,
+      "transfer_kb_approx": 0,
+      "axe_violations": 0,
+      "axe_impact": [],
+      "axe_rule_ids": []
+    },
+    {
+      "page": "fda academy",
+      "url": "https://adilshamim8.github.io/ARES/website/pages/fda.html",
+      "http": 200,
+      "wall_seconds": 0.78,
+      "dom_nodes": 287,
+      "transfer_kb_approx": 0,
+      "axe_violations": 0,
+      "axe_impact": [],
+      "axe_rule_ids": []
+    },
+    {
+      "page": "clinical index",
+      "url": "https://adilshamim8.github.io/ARES/website/pages/clinical.html",
+      "http": 200,
+      "wall_seconds": 0.78,
+      "dom_nodes": 119,
+      "transfer_kb_approx": 0,
+      "axe_violations": 0,
+      "axe_impact": [],
+      "axe_rule_ids": []
+    },
+    {
+      "page": "clinical module",
+      "url": "https://adilshamim8.github.io/ARES/website/pages/clinical/cm-01.html",
+      "http": 200,
+      "wall_seconds": 1.36,
+      "dom_nodes": 165,
+      "transfer_kb_approx": 1.5,
+      "axe_violations": 0,
+      "axe_impact": [],
+      "axe_rule_ids": []
+    },
+    {
+      "page": "projects",
+      "url": "https://adilshamim8.github.io/ARES/website/pages/projects.html",
+      "http": 200,
+      "wall_seconds": 0.78,
+      "dom_nodes": 254,
+      "transfer_kb_approx": 0,
+      "axe_violations": 0,
+      "axe_impact": [],
+      "axe_rule_ids": []
+    },
+    {
+      "page": "laboratory",
+      "url": "https://adilshamim8.github.io/ARES/website/pages/labs/lab-index.html",
+      "http": 200,
+      "wall_seconds": 0.79,
+      "dom_nodes": 119,
+      "transfer_kb_approx": 0,
+      "axe_violations": 0,
+      "axe_impact": [],
+      "axe_rule_ids": []
+    },
+    {
+      "page": "portfolio",
+      "url": "https://adilshamim8.github.io/ARES/website/pages/portfolio.html",
+      "http": 200,
+      "wall_seconds": 0.79,
+      "dom_nodes": 241,
+      "transfer_kb_approx": 0,
+      "axe_violations": 0,
+      "axe_impact": [],
+      "axe_rule_ids": []
+    },
+    {
+      "page": "skills",
+      "url": "https://adilshamim8.github.io/ARES/website/pages/skills.html",
+      "http": 200,
+      "wall_seconds": 0.78,
+      "dom_nodes": 213,
+      "transfer_kb_approx": 0,
+      "axe_violations": 0,
+      "axe_impact": [],
+      "axe_rule_ids": []
+    }
+  ],
+  "summary": {
+    "pages_audited": 10,
+    "pages_with_axe_violations": 1,
+    "max_dom_nodes": 887,
+    "slowest_wall_seconds": 1.36
+  }
+}
