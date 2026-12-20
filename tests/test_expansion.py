@@ -107,8 +107,17 @@ for j in reg2["journey"]:
 if n_linked != 11:
     errors.append(f"skill integration: {n_linked}/11 skills carry cross-links")
 
+# 4c. frontier topic layer: honest labels + valid references
+topics = json.load(open("research_academy/frontier/topics.json"))["topics"]
+if len(topics) != 7:
+    errors.append(f"frontier topic layer: {len(topics)} != 7 topics")
+for tp in topics:
+    for oq in tp["open_questions"]:
+        if "no established answer" not in oq["status"]:
+            errors.append(f"{tp['id']}: open question without honest status label")
+
 # 5. site pages exist
-for page in ("fda.html", "clinical.html", "projects.html", "portfolio.html"):
+for page in ("fda.html", "clinical.html", "projects.html", "portfolio.html", "frontier-topics.html"):
     if not os.path.exists(f"website/pages/{page}"):
         errors.append(f"missing site page {page}")
 

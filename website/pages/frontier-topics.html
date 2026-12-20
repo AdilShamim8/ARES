@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontier Research Topics — AI Research Universe</title>
+<meta name="description" content="The AI-research topic layer: seven frontier topics — attention and transformers, evaluation, causal ML, calibration, agents, interpretability, alignment — with definitions, prerequisites, current directions, and open questions whose unresolved status is stated honestly.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles/academy.css">
+<script src="../components/theme.js" defer></script>
+<style>
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-4, 1rem); }
+  .oq-status { color: var(--ink-soft, #55503f); font-style: italic; }
+  section { border-top: 1px solid var(--line, #c9c0a5); padding-top: var(--sp-4, 1rem); margin-top: var(--sp-4, 1rem); }
+  @media (max-width: 640px) { .cols { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">AI Research Universe <span class="sub">· ARES</span></a>
+    <nav class="site-nav" aria-label="Frontier">
+      <a href="academy.html">Academy</a>
+      <a href="clinical.html">Clinical</a>
+      <a href="frontier.html">Graph</a>
+      <a href="frontier-topics.html" aria-current="page">Topics</a>
+    </nav><button class="btn" id="theme-toggle" aria-label="Cycle color theme (auto, light, dark)">Theme</button>
+  </div>
+</header>
+<main class="wrap">
+<p class="breadcrumb"><a href="frontier.html">Frontier</a> › Research topics</p>
+
+<h1>Frontier Research Topics</h1>
+<p>Seven AI-research topics as a knowledge layer — distinct from the <a href="frontier.html">repository-artifact graph</a> (which maps what exists here). Each topic carries a definition, why it matters, prerequisites, current directions, and open questions whose <b>unresolved status is stated as unresolved</b>: where the field has no established answer, this page says so rather than manufacturing one. Where the repository teaches or practices a topic, the project or lesson that does it is named.</p>
+<p class="meta-row"><span>7 topics · 12 open questions, all labeled</span><span>Reviewed 2026-12-20</span><span>Source basis stated per topic (registry books at metadata level only)</span></p>
+
+  <section aria-labelledby="T-attention">
+    <h2 id="T-attention">Attention and the transformer architecture</h2>
+    <p><b>Definition.</b> The attention mechanism computes each position's output as a weighted mixture of values, with weights from the similarity (dot product) of queries and keys; the transformer stacks this with feed-forward blocks, residuals and normalization, replacing recurrence with parallel content-based routing.</p>
+    <p><b>Why it matters.</b> The architecture behind essentially all modern language models; understanding it converts 'a magic box' into matrices whose behavior you can predict and ablate (P-018 builds one from matrices).</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> linear algebra (matrix multiply, softmax), P-018's from-matrices build</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>efficiency variants (sparse, linear, flash attention)</li><li>alternative routing (state-space / Mamba-family)</li><li>long-context scaling</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>Why do transformers generalize as well as they do at scale?</b> <span class="oq-status">— no established answer — active empirical/theoretical debate</span></li><li><b>Is attention necessary, or is it one routing solution among workable ones?</b> <span class="oq-status">— no established answer — architectures without it are an active frontier</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> P-018 (the from-matrices transformer)</span><span><b>Read:</b> Academy Day 44 (the ML map)</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public method literature (the registry's B09 is a metadata-level further-reading pointer; nothing here is copied from it)</p>
+  </section>
+  <section aria-labelledby="T-evaluation">
+    <h2 id="T-evaluation">Model and system evaluation</h2>
+    <p><b>Definition.</b> Evaluation is the discipline of measuring what a system actually does: metric design, test-set construction, calibration, robustness, and the failure modes of each measurement (contamination, shortcuts, leakage).</p>
+    <p><b>Why it matters.</b> Evaluation is the only evidence channel between 'the model works' and 'the model works'; its failure modes (P-021..P-026's six experiments) are the practical epistemology of AI engineering.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> statistical testing (P-002, P-024), the paired-comparison discipline (P-026)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>benchmark contamination auditing</li><li>human-preference evaluation and its reliability</li><li>task-specific metric design</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>Can a static benchmark certify general capability at all, given contamination and shortcut pressure?</b> <span class="oq-status">— no established answer — community practice is shifting toward held-out/private evals</span></li><li><b>How should agentic systems be evaluated end-to-end?</b> <span class="oq-status">— no established answer — P-019 implements one defensible harness (dual dials + pairing + adjudicator agreement) for rule-based stand-ins</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> P-019, P-021, P-022, P-023, P-025, P-026, Lab 05, Lab 06</span><span><b>Read:</b> Academy Days 41-46</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">the registry's B11 (Evals for AI Engineers) at metadata level; original ARES experiments carry the substance</p>
+  </section>
+  <section aria-labelledby="T-causal-ml">
+    <h2 id="T-causal-ml">Causal inference meets machine learning</h2>
+    <p><b>Definition.</b> Using ML models inside causal estimation (nuisance models in doubly-robust estimators, heterogeneous-effect estimation) and causal thinking inside ML (debiasing, invariance, distribution-shift robustness).</p>
+    <p><b>Why it matters.</b> Prediction answers 'who will it happen to'; causation answers 'what happens if we act' — the two questions ML systems are most often confused about in deployment.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> CM-07/08/09 (potential outcomes, DAGs, the estimation machinery), P-014/P-015 (matching, IPW, AIPW executed)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>heterogeneous treatment effects at scale</li><li>causal discovery from observational data</li><li>invariance-based robustness</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>How far can unmeasured-confounding sensitivity be pushed before observational effect estimates become unusable?</b> <span class="oq-status">— no established answer — sensitivity analysis practice (the E-value tradition) is the working tool</span></li><li><b>Does causal structure buy robustness under shift in practice, at ML scale?</b> <span class="oq-status">— no established answer — an active research line</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> P-012, P-013, P-014, P-015; CM-07..CM-09</span><span><b>Read:</b> FDA lessons 37-50, 73 (the regulatory frame)</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">registry B03/B01 at metadata level; original ARES modules and experiments carry the substance</p>
+  </section>
+  <section aria-labelledby="T-calibration">
+    <h2 id="T-calibration">Uncertainty, calibration, and probability use</h2>
+    <p><b>Definition.</b> Calibration is the agreement between stated confidence and observed frequency (P-021's ECE); uncertainty work asks when and how a system's probability statements can be consumed downstream (risk thresholds, decisions, ensembling).</p>
+    <p><b>Why it matters.</b> Decision consumers eat probabilities, not accuracies: a well-calibrated 0.7 supports an expected-value calculation; an overconfident 0.9 corrupts one.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> P-005/P-006 (intervals and coverage), P-021 (ECE executed)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>post-hoc calibration at scale</li><li>conformal prediction (distribution-free coverage)</li><li>uncertainty under distribution shift</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>Does conformal coverage survive realistic shift, and which exchangeability violations break it?</b> <span class="oq-status">— no established answer — the exact question current research targets</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> P-006, P-021</span><span><b>Read:</b> CM-05</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">B08 at metadata level; original experiments carry the substance</p>
+  </section>
+  <section aria-labelledby="T-agent-systems">
+    <h2 id="T-agent-systems">Agents, tool use, and multi-agent systems</h2>
+    <p><b>Definition.</b> Systems that act in loops: planning, calling tools, reading results, and revising. Reliability comes from evaluation of the loop, not the model alone (P-019's harness; the agent-skills territory of the registry's B10).</p>
+    <p><b>Why it matters.</b> The deployed form of much applied AI; their failure modes (compounding errors, mis-specified tools, unmeasured loops) are engineering epistemology.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> P-019 (the evaluation harness), the 11-skill system's own architecture (prompt-as-skill)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>agent reliability engineering</li><li>environment/task design</li><li>multi-agent coordination and its evaluation</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>What is the right evaluation unit for an agent — the trajectory, the outcome, or the cost-to-outcome?</b> <span class="oq-status">— no established answer — P-019 implements outcome + dual-dial error shape for a stand-in</span></li><li><b>When do multi-agent systems beat one agent with better tools?</b> <span class="oq-status">— no established answer — empirical, task-dependent</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> P-019; the skills/ tree as executable prompt-skills</span><span><b>Read:</b> Academy Days 41-46; the Skills Registry</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">registry B10 at metadata level; the repository's own eleven-skill system is the worked example</p>
+  </section>
+  <section aria-labelledby="T-interpretability">
+    <h2 id="T-interpretability">Mechanistic interpretability</h2>
+    <p><b>Definition.</b> Reverse-engineering learned networks into human-understandable mechanisms: circuits, features, and the interventions that verify them. In this repository's scope: the honest toy-scale version — reading weight vectors as confessions (P-023's watermark weight).</p>
+    <p><b>Why it matters.</b> The only path from 'it works' to 'we know why' that survives contact with adversarial settings and regulation-relevant claims.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> P-018 (the architecture from matrices), P-023 (weights as evidence)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>feature-level decomposition of large models</li><li>provable vs empirical interpretability claims</li><li>interpretability-aided safety cases</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>Do current mechanistic explanations generalize beyond the circuits found, or are they local descriptions?</b> <span class="oq-status">— no established answer — a foundational open problem in the field</span></li><li><b>Which interpretability evidence would regulators accept, and for which claims?</b> <span class="oq-status">— no established answer — FDA's AI guidance tracks are moving; lesson 76/77 record the current drafts</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> P-023 (the weight-vector confession), P-018</span><span><b>Read:</b> FDA lessons 76-78 (the AI guidance set)</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research literature; repository experiments carry what is practiced here</p>
+  </section>
+  <section aria-labelledby="T-alignment-safety">
+    <h2 id="T-alignment-safety">Alignment and safety</h2>
+    <p><b>Definition.</b> Making systems do what is intended and only that: specification, corrigibility, robustness, misuse resistance. At this repository's honest scale: the refusal/compliance trade-off measured with correct denominators (Lab 05), and bias/safety checks in evaluation design.</p>
+    <p><b>Why it matters.</b> The deployment-facing half of AI engineering; every evaluation harness here models its dual-dial structure (a safe-by-refusing-always system is not a success).</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> Lab 05 (the dual dials), P-019 (harness design)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>scalable oversight</li><li>red-teaming methodology</li><li>safety evaluation standardization</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>How do you evaluate alignment properties without operationalizing them first — and whose operationalization counts?</b> <span class="oq-status">— no established answer — the field's central methodological problem</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> Lab 05, P-019</span><span><b>Read:</b> Academy Days 41-46; ethics days 6/47</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research discussion; the repository measures what it can honestly measure</p>
+  </section>
+</main>
+<footer class="site-foot wrap"><p>Frontier topics · AI Research Universe · open questions stay open, honestly</p></footer>
+</body>
+</html>
