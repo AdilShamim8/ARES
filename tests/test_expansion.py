@@ -12,8 +12,8 @@ errors = []
 # 1. Project catalog
 cat = json.load(open("research_academy/projects/catalog.json"))
 projects = cat["first_20"]
-if len(projects) != 20:
-    errors.append(f"catalog first_20 has {len(projects)} projects")
+if len(projects) != 26:
+    errors.append(f"catalog has {len(projects)} projects (expected 26: batch 1 + the ML-evaluation batch)")
 if cat["target_total"] != 100:
     errors.append(f"target_total {cat['target_total']} != 100")
 for p in projects:
