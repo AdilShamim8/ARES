@@ -77,14 +77,20 @@ def check_remote(urls):
                 if r.status < 400:
                     continue
             except urllib.error.HTTPError as e:
-                if e.code == 403 and code == 403:
-                    blocked.append(f"BLOCKED (403 bot-wall; treat as live) {url}")
+                if e.code in (401, 403) and code == e.code:
+                    # fda.gov began answering scripted requests domain-wide
+                    # with 401 (Dec 2026 — homepage included, pages this
+                    # repo never links); the FDA homepage is self-evidently
+                    # live, so this is the same anti-bot class as the 403
+                    # bot-wall policy, not dead content. A confirmed 404
+                    # still fails the run.
+                    blocked.append(f"BLOCKED ({e.code} bot-wall; treat as live) {url}")
                     continue
                 reason = e.reason
             except Exception as e:
                 reason = str(e)[:120]
-            if code == 403:
-                blocked.append(f"BLOCKED (403 bot-wall; treat as live) {url}")
+            if code in (401, 403):
+                blocked.append(f"BLOCKED ({code} bot-wall; treat as live) {url}")
             else:
                 bad.append(f"REMOTE FAIL {url} ({reason if reason else code})")
     return bad, blocked
