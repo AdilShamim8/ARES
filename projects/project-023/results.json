@@ -1,0 +1,24 @@
+{
+  "project": "P-023 \u2014 Shortcut learning",
+  "declared_design": {
+    "world": "synthetic binary classification (labeled educational): feature 0 = the real (noisy) signal; feature 7 = a watermark spuriously correlated with the label in training (90% fidelity), absent in the deployment world",
+    "models": "a shortcut-available model vs a shortcut-removed model on identical signals; evaluation on a train-like world AND the deployment world"
+  },
+  "executed_results": {
+    "shortcut_model_on_shortcut_world": 0.992,
+    "shortcut_model_on_clean_world": 0.735,
+    "honest_model_on_clean_world": 0.941,
+    "honest_model_on_shortcut_world": 0.95,
+    "shortcut_model_feature7_weight": 10.768,
+    "shortcut_model_feature0_weight": 4.73,
+    "honest_model_feature0_weight": 3.288
+  },
+  "interpretation": "The shortcut model scores 0.992 where the watermark exists and collapses to 0.735 where it does not \u2014 a 25.7pp deployment drop that no in-distribution test predicts. Its feature-7 weight (10.768) dwarfs its feature-0 weight (4.73): the learner took the reliable-but-wrong feature over the noisy-but-real one \u2014 reliability beats signal when you let it. The honest model's numbers barely move across worlds.",
+  "limitations": [
+    "synthetic single-shortcut world (real shortcuts compound: background, watermark, font, site)",
+    "logistic learner (deep nets find subtler shortcuts \u2014 the lesson transfers, the demonstration is toy)",
+    "no mitigation applied (group-balanced training / shortcut removal is the extension)"
+  ],
+  "reproduction": "python3 scripts/run_p023.py; seeds 2323-2344",
+  "recorded": "2026-12-20"
+}
