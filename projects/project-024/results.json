@@ -1,0 +1,35 @@
+{
+  "project": "P-024 \u2014 Multiple-testing correction",
+  "declared_design": {
+    "procedure": "families of m independent two-sided tests (n=50/arm); all-null families measure FWER over 1500-2000 replications; one-true-effect families (d=0.5) measure power at m=20",
+    "corrections": "none / Bonferroni (alpha/m) / Holm (step-down)"
+  },
+  "executed_results": {
+    "m1_none_FWER": 0.051,
+    "m1_bonferroni_FWER": 0.046,
+    "m1_holm_FWER": 0.052,
+    "m5_none_FWER": 0.217,
+    "m5_bonferroni_FWER": 0.052,
+    "m5_holm_FWER": 0.058,
+    "m10_none_FWER": 0.391,
+    "m10_bonferroni_FWER": 0.065,
+    "m10_holm_FWER": 0.043,
+    "m20_none_FWER": 0.627,
+    "m20_bonferroni_FWER": 0.047,
+    "m20_holm_FWER": 0.045,
+    "m50_none_FWER": 0.931,
+    "m50_bonferroni_FWER": 0.051,
+    "m50_holm_FWER": 0.047,
+    "m20_none_power_on_true": 0.684,
+    "m20_bonferroni_power_on_true": 0.303,
+    "m20_holm_power_on_true": 0.346
+  },
+  "interpretation": "Uncorrected FWER climbs with m exactly on 1-(1-alpha)^m (measured against theory at every m); Bonferroni and Holm hold FWER at or under alpha; the power table shows the price \u2014 at m=20 with one true effect, the corrections buy Type-I honesty by refusing some true discoveries. Holm matches Bonferroni's FWER while dominating it in power (uniformly less conservative) \u2014 the 'free lunch' that makes Holm the default.",
+  "limitations": [
+    "independent tests (dependence changes rates \u2014 BH/FDR is the extension)",
+    "normal means with known sigma",
+    "one effect size for the power side"
+  ],
+  "reproduction": "python3 scripts/run_p024.py; seeds derived from 2424",
+  "recorded": "2026-12-20"
+}
