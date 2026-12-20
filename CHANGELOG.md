@@ -39,3 +39,16 @@ The 148-file verified research-writing library, 11 skills, evaluators, workflows
 - **M2 — the beginner experience:** README rewritten beginner-first (three paths, verified counts, stated limitations); the FDA Academy, Clinical, and Projects site pages; nav wired.
 - **M6 — the evaluator regression suite:** rubric structure, gates, band contiguity, the forbidden publication-guarantee check, and the 10-case labeled bank.
 - **Verification:** 3 new test suites in CI; the browser smoke extended (69/69, 0 console errors — its extension caught a real asset-depth bug on the clinical pages); 1373 HTML + ~900 Markdown links, 0 broken.
+
+## v4.3.1 — December 20, 2026 — Day-1 P0 autonomous improvement
+
+**The release-health and deepening pass, all on `research-universe`:**
+
+- **G-001 (P0):** CI's red Link-integrity gate on `main` fixed — fda.gov began answering scripted requests domain-wide with 401 (verified as a bot-wall: the homepage and never-linked pages 401 identically); the checker's documented policy extended with in-code evidence, 404s still fail (an injected dead URL verified failing).
+- **G-002/G-004/G-010:** the deployed homepage's front door rewritten from the retired v3.5 identity to the platform: new hero ("From a first research question to independent discovery"), derived facts row, three entry paths, a seven-row platform entry table at the top of the page; the four-vs-six labs miscount fixed; title/meta updated; mobile-checked (0px overflow at 375px).
+- **G-003:** every "not merged, not deployed" claim in README/docs corrected to the verified truth (PR #1 merged 2026-12-17; platform verified serving live 2026-12-20); v4.3-live version row added.
+- **G-011/G-005:** the deployed-site audit ran for the first time — axe-core WCAG 2A/AA against the live URLs (found and fixed two contrast violations: `--ink-3` 3.28:1 → 5.17:1, `--warn` 4.22:1 → 5.06:1; homepage now 0 violations) plus CDP performance actuals (10 pages, 200s, 0.78–1.36s, DOM 119–887) recorded in `docs/audits/DEPLOYED_SITE_AUDIT.json`.
+- **G-007:** the prerequisite graph — 50 nodes / 52 edges generated from the validated curriculum with cycle detection at build time, rendered as a clickable SVG on the Academy index.
+- **G-008:** the ML-evaluation experiment batch, executed and recorded: **P-021 calibration** (ECE 0.156 vs 0.022 at equal accuracy), **P-022 distribution shift** (accuracy *rose* under covariate shift while confidence became extrapolation), **P-023 shortcut learning** (0.992 in-world → 0.735 deployed; the confession in the weight vector), **P-024 multiple-testing correction** (FWER 0.051→0.931 measured across m; the power price), **P-025 contamination detection** (4.0× distance separation; precision 0.917 / recall 1.0 self-calibrated), **P-026 baseline comparison** (the 0.1pp 'win' demolished at p=0.8776 beside a real 10.4pp gain). Catalog: 26 projects, 23 executed.
+- **G-009:** the skill integration registry — all 11 skills cross-linked to lessons/projects/labs/assessment surfaces, references validated at build, a standing gate in the suite.
+- **G-006:** the frontier AI-research topic layer — 7 topics (attention, evaluation, causal ML, calibration, agents, interpretability, alignment) with 12 open questions, every one honestly labeled unresolved where the field has no answer; browsable page, mobile-clean.

@@ -22,7 +22,7 @@ ARES began as an AI-assisted research-writing system (the v1–v3 era below: 11 
 | **FDA Academy** | The 100-lesson FDA & real-world-data library, now with practice blocks (retrieval questions + exercises + mastery criteria) | [`research_paper_writing/10_FDA_REGULATORY/`](research_paper_writing/10_FDA_REGULATORY/README.md) · [site page](website/pages/fda.html) |
 | **Clinical Knowledge System** | 9 interactive modules across epidemiology, real-world evidence, biostatistics, causal inference — each with a live seeded experiment | [site page](website/pages/clinical.html) |
 | **Research Laboratory** | 6 experiments with independent reference implementations reproducing every number | [`website/pages/labs/lab-index.html`](website/pages/labs/lab-index.html) |
-| **Project Laboratory** | The 100-project catalog: first 20 built — 17 executed and verified, 3 learner-executed protocols | [site page](website/pages/projects.html) · [`projects/`](projects/) |
+| **Project Laboratory** | The 100-project catalog: first 26 built — 23 executed and verified, 3 learner-executed protocols | [site page](website/pages/projects.html) · [`projects/`](projects/) |
 | **Research Portfolio** | Your cumulative project assembled from device-local deliverables, with export | [`website/pages/portfolio.html`](website/pages/portfolio.html) |
 | **The original ARES** | 11 skills, 5 evaluators, 5 workflows, 7 templates, 5 examples, the 148-file writing library — preserved byte-for-byte | [`skills/`](skills/) · [`evaluators/`](evaluators/) · [the library](research_paper_writing/) |
 
@@ -500,12 +500,12 @@ For API deployments, memory optimization, troubleshooting, and the verified jour
 - The 50-day Academy is **complete: all 50 lessons interactive** (honest label: `mission-spec-original` — the 50-day source PDF was never supplied to this repository; lessons are built to the mission specification, with a source-fidelity audit pending that PDF's arrival).
 - The FDA library's **100 lessons each carry a practice block** (retrieval questions, exercise, mastery criterion) — added 2026-12-17, grounded in each lesson's own content.
 - The clinical system's 9 modules are **interactive with live experiments**; every module's numbers were independently verified at construction.
-- The project laboratory: **20 of the staged 100** — 17 executed and verified (results in `projects/*/results.json`, seeds fixed, one-command reproduction), 3 honest learner-executed protocols.
+- The project laboratory: **26 of the staged 100** — 23 executed and verified (results in `projects/*/results.json`, seeds fixed, one-command reproduction), 3 honest learner-executed protocols. The 2026-12-20 batch (P-021..026) is the ML-evaluation core: calibration, distribution shift, shortcut learning, multiple-testing correction, contamination detection, baseline comparison.
 - 6 laboratories, each with a reference implementation reproducing its numbers; CI runs the full stack (HTML validation, 1373+ HTML links, local+remote links, curriculum consistency, graph validation, lab references, browser smoke).
-- **Deployed site**: the full platform (PR #1 merged into `main` on 2026-12-17; GitHub Pages built at the merge commit; the Academy, FDA Academy, Clinical, Projects, and all environment pages verified serving live on 2026-12-20). The homepage's front door was rewritten to the platform identity the same day.
+- **Deployed site**: the full platform (PR #1 merged into `main` on 2026-12-17; verified serving live on 2026-12-20; the homepage front door rewritten to the platform identity, and the deployed site passing an axe-core WCAG 2A/AA audit with 0 violations after two contrast fixes).
 - **Known limitations, stated**: the 50-day PDF absent (content honestly labeled); no O'Reilly full-text access in the development workspace (the book registry records honest access statuses); performance (Lighthouse) unmeasured until the platform is deployed.
 
-**Counts (derived from the tree, not hand-maintained):** 486 Markdown documents · library 248 content files (148 writing + 100 FDA) · 11 skills (54 files) · 5 evaluators · 5 workflows · 7 templates · 5 examples · 50 lessons · 9 clinical modules · 6 labs · 20 projects (17 executed).
+**Counts (derived from the tree, not hand-maintained):** 493 Markdown documents · library 248 content files (148 writing + 100 FDA) · 11 skills (54 files, cross-linked in the integration registry) · 5 evaluators · 5 workflows · 7 templates · 5 examples · 50 lessons · 9 clinical modules · 6 labs · 26 projects (23 executed) · 7 frontier topics.
 
 ---
 
