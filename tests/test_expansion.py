@@ -84,6 +84,29 @@ for f in os.listdir(DIR):
 if with_practice != 100:
     errors.append(f"FDA practice blocks: {with_practice}/100 lessons carry one")
 
+# 4b. skill integration registry: every skill carries validated cross-links
+reg2 = json.load(open("research_academy/skills_registry.json"))
+days2 = {l["id"] for l in json.load(open("research_academy/curriculum/curriculum.json"))["lessons"]}
+projects2 = {p2["id"] for p2 in cat["first_20"]}
+labs2 = {l["id"] for l in json.load(open("research_academy/labs/labs.json"))["labs"]}
+n_linked = 0
+for j in reg2["journey"]:
+    x = j.get("integration")
+    if not x:
+        continue
+    n_linked += 1
+    for d in x["academy_days"]:
+        if d not in days2:
+            errors.append(f"skill {j['id']}: integration references missing day {d}")
+    for pr in x["projects"]:
+        if pr not in projects2:
+            errors.append(f"skill {j['id']}: integration references missing project {pr}")
+    for lb in x["labs"]:
+        if lb not in labs2:
+            errors.append(f"skill {j['id']}: integration references missing lab {lb}")
+if n_linked != 11:
+    errors.append(f"skill integration: {n_linked}/11 skills carry cross-links")
+
 # 5. site pages exist
 for page in ("fda.html", "clinical.html", "projects.html", "portfolio.html"):
     if not os.path.exists(f"website/pages/{page}"):
