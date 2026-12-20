@@ -1,0 +1,160 @@
+{
+  "project": "P-021 \u2014 Model calibration",
+  "declared_design": {
+    "world": "synthetic binary outcomes from Beta(2,2) true scores (labeled educational, N=4000, seeds fixed)",
+    "models": "an overconfident predictor (probabilities pushed toward extremes) vs a temperature-corrected one; both see the same outcomes",
+    "metrics": "ECE over 10 equal-width bins, reliability rows, threshold accuracy, Brier score"
+  },
+  "executed_results": {
+    "overconfident": {
+      "ece": 0.1558,
+      "threshold_accuracy": 0.695,
+      "brier": 0.222
+    },
+    "temperature_corrected": {
+      "ece": 0.0215,
+      "threshold_accuracy": 0.693,
+      "brier": 0.1982
+    }
+  },
+  "reliability_diagram_rows": {
+    "overconfident": [
+      {
+        "bin": "[0.0,0.1)",
+        "n": 759,
+        "mean_conf": 0.033,
+        "observed_acc": 0.166,
+        "gap": 0.133
+      },
+      {
+        "bin": "[0.1,0.2)",
+        "n": 514,
+        "mean_conf": 0.152,
+        "observed_acc": 0.325,
+        "gap": 0.173
+      },
+      {
+        "bin": "[0.2,0.3)",
+        "n": 569,
+        "mean_conf": 0.248,
+        "observed_acc": 0.395,
+        "gap": 0.147
+      },
+      {
+        "bin": "[0.3,0.4)",
+        "n": 177,
+        "mean_conf": 0.321,
+        "observed_acc": 0.503,
+        "gap": 0.182
+      },
+      {
+        "bin": "[0.6,0.7)",
+        "n": 157,
+        "mean_conf": 0.681,
+        "observed_acc": 0.484,
+        "gap": 0.197
+      },
+      {
+        "bin": "[0.7,0.8)",
+        "n": 577,
+        "mean_conf": 0.752,
+        "observed_acc": 0.586,
+        "gap": 0.166
+      },
+      {
+        "bin": "[0.8,0.9)",
+        "n": 517,
+        "mean_conf": 0.848,
+        "observed_acc": 0.669,
+        "gap": 0.179
+      },
+      {
+        "bin": "[0.9,1.0)",
+        "n": 730,
+        "mean_conf": 0.966,
+        "observed_acc": 0.832,
+        "gap": 0.135
+      }
+    ],
+    "temperature_corrected": [
+      {
+        "bin": "[0.0,0.1)",
+        "n": 107,
+        "mean_conf": 0.062,
+        "observed_acc": 0.093,
+        "gap": 0.032
+      },
+      {
+        "bin": "[0.1,0.2)",
+        "n": 300,
+        "mean_conf": 0.155,
+        "observed_acc": 0.153,
+        "gap": 0.001
+      },
+      {
+        "bin": "[0.2,0.3)",
+        "n": 440,
+        "mean_conf": 0.253,
+        "observed_acc": 0.295,
+        "gap": 0.043
+      },
+      {
+        "bin": "[0.3,0.4)",
+        "n": 532,
+        "mean_conf": 0.352,
+        "observed_acc": 0.352,
+        "gap": 0.0
+      },
+      {
+        "bin": "[0.4,0.5)",
+        "n": 598,
+        "mean_conf": 0.449,
+        "observed_acc": 0.468,
+        "gap": 0.019
+      },
+      {
+        "bin": "[0.5,0.6)",
+        "n": 584,
+        "mean_conf": 0.552,
+        "observed_acc": 0.57,
+        "gap": 0.018
+      },
+      {
+        "bin": "[0.6,0.7)",
+        "n": 560,
+        "mean_conf": 0.65,
+        "observed_acc": 0.675,
+        "gap": 0.025
+      },
+      {
+        "bin": "[0.7,0.8)",
+        "n": 466,
+        "mean_conf": 0.747,
+        "observed_acc": 0.777,
+        "gap": 0.029
+      },
+      {
+        "bin": "[0.8,0.9)",
+        "n": 308,
+        "mean_conf": 0.849,
+        "observed_acc": 0.89,
+        "gap": 0.041
+      },
+      {
+        "bin": "[0.9,1.0)",
+        "n": 105,
+        "mean_conf": 0.936,
+        "observed_acc": 0.943,
+        "gap": 0.007
+      }
+    ]
+  },
+  "interpretation": "The two models are nearly identical in threshold ACCURACY (0.695 vs 0.693) but worlds apart in calibration (ECE 0.1558 vs 0.0215): the overconfident model's probabilities cannot be trusted as probabilities \u2014 exactly why accuracy alone does not license downstream probability use (risk thresholds, expected-value decisions, ensembling).",
+  "limitations": [
+    "synthetic binomial world (educational)",
+    "equal-width bins (equal-mass is the robust extension)",
+    "no calibration curve fitting \u2014 the corrected model is constructed honest, not re-fit (temperature scaling fit is the extension)"
+  ],
+  "reproduction": "python3 scripts/run_p021.py; seeds 2121, 2156",
+  "recorded": "2026-12-20"
+}

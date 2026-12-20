@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Research Excellence System (ARES v3.5) — From Raw Idea to Published Paper</title>
+<title>AI Research Universe (ARES) — from a first research question to independent discovery</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
-<meta name="description" content="ARES is a complete AI-powered operating system for research papers: 11 skills, 5 evaluators, 5 workflows, 7 venue templates, a 12-step beginner roadmap, and a 100-lesson FDA & real-world-data library. Release v3.5, December 11, 2026 — the FDA & real-world-data release.">
+<meta name="description" content="AI Research Universe (ARES): an open-source learning and research environment — a 50-lesson interactive Research Academy, a 100-lesson FDA & real-world-data library, a clinical knowledge system with live experiments, six verified laboratories, and a project laboratory with executed results. From a beginner's first research question to independently designed research.">
 <style>
 /* ============================================================
    AI RESEARCH EXCELLENCE SYSTEM (ARES) — v3.4
@@ -20,7 +20,7 @@
   --paper-3:#e8e1d0;
   --ink:#211d16;
   --ink-2:#5b5446;
-  --ink-3:#8f8674;
+  --ink-3:#6e6656;  /* was #8f8674 (3.28:1 on paper — axe serious); now 5.17:1, AA with margin */
   --rule:#d8d0bd;
   --rule-2:#b9af97;
   --accent:#93331d;          /* oxblood */
@@ -29,7 +29,7 @@
   --link:#31588a;
   --ok:#4a6b38;
   --ok-wash:#e9ecdf;
-  --warn:#8a681c;
+  --warn:#7c5c14;  /* was #8a681c (4.22:1 on warn-wash — axe); now 5.06:1 */
   --warn-wash:#f0e8d3;
   --serif:Georgia,'Iowan Old Style','Times New Roman',Times,serif;
   --sans:'Avenir Next','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif;
@@ -393,7 +393,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
 
 <nav class="topbar">
   <span class="wordmark">AI Research <em>Excellence</em> System</span>
-  <span class="strap">ARES · v3.5 · December 2026 · ARIA Engine v3.3</span>
+  <span class="strap">AI Research Universe · v4.3 · December 2026</span>
   <span class="acts">
     <a href="#start">Start here</a><span class="sep">·</span>
     <a href="#skills">Skills</a><span class="sep">·</span>
@@ -411,18 +411,39 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
 <!-- ==================== MASTHEAD ==================== -->
 <section id="overview">
   <div class="mast">
-    <div class="kicker">ARES — AI Research Excellence System</div>
-    <h1>From raw idea<br>to published paper<span class="dot">.</span></h1>
-    <p class="dek">A complete operating system of prompts, skills, evaluators, and templates that turns an AI assistant into a disciplined research partner for the world's most demanding venues.</p>
+    <div class="kicker">ARES — AI Research Universe</div>
+    <h1>From a first research question<br>to independent discovery<span class="dot">.</span></h1>
+    <p class="dek">An open-source learning and research environment: learn how research actually works by doing it — a 50-lesson interactive Academy, a 100-lesson FDA &amp; real-world-data library, clinical-research and causal-inference modules with live experiments, six verified laboratories, and a project laboratory whose experiments are executed and recorded, not illustrated.</p>
     <div class="facts">
-      <span>Release <b>v3.4</b></span><span class="m">·</span>
-      <span>Verified <b>5 Nov 2026</b></span><span class="m">·</span>
-      <span>Engine <b>ARIA v3.3</b></span><span class="m">·</span>
+      <span>Lessons <b>50 + 100</b></span><span class="m">·</span>
+      <span>Laboratories <b>6</b></span><span class="m">·</span>
+      <span>Projects <b>20 · 17 executed</b></span><span class="m">·</span>
       <span>License <b>MIT</b></span><span class="m">·</span>
-      <span>Language <b>plain Markdown</b></span><span class="m">·</span>
-      <span>Install <b>1 paste</b></span>
+      <span>No build step, no tracking</span>
     </div>
-    <p class="status">ARES is a repository of forty-plus modular documents that take a general-purpose LLM and give it a research editor's discipline: adversarial peer review before submission, quantitative 0–100 scoring gates, venue-exact templates, and a strict evidence floor that refuses fabricated citations. This release re-verifies every dataset, trial identifier, and DOI against live registries — <b>nothing here is remembered, everything was checked</b>.</p>
+    <p class="status">Every experiment runs on synthetic data with declared assumptions; every recorded number was verified during construction; every claim is labeled for what it is. The original ARES layer — the 11-skill, 5-evaluator research-writing system below — remains fully preserved.</p>
+  </div>
+
+  <div class="chain" style="margin-top: 1.2rem;">
+    <span class="chain-label">Start here — three entry paths</span>
+    <a href="website/pages/day-01.html"><b>Path A · Complete beginner</b> → Day 1: What is scientific research?</a> &nbsp;
+    <a href="website/pages/fda.html"><b>Path B · Clinical &amp; FDA</b> → the FDA Academy</a> &nbsp;
+    <a href="website/pages/labs/lab-06.html"><b>Path C · AI engineer</b> → the executed data-leakage experiment</a>
+  </div>
+
+  <div class="tbl-scroll" style="margin-top: 1.2rem;">
+    <table class="tbl">
+      <thead><tr><th>Environment</th><th>What you do there</th><th>Entry</th></tr></thead>
+      <tbody>
+        <tr><td><b>Research Academy</b></td><td>The complete 50-day curriculum — every lesson interactive, with mastery assessments and a cumulative project that becomes your portfolio.</td><td><a href="website/pages/academy.html">Academy</a></td></tr>
+        <tr><td><b>FDA Academy</b></td><td>All 100 lessons of the FDA &amp; real-world-data library, with practice blocks and the regulatory-hierarchy warnings.</td><td><a href="website/pages/fda.html">FDA</a></td></tr>
+        <tr><td><b>Clinical Knowledge System</b></td><td>Nine modules across epidemiology, real-world evidence, biostatistics and causal inference — each with a live seeded experiment.</td><td><a href="website/pages/clinical.html">Clinical</a></td></tr>
+        <tr><td><b>Research Laboratory</b></td><td>Six executed experiments with independent reference implementations reproducing every number.</td><td><a href="website/pages/labs/lab-index.html">Laboratory</a></td></tr>
+        <tr><td><b>Project Laboratory</b></td><td>The 100-project catalog: the first 20 built — 17 executed and verified with recorded results, 3 honest learner-executed protocols.</td><td><a href="website/pages/projects.html">Projects</a></td></tr>
+        <tr><td><b>Research Portfolio</b></td><td>Your cumulative work assembled from device-local deliverables, with export.</td><td><a href="website/pages/portfolio.html">Portfolio</a></td></tr>
+        <tr><td><b>Skills Registry</b></td><td>The eleven ARES skills mapped as a journey — role, timing, outputs, gates.</td><td><a href="website/pages/skills.html">Skills</a></td></tr>
+      </tbody>
+    </table>
   </div>
 
   <div class="chain">
@@ -718,7 +739,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
   </div>
   <div class="judgebox" style="margin-bottom: 18px;">
     <div class="jb-k">New · AI Research Universe — the interactive Academy</div>
-    <p><b><a href="website/pages/academy.html">Start Learning →</a></b> Four environments, one universe. The <a href="website/pages/academy.html">Academy</a>: the complete 50-day curriculum — <b>all eight groups, all 50 lessons implemented interactively</b> with mastery assessments, cumulative-project deliverables, and device-local progress, closing with the capstone and the <a href="website/pages/portfolio.html">Research Portfolio</a>. The <a href="website/pages/fda.html">FDA Academy</a> puts the 100-lesson regulatory library on the site with its hierarchy warnings; the <a href="website/pages/clinical.html">Clinical Knowledge System</a> adds the methodological layer (epidemiology, RWE, biostatistics, causal inference) with live experiments; the <a href="website/pages/projects.html">Project Laboratory</a> holds the first 20 of 100 projects with executed results. The <a href="website/pages/skills.html">Skills Registry</a>: the eleven ARES skills mapped as a journey with their gates. The <a href="website/pages/labs/lab-index.html">Research Laboratory</a>: four seeded, reproducible experiments (sampling noise, optional stopping's 4.6× false-positive inflation, the power curve, confounding's ghost effect) — every number computed live and independently verified. The <a href="website/pages/frontier.html">Frontier</a>: the whole universe as one validated knowledge graph. The seven later curriculum groups are bridged by honest reference-only <a href="research_academy/guides/README.md">group guides</a> into the library below. Same editorial identity as this page; no framework, no build step, no tracking.</p>
+    <p><b><a href="website/pages/academy.html">Start Learning →</a></b> Four environments, one universe. The <a href="website/pages/academy.html">Academy</a>: the complete 50-day curriculum — <b>all eight groups, all 50 lessons implemented interactively</b> with mastery assessments, cumulative-project deliverables, and device-local progress, closing with the capstone and the <a href="website/pages/portfolio.html">Research Portfolio</a>. The <a href="website/pages/fda.html">FDA Academy</a> puts the 100-lesson regulatory library on the site with its hierarchy warnings; the <a href="website/pages/clinical.html">Clinical Knowledge System</a> adds the methodological layer (epidemiology, RWE, biostatistics, causal inference) with live experiments; the <a href="website/pages/projects.html">Project Laboratory</a> holds the first 20 of 100 projects with executed results. The <a href="website/pages/skills.html">Skills Registry</a>: the eleven ARES skills mapped as a journey with their gates. The <a href="website/pages/labs/lab-index.html">Research Laboratory</a>: six seeded, reproducible experiments (sampling noise, optional stopping's 4.6× false-positive inflation, the power curve, confounding's ghost effect, the dual-dial evaluation machine, and the executed data-leakage experiment) — every number computed live and independently verified. The <a href="website/pages/frontier.html">Frontier</a>: the whole universe as one validated knowledge graph. The seven later curriculum groups are bridged by honest reference-only <a href="research_academy/guides/README.md">group guides</a> into the library below. Same editorial identity as this page; no framework, no build step, no tracking.</p>
   </div>
   <p class="note">The library runs on two documents (plus, from v3.3, a qualitative route: the Amsterdam course, Gibbs interview lectures, two interview-method books, and the 2026 QDA tool matrix). <a href="https://github.com/AdilShamim8/ARES/blob/main/research_paper_writing/THE_WRITING_ROADMAP.md" target="_blank" rel="noopener"><b>THE WRITING ROADMAP</b></a> is the <b>manual</b> — how to actually write each part of the paper, with every rule traced to the course, video, or book it comes from. The <a href="https://github.com/AdilShamim8/ARES/blob/main/research_paper_writing/00_GETTING_STARTED/00_START_HERE.md" target="_blank" rel="noopener"><b>12-step program</b></a> (below) is the <b>schedule</b> — eight weeks part-time, one exit test per step.</p>
   <div class="tbl-scroll">

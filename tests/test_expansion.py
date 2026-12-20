@@ -12,8 +12,8 @@ errors = []
 # 1. Project catalog
 cat = json.load(open("research_academy/projects/catalog.json"))
 projects = cat["first_20"]
-if len(projects) != 20:
-    errors.append(f"catalog first_20 has {len(projects)} projects")
+if len(projects) != 26:
+    errors.append(f"catalog has {len(projects)} projects (expected 26: batch 1 + the ML-evaluation batch)")
 if cat["target_total"] != 100:
     errors.append(f"target_total {cat['target_total']} != 100")
 for p in projects:
@@ -84,8 +84,40 @@ for f in os.listdir(DIR):
 if with_practice != 100:
     errors.append(f"FDA practice blocks: {with_practice}/100 lessons carry one")
 
+# 4b. skill integration registry: every skill carries validated cross-links
+reg2 = json.load(open("research_academy/skills_registry.json"))
+days2 = {l["id"] for l in json.load(open("research_academy/curriculum/curriculum.json"))["lessons"]}
+projects2 = {p2["id"] for p2 in cat["first_20"]}
+labs2 = {l["id"] for l in json.load(open("research_academy/labs/labs.json"))["labs"]}
+n_linked = 0
+for j in reg2["journey"]:
+    x = j.get("integration")
+    if not x:
+        continue
+    n_linked += 1
+    for d in x["academy_days"]:
+        if d not in days2:
+            errors.append(f"skill {j['id']}: integration references missing day {d}")
+    for pr in x["projects"]:
+        if pr not in projects2:
+            errors.append(f"skill {j['id']}: integration references missing project {pr}")
+    for lb in x["labs"]:
+        if lb not in labs2:
+            errors.append(f"skill {j['id']}: integration references missing lab {lb}")
+if n_linked != 11:
+    errors.append(f"skill integration: {n_linked}/11 skills carry cross-links")
+
+# 4c. frontier topic layer: honest labels + valid references
+topics = json.load(open("research_academy/frontier/topics.json"))["topics"]
+if len(topics) != 7:
+    errors.append(f"frontier topic layer: {len(topics)} != 7 topics")
+for tp in topics:
+    for oq in tp["open_questions"]:
+        if "no established answer" not in oq["status"]:
+            errors.append(f"{tp['id']}: open question without honest status label")
+
 # 5. site pages exist
-for page in ("fda.html", "clinical.html", "projects.html", "portfolio.html"):
+for page in ("fda.html", "clinical.html", "projects.html", "portfolio.html", "frontier-topics.html"):
     if not os.path.exists(f"website/pages/{page}"):
         errors.append(f"missing site page {page}")
 
@@ -94,6 +126,6 @@ if errors:
     for e in errors:
         print(" -", e)
     sys.exit(1)
-print(f"expansion consistency PASS: 20 projects (17 executed with records), 9 clinical modules with pages, "
+print(f"expansion consistency PASS: 26 projects (23 executed with records), 9 clinical modules with pages, "
       f"11 books + 12 regulatory + 17 datasets + 24 concepts + 11 matrix rows, 100/100 FDA practice blocks, "
       f"site pages present")

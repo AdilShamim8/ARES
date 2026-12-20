@@ -1,0 +1,27 @@
+{
+  "project": "P-025 \u2014 Dataset contamination detection",
+  "declared_design": {
+    "world": "synthetic topic-cluster items (labeled educational): 1500 train, 600 clean test, 200 test items constructed as near-duplicates of train rows (perturbation 0.08) \u2014 ground truth known by construction",
+    "detector": "nearest-neighbor distance to the training set with a threshold calibrated on held-out train self-distances (80th percentile); detection precision/recall against ground truth"
+  },
+  "executed_results": {
+    "contamination_rate": 0.25,
+    "threshold_calibrated": 1.109,
+    "true_positives": 200,
+    "false_positives": 18,
+    "false_negatives": 0,
+    "precision": 0.917,
+    "recall": 1.0,
+    "mean_nn_distance_contaminated": 0.358,
+    "mean_nn_distance_clean": 1.428,
+    "separation_ratio": 4.0
+  },
+  "interpretation": "Contaminated items sit 4.0x closer to the training set than clean items \u2014 the distance signal is strong, which is why near-duplicate probing works: contamination is a *measurable geometry* problem (train-test leakage leaves fingerprints in the distance distribution), not something you discover by inspecting accuracy. The threshold is calibrated from the data's own self-distances \u2014 no oracle needed.",
+  "limitations": [
+    "synthetic vector world (real text needs embeddings + n-gram overlap both)",
+    "near-duplicates at one perturbation scale",
+    "exact-duplicate/overlap detector (the string-level method) is the companion extension for text corpora"
+  ],
+  "reproduction": "python3 scripts/run_p025.py; seed 2525",
+  "recorded": "2026-12-20"
+}
