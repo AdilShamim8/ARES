@@ -67,12 +67,13 @@ for i, l in enumerate(lessons):
         edges.append(f'<path d="M {sx} {sy} C {sx} {sy + 46}, {ex} {ey - 46}, {ex} {ey}" class="pg-edge"/>')
 
 H = (len(lessons) // COLS + 2) * (H_CELL + 18) + 40
-svg = f'''<svg viewBox="0 0 {COLS * (W + 26) + 60} {H}" role="img" aria-labelledby="pg-title pg-desc" class="prereq-graph">
+svg = f'''<svg viewBox="0 0 {COLS * (W + 26) + 60} {H}" aria-labelledby="pg-title pg-desc" class="prereq-graph">
   <title id="pg-title">The 50-day prerequisite graph</title>
   <desc id="pg-desc">Each node is a day; curves show its stated prerequisites. The curriculum is acyclic (validated); reading order runs left-to-right, top-to-bottom.</desc>
   <style>
     .pg-node rect {{ fill: var(--card, #f0ead8); stroke: var(--line, #c9c0a5); stroke-width: 1; }}
-    .pg-node:hover rect {{ stroke: var(--ink, #2a2620); }}
+    .pg-node:focus rect, .pg-node:hover rect {{ stroke: var(--ink, #2a2620); stroke-width: 2; }}
+    .pg-node:focus {{ outline: none; }}
     .pg-day {{ font: 600 10px var(--sans); fill: var(--ink-2, #55503f); }}
     .pg-title {{ font: 11px var(--sans); fill: var(--ink, #2a2620); }}
     .pg-edge {{ fill: none; stroke: var(--line-strong, #a89f82); stroke-width: 1; opacity: .55; }}
