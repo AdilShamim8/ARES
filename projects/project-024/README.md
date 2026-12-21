@@ -12,17 +12,17 @@ Family-wise error (all-null families; 1,500–2,000 replications per cell):
 
 | m | FWER (none) | FWER (Bonferroni) | FWER (Holm) |
 |---|---|---|---|
-| 1 | 0.051 | 0.046 | 0.052 |
-| 5 | **0.217** | 0.052 | 0.058 |
-| 10 | **0.391** | 0.065 | 0.043 |
-| 20 | **0.627** | 0.047 | 0.045 |
-| 50 | **0.931** | 0.051 | 0.047 |
+| 1 | 0.051 | 0.053 | 0.053 |
+| 5 | **0.220** | 0.058 | 0.050 |
+| 10 | **0.387** | 0.048 | 0.042 |
+| 20 | **0.639** | 0.046 | 0.049 |
+| 50 | **0.927** | 0.049 | 0.055 |
 
-Power on the one true effect at m=20 (d=0.5, 19 nulls): none **0.684** · Bonferroni **0.303** · Holm **0.346**.
+Power on the one true effect at m=20 (d=0.5, 19 nulls): none **0.703** · Bonferroni **0.309** · Holm **0.351**.
 
 ## Interpretation
 
-Uncorrected FWER climbs on 1−(1−α)^m: at m=50 it is 0.931 — a "significant finding" is close to guaranteed noise. Both corrections hold the line at α. The power column is the honest price: at m=20, corrections drop the true-effect detection from 0.684 to ~0.30–0.35. Holm matches Bonferroni's FWER while dominating it in power (0.346 vs 0.303 — uniformly less conservative by construction), which is why Holm is the default. The pre-specified primary endpoint (P-002's lesson, and the FDA architecture behind it) is the design-level answer to this whole table.
+Uncorrected FWER climbs on 1−(1−α)^m: at m=50 it is 0.931 — a "significant finding" is close to guaranteed noise. Both corrections hold the line at α. The power column is the honest price: at m=20, corrections drop the true-effect detection from 0.703 to ~0.31–0.35. Holm matches Bonferroni's FWER while dominating it in power (0.351 vs 0.309 — uniformly less conservative by construction), which is why Holm is the default. The pre-specified primary endpoint (P-002's lesson, and the FDA architecture behind it) is the design-level answer to this whole table.
 
 ## Limitations
 
