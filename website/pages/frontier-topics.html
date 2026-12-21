@@ -118,6 +118,114 @@
     <p class="meta-row"><span><b>Build it here:</b> Lab 05, P-019</span><span><b>Read:</b> Academy Days 41-46; ethics days 6/47</span></p>
     <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research discussion; the repository measures what it can honestly measure</p>
   </section>
+  <section aria-labelledby="T-reasoning">
+    <h2 id="T-reasoning">Intelligence and reasoning</h2>
+    <p><b>Definition.</b> The study of how systems derive new conclusions from premises and evidence — deduction, induction, abduction — and how those capacities scale, compose, and fail in machines. Reasoning is distinct from pattern completion: it is the transfer of inference structure across domains with error control.</p>
+    <p><b>Why it matters.</b> Reasoning is the capacity most often claimed and least often measured; the evaluation discipline (P-027's reasoning evaluation) separates demonstrated inference from confident pattern-matching.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> the evaluation discipline (T-evaluation), P-027 (the executed reasoning evaluation)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>test-time search and verification</li><li>process supervision vs outcome supervision</li><li>reasoning-benchmark contamination and saturation</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>Do chain-of-thought traces reflect the computation actually performed, or are they post-hoc rationalizations?</b> <span class="oq-status">— no established answer — an active research question with mixed evidence</span></li><li><b>What is the right unit of reasoning measurement — final answers, intermediate steps, or error-recovery behavior?</b> <span class="oq-status">— no established answer — P-027 implements final-answer + step-consistency for a toy task as one defensible slice</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> P-027 (the executed reasoning evaluation), P-024 (the multiplicity trap)</span><span><b>Read:</b> Academy Day 44; the frontier topics page</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research literature; original ARES experiments carry what is practiced here</p>
+  </section>
+  <section aria-labelledby="T-pretraining">
+    <h2 id="T-pretraining">Language model pretraining</h2>
+    <p><b>Definition.</b> Pretraining estimates a model's parameters by self-supervised next-token prediction over a large corpus; the scaling literature (data, parameters, compute) describes how loss falls and capabilities emerge as the budget grows.</p>
+    <p><b>Why it matters.</b> Pretraining is where the bulk of compute in modern LLMs goes and where scaling behavior — smooth aggregate loss, uneven capability emergence — is most studied; the honest toy version (P-028's low-resource LM) shows the mechanics at a scale a learner can hold in memory.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> T-attention (the architecture), P-018 (the from-matrices build)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>data curation and quality filtering</li><li>compute-optimal scaling laws</li><li>tokenization and its measurement effects</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>Which capabilities emerge smoothly with scale and which appear discontinuously — and is 'emergence' partly a measurement artifact?</b> <span class="oq-status">— no established answer — the emergence-as-metric-artifact literature argues both ways</span></li><li><b>How much does data quality and deduplication matter relative to raw scale?</b> <span class="oq-status">— no established answer — empirical results point strongly toward quality mattering more than raw tokens, but the trade-off curve is not settled</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> P-028 (the low-resource language modeling experiment), P-018</span><span><b>Read:</b> Academy Day 44; the frontier topics page</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research literature; B09 at metadata level; original experiments carry the substance</p>
+  </section>
+  <section aria-labelledby="T-posttraining">
+    <h2 id="T-posttraining">Post-training</h2>
+    <p><b>Definition.</b> The pipeline after pretraining: supervised fine-tuning on curated demonstrations, preference tuning (reward modeling and reinforcement learning from feedback), and instruction tuning — the stage where a base model becomes an assistant.</p>
+    <p><b>Why it matters.</b> Post-training is where safety-relevant behavior (refusal calibration, instruction following) is shaped; Lab 05 measures the refusal/compliance trade-off directly, and the reward-hacking question is the field's central failure-mode concern.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> T-pretraining, T-alignment-safety</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>process reward models vs outcome rewards</li><li>constitutional/self-critique methods</li><li>reward hacking and over-optimization</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>How far can preference optimization be pushed before it optimizes the reward model instead of the intent — and where is the knee of that curve?</b> <span class="oq-status">— no established answer — over-optimization is documented empirically; its prediction is not</span></li><li><b>What is the right objective for systems that must remain corrigible while becoming more capable?</b> <span class="oq-status">— no established answer — a core alignment question</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> Lab 05 (the refusal/compliance dual dials)</span><span><b>Read:</b> Academy Day 44; FDA lessons 76-78 (the AI guidance set)</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research literature; Lab 05 carries what is measured here</p>
+  </section>
+  <section aria-labelledby="T-rl">
+    <h2 id="T-rl">Reinforcement learning</h2>
+    <p><b>Definition.</b> Learning what to do from reward signal alone: an agent acting in an environment, policies evaluated by return, exploration against the exploitation of current knowledge, and the credit-assignment problem across time steps.</p>
+    <p><b>Why it matters.</b> RL is both a learning paradigm (agents that act) and the frame for the reward-specification problems that post-training inherits; the exploration/exploitation trade-off and its bandit simplification are measurable in toy worlds.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> probability basics (Academy Days 19-21), P-029 (the executed bandit/exploration experiment)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>offline RL from logged data</li><li>RL from human feedback at scale</li><li>exploration in partially observed worlds</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>When does RL fine-tuning of pretrained models learn genuinely new capabilities versus eliciting existing ones?</b> <span class="oq-status">— no established answer — an active empirical question</span></li><li><b>What reward specifications avoid degenerate optima without hand-engineering every case?</b> <span class="oq-status">— no established answer — the reward-hacking problem</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> P-029 (the executed exploration/epsilon bandit experiment)</span><span><b>Read:</b> Academy Days 19-21 (probability and decisions)</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research literature; original experiments carry what is practiced here</p>
+  </section>
+  <section aria-labelledby="T-inference-compute">
+    <h2 id="T-inference-compute">Inference-time computation</h2>
+    <p><b>Definition.</b> Spending more compute at inference (sampling multiple chains, verification steps, self-consistency voting, longer reasoning traces) to trade latency and cost for accuracy on hard inputs.</p>
+    <p><b>Why it matters.</b> The most practical capability lever of the current era: a fixed model can be made substantially more reliable on demand; the catch is knowing WHEN extra compute helps — which is a measurable property (P-027's self-consistency cell).</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> T-reasoning, P-027 (the self-consistency voting experiment)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>adaptive compute allocation (when to think longer)</li><li>verification and critique loops</li><li>inference-cost budgeting</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>How should a system decide how much inference-time compute to spend per input?</b> <span class="oq-status">— no established answer — adaptive allocation is an open research line</span></li><li><b>Which inference-time techniques compound and which saturate?</b> <span class="oq-status">— no established answer — task-dependent empirics</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> P-027 (self-consistency voting measured)</span><span><b>Read:</b> the frontier topics page</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research literature; P-027 carries the measured slice</p>
+  </section>
+  <section aria-labelledby="T-multimodal">
+    <h2 id="T-multimodal">Multimodal learning</h2>
+    <p><b>Definition.</b> Learning joint representations across sensory streams (text, images, audio) so that concepts ground in more than one modality; the training and evaluation questions center on alignment, fusion, and cross-modal transfer.</p>
+    <p><b>Why it matters.</b> Grounding and cross-modal transfer change a model's error profile; the evaluation discipline (paired comparisons, calibration per modality) is the same one the project laboratory already teaches.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> T-attention, T-representation (the embedding space concept, as taught in P-018's token space)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>unified token interfaces across modalities</li><li>modality-gap measurement</li><li>training-data attribution across streams</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>Do joint embeddings actually align semantics across modalities, or do modality-specific clusters persist at scale?</b> <span class="oq-status">— no established answer — the modality-gap literature documents persistent separation; its interpretation is debated</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> the paired-comparison machinery (P-026) applied to per-modality evaluation</span><span><b>Read:</b> Academy Day 44</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research literature; nothing multimodal-specific is executed in this repository yet (honest scope note)</p>
+  </section>
+  <section aria-labelledby="T-world-models">
+    <h2 id="T-world-models">World models</h2>
+    <p><b>Definition.</b> Learning a predictive model of environment dynamics so behavior can be planned against imagined rollouts; the modern questions center on what latent-state prediction suffices for control.</p>
+    <p><b>Why it matters.</b> World models are the bridge from perception to planning; their evaluation (does the model's world support correct counterfactual planning) is the causal-evaluation discipline the clinical modules already teach.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> T-rl, the causal-evaluation discipline (CM-07..CM-09)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>learned simulators for planning</li><li>model-based vs model-free trade-offs at scale</li><li>objectness and persistence in latents</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>What evaluation certifies that a world model's counterfactual predictions are trustworthy for planning?</b> <span class="oq-status">— no established answer — the model-vs-world validity question</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> the causal-evaluation machinery (P-012..P-015) is the transferable discipline</span><span><b>Read:</b> CM-07..CM-09 (the causal modules)</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research literature; nothing world-model-specific is executed in this repository yet (honest scope note)</p>
+  </section>
+  <section aria-labelledby="T-training-systems">
+    <h2 id="T-training-systems">Distributed training and efficient AI</h2>
+    <p><b>Definition.</b> The systems layer: data/tensor/pipeline parallelism, communication-overlap, mixed precision, and the efficiency frontier — the arithmetic of what a fixed compute budget can buy under each scheme.</p>
+    <p><b>Why it matters.</b> The engineering floor under every capability claim: at fixed budget, systems efficiency IS capability; and the efficiency discipline (measure, then claim) is the laboratory's core habit.</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> T-pretraining, the measurement discipline (P-026's paired comparisons)</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>communication-reduction schemes</li><li>off-loading and small-batch optimization</li><li>energy and cost accounting as first-class metrics</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>Where does scaling parallelism stop buying loss-per-FLOP — and how predictable is that knee across workloads?</b> <span class="oq-status">— no established answer — systems-dependent empirics</span></li><li><b>How should energy/carbon cost enter model evaluation honestly?</b> <span class="oq-status">— no established answer — measurement proposals exist; standardization does not</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> P-018 (the architecture whose parallelism one could partition)</span><span><b>Read:</b> Academy Day 44</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research literature; the honest scope note: no distributed execution is performed in this repository (single-CPU experiments only)</p>
+  </section>
+  <section aria-labelledby="T-automated-research">
+    <h2 id="T-automated-research">Automated scientific experimentation</h2>
+    <p><b>Definition.</b> Systems that close the research loop — hypothesis generation, experiment design, execution, analysis, revision — with machines doing parts of the cycle; the honest version treats them as tools whose output must still pass the full evaluation discipline.</p>
+    <p><b>Why it matters.</b> The mission of this repository IS the human-in-the-loop version of that loop; the automated versions inherit every failure mode the project laboratory teaches (contamination, shortcuts, multiplicity, leakage).</p>
+    <p class="meta-row"><span><b>Prerequisites:</b> T-evaluation, the full project-laboratory discipline</span></p>
+    <div class="cols">
+      <div><h3>Current directions</h3><ul><li>AI-assisted experiment design</li><li>literature-analysis agents and their audits</li><li>closing loops under uncertainty</li></ul></div>
+      <div><h3>Open questions — status stated honestly</h3><ul class="oq"><li><b>Can automated discovery be evaluated without an independent replication tier — and who audits the auditor?</b> <span class="oq-status">— no established answer — the central methodological question of the field</span></li><li><b>Which parts of the scientific method are automatable without degrading the error-control that makes science work?</b> <span class="oq-status">— no established answer</span></li></ul></div>
+    </div>
+    <p class="meta-row"><span><b>Build it here:</b> the eleven-skill system as the human-auditable decomposition of the research loop</span><span><b>Read:</b> the Skills Registry; this audit trail itself</span></p>
+    <p style="font-size:.85rem;color:var(--ink-soft, #55503f);">public research literature; this repository's own audit discipline is the working example</p>
+  </section>
 </main>
 <footer class="site-foot wrap"><p>Frontier topics · AI Research Universe · open questions stay open, honestly</p></footer>
 </body>

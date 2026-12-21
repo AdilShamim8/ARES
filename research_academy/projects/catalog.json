@@ -435,12 +435,131 @@
         "P-021"
       ],
       "one_liner": "the paired test on the same items: a 0.1pp 'win' demolished at p=0.8776 beside a real 10.4pp gain at p<1e-6"
+    },
+    {
+      "id": "P-027",
+      "num": 27,
+      "title": "Reasoning evaluation",
+      "cat": "ai-research-engineering",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What does inference-time computation buy on a reasoning task — and what does an accuracy score hide?",
+      "relies": [
+        "P-026",
+        "P-024"
+      ],
+      "one_liner": "self-consistency voting lifted a sloppy solver 0.792 to 1.000 (+20.8pp) with zero solver change; chain agreement and correctness are DIFFERENT axes"
+    },
+    {
+      "id": "P-028",
+      "num": 28,
+      "title": "Low-resource language modeling",
+      "cat": "ai-research-engineering",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What is the right model-order default when the corpus is small?",
+      "relies": [
+        "P-018",
+        "P-025"
+      ],
+      "one_liner": "the 400-word corpus double-cross: order-2 beats order-3 — in the small-data regime model choice is a bias-variance trade, not a scale ladder"
+    },
+    {
+      "id": "P-029",
+      "num": 29,
+      "title": "Exploration vs exploitation (bandit)",
+      "cat": "ai-research-engineering",
+      "status": "executed-and-verified",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "What is the price of not exploring — and of never stopping?",
+      "relies": [
+        "Academy D19-21"
+      ],
+      "one_liner": "greedy pays 18.1% regret; epsilon-decay identified the best arm only 43.7% of the time yet still earned 949 of 954 — identification and exploitation are different objectives"
+    },
+    {
+      "id": "P-030",
+      "num": 30,
+      "title": "Bootstrap confidence intervals",
+      "cat": "statistics-probability",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "When does the bootstrap's interval actually cover?",
+      "relies": [
+        "P-005",
+        "P-006"
+      ],
+      "one_liner": "coverage is a property of the world hitting the method: normal cells at 0.95, skewed-mean n=30 at 0.920; impossible coverage (0.002) is a broken-harness diagnostic"
+    },
+    {
+      "id": "P-031",
+      "num": 31,
+      "title": "Ablation studies",
+      "cat": "ai-research-engineering",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What does an ablation table actually measure?",
+      "relies": [
+        "P-023",
+        "P-026"
+      ],
+      "one_liner": "leave-one-out delta 0.247 vs solo gain 0.329 vs share-of-full 0.316 with interaction -0.094 — attribution is a choice, not a decomposition of truth"
+    },
+    {
+      "id": "P-032",
+      "num": 32,
+      "title": "Retrieval evaluation",
+      "cat": "ai-research-engineering",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What does each retrieval metric see — and what does a single-number benchmark hide?",
+      "relies": [
+        "P-003",
+        "P-025"
+      ],
+      "one_liner": "precision@5 0.213 while recall AND MRR are 1.000; the synonym trap drops recall 1.0 to 0.714 — evaluation must be adversarial by design"
+    },
+    {
+      "id": "P-033",
+      "num": 33,
+      "title": "Evaluator agreement",
+      "cat": "statistics-probability",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "When two adjudicators agree, what is being measured?",
+      "relies": [
+        "Lab 05",
+        "P-019"
+      ],
+      "one_liner": "58% raw agreement with kappa 0.052; error-echo pair at 0.863/0.722 — correlated errors manufacture agreement without correctness, and kappa cannot see it"
+    },
+    {
+      "id": "P-034",
+      "num": 34,
+      "title": "Citation verification",
+      "cat": "research-infrastructure",
+      "status": "executed-and-verified",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "What does an automated citation verifier catch, and what does auditing a fraction cost?",
+      "relies": [
+        "09_SOURCE_VERIFICATION",
+        "P-033"
+      ],
+      "one_liner": "25% audit coverage lets 71.4% of corrupt claims escape; even 100% leaves a 1.6% abstention residue — verification is an economic question, not a checkbox"
     }
   ],
   "counts": {
-    "executed-and-verified": 23,
+    "executed-and-verified": 31,
     "template-complete": 3
   },
   "honesty": "status is per-project; 'executed-and-verified' means results recorded this session; 'template-complete' means the protocol exists and the learner executes it",
-  "batch_note": "batch 1 (P-001..020, 2026-12-17) + batch 2 (P-021..026, 2026-12-20 — the ML-evaluation batch: calibration, shift, shortcuts, multiplicity, contamination, baselines)"
+  "batch_note": "batch 1 (P-001..020, 2026-12-17) + batch 2 (P-021..026, 2026-12-20: the ML-evaluation core) + batch 3 (P-027..034, 2026-12-21: reasoning/inference-compute, low-resource LM, bandits, bootstrap coverage, ablation attribution, retrieval, agreement, citation economics)"
 }
