@@ -54,14 +54,23 @@ def check_local(pairs):
             bad.append(f"LOCAL  FAIL {rel} -> {target} (missing file: {path})")
     return bad
 
-def probe(url):
+def probe(url, _retry=True):
     req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
     try:
         r = urllib.request.urlopen(req, timeout=30)
         return (r.status, None)
     except urllib.error.HTTPError as e:
+        # 429 (rate limit) is transient: retry once before believing it
+        if e.code == 429 and _retry:
+            import time; time.sleep(2)
+            return probe(url, _retry=False)
         return (e.code, e.reason)
     except Exception as e:
+        # timeouts / connection resets are transient network failures, not
+        # dead URLs: one retry before declaring failure (404s never reach here)
+        if _retry:
+            import time; time.sleep(1)
+            return probe(url, _retry=False)
         return (None, str(e)[:120])
 
 # Domains whose edge serves status codes that VARY BY REQUESTER NETWORK as an
