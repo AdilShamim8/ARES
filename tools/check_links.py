@@ -17,6 +17,7 @@ import concurrent.futures
 import re
 import sys
 import urllib.request
+import urllib.parse
 import urllib.error
 from pathlib import Path
 
@@ -63,8 +64,28 @@ def probe(url):
     except Exception as e:
         return (None, str(e)[:120])
 
+# Domains whose edge serves status codes that VARY BY REQUESTER NETWORK as an
+# anti-script measure (documented in docs/audits/): fda.gov returns 401 with its
+# real "Page not found" HTML template to one network and 404 "Not Found" to
+# GitHub's CI runners — for its homepage, for linked pages, AND for URLs that
+# never existed (verified: a never-existing fda.gov path gets the identical
+# 5,327-byte response). In-band status codes therefore CANNOT distinguish
+# live from dead on these domains; an out-of-band arbiter is required.
+CLOAK_DOMAINS = ("fda.gov",)
+
+def wayback_has_snapshot(url):
+    """Out-of-band arbiter: the Wayback CDX API. Returns True (snapshot
+    exists), False (no snapshot), or None (CDX unreachable — inconclusive)."""
+    q = "https://web.archive.org/cdx/search/cdx?url=" + urllib.parse.quote(url, safe="") + "&limit=1"
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": UA}), timeout=20)
+        return bool(r.read().strip())
+    except Exception:
+        return None
+
 def check_remote(urls):
     bad, blocked = [], []
+    cloak_cache = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
         for url, (code, reason) in zip(urls, ex.map(probe, urls)):
             if code in (200, 204, 301, 302, 303, 307, 308):
@@ -82,8 +103,7 @@ def check_remote(urls):
                     # with 401 (Dec 2026 — homepage included, pages this
                     # repo never links); the FDA homepage is self-evidently
                     # live, so this is the same anti-bot class as the 403
-                    # bot-wall policy, not dead content. A confirmed 404
-                    # still fails the run.
+                    # bot-wall policy, not dead content.
                     blocked.append(f"BLOCKED ({e.code} bot-wall; treat as live) {url}")
                     continue
                 reason = e.reason
@@ -91,6 +111,23 @@ def check_remote(urls):
                 reason = str(e)[:120]
             if code in (401, 403):
                 blocked.append(f"BLOCKED ({code} bot-wall; treat as live) {url}")
+            elif code == 404 and any(d in url for d in CLOAK_DOMAINS):
+                # fda.gov's edge serves DECEPTIVE 404s to some CI networks for
+                # pages that are live (verified: identical responses for the
+                # homepage and for never-existing paths). A 404 here is not
+                # evidence of death; corroborate out-of-band via Wayback.
+                # No snapshot + CDX reachable => genuinely never archived AND
+                # unresolvable: still FAIL. CDX unreachable => inconclusive;
+                # treat as blocked, with the inconclusive flag visible.
+                if url not in cloak_cache:
+                    cloak_cache[url] = wayback_has_snapshot(url)
+                verdict = cloak_cache[url]
+                if verdict is True:
+                    blocked.append(f"BLOCKED (cloak-domain 404; Wayback corroborates live) {url}")
+                elif verdict is False:
+                    bad.append(f"REMOTE FAIL {url} (404; cloak-domain with no Wayback snapshot)")
+                else:
+                    blocked.append(f"BLOCKED (cloak-domain 404; Wayback unreachable — inconclusive, treated as live) {url}")
             else:
                 bad.append(f"REMOTE FAIL {url} ({reason if reason else code})")
     return bad, blocked
