@@ -12,8 +12,8 @@ errors = []
 # 1. Project catalog
 cat = json.load(open("research_academy/projects/catalog.json"))
 projects = cat["first_20"]
-if len(projects) != 26:
-    errors.append(f"catalog has {len(projects)} projects (expected 26: batch 1 + the ML-evaluation batch)")
+if len(projects) != 34:
+    errors.append(f"catalog has {len(projects)} projects (expected 34: batches 1-3)")
 if cat["target_total"] != 100:
     errors.append(f"target_total {cat['target_total']} != 100")
 for p in projects:
@@ -109,8 +109,8 @@ if n_linked != 11:
 
 # 4c. frontier topic layer: honest labels + valid references
 topics = json.load(open("research_academy/frontier/topics.json"))["topics"]
-if len(topics) != 7:
-    errors.append(f"frontier topic layer: {len(topics)} != 7 topics")
+if len(topics) != 16:
+    errors.append(f"frontier topic layer: {len(topics)} != 16 topics")
 for tp in topics:
     for oq in tp["open_questions"]:
         if "no established answer" not in oq["status"]:
@@ -126,6 +126,6 @@ if errors:
     for e in errors:
         print(" -", e)
     sys.exit(1)
-print(f"expansion consistency PASS: 26 projects (23 executed with records), 9 clinical modules with pages, "
+print(f"expansion consistency PASS: 34 projects (31 executed with records), 9 clinical modules with pages, "
       f"11 books + 12 regulatory + 17 datasets + 24 concepts + 11 matrix rows, 100/100 FDA practice blocks, "
       f"site pages present")

@@ -82,10 +82,41 @@ with sync_playwright() as pw:
     # 5b. the expansion pages
     page.goto(f"file://{BASE}/website/pages/fda.html")
     check(page, "fda academy page", lambda p: p.wait_for_selector("h1"))
+    # Day-2 regression gates: the FDA progress surface (100 toggles + counter wiring)
+    check(page, "fda progress: 100 lesson toggles render", lambda p: p.wait_for_function(
+        "document.querySelectorAll('.fda-studied').length === 100"))
+    page.query_selector_all(".fda-studied")[1].check()
+    check(page, "fda progress: toggle drives the counter", lambda p: p.wait_for_function(
+        "document.getElementById('fda-count').textContent === '1'"))
+    page.reload(); page.wait_for_timeout(400)
+    check(page, "fda progress: persists across reload", lambda p: p.wait_for_function(
+        "document.querySelectorAll('.fda-studied')[1].checked === true"))
+    page.evaluate("document.getElementById('fda-clear').click()")
+    check(page, "fda progress: clear button resets", lambda p: p.wait_for_function(
+        "document.getElementById('fda-count').textContent === '0'"))
+
     page.goto(f"file://{BASE}/website/pages/projects.html")
     check(page, "projects page", lambda p: p.wait_for_selector("h1"))
+    # Day-2 regression gates: project links + the status filter
+    check(page, "projects: all 34 rows link their repo README", lambda p: p.wait_for_function(
+        "document.querySelectorAll('a[href*=\"github.com/AdilShamim8/ARES/blob/main/projects/project-\"]').length === 34"))
+    page.select_option("#pj-status", "executed")
+    check(page, "projects: status filter hides protocols (31 rows)", lambda p: p.wait_for_function(
+        "Array.from(document.querySelectorAll('tr[data-cat]')).filter(r => r.style.display !== 'none').length === 31"))
+    page.select_option("#pj-status", "protocol")
+    check(page, "projects: status filter isolates protocols (3 rows)", lambda p: p.wait_for_function(
+        "Array.from(document.querySelectorAll('tr[data-cat]')).filter(r => r.style.display !== 'none').length === 3"))
+    page.select_option("#pj-status", "all")
+    # the progress toggle on the first row persists
+    page.query_selector(".pj-studied").check(); page.reload(); page.wait_for_timeout(400)
+    check(page, "projects: studied toggle persists", lambda p: p.wait_for_function(
+        "document.querySelector('.pj-studied').checked === true"))
+    page.evaluate("document.querySelector('.pj-studied').click()")  # clean up
+
     page.goto(f"file://{BASE}/website/pages/clinical.html")
     check(page, "clinical index", lambda p: p.wait_for_selector("h1"))
+    check(page, "clinical progress: 9 module toggles render", lambda p: p.wait_for_function(
+        "document.querySelectorAll('.cm-studied').length === 9"))
     page.goto(f"file://{BASE}/website/pages/clinical/cm-01.html")
     check(page, "cm-01 module page", lambda p: p.wait_for_selector("#quiz-submit"))
     page.goto(f"file://{BASE}/website/pages/clinical/cm-08.html")

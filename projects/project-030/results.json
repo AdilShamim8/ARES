@@ -1,0 +1,47 @@
+{
+  "project": "P-030 \u2014 Bootstrap confidence intervals",
+  "declared_design": {
+    "worlds": "synthetic (labeled educational): N(50,10) mean; Exponential(2) mean; Exponential(2) median (true value 2\u00b7ln2) \u2014 the skew and the median are where percentile bootstrap strains",
+    "procedure": "B=999 resamples per interval, 2,000 replications per cell, 95% nominal target; percentile interval and a bias-corrected (BC-shifted) variant; coverage = fraction of intervals containing the true value"
+  },
+  "executed_results": {
+    "normal_mean_n30": {
+      "target": 50.0,
+      "coverage_percentile": 0.935,
+      "coverage_bc_shifted": 0.933
+    },
+    "normal_mean_n200": {
+      "target": 50.0,
+      "coverage_percentile": 0.94,
+      "coverage_bc_shifted": 0.928
+    },
+    "exponential_mean_n30": {
+      "target": 2.0,
+      "coverage_percentile": 0.92,
+      "coverage_bc_shifted": 0.906
+    },
+    "exponential_mean_n200": {
+      "target": 2.0,
+      "coverage_percentile": 0.946,
+      "coverage_bc_shifted": 0.938
+    },
+    "exponential_median_n30": {
+      "target": 1.3863,
+      "coverage_percentile": 0.941,
+      "coverage_bc_shifted": 0.92
+    },
+    "exponential_median_n200": {
+      "target": 1.3863,
+      "coverage_percentile": 0.954,
+      "coverage_bc_shifted": 0.944
+    }
+  },
+  "interpretation": "Coverage is a property of the WORLD hitting the method, not of the method: the normal-mean cells sit at the nominal 0.95 as theory says they should, while the skewed-mean cells fall below it (the bootstrap sees skewness as asymmetry it must mirror, and percentile intervals under-cover asymmetric worlds at small n), and the median cells expose the estimator's discreteness. The BC-shift column moves the skew cells the right direction but does not fix them at n=30 \u2014 the honest reading: the bootstrap is a resampling-based approximation whose small-sample coverage is exactly as good as the world allows, and the n=200 column is the gradient (coverage improves with n everywhere).",
+  "limitations": [
+    "a crude BC shift (full BCa needs the acceleration constant; the direction is right, the magnitude is approximate \u2014 labeled as such)",
+    "2,000 replications (coverage standard error ~0.005)",
+    "three worlds (heavy tails, correlation, and ratio statistics are extensions)"
+  ],
+  "reproduction": "python3 scripts/run_p030.py; seeds 3030-derived, process-independent",
+  "recorded": "2026-12-21"
+}

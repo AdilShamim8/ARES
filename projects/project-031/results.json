@@ -1,0 +1,30 @@
+{
+  "project": "P-031 \u2014 Ablation studies",
+  "declared_design": {
+    "world": "synthetic binary classification (labeled educational): feature A = strong real signal (1.8sd), B = weak real signal (0.5sd), C = noise; logistic learner, fixed seeds, same test protocol",
+    "ablations": "leave-one-out (drop A; drop B), solo contributions (A alone; B alone), the noise floor (both off), and the full model \u2014 the classic ablation-table cells"
+  },
+  "executed_results": {
+    "noise_floor_accuracy": 0.508,
+    "full_model_accuracy": 0.824,
+    "solo_A_accuracy": 0.837,
+    "solo_B_accuracy": 0.589,
+    "drop_A_accuracy": 0.577,
+    "drop_B_accuracy": 0.833,
+    "solo_gain_A": 0.329,
+    "solo_gain_B": 0.081,
+    "full_gain": 0.316,
+    "loo_delta_A": 0.247,
+    "loo_delta_B": -0.009,
+    "sum_of_solo_gains": 0.41,
+    "interaction_term": -0.094
+  },
+  "interpretation": "The ablation table's two currencies disagree by construction: A's leave-one-out delta (0.247) is its value WHEN B IS PRESENT, its solo gain (0.329) is its value alone, and neither equals A's share of the full gain (0.316); the interaction term (-0.094) is the formal statement that component contributions are NOT additive \u2014 overlapping signal, shared noise fit, and the learner's own saturation make attribution path-dependent. An ablation table is therefore an attribution CHOICE (leave-one-out vs solo vs cumulative), not a decomposition of truth, and papers that do not state which they ran are unauditable: the same components support different stories.",
+  "limitations": [
+    "one world geometry (one strong + one weak signal)",
+    "a single test split per cell (repeated-CV deltas with spread bars are the extension)",
+    "logistic learner"
+  ],
+  "reproduction": "python3 scripts/run_p031.py; seeds 3131-derived per cell",
+  "recorded": "2026-12-21"
+}

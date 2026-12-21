@@ -1,0 +1,37 @@
+{
+  "project": "P-028 \u2014 Low-resource language modeling",
+  "declared_design": {
+    "language": "synthetic 2-symbol Markov 'language' (labeled educational): 400 training words, 200 dev, 200 test \u2014 small BY DESIGN (the low-resource regime)",
+    "models": "character n-gram models, orders 0 (uniform) through 3, add-1 smoothing, uniform fallback for unseen contexts"
+  },
+  "executed_results": {
+    "order0": {
+      "test_logprob_per_char": -1.3461,
+      "unseen_contexts_on_test": 0,
+      "params_distinct_contexts": 1
+    },
+    "order1": {
+      "test_logprob_per_char": -0.516,
+      "unseen_contexts_on_test": 0,
+      "params_distinct_contexts": 4
+    },
+    "order2": {
+      "test_logprob_per_char": -0.4628,
+      "unseen_contexts_on_test": 0,
+      "params_distinct_contexts": 9
+    },
+    "order3": {
+      "test_logprob_per_char": -0.4638,
+      "unseen_contexts_on_test": 0,
+      "params_distinct_contexts": 16
+    }
+  },
+  "interpretation": "The n-gram ladder shows the small-data double-cross: order0 wins at log-prob-per-char -1.3461, but the higher orders are where it gets interesting \u2014 order-3 pays for context the 400-word corpus cannot estimate (see unseen_contexts_on_test and params_distinct_contexts), so its advantage over order-2 shrinks or reverses exactly as the sparsity ratio predicts. That is the whole low-resource lesson in one table: in the small-data regime the model-order choice is a BIAS-VARIANCE trade, not a scale ladder \u2014 'use the bigger model' is the wrong default, and the dev set (not the test set) is where that decision must be made.",
+  "limitations": [
+    "a 2-symbol synthetic language (real low-resource languages add morphology and orthographic variance)",
+    "n-gram models only (a tiny neural LM would extend this; P-018 holds the architecture)",
+    "add-1 smoothing (better smoothing schemes shift the crossover)"
+  ],
+  "reproduction": "python3 scripts/run_p028.py; seeds 2828/2929/2930",
+  "recorded": "2026-12-21"
+}

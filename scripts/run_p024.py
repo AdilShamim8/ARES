@@ -8,6 +8,8 @@ import numpy as np
 
 rng = np.random.default_rng(2424)
 
+CORR_OFFSET = {"none": 1, "bonferroni": 2, "holm": 3}  # stable per-correction seed offsets (hash() is randomized per process)
+
 def one_family(m, n_per_test, effect, correction, seed):
     r = np.random.default_rng(seed)
     ps = []
@@ -37,7 +39,7 @@ def measure(m, correction, effect, reps=2000):
     fw = 0
     disc = 0
     for i in range(reps):
-        calls = one_family(m, 50, effect, correction, 2424 + 100000 * i + m * 7 + hash(correction) % 97)
+        calls = one_family(m, 50, effect, correction, 2424 + 100000 * i + m * 7 + CORR_OFFSET[correction])
         any_true = any(calls)
         # under effect=0 all discoveries are false; under effect>0 first test is true
         fw += 1 if (any_true and effect == 0) else 0
