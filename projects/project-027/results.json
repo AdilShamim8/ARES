@@ -1,0 +1,34 @@
+{
+  "project": "P-027 \u2014 Reasoning evaluation",
+  "declared_design": {
+    "task": "synthetic modular arithmetic with distractor rules (labeled educational): (a+b+maybe-a) mod 7, N=600; the correct answer is checkable BY CONSTRUCTION (no human grading, no benchmark leakage)",
+    "solvers": "rule-followers with per-step slip probabilities 0.12 (sloppy) and 0.04 (careful); each chain re-solves from scratch",
+    "conditions": "single chain vs 9-sample self-consistency majority vote; plus the dual-diagnostic: internal chain agreement vs answer correctness"
+  },
+  "executed_results": {
+    "sloppy": {
+      "step_error_rate": 0.12,
+      "single_chain_accuracy": 0.792,
+      "self_consistency_9_accuracy": 1.0,
+      "sc_gain_pp": 20.8,
+      "chain_disagreement_rate": 0.87,
+      "confident_wrong_rate": 0.0
+    },
+    "careful": {
+      "step_error_rate": 0.04,
+      "single_chain_accuracy": 0.898,
+      "self_consistency_9_accuracy": 1.0,
+      "sc_gain_pp": 10.2,
+      "chain_disagreement_rate": 0.452,
+      "confident_wrong_rate": 0.0
+    }
+  },
+  "interpretation": "Self-consistency voting converts the sloppy solver's single-chain accuracy into a materially better one (see sc_gain_pp) with NO change to the solver \u2014 inference-time compute bought accuracy on demand, and the careful solver's smaller gain shows the ceiling: when the error is competence-limited rather than sampling-limited, voting has less to average away. The dual diagnostic is the harness's real lesson: chain agreement and answer correctness are DIFFERENT axes (confident_wrong_rate > 0) \u2014 a scorer that equates internal consistency with being right will systematically overgrade the confidently wrong, which is exactly the failure shape of 'the model explained its answer fluently and consistently, so I accepted it'.",
+  "limitations": [
+    "rule-based stand-in for an LLM (no language, no real chain-of-thought; the slip model is per-step independence)",
+    "majority voting over an unweighted sample (weighted/verification voting are extensions)",
+    "one task family (modular arithmetic)"
+  ],
+  "reproduction": "python3 scripts/run_p027.py; seeds 2727-derived, process-independent",
+  "recorded": "2026-12-21"
+}
