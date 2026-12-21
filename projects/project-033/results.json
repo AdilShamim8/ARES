@@ -1,0 +1,26 @@
+{
+  "project": "P-033 \u2014 Evaluator agreement",
+  "declared_design": {
+    "world": "300 items, true prevalence 0.6; adjudicator A honest-accurate (0.85 both classes); B lazy-biased (says positive at 0.96/0.08 \u2014 an accuracy-maximizing sycophant); C = A's accuracy with A-correlated errors (shared training flaw)",
+    "measures": "raw percent agreement, Cohen's kappa, PABAK, and per-adjudicator accuracy vs ground truth; plus the independent-coin control pair"
+  },
+  "executed_results": {
+    "A_vs_B_percent_agreement": 0.58,
+    "A_vs_B_cohens_kappa": 0.052,
+    "A_vs_B_pabak": 0.16,
+    "A_accuracy_vs_truth": 0.893,
+    "B_accuracy_vs_truth": 0.6,
+    "A_vs_C_percent_agreement": 0.863,
+    "A_vs_C_cohens_kappa": 0.722,
+    "coins_percent_agreement": 0.49,
+    "coins_cohens_kappa": -0.018
+  },
+  "interpretation": "Raw agreement flatters; kappa corrects; and the measured cells carry all three lessons. A-vs-B: 58% raw agreement but kappa 0.052 \u2014 near-zero chance-corrected agreement \u2014 because B's lazy positivity rides the world's 0.6 prevalence (B's own accuracy 0.600 equals prevalence exactly: the sycophant's accuracy IS the base rate). The C cell is the deeper trap: A-vs-C agree at 86% with kappa 0.722 \u2014 the 'excellent agreement' every reliability study wants \u2014 yet C is A's error-echo (C follows A's errors 80% of the time): CORRELATED ERRORS MANUFACTURE AGREEMENT WITHOUT MANUFACTURING CORRECTNESS, and kappa cannot see it (kappa assumes rater independence; only item-level disagreement audits anchored to ground truth can). The coin control closes the argument: two independent coin-flippers agree 49% of the time with kappa -0.018 \u2014 the agreement you get from noise alone; anything below that line is disagreement manufactured by bias, anything far above it must be checked for error correlation before it is celebrated.",
+  "limitations": [
+    "binary ratings (weighted kappa for ordinal scales is the extension)",
+    "known synthetic marginals (real adjudicators' bias must be estimated)",
+    "one error-correlation magnitude (a correlation sweep is the extension)"
+  ],
+  "reproduction": "python3 scripts/run_p033.py; seeds 3333-derived",
+  "recorded": "2026-12-21"
+}
