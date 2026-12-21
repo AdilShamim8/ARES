@@ -8,6 +8,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../styles/academy.css">
 <script src="../components/theme.js" defer></script>
+<script src="../components/progress.js" defer></script>
 </head>
 <body>
 <header class="site-head">
@@ -25,21 +26,22 @@
 <p class="breadcrumb"><a href="../../index.html">Home</a> › Clinical knowledge system</p>
 
 <h1>The Clinical Knowledge System</h1>
+<p class="meta-row" id="cm-progress-row"><span>Your progress (device-local): <b id="cm-count">0</b>/9 modules studied</span></p>
 <p>Nine concept modules across four domains — <b>Epidemiology</b>, <b>Real-world evidence</b>, <b>Biostatistics</b>, <b>Causal inference</b> — each with three explanation levels, a live seeded experiment, a criterion-referenced assessment, and explicit links into the 100-lesson FDA library and the verified source registry. All experiments run on <b>synthetic data with declared assumptions</b>; every number on every module page was independently verified during construction.</p>
 
 <h2>The domains and modules</h2>
 <div class="tbl-scroll"><table class="tbl">
-  <thead><tr><th>ID</th><th>Domain</th><th>Module</th><th>Status</th></tr></thead>
+  <thead><tr><th>ID</th><th>Domain</th><th>Done</th><th>Module</th><th>Status</th></tr></thead>
   <tbody>
-      <tr><td>CM-01</td><td>Epidemiology</td><td><a href="clinical/cm-01.html">Incidence, prevalence, and study designs</a></td><td><b>interactive — live experiment</b></td></tr>
-      <tr><td>CM-02</td><td>Epidemiology</td><td><a href="clinical/cm-02.html">Bias and effect modification</a></td><td><b>interactive — live experiment</b></td></tr>
-      <tr><td>CM-03</td><td>Real-world evidence</td><td><a href="clinical/cm-03.html">RWD cohort construction and exposure/outcome definitions</a></td><td><b>interactive — live experiment</b></td></tr>
-      <tr><td>CM-04</td><td>Real-world evidence</td><td><a href="clinical/cm-04.html">Missing data and follow-up in RWD</a></td><td><b>interactive — live experiment</b></td></tr>
-      <tr><td>CM-05</td><td>Biostatistics</td><td><a href="clinical/cm-05.html">Estimation and uncertainty (means, proportions, CIs)</a></td><td><b>interactive — live experiment</b></td></tr>
-      <tr><td>CM-06</td><td>Biostatistics</td><td><a href="clinical/cm-06.html">Testing, regression, and survival analysis</a></td><td><b>interactive — live experiment</b></td></tr>
-      <tr><td>CM-07</td><td>Causal inference</td><td><a href="clinical/cm-07.html">Potential outcomes and the identification problem</a></td><td><b>interactive — live experiment</b></td></tr>
-      <tr><td>CM-08</td><td>Causal inference</td><td><a href="clinical/cm-08.html">Causal graphs, confounders, mediators, colliders</a></td><td><b>interactive — live experiment</b></td></tr>
-      <tr><td>CM-09</td><td>Causal inference</td><td><a href="clinical/cm-09.html">Propensity scores, matching, weighting, and doubly robust estimation</a></td><td><b>interactive — live experiment</b></td></tr>
+      <tr><td><input type="checkbox" class="cm-studied" data-cm-lesson="cm-01" aria-label="Mark module CM-01 as studied" onchange="ARESProgress.setFlag('cm-01','studied',this.checked); cmRefresh()"></td><td>CM-01</td><td>Epidemiology</td><td><a href="clinical/cm-01.html">Incidence, prevalence, and study designs</a></td><td><b>interactive — live experiment</b></td></tr>
+      <tr><td><input type="checkbox" class="cm-studied" data-cm-lesson="cm-02" aria-label="Mark module CM-02 as studied" onchange="ARESProgress.setFlag('cm-02','studied',this.checked); cmRefresh()"></td><td>CM-02</td><td>Epidemiology</td><td><a href="clinical/cm-02.html">Bias and effect modification</a></td><td><b>interactive — live experiment</b></td></tr>
+      <tr><td><input type="checkbox" class="cm-studied" data-cm-lesson="cm-03" aria-label="Mark module CM-03 as studied" onchange="ARESProgress.setFlag('cm-03','studied',this.checked); cmRefresh()"></td><td>CM-03</td><td>Real-world evidence</td><td><a href="clinical/cm-03.html">RWD cohort construction and exposure/outcome definitions</a></td><td><b>interactive — live experiment</b></td></tr>
+      <tr><td><input type="checkbox" class="cm-studied" data-cm-lesson="cm-04" aria-label="Mark module CM-04 as studied" onchange="ARESProgress.setFlag('cm-04','studied',this.checked); cmRefresh()"></td><td>CM-04</td><td>Real-world evidence</td><td><a href="clinical/cm-04.html">Missing data and follow-up in RWD</a></td><td><b>interactive — live experiment</b></td></tr>
+      <tr><td><input type="checkbox" class="cm-studied" data-cm-lesson="cm-05" aria-label="Mark module CM-05 as studied" onchange="ARESProgress.setFlag('cm-05','studied',this.checked); cmRefresh()"></td><td>CM-05</td><td>Biostatistics</td><td><a href="clinical/cm-05.html">Estimation and uncertainty (means, proportions, CIs)</a></td><td><b>interactive — live experiment</b></td></tr>
+      <tr><td><input type="checkbox" class="cm-studied" data-cm-lesson="cm-06" aria-label="Mark module CM-06 as studied" onchange="ARESProgress.setFlag('cm-06','studied',this.checked); cmRefresh()"></td><td>CM-06</td><td>Biostatistics</td><td><a href="clinical/cm-06.html">Testing, regression, and survival analysis</a></td><td><b>interactive — live experiment</b></td></tr>
+      <tr><td><input type="checkbox" class="cm-studied" data-cm-lesson="cm-07" aria-label="Mark module CM-07 as studied" onchange="ARESProgress.setFlag('cm-07','studied',this.checked); cmRefresh()"></td><td>CM-07</td><td>Causal inference</td><td><a href="clinical/cm-07.html">Potential outcomes and the identification problem</a></td><td><b>interactive — live experiment</b></td></tr>
+      <tr><td><input type="checkbox" class="cm-studied" data-cm-lesson="cm-08" aria-label="Mark module CM-08 as studied" onchange="ARESProgress.setFlag('cm-08','studied',this.checked); cmRefresh()"></td><td>CM-08</td><td>Causal inference</td><td><a href="clinical/cm-08.html">Causal graphs, confounders, mediators, colliders</a></td><td><b>interactive — live experiment</b></td></tr>
+      <tr><td><input type="checkbox" class="cm-studied" data-cm-lesson="cm-09" aria-label="Mark module CM-09 as studied" onchange="ARESProgress.setFlag('cm-09','studied',this.checked); cmRefresh()"></td><td>CM-09</td><td>Causal inference</td><td><a href="clinical/cm-09.html">Propensity scores, matching, weighting, and doubly robust estimation</a></td><td><b>interactive — live experiment</b></td></tr>
   </tbody>
 </table></div>
 
@@ -52,5 +54,22 @@
 <p class="meta-row"><span>Reviewed 2026-12-17</span><span>Module records: research_academy/clinical/modules/</span><span>Synthetic data throughout, honestly labeled</span></p>
 </main>
 <footer class="site-foot wrap"><p>Clinical Knowledge System · AI Research Universe · the methodological layer under the FDA library</p></footer>
+<script>
+function cmRefresh() {
+  var d = window.ARESProgress.get();
+  var n = Object.keys(d.lessons || {}).filter(function (id) {
+    return id.indexOf("cm-") === 0 && d.lessons[id].studied;
+  }).length;
+  document.getElementById("cm-count").textContent = String(n);
+}
+document.addEventListener("DOMContentLoaded", function () {
+  var d = window.ARESProgress.get();
+  document.querySelectorAll(".cm-studied").forEach(function (cb) {
+    var id = cb.getAttribute("data-cm-lesson");
+    cb.checked = !!(d.lessons[id] && d.lessons[id].studied);
+  });
+  cmRefresh();
+});
+</script>
 </body>
 </html>
