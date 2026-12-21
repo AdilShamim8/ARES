@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Website-adilshamim8.github.io%2FARES-1B4332?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" />
 </p>
 
-> **An open-source learning and research environment** for understanding scientific research, AI engineering, clinical research, real-world evidence and regulatory science through practical experiments — a 50-day Research Academy, a 100-lesson FDA library, a clinical knowledge system with live experiments, six verified laboratories, and a 100-project laboratory (first 20 built, 17 executed with recorded results). Learn by doing: every experiment is seeded, every number is recorded, every claim is labeled for what it is.
+> **An open-source learning and research environment** for understanding scientific research, AI engineering, clinical research, real-world evidence and regulatory science through practical experiments — a 50-day Research Academy, a 100-lesson FDA library, a clinical knowledge system with live experiments, six verified laboratories, and a 100-project laboratory (first 26 built, 23 executed with recorded results). Learn by doing: every experiment is seeded, every number is recorded, every claim is labeled for what it is.
 
 **[→ Open the website](https://adilshamim8.github.io/ARES/)** · **[→ Start Day 1](https://adilshamim8.github.io/ARES/website/pages/day-01.html)** · **[→ The FDA Academy](https://adilshamim8.github.io/ARES/website/pages/fda.html)** *(PR #1 merged 2026-12-17: the full platform is deployed and verified live — homepage, Academy, FDA, Clinical, Projects pages all serving HTTP 200; see [Current status](#current-implementation-status))*
 
