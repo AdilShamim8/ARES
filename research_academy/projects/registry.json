@@ -13,22 +13,22 @@
   },
   "target_total": 100,
   "counts": {
-    "cataloged": 41,
-    "implemented": 38,
-    "executed": 38,
-    "executed_synthetic": 36,
+    "cataloged": 42,
+    "implemented": 39,
+    "executed": 39,
+    "executed_synthetic": 37,
     "executed_real": 2,
-    "internally_reproduced": 36,
+    "internally_reproduced": 37,
     "protocols": 3,
     "planned": 0,
-    "remaining_to_target": 62,
+    "remaining_to_target": 61,
     "by_maturity": {
       "planned": 0,
       "protocol-documented": 3,
       "implementation-available": 0,
       "executed-synthetic": 1,
       "executed-real": 1,
-      "internally-reproduced": 36,
+      "internally-reproduced": 37,
       "independently-reproduced": 0
     },
     "by_category": {
@@ -47,8 +47,8 @@
       "clinical-biostatistics": {
         "name": "Clinical research and biostatistics",
         "target": 15,
-        "built": 4,
-        "executed": 4
+        "built": 5,
+        "executed": 5
       },
       "rwd-evidence": {
         "name": "Real-world data and evidence",
@@ -1246,6 +1246,35 @@
         "runner": "scripts/run_p041.py",
         "results": "projects/project-041/results.json",
         "reproduction": "projects/project-041/reproduction.json"
+      }
+    },
+    {
+      "id": "P-042",
+      "num": 42,
+      "title": "Temporal leakage in clinical prediction",
+      "category": "clinical-biostatistics",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "Does a random train/test split overstate a clinical prediction model when practice and outcomes drift over calendar time?",
+      "relies": [
+        "Academy D23",
+        "Lab 06",
+        "P-022"
+      ],
+      "one_liner": "a lab-count feature that proxies calendar date buys 0.036 AUC under a random split and 0.019 under an honest temporal one; dropping it closes the optimism gap",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p042.py",
+      "artifacts": {
+        "readme": "projects/project-042/README.md",
+        "runner": "scripts/run_p042.py",
+        "results": "projects/project-042/results.json",
+        "reproduction": "projects/project-042/reproduction.json"
       }
     }
   ]
