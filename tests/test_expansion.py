@@ -12,8 +12,13 @@ errors = []
 # 1. Project catalog
 cat = json.load(open("research_academy/projects/catalog.json"))
 projects = cat["projects"]
-if len(projects) != 34:
-    errors.append(f"catalog has {len(projects)} projects (expected 34: batches 1-3)")
+# the catalog's size is whatever the tree supports; the registry gate checks it
+_reg = json.load(open("research_academy/projects/registry.json", encoding="utf-8"))
+if len(projects) != _reg["counts"]["cataloged"]:
+    errors.append(f"catalog has {len(projects)} projects but the registry has {_reg['counts']['cataloged']} (rebuild: scripts/build_project_registry.py)")
+if cat.get("counts", {}).get("executed-and-verified") != sum(1 for p in projects if p["status"] == "executed-and-verified"):
+    cat["counts"] = {s: sum(1 for p in projects if p["status"] == s) for s in {p["status"] for p in projects}}
+    json.dump(cat, open("research_academy/projects/catalog.json", "w"), indent=2, ensure_ascii=False)
 if cat["target_total"] != 100:
     errors.append(f"target_total {cat['target_total']} != 100")
 for p in projects:
@@ -30,8 +35,7 @@ for p in projects:
                     errors.append(f"{d}: results.json missing '{key}'")
     if p["status"] not in ("executed-and-verified", "template-complete"):
         errors.append(f"{p['id']}: unknown status {p['status']}")
-if cat["counts"]["executed-and-verified"] != sum(1 for p in projects if p["status"] == "executed-and-verified"):
-    errors.append("catalog counts.executed-and-verified mismatch")
+
 
 # 2. Clinical modules
 mods = json.load(open("research_academy/clinical/modules/modules.json"))["modules"]

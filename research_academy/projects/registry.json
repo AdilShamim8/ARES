@@ -13,22 +13,22 @@
   },
   "target_total": 100,
   "counts": {
-    "cataloged": 34,
-    "implemented": 31,
-    "executed": 31,
+    "cataloged": 35,
+    "implemented": 32,
+    "executed": 32,
     "executed_synthetic": 31,
-    "executed_real": 0,
-    "internally_reproduced": 0,
+    "executed_real": 1,
+    "internally_reproduced": 30,
     "protocols": 3,
     "planned": 0,
-    "remaining_to_target": 69,
+    "remaining_to_target": 68,
     "by_maturity": {
       "planned": 0,
       "protocol-documented": 3,
       "implementation-available": 0,
-      "executed-synthetic": 31,
-      "executed-real": 0,
-      "internally-reproduced": 0,
+      "executed-synthetic": 1,
+      "executed-real": 1,
+      "internally-reproduced": 30,
       "independently-reproduced": 0
     },
     "by_category": {
@@ -77,8 +77,8 @@
       "research-agents-evals": {
         "name": "Research-agent and evaluation",
         "target": 10,
-        "built": 2,
-        "executed": 2
+        "built": 3,
+        "executed": 3
       },
       "writing-capstone": {
         "name": "Scientific writing and capstone",
@@ -87,7 +87,10 @@
         "executed": 0
       }
     },
-    "data_kind_undeclared": []
+    "data_kind_undeclared": [],
+    "reproduction_mismatches": [
+      "P-030"
+    ]
   },
   "projects": [
     {
@@ -104,8 +107,8 @@
       ],
       "one_liner": "the question-development instrument: population/comparison/outcome commitments with an evidence criterion",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -115,7 +118,7 @@
         "readme": "projects/project-001/README.md",
         "runner": "scripts/run_p001.py",
         "results": "projects/project-001/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-001/reproduction.json"
       }
     },
     {
@@ -133,8 +136,8 @@
       ],
       "one_liner": "the three-clause hypothesis + the pre-registered test, executed on a seeded synthetic experiment with the multiplicity counter live",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -144,7 +147,7 @@
         "readme": "projects/project-002/README.md",
         "runner": "scripts/run_p002.py",
         "results": "projects/project-002/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-002/reproduction.json"
       }
     },
     {
@@ -189,8 +192,8 @@
       ],
       "one_liner": "the fitness-for-use audit executed on a synthetic claims-like dataset with declared defects",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -200,7 +203,7 @@
         "readme": "projects/project-004/README.md",
         "runner": "scripts/run_p004.py",
         "results": "projects/project-004/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-004/reproduction.json"
       }
     },
     {
@@ -218,18 +221,18 @@
       ],
       "one_liner": "the sampling experiment: SE theory vs empirical spread across seeds, the √n law measured",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
       "recorded": "2026-12-17",
-      "reproduction": "python3 projects/project-005/run_experiment.py; seeds fixed (20251205, 200)",
+      "reproduction": "python3 scripts/run_p005.py; seeds fixed (20251205, 200)",
       "artifacts": {
         "readme": "projects/project-005/README.md",
         "runner": "scripts/run_p005.py",
         "results": "projects/project-005/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-005/reproduction.json"
       }
     },
     {
@@ -246,8 +249,8 @@
       ],
       "one_liner": "the coverage machine as a project: counts, proportions (Wilson), the two classic misreadings tested",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -257,7 +260,7 @@
         "readme": "projects/project-006/README.md",
         "runner": "scripts/run_p006.py",
         "results": "projects/project-006/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-006/reproduction.json"
       }
     },
     {
@@ -274,8 +277,8 @@
       ],
       "one_liner": "the four-ingredient power plan verified against the measured curve; the expensive-non-answer lesson",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -285,7 +288,7 @@
         "readme": "projects/project-007/README.md",
         "runner": "scripts/run_p007.py",
         "results": "projects/project-007/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-007/reproduction.json"
       }
     },
     {
@@ -302,8 +305,8 @@
       ],
       "one_liner": "the definitional-window experiment as a project: four corners, four estimates, one truth — the sensitivity table written",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -313,7 +316,7 @@
         "readme": "projects/project-008/README.md",
         "runner": "scripts/run_p008.py",
         "results": "projects/project-008/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-008/reproduction.json"
       }
     },
     {
@@ -331,8 +334,8 @@
       ],
       "one_liner": "a synthetic EHR-shaped world analyzed with cohort clauses; the provenance paragraph decides what claims survive",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -342,7 +345,7 @@
         "readme": "projects/project-009/README.md",
         "runner": "scripts/run_p009.py",
         "results": "projects/project-009/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-009/reproduction.json"
       }
     },
     {
@@ -359,8 +362,8 @@
       ],
       "one_liner": "the MCAR/MAR/MNAR sandbox as a project: nine corners executed, the missingness table written",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -370,7 +373,7 @@
         "readme": "projects/project-010/README.md",
         "runner": "scripts/run_p010.py",
         "results": "projects/project-010/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-010/reproduction.json"
       }
     },
     {
@@ -387,8 +390,8 @@
       ],
       "one_liner": "KM curves, medians, numbers-at-risk, and the proportional-hazards caveat, executed on synthetic times",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -398,7 +401,7 @@
         "readme": "projects/project-011/README.md",
         "runner": "scripts/run_p011.py",
         "results": "projects/project-011/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-011/reproduction.json"
       }
     },
     {
@@ -415,8 +418,8 @@
       ],
       "one_liner": "the ghost effect measured (0.509→0.070) plus the Simpson reversal constructed from scratch",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -426,7 +429,7 @@
         "readme": "projects/project-012/README.md",
         "runner": "scripts/run_p012.py",
         "results": "projects/project-012/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-012/reproduction.json"
       }
     },
     {
@@ -443,8 +446,8 @@
       ],
       "one_liner": "the adjustment-set sandbox as a project: confounder/mediator/collider corners with the DAG predicting every number",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -454,7 +457,7 @@
         "readme": "projects/project-013/README.md",
         "runner": "scripts/run_p013.py",
         "results": "projects/project-013/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-013/reproduction.json"
       }
     },
     {
@@ -471,8 +474,8 @@
       ],
       "one_liner": "the PS machinery executed: naive vs matched, the balance table before outcomes, overlap declared",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -482,7 +485,7 @@
         "readme": "projects/project-014/README.md",
         "runner": "scripts/run_p014.py",
         "results": "projects/project-014/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-014/reproduction.json"
       }
     },
     {
@@ -499,8 +502,8 @@
       ],
       "one_liner": "all three estimators on one seeded world + the estimand table (ATE/ATT/ATU) written",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -510,7 +513,7 @@
         "readme": "projects/project-015/README.md",
         "runner": "scripts/run_p015.py",
         "results": "projects/project-015/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-015/reproduction.json"
       }
     },
     {
@@ -528,8 +531,8 @@
       ],
       "one_liner": "quasi-identifier combinations demonstrated on synthetic records; Safe Harbor vs Expert Determination routed; 'removing names ≠ anonymous' measured",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -539,7 +542,7 @@
         "readme": "projects/project-016/README.md",
         "runner": "scripts/run_p016.py",
         "results": "projects/project-016/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-016/reproduction.json"
       }
     },
     {
@@ -584,8 +587,8 @@
       ],
       "one_liner": "an original CPU-scale implementation: tokenization by character, scaled dot-product attention, one-layer transformer, trained a few steps — executed with recorded loss curves",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -595,7 +598,7 @@
         "readme": "projects/project-018/README.md",
         "runner": "scripts/run_p018.py",
         "results": "projects/project-018/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-018/reproduction.json"
       }
     },
     {
@@ -613,8 +616,8 @@
       ],
       "one_liner": "a deterministic evaluation harness for rule-based research agents on synthetic tasks — dual denominators, paired comparison, agreement; results recorded",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -624,7 +627,7 @@
         "readme": "projects/project-019/README.md",
         "runner": "scripts/run_p019.py",
         "results": "projects/project-019/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-019/reproduction.json"
       }
     },
     {
@@ -669,8 +672,8 @@
       ],
       "one_liner": "ECE and reliability rows: accuracy 0.695 vs 0.693 but ECE 0.156 vs 0.022 — accuracy never licenses probability use",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -680,7 +683,7 @@
         "readme": "projects/project-021/README.md",
         "runner": "scripts/run_p021.py",
         "results": "projects/project-021/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-021/reproduction.json"
       }
     },
     {
@@ -697,8 +700,8 @@
       ],
       "one_liner": "covariate shift RAISED accuracy to 0.815 while confidence became extrapolation — shift is invisible to threshold metrics",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -708,7 +711,7 @@
         "readme": "projects/project-022/README.md",
         "runner": "scripts/run_p022.py",
         "results": "projects/project-022/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-022/reproduction.json"
       }
     },
     {
@@ -725,8 +728,8 @@
       ],
       "one_liner": "the watermark model: 0.992 in-world, 0.735 deployed — 25.7pp drop with the confession in the weight vector (10.77 vs 4.73)",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -736,7 +739,7 @@
         "readme": "projects/project-023/README.md",
         "runner": "scripts/run_p023.py",
         "results": "projects/project-023/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-023/reproduction.json"
       }
     },
     {
@@ -753,8 +756,8 @@
       ],
       "one_liner": "FWER measured 0.051 to 0.931 across m=1-50; Bonferroni/Holm hold alpha; the power price 0.684 to 0.303",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -764,7 +767,7 @@
         "readme": "projects/project-024/README.md",
         "runner": "scripts/run_p024.py",
         "results": "projects/project-024/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-024/reproduction.json"
       }
     },
     {
@@ -781,8 +784,8 @@
       ],
       "one_liner": "near-duplicates sit 4.0x closer to train; self-calibrated detector: precision 0.917, recall 1.0",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -792,7 +795,7 @@
         "readme": "projects/project-025/README.md",
         "runner": "scripts/run_p025.py",
         "results": "projects/project-025/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-025/reproduction.json"
       }
     },
     {
@@ -809,8 +812,8 @@
       ],
       "one_liner": "the paired test on the same items: a 0.1pp 'win' demolished at p=0.8776 beside a real 10.4pp gain at p<1e-6",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -820,7 +823,7 @@
         "readme": "projects/project-026/README.md",
         "runner": "scripts/run_p026.py",
         "results": "projects/project-026/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-026/reproduction.json"
       }
     },
     {
@@ -837,8 +840,8 @@
       ],
       "one_liner": "self-consistency voting lifted a sloppy solver 0.792 to 1.000 (+20.8pp) with zero solver change; chain agreement and correctness are DIFFERENT axes",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -848,7 +851,7 @@
         "readme": "projects/project-027/README.md",
         "runner": "scripts/run_p027.py",
         "results": "projects/project-027/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-027/reproduction.json"
       }
     },
     {
@@ -865,8 +868,8 @@
       ],
       "one_liner": "the 400-word corpus double-cross: order-2 beats order-3 — in the small-data regime model choice is a bias-variance trade, not a scale ladder",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -876,7 +879,7 @@
         "readme": "projects/project-028/README.md",
         "runner": "scripts/run_p028.py",
         "results": "projects/project-028/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-028/reproduction.json"
       }
     },
     {
@@ -892,8 +895,8 @@
       ],
       "one_liner": "greedy pays 18.1% regret; epsilon-decay identified the best arm only 43.7% of the time yet still earned 949 of 954 — identification and exploitation are different objectives",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -903,7 +906,7 @@
         "readme": "projects/project-029/README.md",
         "runner": "scripts/run_p029.py",
         "results": "projects/project-029/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-029/reproduction.json"
       }
     },
     {
@@ -931,7 +934,7 @@
         "readme": "projects/project-030/README.md",
         "runner": "scripts/run_p030.py",
         "results": "projects/project-030/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-030/reproduction.json"
       }
     },
     {
@@ -948,8 +951,8 @@
       ],
       "one_liner": "leave-one-out delta 0.247 vs solo gain 0.329 vs share-of-full 0.316 with interaction -0.094 — attribution is a choice, not a decomposition of truth",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -959,7 +962,7 @@
         "readme": "projects/project-031/README.md",
         "runner": "scripts/run_p031.py",
         "results": "projects/project-031/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-031/reproduction.json"
       }
     },
     {
@@ -976,8 +979,8 @@
       ],
       "one_liner": "precision@5 0.213 while recall AND MRR are 1.000; the synonym trap drops recall 1.0 to 0.714 — evaluation must be adversarial by design",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -987,7 +990,7 @@
         "readme": "projects/project-032/README.md",
         "runner": "scripts/run_p032.py",
         "results": "projects/project-032/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-032/reproduction.json"
       }
     },
     {
@@ -1004,8 +1007,8 @@
       ],
       "one_liner": "58% raw agreement with kappa 0.052; error-echo pair at 0.863/0.722 — correlated errors manufacture agreement without correctness, and kappa cannot see it",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -1015,7 +1018,7 @@
         "readme": "projects/project-033/README.md",
         "runner": "scripts/run_p033.py",
         "results": "projects/project-033/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-033/reproduction.json"
       }
     },
     {
@@ -1032,8 +1035,8 @@
       ],
       "one_liner": "25% audit coverage lets 71.4% of corrupt claims escape; even 100% leaves a 1.6% abstention residue — verification is an economic question, not a checkbox",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -1043,6 +1046,36 @@
         "readme": "projects/project-034/README.md",
         "runner": "scripts/run_p034.py",
         "results": "projects/project-034/results.json",
+        "reproduction": "projects/project-034/reproduction.json"
+      }
+    },
+    {
+      "id": "P-035",
+      "num": 35,
+      "title": "Benchmark claim audit (PeerRead ICLR 2017)",
+      "category": "research-agents-evals",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "What does a reported 83.8% pairwise ranking accuracy mean once trivial baselines are measured on the same real corpus?",
+      "relies": [
+        "Academy D18",
+        "Lab 02",
+        "P-026",
+        "P-033"
+      ],
+      "one_liner": "the repository's first real-data experiment: the mean reviewer recommendation alone orders ICLR 2017 accept/reject decisions at 97.8% — the audited 83.8% claim sits below a one-line baseline",
+      "catalog_status": "executed-and-verified",
+      "maturity": 5,
+      "maturity_label": "executed-real",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "real",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/fetch_peerread_iclr2017.py && python3 scripts/run_p035.py",
+      "artifacts": {
+        "readme": "projects/project-035/README.md",
+        "runner": "scripts/run_p035.py",
+        "results": "projects/project-035/results.json",
         "reproduction": null
       }
     }

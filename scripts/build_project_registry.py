@@ -96,7 +96,9 @@ def classify(record, paths):
             if rep.get("external_evidence_url"):
                 maturity = 7
         elif maturity >= EXECUTED_MIN:
-            problems.append("reproduction.json present but does not record a matched rerun")
+            pass  # a recorded mismatch is a finding (counted below), not a registry error
+        elif maturity < EXECUTED_MIN:
+            problems.append("reproduction.json present for a project without results")
 
     # The catalog status must be supported by the artifacts.
     if status == "executed-and-verified" and maturity < EXECUTED_MIN:
@@ -196,6 +198,8 @@ def build():
             "by_maturity": by_maturity,
             "by_category": by_category,
             "data_kind_undeclared": undeclared,
+            "reproduction_mismatches": [p["id"] for p in projects
+                                       if p["artifacts"]["reproduction"] and p["maturity"] < 6],
         },
         "projects": projects,
     }
