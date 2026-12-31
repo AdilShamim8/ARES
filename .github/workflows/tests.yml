@@ -30,6 +30,8 @@ jobs:
         run: python3 tests/test_link_checker.py
       - name: Link integrity — remote (403-tolerant, 404s still fail)
         run: python3 tools/check_links.py
+      - name: Secret scan (every tracked file; self-tested patterns)
+        run: python3 tools/scan_secrets.py
       - name: Project registry gate (registry fresh; README, homepage and projects page counts agree with the tree)
         run: python3 tests/test_registry.py
       - name: Academy consistency (curriculum ↔ pages ↔ records ↔ counts)
