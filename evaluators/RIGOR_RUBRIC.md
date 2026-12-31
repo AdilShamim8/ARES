@@ -1,5 +1,8 @@
 # Methodological Rigor Rubric
 
+> **What this score is — and is not.** This document is a **heuristic rubric**: weighted dimensions with anchored descriptors, applied as a judgment (by a person, or by a language model reading the manuscript). It is a structured way to ask consistent questions, not a calibrated measurement. The band-to-outcome language below (venue fit, reviewer response, citation ranges) is the rubric authors' heuristic reading — **none of it has been empirically validated** against editorial decisions or citations, and the numeric gate is a chosen decision threshold, not an acceptance probability. Two rubrics applied by the same model to the same paper can disagree substantially (see project P-033 on evaluator agreement); treat a score as the start of a review, never as its conclusion. Recorded 2026-12-31.
+
+
 ## 🔬 QUANTITATIVE RIGOR ASSESSMENT SYSTEM (0–100)
 
 ```
@@ -56,7 +59,7 @@ This rubric assesses the methodological integrity, statistical power, and experi
 
 ### Total Rigor Score Interpretation
 
-| Score Band | Classification | Peer Review Outlook | Recommended Actions |
+| Score Band | Classification | Heuristic reading (not a prediction of the review outcome) | Recommended Actions |
 |---|---|---|---|
 | **90–100** | **Ironclad Rigor** | Immunity to methodological rejection at top-tier venues | Highlight open science badges and pre-registration in cover letter |
 | **75–89** | **High Rigor** | Strong methodology; typical revisions will be minor or clarification-based | Ensure all sensitivity analyses and boundary checks are in Supplementary Information |

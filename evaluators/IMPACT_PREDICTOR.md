@@ -1,5 +1,8 @@
 # Scholarly Impact Predictor
 
+> **What this score is — and is not.** This document is a **heuristic rubric**: weighted dimensions with anchored descriptors, applied as a judgment (by a person, or by a language model reading the manuscript). It is a structured way to ask consistent questions, not a calibrated measurement. The band-to-outcome language below (venue fit, reviewer response, citation ranges) is the rubric authors' heuristic reading — **none of it has been empirically validated** against editorial decisions or citations, and the numeric gate is a chosen decision threshold, not an acceptance probability. Two rubrics applied by the same model to the same paper can disagree substantially (see project P-033 on evaluator agreement); treat a score as the start of a review, never as its conclusion. Recorded 2026-12-31.
+
+
 ## 📈 CITATION TRAJECTORY & IMPACT FORECASTING MODEL
 
 ```
@@ -42,7 +45,7 @@ Papers that provide reusable artifacts consistently outperform purely theoretica
 
 ---
 
-### Citation Velocity Forecasting Model
+### Citation Velocity Heuristic (the rubric's own index; not a validated forecast)
 
 Compute your manuscript's **Estimated Impact Index (EII)**:
 
@@ -50,7 +53,7 @@ $$\text{EII} = \text{Venue Weight} \times (1 + \text{Utility Bonus} + \text{Gene
 
 #### Estimated 5-Year Citation Trajectory by EII:
 
-| EII Range | Predicted 2-Year Citations | Predicted 5-Year Citations | Lifetime Impact Classification |
+| EII Range | Illustrative 2-year citation range (not validated) | Illustrative 5-year citation range (not validated) | Heuristic classification |
 |---|---|---|---|
 | **> 8.0** | 80 – 250+ | 300 – 1,500+ | **Field Landmark Paper** (Top 1% in field; durable foundation for decade) |
 | **5.5 – 8.0** | 35 – 80 | 120 – 300 | **High-Impact Work** (Major citation driver; essential literature in subfield) |

@@ -1,5 +1,8 @@
 # Qualitative Rigor Rubric — 0-100 evaluator
 
+> **What this score is — and is not.** This document is a **heuristic rubric**: weighted dimensions with anchored descriptors, applied as a judgment (by a person, or by a language model reading the manuscript). It is a structured way to ask consistent questions, not a calibrated measurement. The band-to-outcome language below (venue fit, reviewer response, citation ranges) is the rubric authors' heuristic reading — **none of it has been empirically validated** against editorial decisions or citations, and the numeric gate is a chosen decision threshold, not an acceptance probability. Two rubrics applied by the same model to the same paper can disagree substantially (see project P-033 on evaluator agreement); treat a score as the start of a review, never as its conclusion. Recorded 2026-12-31.
+
+
 > ARES evaluator #5 · gate: **≥ 75/100** for qualitative or mixed-methods
 > manuscripts · activation: `ACTIVATE: QUALITATIVE_RIGOR`
 >

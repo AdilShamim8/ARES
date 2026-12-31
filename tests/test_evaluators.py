@@ -19,7 +19,8 @@ guarantee publication):
    seed corpus for evaluator-consistency measurement (mission §15's
    agreement-with-human-reviewers, where labeled data exists).
 """
-import json, os, re, sys
+import json
+import re, os, re, sys
 
 errors = []
 
@@ -48,6 +49,13 @@ for fn, spec in EVALS.items():
     # the honesty guardrail: evaluator docs must not guarantee publication
     if re.search(r"guarantee[sd]?\s+(publication|acceptance)", t, re.I):
         errors.append(f"{fn}: contains a publication-guarantee claim (forbidden)")
+    # 2026-12-31: every evaluator must state what its score is (a heuristic
+    # rubric, not a calibrated measurement or validated forecast) and must not
+    # present citation counts or review outcomes as predictions.
+    if "heuristic rubric" not in t or "none of it has been empirically validated" not in t:
+        errors.append(f"{fn}: missing the 'what this score is' status statement")
+    if re.search(r"Predicted \d-Year Citations|Peer Review Outlook|Expected Reviewer Response", t):
+        errors.append(f"{fn}: presents an outcome as a prediction (relabel as heuristic reading)")
 
 # 2. novelty venue bands: ordered, non-overlapping, full coverage
 nov = open(os.path.join(EVAL_DIR, "NOVELTY_SCORE_RUBRIC.md"), encoding="utf-8").read()
