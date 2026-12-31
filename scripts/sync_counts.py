@@ -25,7 +25,7 @@ C = REG["counts"]
 DOCUMENTED = sum(1 for p in REG["projects"] if p["maturity"] >= 2)
 CLAIM = re.compile(
     r"(\d+)\s+(documented|built|executed|learner-executed protocols|"
-    r"of the staged 100|of 100 projects|of the 100-project)|first (\d+)", re.I)
+    r"of the staged 100|of 100 projects|of the 100-project)|first (\d+)\s+(?:built|are|projects)", re.I)
 VALUE_FOR = {
     "documented": DOCUMENTED, "built": DOCUMENTED, "first": DOCUMENTED,
     "of the staged 100": DOCUMENTED, "of 100 projects": DOCUMENTED, "of the 100-project": DOCUMENTED,

@@ -46,7 +46,7 @@ def main():
     # --- every displayed project-count claim must equal the registry -------
     claim = re.compile(
         r"(\d+)\s+(documented|built|executed|learner-executed protocols|"
-        r"of the staged 100|of 100 projects|of the 100-project)|first (\d+)", re.I)
+        r"of the staged 100|of 100 projects|of the 100-project)|first (\d+)\s+(?:built|are|projects)", re.I)
     for rel in ("README.md", "index.html", "website/pages/projects.html"):
         with open(os.path.join(REPO, rel), encoding="utf-8") as fh:
             text = fh.read()
