@@ -22,7 +22,7 @@ ARES began as an AI-assisted research-writing system (the v1–v3 era below: 11 
 | **FDA Academy** | The 100-lesson FDA & real-world-data library, now with practice blocks (retrieval questions + exercises + mastery criteria) | [`research_paper_writing/10_FDA_REGULATORY/`](research_paper_writing/10_FDA_REGULATORY/README.md) · [site page](website/pages/fda.html) |
 | **Clinical Knowledge System** | 9 interactive modules across epidemiology, real-world evidence, biostatistics, causal inference — each with a live seeded experiment | [site page](website/pages/clinical.html) |
 | **Research Laboratory** | 6 experiments with independent reference implementations reproducing every number | [`website/pages/labs/lab-index.html`](website/pages/labs/lab-index.html) |
-| **Project Laboratory** | The 100-project catalog: first 26 built — 23 executed and verified, 3 learner-executed protocols | [site page](website/pages/projects.html) · [`projects/`](projects/) |
+| **Project Laboratory** | The 100-project catalog: 34 documented — 31 executed with recorded results (all on synthetic data), 3 learner-executed protocols; maturity per project in the generated registry | [site page](website/pages/projects.html) · [`projects/`](projects/) |
 | **Research Portfolio** | Your cumulative project assembled from device-local deliverables, with export | [`website/pages/portfolio.html`](website/pages/portfolio.html) |
 | **The original ARES** | 11 skills, 5 evaluators, 5 workflows, 7 templates, 5 examples, the 148-file writing library — preserved byte-for-byte | [`skills/`](skills/) · [`evaluators/`](evaluators/) · [the library](research_paper_writing/) |
 
