@@ -13,7 +13,7 @@ Unlike synthetic evaluation rubrics, every threshold, prompt rule, and audit che
    - **Calibration Role**: Sets the empirical thresholds for acceptance probability, reviewer score distributions (1–10 scale), and high-frequency rejection triggers.
 2. **PeerRead 100-Pool Benchmark Validation** (*Kang et al. & Ai-Review Evaluation*):
    - **Corpus**: 100 empirical evaluation pools sampled from *ICLR 2017* accepted and rejected papers.
-   - **Benchmark Result**: Achieves **83.8% pairwise ranking accuracy** in correctly ordering accepted papers over rejected manuscripts, validating Relative Rank accuracy on real-world conference submissions.
+   - **Reported figure**: 83.8% pairwise ranking accuracy in ordering accepted papers over rejected manuscripts. **Status: not reproduced in this repository** — no engine code, pool definition, split or predictions are stored here. An audit on the same corpus (P-035) found that the mean reviewer recommendation alone orders accepted over rejected ICLR 2017 papers at 97.8%, so the figure is below the cheapest baseline and must not be presented as a validated result.
 3. **AAAI 2026 Reverse-Prompting Calibration**:
    - **Corpus**: Reviewer critique guidelines, meta-review distributions, and decision boundaries from the *AAAI 2026* and recent premier conference cycles.
    - **Calibration Role**: Reverse-engineers reviewer decision rules into active diagnostic probes, eliminating false-positive praise and detecting subtle methodological gaps that human Area Chairs penalize.
@@ -197,7 +197,7 @@ Where:
 
 ### Empirical Validation on PeerRead 100-Pool Benchmark
 
-In extensive empirical validation across **100 sampled pools from the PeerRead ICLR 2017 dataset**, the relative ranking engine achieved an **83.8% pairwise accuracy** in correctly ranking accepted papers over rejected manuscripts. This confirms that the engine's diagnostic scoring reflects real-world program committee outcomes rather than heuristic noise.
+A relative-rank evaluation has been *reported* as achieving **83.8% pairwise accuracy** across **100 sampled pools from the PeerRead ICLR 2017 dataset**. **This number is not reproducible from this repository** (no code, pools, split or predictions are stored), and the audit in `projects/project-035/` shows that on the same corpus a trivial heuristic — the mean reviewer recommendation — reaches **97.8%** (95% interval 97.5–98.1%) in pools of ten. The 83.8% figure is therefore *below* a one-line baseline, and it cannot be used to claim that the engine's scoring reflects program-committee outcomes. Until the engine's pool definition, information access and splits are recorded and rerun, treat it as an unverified report.
 
 ### Empirical Venue Benchmark Distribution (PeerRead Corpus)
 

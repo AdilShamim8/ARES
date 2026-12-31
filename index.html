@@ -417,7 +417,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
     <div class="facts">
       <span>Lessons <b>50 + 100</b></span><span class="m">·</span>
       <span>Laboratories <b>6</b></span><span class="m">·</span>
-      <span>Projects <b>34 documented · 31 executed</b></span><span class="m">·</span>
+      <span>Projects <b>35 documented · 32 executed</b></span><span class="m">·</span>
       <span>License <b>MIT</b></span><span class="m">·</span>
       <span>No build step, no tracking</span>
     </div>
@@ -439,7 +439,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
         <tr><td><b>FDA Academy</b></td><td>All 100 lessons of the FDA &amp; real-world-data library, with practice blocks and the regulatory-hierarchy warnings.</td><td><a href="website/pages/fda.html">FDA</a></td></tr>
         <tr><td><b>Clinical Knowledge System</b></td><td>Nine modules across epidemiology, real-world evidence, biostatistics and causal inference — each with a live seeded experiment.</td><td><a href="website/pages/clinical.html">Clinical</a></td></tr>
         <tr><td><b>Research Laboratory</b></td><td>Six executed experiments with independent reference implementations reproducing every number.</td><td><a href="website/pages/labs/lab-index.html">Laboratory</a></td></tr>
-        <tr><td><b>Project Laboratory</b></td><td>The 100-project catalog: 34 documented — 31 executed with recorded results, 3 honest learner-executed protocols.</td><td><a href="website/pages/projects.html">Projects</a></td></tr>
+        <tr><td><b>Project Laboratory</b></td><td>The 100-project catalog: 35 documented — 32 executed with recorded results, 3 honest learner-executed protocols.</td><td><a href="website/pages/projects.html">Projects</a></td></tr>
         <tr><td><b>Research Portfolio</b></td><td>Your cumulative work assembled from device-local deliverables, with export.</td><td><a href="website/pages/portfolio.html">Portfolio</a></td></tr>
         <tr><td><b>Skills Registry</b></td><td>The eleven ARES skills mapped as a journey — role, timing, outputs, gates.</td><td><a href="website/pages/skills.html">Skills</a></td></tr>
       </tbody>
@@ -499,11 +499,11 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
     <div class="cell"><div class="v">5</div><div class="l">Worked exemplar papers</div></div>
     <div class="cell accent"><div class="v">11</div><div class="l">Audit dimensions (Skill 06)</div></div>
     <div class="cell"><div class="v">12</div><div class="l">Roadmap steps (v3.3+)</div></div>
-    <div class="cell"><div class="v">249</div><div class="l">Learning library files</div></div>
+    <div class="cell"><div class="v">248</div><div class="l">Learning library content files</div></div>
     <div class="cell"><div class="v">14,784</div><div class="l">PeerRead paper drafts</div></div>
-    <div class="cell"><div class="v">83.8<small>%</small></div><div class="l">Pairwise rank accuracy</div></div>
+    <div class="cell"><div class="v">97.8<small>%</small></div><div class="l">Reviewer-score baseline on PeerRead ICLR 2017 (executed, P-035)</div></div>
   </div>
-  <p class="note">PeerRead figures per Kang et al., NAACL 2018 (<code>arXiv:1804.09635</code>): 14,784 paper drafts with accept/reject decisions, of which 10.7K include full textual expert reviews. The 83.8% figure is the relative-rank engine's validated pairwise accuracy on a 100-pool ICLR 2017 benchmark.</p>
+  <p class="note">PeerRead figures per Kang et al., NAACL 2018 (<code>arXiv:1804.09635</code>): 14,784 paper drafts with accept/reject decisions, of which 10.7K include full textual expert reviews. The 97.8% figure is ARES's own executed measurement (project P-035): the mean reviewer recommendation alone orders accepted over rejected ICLR 2017 papers at 97.8% pairwise accuracy in pools of ten. Skill 06's earlier claim of 83.8% for a relative-rank engine is a reported figure with no reproduction artifacts in this repository; it sits below this one-line baseline and is labeled unreproduced wherever it appears.</p>
 </section>
 
 <!-- ==================== 03 · QUICK START ==================== -->
@@ -584,7 +584,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
                                ▼
 ┌──────────────────────────────────────────────────────────────┐
 │        QUALITY FORTRESS  ·  11-dim audit + VLM + 5-panel      │
-│      adversarial review, calibrated on PeerRead (83.8%)       │
+│      adversarial review; PeerRead claim audited (P-035)       │
 └──────────────────────────────┬───────────────────────────────┘
                                ▼
                  ┌─────────────────────────────────┐
@@ -666,7 +666,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
       <thead><tr><th>Empirical grounding</th><th>What it is</th><th>Role in the system</th><th>Verified via</th></tr></thead>
       <tbody>
         <tr><td data-label="Empirical grounding"><b>PeerRead</b> (Kang et al., NAACL 2018)</td><td data-label="What it is">14,784 paper drafts with accept/reject decisions from ICLR 2017, NeurIPS 2013–2017, ACL 2017; 10.7K with full expert reviews</td><td data-label="Role in the system">Empirical thresholds for acceptance probability and rejection triggers</td><td data-label="Verified via"><code>arXiv:1804.09635</code></td></tr>
-        <tr><td data-label="Empirical grounding"><b>PeerRead 100-pool benchmark</b></td><td data-label="What it is">100 sampled ICLR 2017 pools</td><td data-label="Role in the system">Validates the relative-rank engine: <b>83.8% pairwise ordering accuracy</b></td><td data-label="Verified via">skills/06 docs</td></tr>
+        <tr><td data-label="Empirical grounding"><b>PeerRead claim audit (P-035)</b></td><td data-label="What it is">427 real ICLR 2017 submissions with decisions, pinned and hashed</td><td data-label="Role in the system">Measures the task itself: a reviewer-score heuristic reaches <b>97.8%</b>; the earlier 83.8% engine figure is <b>unreproduced</b> and below this baseline</td><td data-label="Verified via">projects/project-035/results.json (rerun matches)</td></tr>
         <tr><td data-label="Empirical grounding"><b>AAAI 2026 calibration</b></td><td data-label="What it is">Reviewer guidelines &amp; decision boundaries, 40th AAAI (Singapore, Jan 20–27, 2026)</td><td data-label="Role in the system">Reverse-engineered reviewer decision probes</td><td data-label="Verified via"><code>aaai.org/conference/aaai/aaai-26</code></td></tr>
         <tr><td data-label="Empirical grounding"><b>OpenReview venue pools</b></td><td data-label="What it is">Public review archives, ICLR / NeurIPS / ICML / CoRL, 2020–2026</td><td data-label="Role in the system">Relative rank against the live accepted-paper distribution</td><td data-label="Verified via"><code>openreview.net</code></td></tr>
         <tr><td data-label="Empirical grounding"><b>NeurIPS reproducibility checklist</b> (Pineau et al., JMLR 2021)</td><td data-label="What it is">The standardized 21-point artifact audit</td><td data-label="Role in the system">Reproducibility &amp; open-science scoring</td><td data-label="Verified via">JMLR 22 (164)</td></tr>
@@ -739,7 +739,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
   </div>
   <div class="judgebox" style="margin-bottom: 18px;">
     <div class="jb-k">New · AI Research Universe — the interactive Academy</div>
-    <p><b><a href="website/pages/academy.html">Start Learning →</a></b> Four environments, one universe. The <a href="website/pages/academy.html">Academy</a>: the complete 50-day curriculum — <b>all eight groups, all 50 lessons implemented interactively</b> with mastery assessments, cumulative-project deliverables, and device-local progress, closing with the capstone and the <a href="website/pages/portfolio.html">Research Portfolio</a>. The <a href="website/pages/fda.html">FDA Academy</a> puts the 100-lesson regulatory library on the site with its hierarchy warnings; the <a href="website/pages/clinical.html">Clinical Knowledge System</a> adds the methodological layer (epidemiology, RWE, biostatistics, causal inference) with live experiments; the <a href="website/pages/projects.html">Project Laboratory</a> documents 34 of 100 projects — 31 with executed, recorded results. The <a href="website/pages/skills.html">Skills Registry</a>: the eleven ARES skills mapped as a journey with their gates. The <a href="website/pages/labs/lab-index.html">Research Laboratory</a>: six seeded, reproducible experiments (sampling noise, optional stopping's 4.6× false-positive inflation, the power curve, confounding's ghost effect, the dual-dial evaluation machine, and the executed data-leakage experiment) — every number computed live and independently verified. The <a href="website/pages/frontier.html">Frontier</a>: the whole universe as one validated knowledge graph. The seven later curriculum groups are bridged by honest reference-only <a href="research_academy/guides/README.md">group guides</a> into the library below. Same editorial identity as this page; no framework, no build step, no tracking.</p>
+    <p><b><a href="website/pages/academy.html">Start Learning →</a></b> Four environments, one universe. The <a href="website/pages/academy.html">Academy</a>: the complete 50-day curriculum — <b>all eight groups, all 50 lessons implemented interactively</b> with mastery assessments, cumulative-project deliverables, and device-local progress, closing with the capstone and the <a href="website/pages/portfolio.html">Research Portfolio</a>. The <a href="website/pages/fda.html">FDA Academy</a> puts the 100-lesson regulatory library on the site with its hierarchy warnings; the <a href="website/pages/clinical.html">Clinical Knowledge System</a> adds the methodological layer (epidemiology, RWE, biostatistics, causal inference) with live experiments; the <a href="website/pages/projects.html">Project Laboratory</a> documents 35 of 100 projects — 31 with executed, recorded results. The <a href="website/pages/skills.html">Skills Registry</a>: the eleven ARES skills mapped as a journey with their gates. The <a href="website/pages/labs/lab-index.html">Research Laboratory</a>: six seeded, reproducible experiments (sampling noise, optional stopping's 4.6× false-positive inflation, the power curve, confounding's ghost effect, the dual-dial evaluation machine, and the executed data-leakage experiment) — every number computed live and independently verified. The <a href="website/pages/frontier.html">Frontier</a>: the whole universe as one validated knowledge graph. The seven later curriculum groups are bridged by honest reference-only <a href="research_academy/guides/README.md">group guides</a> into the library below. Same editorial identity as this page; no framework, no build step, no tracking.</p>
   </div>
   <p class="note">The library runs on two documents (plus, from v3.3, a qualitative route: the Amsterdam course, Gibbs interview lectures, two interview-method books, and the 2026 QDA tool matrix). <a href="https://github.com/AdilShamim8/ARES/blob/main/research_paper_writing/THE_WRITING_ROADMAP.md" target="_blank" rel="noopener"><b>THE WRITING ROADMAP</b></a> is the <b>manual</b> — how to actually write each part of the paper, with every rule traced to the course, video, or book it comes from. The <a href="https://github.com/AdilShamim8/ARES/blob/main/research_paper_writing/00_GETTING_STARTED/00_START_HERE.md" target="_blank" rel="noopener"><b>12-step program</b></a> (below) is the <b>schedule</b> — eight weeks part-time, one exit test per step.</p>
   <div class="tbl-scroll">
