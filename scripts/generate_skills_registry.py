@@ -66,7 +66,7 @@ html = f"""<!DOCTYPE html>
 
   <section id="journey">
     <h2>The journey, in order</h2>
-    <div class="tbl-scroll">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table">
       <table class="tbl">
         <thead><tr><th>Skill</th><th>Role</th><th>When</th><th>Representative outputs</th><th>Activation</th></tr></thead>
         <tbody>

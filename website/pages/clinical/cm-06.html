@@ -56,7 +56,7 @@
         <label for="cens">Censoring fraction</label><input id="cens" type="number" value="0.3" step="0.05" style="width:5em;">
         <button class="btn btn-primary" id="run-cm-06">Run</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="out-cm-06"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="out-cm-06"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
       <div class="feedback" id="fb-cm-06" role="status" aria-live="polite"></div>
       <p style="font-size:.85rem; color: var(--ink-soft);">Assumptions: synthetic two-arm trial (labeled educational): normal outcomes; exponential survival (medians 8 vs 11 months) with admin censoring at 24; stepwise uses forward-selection at α=0.05 over 20 null covariates; KM with Greenwood-free median from the fitted curve — an educational simulation, not real patient data.</p>
     </div>
@@ -100,7 +100,7 @@
   <section aria-labelledby="fda"><h2 id="fda">Linked FDA lessons</h2><p>FDA lessons 19-23 (the pipeline and pivotal-evidence architecture) explain WHY pre-specified endpoints exist; lesson 72-73 (quality, biases) frame the observational side of the same discipline; Academy Lab 02 measured the optional-stopping inflation (4.6×) that multiplicity-in-time produces.</p></section>
 
   <section aria-labelledby="refs"><h2 id="refs">References and status</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Source</th><th>Role</th><th>Access status</th></tr></thead>
       <tbody><tr><td>FDA lessons 19-23, 72-73 (repository)</td><td>endpoint architecture and RWD quality</td><td>preserved library</td></tr><tr><td>B02 Biostatistics with Python (registry B02)</td><td>the toolbox in practice</td><td>ToC reviewed</td></tr><tr><td>B08 Practical Statistics for Data Scientists (registry B08)</td><td>testing and regression territory</td><td>Metadata verified</td></tr></tbody>
     </table></div>

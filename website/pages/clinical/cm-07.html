@@ -57,7 +57,7 @@
         <label><input type="checkbox" id="sutva-on"> interference (breaks consistency)</label>
         <button class="btn btn-primary" id="run-cm-07">Run</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="out-cm-07"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="out-cm-07"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
       <div class="feedback" id="fb-cm-07" role="status" aria-live="polite"></div>
       <p style="font-size:.85rem; color: var(--ink-soft);">Assumptions: synthetic population (labeled educational): everyone's Y(1)−Y(0) = 2.0 constant (true ATE 2.0); confounded assignment treats when Y(0) is low; the never-treated stratum (X in the top decile) receives P(T|X)=0; interference halves each person's effect when their 10 neighbors are also treated; estimates are mean differences (naive and stratified) — an educational simulation, not real patient data.</p>
     </div>
@@ -101,7 +101,7 @@
   <section aria-labelledby="fda"><h2 id="fda">Linked FDA lessons</h2><p>FDA lesson 39's fitness-for-use is where the three assumptions live in regulatory form: relevance = the estimand and definitions, adequacy = exchangeability/positivity arguments (the covariate set, the overlap). CM-03 and CM-09 operationalize the two FDA-guidance axes this module names.</p></section>
 
   <section aria-labelledby="refs"><h2 id="refs">References and status</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Source</th><th>Role</th><th>Access status</th></tr></thead>
       <tbody><tr><td>FDA lesson 39 (repository)</td><td>fitness-for-use = identification arguments in regulatory clothing</td><td>preserved library</td></tr><tr><td>B03 Causal Inference for Data Science (registry B03)</td><td>potential-outcomes territory</td><td>Metadata verified — no full-text review claimed</td></tr><tr><td>CM-08, CM-09 (this clinical system)</td><td>the DAG and machinery that operationalize these assumptions</td><td>repository modules</td></tr></tbody>
     </table></div>

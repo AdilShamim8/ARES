@@ -147,7 +147,7 @@ def main():
   </span>
   <span>Your progress (device-local): <b id="pj-count">0</b> projects studied</span>
 </p>
-<div class="tbl-scroll"><table class="tbl">
+<div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
   <thead><tr><th>Done</th><th>#</th><th>Category</th><th>Project</th><th>Status</th><th>In one line</th></tr></thead>
   <tbody>
 {"".join(rows)}  </tbody>
@@ -159,7 +159,7 @@ def main():
 {"".join(findings)}</ul>
 
 <h2>The {reg['target_total']}-project target distribution</h2>
-<div class="tbl-scroll"><table class="tbl">
+<div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
   <thead><tr><th>ID</th><th>Category</th><th>Target</th><th>Built</th><th>Executed</th></tr></thead>
   <tbody>
 {dist}  </tbody>

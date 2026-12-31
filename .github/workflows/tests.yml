@@ -47,6 +47,8 @@ jobs:
           node scripts/lab_check_lab03.js
           node scripts/lab_check_lab04.js
           node scripts/lab_check_lab05.js
-          python3 scripts/lab06_experiment.py
+          python3 scripts/lab06_experiment.py --check
       - name: Browser smoke — the full course (50 lessons, labs, portfolio, axe WCAG)
         run: python3 scripts/smoke_full_course.py
+      - name: Mobile + accessibility sweep — every page at 375px (overflow) with axe WCAG 2A/AA
+        run: python3 scripts/smoke_mobile_a11y.py

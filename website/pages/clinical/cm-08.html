@@ -58,7 +58,7 @@
         <button class="btn" data-adj="ZM">Adjust: Z + M (mediator too)</button>
         <button class="btn btn-primary" id="run-cm-08">Run</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="out-cm-08"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="out-cm-08"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
       <div class="feedback" id="fb-cm-08" role="status" aria-live="polite"></div>
       <p style="font-size:.85rem; color: var(--ink-soft);">Assumptions: linear-Gaussian synthetic world (labeled educational): Z~N(0,1) causes T (+0.8 sd) and Y (+0.6 sd); T→Y=0.5; T→M (+0.5) →Y (+0.4) mediator path; C = T + Y + noise collider; n=4000 per seed; OLS point estimates — an educational simulation, not real patient data.</p>
     </div>
@@ -102,7 +102,7 @@
   <section aria-labelledby="fda"><h2 id="fda">Linked FDA lessons</h2><p>FDA lesson 73 (the classic RWD biases) is this module's regulatory twin: its selection/information/confounding checklist maps arrow-for-arrow onto DAG language. Lessons 42-45 (guidance on EHR/claims fitness) presuppose exactly this cohort-and-bias machinery.</p></section>
 
   <section aria-labelledby="refs"><h2 id="refs">References and status</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Source</th><th>Role</th><th>Access status</th></tr></thead>
       <tbody><tr><td>FDA lesson 73 (repository)</td><td>the RWD bias checklist in prose</td><td>preserved library</td></tr><tr><td>B03 Causal Inference for Data Science (registry B03)</td><td>causal-graph territory</td><td>Metadata verified — no full-text review claimed</td></tr><tr><td>B01 Real World Health Care Data Analysis (registry B01)</td><td>confounding and bias in observational health data</td><td>Metadata verified</td></tr></tbody>
     </table></div>

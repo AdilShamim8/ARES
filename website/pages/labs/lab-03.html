@@ -51,7 +51,7 @@
         <button class="btn btn-primary" id="curve-run">Measure the curve (500 runs × 10 n values)</button>
       </div>
       <svg id="power-svg" viewBox="0 0 640 300" role="img" aria-label="Empirical power points against the theoretical power curve across sample sizes" style="background: var(--paper-raise); border: 1px solid var(--line); border-radius: var(--radius-sm); margin-top: var(--sp-3);"></svg>
-      <div class="tbl-scroll"><table class="tbl" id="power-table">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="power-table">
         <thead><tr><th>n per group</th><th>Empirical power (500 runs)</th><th>Theoretical power</th><th>Gap</th></tr></thead>
         <tbody></tbody>
       </table></div>
@@ -70,7 +70,7 @@
         <input id="d2" type="number" value="0.5" step="0.1" min="0.1" style="width: 6em;">
         <button class="btn btn-primary" id="plan-run">Compute the plan + verify</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="plan-table">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="plan-table">
         <thead><tr><th>Output</th><th>Value</th></tr></thead>
         <tbody></tbody>
       </table></div>
@@ -94,7 +94,7 @@
 
   <section aria-labelledby="lab-refs">
     <h2 id="lab-refs">Reproducibility record</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Artefact</th><th>Where</th><th>Type</th></tr></thead>
       <tbody>
         <tr><td>Reference implementation</td><td><code>scripts/lab_check_lab03.js</code></td><td>Same seeding + formula, verified</td></tr>

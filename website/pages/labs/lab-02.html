@@ -50,7 +50,7 @@
         <button class="btn" id="peek-x20">Run 20 studies</button>
         <button class="btn" id="peek-reset">Reset tally</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="peek-table">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="peek-table">
         <thead><tr><th>Look #</th><th>n per group</th><th>p</th><th>Stopped as “discovery”?</th></tr></thead>
         <tbody></tbody>
       </table></div>
@@ -73,7 +73,7 @@
       <div class="widget-bar">
         <button class="btn btn-primary" id="verdict-run">Run the 1000-run comparison (may take a few seconds)</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="verdict-table">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="verdict-table">
         <thead><tr><th>Protocol</th><th>“Discoveries” / 1000</th><th>False-positive rate</th><th>Nominal α</th></tr></thead>
         <tbody>
           <tr><td>Fixed horizon n=100</td><td id="v-fix">—</td><td id="v-fixr">—</td><td>0.05</td></tr>
@@ -100,7 +100,7 @@
 
   <section aria-labelledby="lab-refs">
     <h2 id="lab-refs">Reproducibility record</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Artefact</th><th>Where</th><th>Type</th></tr></thead>
       <tbody>
         <tr><td>Reference implementation</td><td><code>scripts/lab_check_lab02.js</code></td><td>Same protocols, same seeding scheme</td></tr>

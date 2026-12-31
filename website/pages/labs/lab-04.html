@@ -62,7 +62,7 @@
         <span>Naive “effect”: <b id="ghost-b">—</b></span>
         <span>Adjusted effect: <b id="ghost-badj">—</b></span>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="ghost-table">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="ghost-table">
         <thead><tr><th>Estimator</th><th>Coefficient</th><th>p (two-sided)</th><th>Reads as…</th></tr></thead>
         <tbody></tbody>
       </table></div>
@@ -77,9 +77,9 @@
       <div class="widget-bar">
         <button class="btn btn-primary" id="simp-run">Generate the two tables</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="simp-agg">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="simp-agg">
         <thead><tr><th>Aggregate</th><th>n</th><th>Y mean</th></tr></thead><tbody></tbody></table></div>
-      <div class="tbl-scroll"><table class="tbl" id="simp-strat">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="simp-strat">
         <thead><tr><th>Within stratum</th><th>n</th><th>Y mean (X=0)</th><th>Y mean (X=1)</th></tr></thead><tbody></tbody></table></div>
       <div class="feedback" id="simp-fb" role="status" aria-live="polite"></div>
     </div>
@@ -101,7 +101,7 @@
 
   <section aria-labelledby="lab-refs">
     <h2 id="lab-refs">Reproducibility record</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Artefact</th><th>Where</th><th>Type</th></tr></thead>
       <tbody>
         <tr><td>Reference implementation</td><td><code>scripts/lab_check_lab04.js</code></td><td>Same structure + seeding, verified</td></tr>
