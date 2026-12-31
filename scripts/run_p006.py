@@ -55,6 +55,8 @@ def binom_range(cov):
     return round(1.96 * math.sqrt(cov * (1 - cov) / 5000), 4)
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-006 — confidence interval explorer",
     "declared_design": {
         "procedure": "5000 repetitions per cell: mean t-intervals at n=10/30/100 (truth 50, sd 12); proportion intervals (naive vs Wilson) at 1/20, 2/20, 10/100; each coverage estimate carries its own binomial sampling range",

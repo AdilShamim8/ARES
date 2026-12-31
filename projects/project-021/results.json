@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-021 \u2014 Model calibration",
   "declared_design": {
     "world": "synthetic binary outcomes from Beta(2,2) true scores (labeled educational, N=4000, seeds fixed)",

@@ -77,7 +77,7 @@ def render(rec):
         {rec["experiment_inputs"]}
         <button class="btn btn-primary" id="run-{mid}">Run</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="out-{mid}"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="out-{mid}"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
       <div class="feedback" id="fb-{mid}" role="status" aria-live="polite"></div>
       <p style="font-size:.85rem; color: var(--ink-soft);">Assumptions: {esc(rec["experiment_assumptions"])} — an educational simulation, not real patient data.</p>
     </div>
@@ -98,7 +98,7 @@ def render(rec):
   <section aria-labelledby="fda"><h2 id="fda">Linked FDA lessons</h2><p>{esc(rec["fda_link_note"])}</p></section>
 
   <section aria-labelledby="refs"><h2 id="refs">References and status</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Source</th><th>Role</th><th>Access status</th></tr></thead>
       <tbody>{"".join(f"<tr><td>{esc(r[0])}</td><td>{esc(r[1])}</td><td>{esc(r[2])}</td></tr>" for r in rec["refs"])}</tbody>
     </table></div>

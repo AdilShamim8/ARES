@@ -67,7 +67,7 @@
     <h2 id="sandbox">Interactive · the dataset-split sandbox</h2>
     <div class="widget">
       <p style="font-size:.9rem; color: var(--ink-soft);">Twelve records, four <b>groups</b> of related records (patients who share a household; the same object measured twice; near-duplicate entries; one genuinely independent record set). Assign each record to <b>train</b>, <b>val</b>, or <b>test</b> — then run the evaluation. The sandbox classifier and its numbers are a fixed simulation, stated honestly: this is a teaching model of leakage, not a real experiment.</p>
-      <div class="tbl-scroll"><table class="tbl" id="split-table">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="split-table">
         <thead><tr><th>Record</th><th>Group</th><th>Assign</th></tr></thead>
         <tbody></tbody>
       </table></div>
@@ -84,7 +84,7 @@
 
   <section aria-labelledby="lesson-points">
     <h2 id="lesson-points">What the sandbox teaches (the four leak types)</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Leak type</th><th>Mechanism</th><th>Sandbox symptom</th></tr></thead>
       <tbody>
         <tr><td><b>Row leakage</b></td><td>Same entity on both sides of the boundary</td><td>Household / duplicate records split across train and test</td></tr>
@@ -112,7 +112,7 @@
 
   <section aria-labelledby="skills">
     <h2 id="skills">ARES skills for this stage</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Skill / rubric</th><th>What it does here</th><th>Activation</th></tr></thead>
       <tbody>
         <tr><td><a href="../../skills/04_data_intelligence/SKILL.md">Data Intelligence</a></td><td>Split design and leakage checks on real pipelines</td><td><code>ACTIVATE: DATA</code></td></tr>
@@ -171,7 +171,7 @@
 
   <section aria-labelledby="refs">
     <h2 id="refs">References and status</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
       <tbody>
         <tr><td>Sandbox in this lesson</td><td>Teaches split validity</td><td><b>Simulation</b> — deterministic teaching model, labeled; not a real experiment</td></tr>

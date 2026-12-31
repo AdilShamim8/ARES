@@ -95,17 +95,22 @@ with sync_playwright() as pw:
     check(page, "fda progress: clear button resets", lambda p: p.wait_for_function(
         "document.getElementById('fda-count').textContent === '0'"))
 
+    # Expected row counts come from the registry, not from literals.
+    import json as _json
+    _reg = _json.load(open(os.path.join(BASE, "research_academy", "projects", "registry.json"), encoding="utf-8"))
+    _c = _reg["counts"]
+    _doc = sum(1 for p in _reg["projects"] if p["maturity"] >= 2)
     page.goto(f"file://{BASE}/website/pages/projects.html")
     check(page, "projects page", lambda p: p.wait_for_selector("h1"))
     # Day-2 regression gates: project links + the status filter
-    check(page, "projects: all 34 rows link their repo README", lambda p: p.wait_for_function(
-        "document.querySelectorAll('a[href*=\"github.com/AdilShamim8/ARES/blob/main/projects/project-\"]').length === 34"))
+    check(page, f"projects: all {_doc} rows link their repo README", lambda p: p.wait_for_function(
+        f"document.querySelectorAll('a[href*=\"github.com/AdilShamim8/ARES/blob/main/projects/project-\"]').length === {_doc}"))
     page.select_option("#pj-status", "executed")
-    check(page, "projects: status filter hides protocols (31 rows)", lambda p: p.wait_for_function(
-        "Array.from(document.querySelectorAll('tr[data-cat]')).filter(r => r.style.display !== 'none').length === 31"))
+    check(page, f"projects: status filter shows executed ({_c['executed']} rows)", lambda p: p.wait_for_function(
+        f"Array.from(document.querySelectorAll('tr[data-cat]')).filter(r => r.style.display !== 'none').length === {_c['executed']}"))
     page.select_option("#pj-status", "protocol")
-    check(page, "projects: status filter isolates protocols (3 rows)", lambda p: p.wait_for_function(
-        "Array.from(document.querySelectorAll('tr[data-cat]')).filter(r => r.style.display !== 'none').length === 3"))
+    check(page, f"projects: status filter isolates protocols ({_doc - _c['executed']} rows)", lambda p: p.wait_for_function(
+        f"Array.from(document.querySelectorAll('tr[data-cat]')).filter(r => r.style.display !== 'none').length === {_doc - _c['executed']}"))
     page.select_option("#pj-status", "all")
     # the progress toggle on the first row persists
     page.query_selector(".pj-studied").check(); page.reload(); page.wait_for_timeout(400)

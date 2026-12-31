@@ -52,7 +52,7 @@
         <input id="seed5" type="number" value="42424242" style="width: 10em;">
         <button class="btn btn-primary" id="run5">Run the evaluation</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="eval-table">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="eval-table">
         <thead><tr><th>Metric</th><th>Count</th><th>Denominator (its own population)</th><th>Rate</th><th>95% CI (Clopper–Pearson-style)</th></tr></thead>
         <tbody></tbody>
       </table></div>
@@ -67,7 +67,7 @@
       <div class="widget-bar">
         <button class="btn btn-primary" id="denom-run">Show the conflation</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="denom-table">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="denom-table">
         <thead><tr><th>Quantity</th><th>Value</th><th>What it honestly describes</th></tr></thead>
         <tbody></tbody>
       </table></div>
@@ -92,7 +92,7 @@
 
   <section aria-labelledby="lab-refs">
     <h2 id="lab-refs">Reproducibility record</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Artefact</th><th>Where</th><th>Type</th></tr></thead>
       <tbody>
         <tr><td>Reference implementation</td><td><code>scripts/lab_check_lab05.js</code></td><td>Same seed → same numbers</td></tr>

@@ -57,6 +57,8 @@ for corr in ("none", "bonferroni", "holm"):
     res[f"m20_{corr}_power_on_true"] = power
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-024 — Multiple-testing correction",
     "declared_design": {
         "procedure": "families of m independent two-sided tests (n=50/arm); all-null families measure FWER over 1500-2000 replications; one-true-effect families (d=0.5) measure power at m=20",

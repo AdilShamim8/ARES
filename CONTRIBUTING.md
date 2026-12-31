@@ -13,9 +13,10 @@
 
 ```bash
 python3 scripts/validate_html.py          # HTML tag balance (site + academy pages)
-python3 tests/test_links.py               # 704+ Markdown links, 114+ HTML links
+python3 tests/test_links.py               # 1,400+ HTML links, 1,200+ Markdown links
+python3 tests/test_registry.py            # project registry fresh; README/homepage/projects-page counts agree
 python3 tests/test_academy.py             # curriculum ↔ pages ↔ records consistency
-python3 scripts/audit_counts.py           # verified asset counts (single source of truth)
+python3 scripts/audit_counts.py           # verified asset counts incl. the platform (single source of truth)
 ```
 
 3. Branch from `main` for anything larger than a typo fix. Never force-push, never rewrite history others may have built on, never use destructive Git commands on shared branches.
@@ -26,7 +27,7 @@ python3 scripts/audit_counts.py           # verified asset counts (single source
 2. **No unsourced claims.** Every external fact (price, statistic, rating, date, module count) carries a source and a read date, following the convention in `research_paper_writing/09_SOURCE_VERIFICATION/`. For Academy content, record the source in the lesson's References table and its `content_status` in `research_academy/curriculum/curriculum.json`.
 3. **Label the epistemic status of every example.** Hypothetical, simulation, or executed-result — the label lives with the content (see Day 5's sandbox for the pattern). Never present illustrative values as measured performance.
 4. **Preserve contracts.** Skill activation commands (`ACTIVATE: NAME`), evaluator thresholds, and every path under `skills/`, `evaluators/`, `workflows/`, `templates/`, `examples/`, `research_paper_writing/` are load-bearing for existing users. Additive changes are welcome; relocations need a redirect and a cross-reference sweep.
-5. **Test what you shipped.** Content-only changes still need `test_links.py` green (a moved file breaks deep links). Anything touching `website/` needs `validate_html.py` plus, for interactive features, a smoke check in the style of `scripts/smoke_academy.py`, with results recorded in `docs/tests/`.
+5. **Test what you shipped.** Content-only changes still need `test_links.py` green (a moved file breaks deep links). Anything touching `website/` needs `validate_html.py`, the mobile/accessibility sweep (`python3 scripts/smoke_mobile_a11y.py` — every page at 375 px for horizontal overflow and axe WCAG 2A/AA; scrollable containers need `tabindex="0"`), plus, for interactive features, a smoke check in the style of `scripts/smoke_academy.py`, with results recorded in `docs/tests/`.
 
 ## Curriculum content specifically
 

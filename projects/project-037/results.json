@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.0",
+  "experiment_id": "P-037",
+  "data_kind": "synthetic",
+  "recorded": "2026-12-31",
+  "seeds": [
+    3737
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-5.10.134-013.16.2.kangaroo.al8.x86_64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cpu_count": 2,
+    "numpy": "2.1.3"
+  },
+  "dataset": null,
+  "declared_design": {
+    "n": 2000,
+    "repetitions": 1000,
+    "selection": "bottom 20% on the pre-measurement, split at random into two identical groups",
+    "rhos": [
+      0.3,
+      0.6,
+      0.9
+    ]
+  },
+  "config_sha256": "51acb59b38e8b1db6ad29a5f7686f840f92594fcd9de19bc6d991a4ae5fb2f3c",
+  "executed_results": {
+    "by_reliability": {
+      "rho_0.3": {
+        "selected": 0.9768306816,
+        "matched_control_selected_the_same_way": 0.9768285991,
+        "random_control": 0.003118361688,
+        "did_vs_random_control": 0.9737123199,
+        "did_vs_matched_control": 2.08257505e-06,
+        "theory_predicted_change": 0.97986
+      },
+      "rho_0.6": {
+        "selected": 0.5617290366,
+        "matched_control_selected_the_same_way": 0.5602932562,
+        "random_control": -0.0003987292078,
+        "did_vs_random_control": 0.5621277658,
+        "did_vs_matched_control": 0.001435780316,
+        "theory_predicted_change": 0.55992
+      },
+      "rho_0.9": {
+        "selected": 0.1399951796,
+        "matched_control_selected_the_same_way": 0.1399057517,
+        "random_control": -0.001174448093,
+        "did_vs_random_control": 0.1411696277,
+        "did_vs_matched_control": 8.942792304e-05,
+        "theory_predicted_change": 0.13998
+      }
+    }
+  },
+  "interpretation": "Select the worst 20% on a noisy first measurement and measure them again with nothing changed: they improve by 0.98 sd when the two measurements correlate only 0.3 — the theory predicts 0.98, from the tail mean of -1.400 sd for the bottom 20% — and by 0.14 sd when they correlate 0.9. A control group drawn at random from everyone improves by +0.003 sd, so subtracting it removes nothing (difference-in-differences 0.97). A control group selected the same way — the other random half of the same bottom 20% — regresses by exactly as much, and the difference vanishes (+0.000 sd). The less reliable the measure and the more extreme the selection, the larger the improvement that needs no explanation; only a comparison group that shares the selection removes it.",
+  "limitations": [
+    "Gaussian, homoskedastic, no floor or ceiling effects; real scales bounded at zero shrink the artifact.",
+    "The selected group's improvement is entirely regression to the mean here because no intervention exists; in a real before-after study the two are confounded, which is the point.",
+    "The matched control works because it shares the selection; in a real study, randomising the selected units into intervention and control is what creates that sharing — a convenience comparison group of 'similar' units may not share it."
+  ],
+  "deterministic": true,
+  "reproduction": "python3 scripts/run_p037.py",
+  "implementation": "scripts/run_p037.py (NumPy only)",
+  "runtime_seconds": 0.5
+}

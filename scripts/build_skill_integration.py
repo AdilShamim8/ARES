@@ -13,7 +13,7 @@ cat = json.load(open("research_academy/projects/catalog.json"))
 labs = json.load(open("research_academy/labs/labs.json"))
 
 day_ids = {l["id"] for l in cur["lessons"]}
-project_ids = {p["id"] for p in cat["first_20"]}
+project_ids = {p["id"] for p in cat["projects"]}
 lab_ids = {l["id"] for l in labs["labs"]}
 
 # the cross-links (skill id -> days, projects, labs) — grounded in the

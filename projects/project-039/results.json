@@ -1,0 +1,131 @@
+{
+  "schema_version": "2.0",
+  "experiment_id": "P-039",
+  "data_kind": "synthetic",
+  "recorded": "2026-12-31",
+  "seeds": [
+    3939
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-5.10.134-013.16.2.kangaroo.al8.x86_64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cpu_count": 2,
+    "numpy": "2.1.3"
+  },
+  "dataset": null,
+  "declared_design": {
+    "n": 10000,
+    "prevalence": 0.7,
+    "taus": [
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      0.95
+    ],
+    "overconfidence_stretch": 1.6,
+    "score_model": "Beta(5,2) for correct, Beta(2,5) for incorrect; calibration by 50 equal-width bins",
+    "expected_value_of_abstention": "calibration"
+  },
+  "config_sha256": "c98ced55981456c87af77b108c586f73ad105c628b0a355894bfe60d1f97a855",
+  "executed_results": {
+    "score_auc": 0.961561696,
+    "calibrated": {
+      "ece": 8.851253064e-18,
+      "aurc": 0.06663447342,
+      "sweep": [
+        {
+          "tau": 0.5,
+          "coverage": 0.7014,
+          "selective_risk": 0.0747077274,
+          "confident_errors_per_1000": 10.2
+        },
+        {
+          "tau": 0.6,
+          "coverage": 0.6659,
+          "selective_risk": 0.05616458928,
+          "confident_errors_per_1000": 10.2
+        },
+        {
+          "tau": 0.7,
+          "coverage": 0.632,
+          "selective_risk": 0.04256329114,
+          "confident_errors_per_1000": 10.2
+        },
+        {
+          "tau": 0.8,
+          "coverage": 0.6115,
+          "selective_risk": 0.03695829926,
+          "confident_errors_per_1000": 10.2
+        },
+        {
+          "tau": 0.9,
+          "coverage": 0.5216,
+          "selective_risk": 0.01955521472,
+          "confident_errors_per_1000": 10.2
+        },
+        {
+          "tau": 0.95,
+          "coverage": 0.4708,
+          "selective_risk": 0.01338147833,
+          "confident_errors_per_1000": 10.2
+        }
+      ]
+    },
+    "overconfident": {
+      "ece": 0.05132,
+      "aurc": 0.08619393264,
+      "sweep": [
+        {
+          "tau": 0.5,
+          "coverage": 0.7014,
+          "selective_risk": 0.0747077274,
+          "confident_errors_per_1000": 26.9
+        },
+        {
+          "tau": 0.6,
+          "coverage": 0.6858,
+          "selective_risk": 0.06634587343,
+          "confident_errors_per_1000": 26.9
+        },
+        {
+          "tau": 0.7,
+          "coverage": 0.6659,
+          "selective_risk": 0.05616458928,
+          "confident_errors_per_1000": 26.9
+        },
+        {
+          "tau": 0.8,
+          "coverage": 0.65,
+          "selective_risk": 0.04984615385,
+          "confident_errors_per_1000": 26.9
+        },
+        {
+          "tau": 0.9,
+          "coverage": 0.632,
+          "selective_risk": 0.04256329114,
+          "confident_errors_per_1000": 26.9
+        },
+        {
+          "tau": 0.95,
+          "coverage": 0.632,
+          "selective_risk": 0.04256329114,
+          "confident_errors_per_1000": 26.9
+        }
+      ]
+    },
+    "harmless_errors_per_1000_at_full_coverage": 308.8
+  },
+  "interpretation": "With a calibrated confidence, abstaining below 0.80 answers 61% of items at 3.7% error and leaves 10.2 confident errors per 1,000. With the same model and an overconfident confidence (ECE 0.051 vs 0.000), the same threshold answers 65% at 5.0% error and leaves 26.9 confident errors — the threshold no longer means what it says. Abstention is only as safe as the calibration underneath it; AURC 0.067 (calibrated) vs 0.086 (overconfident).",
+  "limitations": [
+    "Confidence is constructed exactly calibrated in one condition — real post-hoc calibration (isotonic, temperature scaling) is itself estimated and imperfect.",
+    "A single threshold on confidence; cost-sensitive deployment would also weigh the cost of abstaining against the cost of an error.",
+    "Binary correctness with one prevalence; class imbalance changes which errors dominate the confident-error count."
+  ],
+  "deterministic": true,
+  "reproduction": "python3 scripts/run_p039.py",
+  "implementation": "scripts/run_p039.py (NumPy only)",
+  "runtime_seconds": 0.011
+}

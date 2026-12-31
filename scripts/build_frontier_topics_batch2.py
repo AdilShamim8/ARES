@@ -134,7 +134,7 @@ BATCH2 = [
 
 # --- validate: same rules as batch 1
 cat = json.load(open("research_academy/projects/catalog.json"))
-project_ids = {p["id"] for p in cat["first_20"]}
+project_ids = {p["id"] for p in cat["projects"]}
 labs = {l["id"] for l in json.load(open("research_academy/labs/labs.json"))["labs"]}
 cur = {l["id"] for l in json.load(open("research_academy/curriculum/curriculum.json"))["lessons"]}
 errors = []

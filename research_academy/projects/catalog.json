@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "review_date": "2026-12-17",
+  "version": "1.1.0",
+  "review_date": "2026-12-31",
   "target_distribution": {
     "scientific-research-foundation": {
       "name": "Scientific research foundation",
@@ -40,7 +40,13 @@
     }
   },
   "target_total": 100,
-  "first_20": [
+  "counts": {
+    "template-complete": 3,
+    "executed-and-verified": 38
+  },
+  "honesty": "status is per-project; 'executed-and-verified' means results recorded this session; 'template-complete' means the protocol exists and the learner executes it",
+  "batch_note": "batch 1 (P-001..020, 2026-12-17) + batch 2 (P-021..026, 2026-12-20: the ML-evaluation core) + batch 3 (P-027..034, 2026-12-21: reasoning/inference-compute, low-resource LM, bandits, bootstrap coverage, ablation attribution, retrieval, agreement, citation economics) Batch 3 (P-027..034, 2026-12-21). Key `first_20` renamed to `projects` on 2026-12-31 (it held 34 records); P-034 moved from the undeclared category 'research-infrastructure' to 'research-agents-evals'. Counts are derived — see scripts/build_project_registry.py. Batch 4 (P-035, 2026-12-31: the first real-data project; PeerRead ICLR 2017, pinned and hashed).",
+  "projects": [
     {
       "id": "P-001",
       "num": 1,
@@ -544,7 +550,7 @@
       "id": "P-034",
       "num": 34,
       "title": "Citation verification",
-      "cat": "research-infrastructure",
+      "cat": "research-agents-evals",
       "status": "executed-and-verified",
       "level": "beginner",
       "duration": "~2h",
@@ -554,12 +560,116 @@
         "P-033"
       ],
       "one_liner": "25% audit coverage lets 71.4% of corrupt claims escape; even 100% leaves a 1.6% abstention residue — verification is an economic question, not a checkbox"
+    },
+    {
+      "id": "P-035",
+      "num": 35,
+      "title": "Benchmark claim audit (PeerRead ICLR 2017)",
+      "cat": "research-agents-evals",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "What does a reported 83.8% pairwise ranking accuracy mean once trivial baselines are measured on the same real corpus?",
+      "relies": [
+        "Academy D18",
+        "Lab 02",
+        "P-026",
+        "P-033"
+      ],
+      "one_liner": "the repository's first real-data experiment: the mean reviewer recommendation alone orders ICLR 2017 accept/reject decisions at 97.8% — the audited 83.8% claim sits below a one-line baseline"
+    },
+    {
+      "id": "P-036",
+      "num": 36,
+      "title": "Missing data mechanisms (MCAR, MAR, MNAR)",
+      "cat": "rwd-evidence",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "When is analysing only the complete cases honest, and what does each missingness mechanism do to the estimate and its interval?",
+      "relies": [
+        "Academy D20",
+        "CM-04",
+        "FDA-72"
+      ],
+      "one_liner": "the same 30% of outcomes goes missing three ways: complete-case analysis is honest only under MCAR (bias −0.40 under MAR), and imputation gives the right mean with a too-narrow interval"
+    },
+    {
+      "id": "P-037",
+      "num": 37,
+      "title": "Regression to the mean",
+      "cat": "statistics-probability",
+      "status": "executed-and-verified",
+      "level": "beginner",
+      "duration": "~1.5h",
+      "question": "How much 'improvement' appears in units selected for poor performance when nothing has changed, and which comparison removes it?",
+      "relies": [
+        "Academy D19",
+        "Lab 03"
+      ],
+      "one_liner": "the worst 20% improve by (1−ρ)·1.40 sd with no intervention; a random control removes none of it, a control selected the same way removes all of it"
+    },
+    {
+      "id": "P-038",
+      "num": 38,
+      "title": "The winner's curse and publication bias",
+      "cat": "statistics-probability",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "How large are the effects a literature reports when only p < 0.05 gets published, and what does the funnel plot show?",
+      "relies": [
+        "Academy D18",
+        "Lab 03",
+        "P-024"
+      ],
+      "one_liner": "a true effect of 0.2 studied at n=20 is published 9% of the time as 0.64 (+218%); with a true null the intercept of Egger's test is meaningless because published signs are random"
+    },
+    {
+      "id": "P-039",
+      "num": 39,
+      "title": "Selective prediction and abstention",
+      "cat": "research-agents-evals",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "Does abstaining below a confidence threshold remove harmful errors, and what does calibration have to do with it?",
+      "relies": [
+        "Academy D21",
+        "P-021"
+      ],
+      "one_liner": "same model, same 0.80 threshold: a calibrated confidence leaves 10 confident errors per 1,000, an overconfident one leaves 27 and answers more items"
+    },
+    {
+      "id": "P-040",
+      "num": 40,
+      "title": "Evaluation reliability: position and verbosity bias",
+      "cat": "research-agents-evals",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "How much of a measured 'improvement' can a judge's position and verbosity biases manufacture alone, and how many comparisons does a verdict need?",
+      "relies": [
+        "Academy D21",
+        "P-033"
+      ],
+      "one_liner": "a position-biased judge picks the first-listed candidate 72% of the time on exact ties (29% when second) and erases a real 0.3 advantage; a verbosity-biased judge certifies a length-only change 72% of the time"
+    },
+    {
+      "id": "P-041",
+      "num": 41,
+      "title": "Registry audit: ClinicalTrials.gov phases, enrollment, results reporting",
+      "cat": "clinical-biostatistics",
+      "status": "executed-and-verified",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "What does a trial registry reveal about the shape of the evidence pipeline and where accountability ends?",
+      "relies": [
+        "Academy D30",
+        "CM-01",
+        "FDA-30"
+      ],
+      "one_liner": "2,000 real registered breast-cancer trials: median enrollment climbs 35 → 55 → 360 from Phase 1 to 3, and only ~43% of completed Phase 2–3 trials show results in the registry"
     }
-  ],
-  "counts": {
-    "executed-and-verified": 31,
-    "template-complete": 3
-  },
-  "honesty": "status is per-project; 'executed-and-verified' means results recorded this session; 'template-complete' means the protocol exists and the learner executes it",
-  "batch_note": "batch 1 (P-001..020, 2026-12-17) + batch 2 (P-021..026, 2026-12-20: the ML-evaluation core) + batch 3 (P-027..034, 2026-12-21: reasoning/inference-compute, low-resource LM, bandits, bootstrap coverage, ablation attribution, retrieval, agreement, citation economics)"
+  ]
 }

@@ -55,6 +55,8 @@ loo_A = full - drop_A
 loo_B = full - drop_B
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-031 — Ablation studies",
     "declared_design": {
         "world": "synthetic binary classification (labeled educational): feature A = strong real signal (1.8sd), B = weak real signal (0.5sd), C = noise; logistic learner, fixed seeds, same test protocol",

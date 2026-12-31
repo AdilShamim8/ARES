@@ -42,6 +42,8 @@ weak = [r for r in results if r["expected"] in ("vague", "unbounded", "non-empir
 instrument_passes = all(int(r["score"][0]) == 4 for r in well) and all(int(r["score"][0]) <= 2 for r in weak)
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-001 — research question development",
     "declared_design": {
         "instrument": "transparent regex checks for the three commitments (testable verb / comparison / population / outcome measure) — the Day 1/17 anatomy as a deterministic checker",

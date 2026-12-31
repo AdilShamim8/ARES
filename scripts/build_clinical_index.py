@@ -44,7 +44,7 @@ html = f'''<!DOCTYPE html>
 <p>Nine concept modules across four domains — <b>Epidemiology</b>, <b>Real-world evidence</b>, <b>Biostatistics</b>, <b>Causal inference</b> — each with three explanation levels, a live seeded experiment, a criterion-referenced assessment, and explicit links into the 100-lesson FDA library and the verified source registry. All experiments run on <b>synthetic data with declared assumptions</b>; every number on every module page was independently verified during construction.</p>
 
 <h2>The domains and modules</h2>
-<div class="tbl-scroll"><table class="tbl">
+<div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
   <thead><tr><th>ID</th><th>Domain</th><th>Module</th><th>Status</th></tr></thead>
   <tbody>
 {rows}  </tbody>

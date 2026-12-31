@@ -66,6 +66,8 @@ mX2t = np.array([X2[i] for i, _ in matched]); mX2u = np.array([X2[j] for _, j in
 smd_after = {"X1": smd(mX1t, mX1u), "X2": smd(mX2t, mX2u)}
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-014 — propensity score matching",
     "declared_design": {
         "world": "synthetic observational study (labeled educational): N=2000, confounders X1 (continuous) + X2 (binary) driving both T and Y; TRUE ATT = 0.80 by construction",

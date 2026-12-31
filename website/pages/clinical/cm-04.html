@@ -58,7 +58,7 @@
         <select id="treat"><option value="cc">complete-case</option><option value="mean">mean-imputation</option><option value="reg">regression-imputation</option></select>
         <button class="btn btn-primary" id="run-cm-04">Run</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="out-cm-04"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="out-cm-04"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
       <div class="feedback" id="fb-cm-04" role="status" aria-live="polite"></div>
       <p style="font-size:.85rem; color: var(--ink-soft);">Assumptions: synthetic world (labeled educational): T=0/1 balanced, covariate X affects outcome and (under MAR) missingness; outcome = 0.5T + 0.4X + noise; 30% missingness applied by the chosen mechanism; regression imputation fits outcome on observed data then fills the expected value; truth 0.50 — an educational simulation, not real patient data.</p>
     </div>
@@ -102,7 +102,7 @@
   <section aria-labelledby="fda"><h2 id="fda">Linked FDA lessons</h2><p>FDA lessons 41-45 (the RWD guidance set) treat missingness as part of fitness-for-use; lesson 50 (provenance) distinguishes 'the source does not carry this variable' from statistical missingness; lesson 72 (relevance/reliability) is where the mechanism table lives.</p></section>
 
   <section aria-labelledby="refs"><h2 id="refs">References and status</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Source</th><th>Role</th><th>Access status</th></tr></thead>
       <tbody><tr><td>FDA lessons 41-45, 50, 72 (repository)</td><td>the RWD frame</td><td>preserved library</td></tr><tr><td>B02 Biostatistics with Python (registry B02)</td><td>data-cleaning and analysis practice</td><td>ToC reviewed</td></tr><tr><td>B01 Real World Health Care Data Analysis (registry B01)</td><td>observational missingness territory</td><td>Metadata verified</td></tr></tbody>
     </table></div>

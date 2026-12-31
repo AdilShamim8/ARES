@@ -46,6 +46,8 @@ for policy in ("greedy", "epsilon", "epsilon_decay"):
     }
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-029 — Exploration vs exploitation (bandit)",
     "declared_design": {
         "world": "10-arm Bernoulli bandit (labeled educational): arm 0 at p=0.5, others 0.25-0.49 — the best arm is only SLIGHTLY better (the hard regime); horizon 2,000, 300 repetitions per policy",

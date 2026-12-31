@@ -69,6 +69,8 @@ res = {
 }
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-023 — Shortcut learning",
     "declared_design": {
         "world": "synthetic binary classification (labeled educational): feature 0 = the real (noisy) signal; feature 7 = a watermark spuriously correlated with the label in training (90% fidelity), absent in the deployment world",

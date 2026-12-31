@@ -41,7 +41,7 @@
 
   <section aria-labelledby="design">
     <h2 id="design">The declared design</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Element</th><th>Declaration</th></tr></thead>
       <tbody>
         <tr><td>World</td><td>Synthetic: 60 units × 12 rows × 8 features; each unit a label-orthogonal fingerprint + shared label bias N(0, 1.5); logit = 0.8·x₁ + unit bias + row noise — weak global signal, strong within-unit homogeneity</td></tr>
@@ -56,7 +56,7 @@
 
   <section aria-labelledby="results">
     <h2 id="results">The executed results (as recorded)</h2>
-    <div class="tbl-scroll"><table class="tbl" id="results-table">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="results-table">
       <thead><tr><th>Model</th><th>Condition</th><th>Mean accuracy</th><th>95% CI</th></tr></thead>
       <tbody>
         <tr><td>kNN (k=3)</td><td>A — honest unit split</td><td>0.528</td><td>[0.508, 0.548]</td></tr>
@@ -82,7 +82,7 @@
         <input id="bias" type="number" value="1.5" step="0.25" min="0" style="width: 5em;">
         <button class="btn btn-primary" id="run6">Run both splits × both models (10 seeds)</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="live-table">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="live-table">
         <thead><tr><th>Model</th><th>Condition</th><th>Mean accuracy (10 seeds, in-page)</th><th>Delta B−A</th></tr></thead>
         <tbody></tbody>
       </table></div>
@@ -107,7 +107,7 @@
 
   <section aria-labelledby="lab-refs">
     <h2 id="lab-refs">Reproducibility record</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Artefact</th><th>Where</th><th>Type</th></tr></thead>
       <tbody>
         <tr><td>Experiment + record generator</td><td><code>scripts/lab06_experiment.py</code></td><td>Executed; deterministic</td></tr>

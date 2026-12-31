@@ -1,0 +1,399 @@
+{
+ "viewport": {
+  "width": 375,
+  "height": 812
+ },
+ "axe_source": "https://cdn.jsdelivr.net/npm/axe-core@4.9.1/axe.min.js",
+ "axe_available": true,
+ "recorded": "2026-12-31",
+ "pages": {
+  "index.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/404.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/academy.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/clinical/cm-01.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/clinical/cm-02.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/clinical/cm-03.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/clinical/cm-04.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/clinical/cm-05.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/clinical/cm-06.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/clinical/cm-07.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/clinical/cm-08.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/clinical/cm-09.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/clinical.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-01.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-02.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-03.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-04.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-05.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-06.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-07.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-08.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-09.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-10.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-11.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-12.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-13.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-14.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-15.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-16.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-17.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-18.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-19.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-20.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-21.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-22.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-23.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-24.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-25.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-26.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-27.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-28.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-29.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-30.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-31.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-32.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-33.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-34.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-35.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-36.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-37.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-38.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-39.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-40.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-41.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-42.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-43.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-44.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-45.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-46.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-47.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-48.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-49.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/day-50.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/fda.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/frontier-topics.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/frontier.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/labs/lab-01.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/labs/lab-02.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/labs/lab-03.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/labs/lab-04.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/labs/lab-05.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/labs/lab-06.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/labs/lab-index.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/portfolio.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/projects.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  },
+  "website/pages/skills.html": {
+   "overflow_px": 0,
+   "offender": null,
+   "axe_violations": []
+  }
+ },
+ "overflow_failures": [],
+ "axe_failures": [],
+ "summary": {
+  "pages": 76,
+  "overflow_failures": 0,
+  "axe_failures": 0,
+  "axe_pages_audited": 76
+ }
+}

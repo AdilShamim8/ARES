@@ -56,7 +56,7 @@
         <label for="n-trials">number of samples</label><input id="n-trials" type="number" value="100" style="width:5em;">
         <button class="btn btn-primary" id="run-cm-05">Run</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="out-cm-05"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="out-cm-05"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
       <div class="feedback" id="fb-cm-05" role="status" aria-live="polite"></div>
       <p style="font-size:.85rem; color: var(--ink-soft);">Assumptions: normal synthetic population (μ=50, σ=12, labeled educational); t-interval for the mean (t via z at these n); Wilson score interval for proportions — an educational simulation, not real patient data.</p>
     </div>
@@ -100,7 +100,7 @@
   <section aria-labelledby="fda"><h2 id="fda">Linked FDA lessons</h2><p>FDA lesson 72 (data quality: relevance and reliability) and lesson 73 (the bias checklist) bound every interval computed from RWD: the CI quantifies sampling noise only — bias is a separate line item the interval never absorbs. Academy Lab 01 (the sampling lab) demonstrates the same machinery the experiment here counts live.</p></section>
 
   <section aria-labelledby="refs"><h2 id="refs">References and status</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Source</th><th>Role</th><th>Access status</th></tr></thead>
       <tbody><tr><td>Academy Lab 01 (repository)</td><td>the same sampling machinery, measured</td><td>executed lab, verified</td></tr><tr><td>B08 Practical Statistics for Data Scientists (registry B08)</td><td>estimation territory</td><td>Metadata verified — no full-text review claimed</td></tr><tr><td>B05 Biostatistics For Dummies 2e (registry B05)</td><td>beginner intuition for intervals</td><td>Metadata verified</td></tr></tbody>
     </table></div>

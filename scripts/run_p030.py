@@ -55,6 +55,8 @@ for name, (world, kind, target) in WORLDS.items():
         }
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-030 — Bootstrap confidence intervals",
     "declared_design": {
         "worlds": "synthetic (labeled educational): N(50,10) mean; Exponential(2) mean; Exponential(2) median (true value 2·ln2) — the skew and the median are where percentile bootstrap strains",

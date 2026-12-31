@@ -1,0 +1,270 @@
+{
+  "schema_version": "2.0",
+  "experiment_id": "P-035",
+  "data_kind": "real",
+  "recorded": "2026-12-31",
+  "seeds": [
+    3535
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-5.10.134-013.16.2.kangaroo.al8.x86_64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cpu_count": 2,
+    "numpy": "2.1.3"
+  },
+  "dataset": {
+    "dataset": "PeerRead — ICLR 2017 conference submissions (reviews + decisions)",
+    "source": "https://github.com/allenai/peerread",
+    "commit": "9bb37751781a900cee9e74ec3105997732c8e8e5",
+    "path": "data/iclr_2017/{train,dev,test}/reviews/*.json",
+    "files": 427,
+    "sha256": "f0744c93db2b62b9caf9e9c464111c84c228c91d162ad40976b910e82e09ba1f",
+    "license": "no license file in the source repository; fetched at run time, not redistributed",
+    "paper": "Kang et al., NAACL 2018, arXiv:1804.09635"
+  },
+  "declared_design": {
+    "pool_sizes": [
+      5,
+      10,
+      20
+    ],
+    "n_pools": 100,
+    "seed_rounds": 10,
+    "bootstrap": 2000,
+    "features": [
+      "mean_recommendation",
+      "mean_confidence",
+      "n_scored_reviews",
+      "abstract_words",
+      "title_words"
+    ],
+    "learned": {
+      "model": "hashed bag-of-words logistic regression",
+      "hash_dim": 65536,
+      "lr": 0.5,
+      "epochs": 30,
+      "selection": "best dev accuracy"
+    }
+  },
+  "config_sha256": "19c13f37e24c00df2c57627725a4127c69373a49e70915307ddaf481d855ae25",
+  "executed_results": {
+    "dataset_summary": {
+      "train": {
+        "papers": 349,
+        "accepted": 139
+      },
+      "dev": {
+        "papers": 40,
+        "accepted": 18
+      },
+      "test": {
+        "papers": 38,
+        "accepted": 15
+      },
+      "total_papers": 427,
+      "accepted_rate": 0.4028103044,
+      "papers_without_scored_review": 0
+    },
+    "random_ordering_baseline": 0.5,
+    "deterministic_baselines_all_427_papers": {
+      "mean_recommendation": {
+        "5": {
+          "mean_pool_accuracy": 0.9766235891,
+          "ci95": [
+            0.9714960058,
+            0.9812999274
+          ],
+          "pools_scored": 918,
+          "mean_pairs_per_pool": 5.25
+        },
+        "10": {
+          "mean_pool_accuracy": 0.978009722,
+          "ci95": [
+            0.9753153225,
+            0.9806331843
+          ],
+          "pools_scored": 997,
+          "mean_pairs_per_pool": 21.8989899
+        },
+        "20": {
+          "mean_pool_accuracy": 0.9758973792,
+          "ci95": [
+            0.974061629,
+            0.9777048831
+          ],
+          "pools_scored": 1000,
+          "mean_pairs_per_pool": 91.63
+        }
+      },
+      "mean_confidence": {
+        "5": {
+          "mean_pool_accuracy": 0.4879653786,
+          "ci95": [
+            0.4691358025,
+            0.5069455792
+          ],
+          "pools_scored": 918,
+          "mean_pairs_per_pool": 5.25
+        },
+        "10": {
+          "mean_pool_accuracy": 0.4815940723,
+          "ci95": [
+            0.4697557807,
+            0.4934343238
+          ],
+          "pools_scored": 997,
+          "mean_pairs_per_pool": 21.8989899
+        },
+        "20": {
+          "mean_pool_accuracy": 0.4959357618,
+          "ci95": [
+            0.4882605608,
+            0.5041176437
+          ],
+          "pools_scored": 1000,
+          "mean_pairs_per_pool": 91.63
+        }
+      },
+      "n_scored_reviews": {
+        "5": {
+          "mean_pool_accuracy": 0.5020775463,
+          "ci95": [
+            0.4929647785,
+            0.5117102397
+          ],
+          "pools_scored": 918,
+          "mean_pairs_per_pool": 5.25
+        },
+        "10": {
+          "mean_pool_accuracy": 0.4967587614,
+          "ci95": [
+            0.4907851964,
+            0.5026171814
+          ],
+          "pools_scored": 997,
+          "mean_pairs_per_pool": 21.8989899
+        },
+        "20": {
+          "mean_pool_accuracy": 0.4962017193,
+          "ci95": [
+            0.4918986473,
+            0.4999713347
+          ],
+          "pools_scored": 1000,
+          "mean_pairs_per_pool": 91.63
+        }
+      },
+      "abstract_words": {
+        "5": {
+          "mean_pool_accuracy": 0.4850274474,
+          "ci95": [
+            0.4628710512,
+            0.5057654775
+          ],
+          "pools_scored": 918,
+          "mean_pairs_per_pool": 5.25
+        },
+        "10": {
+          "mean_pool_accuracy": 0.4967382301,
+          "ci95": [
+            0.4830880842,
+            0.5099479276
+          ],
+          "pools_scored": 997,
+          "mean_pairs_per_pool": 21.8989899
+        },
+        "20": {
+          "mean_pool_accuracy": 0.4872240058,
+          "ci95": [
+            0.4790731149,
+            0.4958516924
+          ],
+          "pools_scored": 1000,
+          "mean_pairs_per_pool": 91.63
+        }
+      },
+      "title_words": {
+        "5": {
+          "mean_pool_accuracy": 0.4359948131,
+          "ci95": [
+            0.4158905229,
+            0.4566085694
+          ],
+          "pools_scored": 918,
+          "mean_pairs_per_pool": 5.25
+        },
+        "10": {
+          "mean_pool_accuracy": 0.4234732987,
+          "ci95": [
+            0.4116896548,
+            0.4360600741
+          ],
+          "pools_scored": 997,
+          "mean_pairs_per_pool": 21.8989899
+        },
+        "20": {
+          "mean_pool_accuracy": 0.4226735999,
+          "ci95": [
+            0.4146203811,
+            0.4309439146
+          ],
+          "pools_scored": 1000,
+          "mean_pairs_per_pool": 91.63
+        }
+      }
+    },
+    "learned_baseline_test_split_only": {
+      "dev_selection_accuracy": 0.675,
+      "5": {
+        "mean_pool_accuracy": 0.5956989247,
+        "ci95": [
+          0.5766061828,
+          0.6146124552
+        ],
+        "pools_scored": 930
+      },
+      "10": {
+        "mean_pool_accuracy": 0.5868129911,
+        "ci95": [
+          0.5746209999,
+          0.5999758237
+        ],
+        "pools_scored": 998
+      }
+    },
+    "error_analysis": {
+      "baseline": "mean_recommendation",
+      "total_accepted_rejected_pairs": 43860,
+      "strictly_misordered_pairs": 677,
+      "tied_pairs": 727,
+      "global_pairwise_accuracy": 0.9762767898,
+      "most_often_misordered_rejected_ids": [
+        534,
+        523,
+        507,
+        602,
+        629
+      ],
+      "note": "counted over all accepted x rejected pairs (equivalent to one pool containing every paper); ties earn 0.5, the convention used for every accuracy in this manifest"
+    },
+    "claimed_figure_under_audit": {
+      "value": 0.838,
+      "source": "skills/06_quality_fortress (Ai-Review evaluation)",
+      "reproduced_here": false,
+      "why": "no engine code, pool definition, split or predictions exist in this repository"
+    }
+  },
+  "interpretation": "On the real PeerRead ICLR 2017 decisions (427 submissions, 172 accepted), the mean reviewer recommendation alone orders accepted over rejected papers with 97.8% pairwise accuracy in pools of 10 (95% bootstrap interval 97.5%–98.1%); abstract length reaches 49.7% and title length 42.3% against a 50% random baseline. A bag-of-words logistic regression fitted on the train split and evaluated only on test pools scores 58.7% on 998 pools. Globally, 677 accepted-rejected pairs are strictly misordered and 727 (1.7%) are ties. The repository's 83.8% claim therefore cannot be interpreted as evidence of a strong engine: it sits below a one-line reviewer-score heuristic that needs no model at all, and its own pool definition and split are unrecorded.",
+  "limitations": [
+    "The 83.8% figure is audited, not reproduced: the engine that produced it is not in this repository, and the comparison is between the claim and baselines on the same corpus, not against the engine itself.",
+    "The learned baseline uses only title and abstract (no full text) and a hashed bag-of-words; its test evaluation has 38 papers, so its interval is wide and pool-level accuracies are coarse.",
+    "Reviewer recommendation is not an independent signal — it is the committee's own input to the decision — so its accuracy measures how mechanical the ICLR 2017 decisions were, not how good a paper is.",
+    "Pool accuracy depends on pool size and class composition; values for k=5, 10 and 20 are reported separately and are not interchangeable.",
+    "PeerRead carries no licence file; the data are fetched at run time and never redistributed."
+  ],
+  "deterministic": true,
+  "reproduction": "python3 scripts/fetch_peerread_iclr2017.py && python3 scripts/run_p035.py",
+  "implementation": "scripts/run_p035.py (NumPy only; deterministic given the pinned dataset)",
+  "runtime_seconds": 4.146
+}

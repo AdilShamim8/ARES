@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-011 \u2014 survival analysis",
   "declared_design": {
     "world": "synthetic two-arm time-to-event (labeled educational): exponential medians 11 vs 8 months, n=250/arm, administrative censoring 6-24 months + 30% extra loss-to-follow-up",

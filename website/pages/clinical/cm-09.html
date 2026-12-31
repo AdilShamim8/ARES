@@ -56,7 +56,7 @@
         <label for="eff-t">True effect</label><input id="eff-t" type="number" value="0.8" step="0.1" style="width:5em;">
         <button class="btn btn-primary" id="run-cm-09">Run</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="out-cm-09"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="out-cm-09"><tbody><tr><td>Run the experiment to compute results.</td></tr></tbody></table></div>
       <div class="feedback" id="fb-cm-09" role="status" aria-live="polite"></div>
       <p style="font-size:.85rem; color: var(--ink-soft);">Assumptions: synthetic observational world (labeled educational): two measured confounders; no unmeasured confounding BY CONSTRUCTION (the assumption the real world never grants); logistic PS by Newton iteration; 1:1 matching with caliper 0.2 on the logit; stabilized IPW; AIPW with linear outcome models; n=2000 — an educational simulation, not real patient data.</p>
     </div>
@@ -100,7 +100,7 @@
   <section aria-labelledby="fda"><h2 id="fda">Linked FDA lessons</h2><p>FDA lessons 37-50 (RWD/RWE) and 73 (the bias checklist) are this module's regulatory frame: fitness-for-use (lesson 39) includes exactly the overlap and balance machinery this module computes; lesson 73's confounding check is the 'no unmeasured confounding' assumption named.</p></section>
 
   <section aria-labelledby="refs"><h2 id="refs">References and status</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Source</th><th>Role</th><th>Access status</th></tr></thead>
       <tbody><tr><td>FDA lessons 37-50, 73 (repository)</td><td>the RWD/RWE regulatory frame</td><td>preserved library</td></tr><tr><td>B03 Causal Inference for Data Science (registry B03)</td><td>propensity/DR territory</td><td>Metadata verified — no full-text review claimed</td></tr><tr><td>B01 Real World Health Care Data Analysis (registry B01)</td><td>the observational-evidence canon this machinery serves</td><td>Metadata verified</td></tr></tbody>
     </table></div>

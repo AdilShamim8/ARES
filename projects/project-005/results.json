@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-005 \u2014 Sampling and uncertainty",
   "declared_design": {
     "population": "synthetic normal (mu=100, sigma=15), N=100,000, seed 20251205 \u2014 labeled educational",
@@ -55,9 +56,7 @@
     "normal population \u2014 heavy tails change SE stability, not the law",
     "with-replacement sampling"
   ],
-  "compute": {
-    "runtime_seconds": 0.5
-  },
-  "reproduction": "python3 projects/project-005/run_experiment.py; seeds fixed (20251205, 200)",
+  "runtime_seconds": 0.003,
+  "reproduction": "python3 scripts/run_p005.py; seeds fixed (20251205, 200)",
   "recorded": "2026-12-17"
 }

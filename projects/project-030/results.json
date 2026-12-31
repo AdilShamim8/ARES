@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-030 \u2014 Bootstrap confidence intervals",
   "declared_design": {
     "worlds": "synthetic (labeled educational): N(50,10) mean; Exponential(2) mean; Exponential(2) median (true value 2\u00b7ln2) \u2014 the skew and the median are where percentile bootstrap strains",

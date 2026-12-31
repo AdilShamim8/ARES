@@ -65,6 +65,8 @@ pe = sum((adj1 == c).mean() * (adj2 == c).mean() for c in cats)
 kappa = (po - pe) / (1 - pe)
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-019 — research-agent evaluation harness",
     "declared_design": {
         "agents": "two DETERMINISTIC-rule agents with injected stochastic tendencies (seeded): A cautious (over-refuses), B reckless (over-answers) — educational stand-ins, explicitly NOT real model performance",

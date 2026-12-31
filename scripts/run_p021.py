@@ -46,6 +46,8 @@ for name, oc in [("overconfident", 0.35), ("temperature_corrected", 0.0)]:
                  "brier": round(float(brier), 4), "reliability_rows": rows}
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-021 — Model calibration",
     "declared_design": {
         "world": "synthetic binary outcomes from Beta(2,2) true scores (labeled educational, N=4000, seeds fixed)",

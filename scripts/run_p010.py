@@ -39,6 +39,8 @@ for mech in ("mcar", "mar", "mnar"):
         corners[f"{mech}_{treat}"] = round(run(1010, mech, treat), 3)
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-010 — missing clinical data",
     "declared_design": {
         "world": "synthetic study (labeled educational): n=2000, truth 0.50, covariate X affects Y; 30% missingness by chosen mechanism",

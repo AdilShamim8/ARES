@@ -1,0 +1,1252 @@
+{
+  "schema_version": "1.0.0",
+  "generated_by": "scripts/build_project_registry.py",
+  "source_of_truth": "research_academy/projects/catalog.json reconciled against the repository tree",
+  "maturity_scale": {
+    "1": "planned",
+    "2": "protocol-documented",
+    "3": "implementation-available",
+    "4": "executed-synthetic",
+    "5": "executed-real",
+    "6": "internally-reproduced",
+    "7": "independently-reproduced"
+  },
+  "target_total": 100,
+  "counts": {
+    "cataloged": 41,
+    "implemented": 38,
+    "executed": 38,
+    "executed_synthetic": 36,
+    "executed_real": 2,
+    "internally_reproduced": 36,
+    "protocols": 3,
+    "planned": 0,
+    "remaining_to_target": 62,
+    "by_maturity": {
+      "planned": 0,
+      "protocol-documented": 3,
+      "implementation-available": 0,
+      "executed-synthetic": 1,
+      "executed-real": 1,
+      "internally-reproduced": 36,
+      "independently-reproduced": 0
+    },
+    "by_category": {
+      "scientific-research-foundation": {
+        "name": "Scientific research foundation",
+        "target": 10,
+        "built": 1,
+        "executed": 1
+      },
+      "statistics-probability": {
+        "name": "Statistics and probability",
+        "target": 15,
+        "built": 9,
+        "executed": 9
+      },
+      "clinical-biostatistics": {
+        "name": "Clinical research and biostatistics",
+        "target": 15,
+        "built": 4,
+        "executed": 4
+      },
+      "rwd-evidence": {
+        "name": "Real-world data and evidence",
+        "target": 15,
+        "built": 3,
+        "executed": 3
+      },
+      "causal-inference": {
+        "name": "Causal inference",
+        "target": 10,
+        "built": 4,
+        "executed": 4
+      },
+      "privacy-regulatory": {
+        "name": "Privacy and regulatory science",
+        "target": 10,
+        "built": 1,
+        "executed": 1
+      },
+      "ai-research-engineering": {
+        "name": "AI research engineering",
+        "target": 10,
+        "built": 11,
+        "executed": 11
+      },
+      "research-agents-evals": {
+        "name": "Research-agent and evaluation",
+        "target": 10,
+        "built": 5,
+        "executed": 5
+      },
+      "writing-capstone": {
+        "name": "Scientific writing and capstone",
+        "target": 5,
+        "built": 0,
+        "executed": 0
+      }
+    },
+    "data_kind_undeclared": [],
+    "reproduction_mismatches": []
+  },
+  "projects": [
+    {
+      "id": "P-001",
+      "num": 1,
+      "title": "Research question development",
+      "category": "scientific-research-foundation",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "How do you turn curiosity into a question whose answer changes what someone does?",
+      "relies": [
+        "Academy D1/D16-18",
+        "FDA-98/99"
+      ],
+      "one_liner": "the question-development instrument: population/comparison/outcome commitments with an evidence criterion",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p001.py; deterministic (no seed dependence)",
+      "artifacts": {
+        "readme": "projects/project-001/README.md",
+        "runner": "scripts/run_p001.py",
+        "results": "projects/project-001/results.json",
+        "reproduction": "projects/project-001/reproduction.json"
+      }
+    },
+    {
+      "id": "P-002",
+      "num": 2,
+      "title": "Scientific hypothesis testing",
+      "category": "statistics-probability",
+      "level": "beginner",
+      "duration": "~3h",
+      "question": "How does a hypothesis survive honest testing — and how often does noise look like discovery?",
+      "relies": [
+        "Academy D2/D18",
+        "Lab 02",
+        "CM-06"
+      ],
+      "one_liner": "the three-clause hypothesis + the pre-registered test, executed on a seeded synthetic experiment with the multiplicity counter live",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p002.py; seed 20261217",
+      "artifacts": {
+        "readme": "projects/project-002/README.md",
+        "runner": "scripts/run_p002.py",
+        "results": "projects/project-002/results.json",
+        "reproduction": "projects/project-002/reproduction.json"
+      }
+    },
+    {
+      "id": "P-003",
+      "num": 3,
+      "title": "Literature search and evidence matrix",
+      "category": "scientific-research-foundation",
+      "level": "beginner",
+      "duration": "~4h",
+      "question": "How do you build a search trail another person can rerun, and a matrix that shows the gap?",
+      "relies": [
+        "Academy D11-14",
+        "skills/02"
+      ],
+      "one_liner": "the three-round search + the reading matrix (results land in the matrix; the audit trail IS the method)",
+      "catalog_status": "template-complete",
+      "maturity": 2,
+      "maturity_label": "protocol-documented",
+      "implemented": false,
+      "executed": false,
+      "data_kind": null,
+      "recorded": null,
+      "reproduction": null,
+      "artifacts": {
+        "readme": "projects/project-003/README.md",
+        "runner": null,
+        "results": null,
+        "reproduction": null
+      }
+    },
+    {
+      "id": "P-004",
+      "num": 4,
+      "title": "Dataset quality audit",
+      "category": "rwd-evidence",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "Does a dataset meet fitness-for-use — relevance, reliability, provenance — before anyone analyzes it?",
+      "relies": [
+        "FDA-50/70/72",
+        "CM-03"
+      ],
+      "one_liner": "the fitness-for-use audit executed on a synthetic claims-like dataset with declared defects",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p004.py; seed 40",
+      "artifacts": {
+        "readme": "projects/project-004/README.md",
+        "runner": "scripts/run_p004.py",
+        "results": "projects/project-004/results.json",
+        "reproduction": "projects/project-004/reproduction.json"
+      }
+    },
+    {
+      "id": "P-005",
+      "num": 5,
+      "title": "Sampling and uncertainty",
+      "category": "statistics-probability",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "How does sampling noise scale, and what does an estimate's interval actually promise?",
+      "relies": [
+        "Lab 01",
+        "CM-05",
+        "B08"
+      ],
+      "one_liner": "the sampling experiment: SE theory vs empirical spread across seeds, the √n law measured",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p005.py; seeds fixed (20251205, 200)",
+      "artifacts": {
+        "readme": "projects/project-005/README.md",
+        "runner": "scripts/run_p005.py",
+        "results": "projects/project-005/results.json",
+        "reproduction": "projects/project-005/reproduction.json"
+      }
+    },
+    {
+      "id": "P-006",
+      "num": 6,
+      "title": "Confidence interval explorer",
+      "category": "statistics-probability",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "What does a 95% interval mean over repetition — and where do the naive formulas break?",
+      "relies": [
+        "CM-05",
+        "B05/B08"
+      ],
+      "one_liner": "the coverage machine as a project: counts, proportions (Wilson), the two classic misreadings tested",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p006.py; seed 6060",
+      "artifacts": {
+        "readme": "projects/project-006/README.md",
+        "runner": "scripts/run_p006.py",
+        "results": "projects/project-006/results.json",
+        "reproduction": "projects/project-006/reproduction.json"
+      }
+    },
+    {
+      "id": "P-007",
+      "num": 7,
+      "title": "Statistical power analysis",
+      "category": "statistics-probability",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "What n does a question need before anyone recruits a single unit?",
+      "relies": [
+        "Lab 03",
+        "CM-06"
+      ],
+      "one_liner": "the four-ingredient power plan verified against the measured curve; the expensive-non-answer lesson",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p007.py; seeds fixed",
+      "artifacts": {
+        "readme": "projects/project-007/README.md",
+        "runner": "scripts/run_p007.py",
+        "results": "projects/project-007/results.json",
+        "reproduction": "projects/project-007/reproduction.json"
+      }
+    },
+    {
+      "id": "P-008",
+      "num": 8,
+      "title": "Clinical cohort construction",
+      "category": "clinical-biostatistics",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "How do definitional clauses (washout, initiators, phenotyping) move a cohort's estimate?",
+      "relies": [
+        "CM-03",
+        "FDA-41/42"
+      ],
+      "one_liner": "the definitional-window experiment as a project: four corners, four estimates, one truth — the sensitivity table written",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p008.py; seed 818",
+      "artifacts": {
+        "readme": "projects/project-008/README.md",
+        "runner": "scripts/run_p008.py",
+        "results": "projects/project-008/results.json",
+        "reproduction": "projects/project-008/reproduction.json"
+      }
+    },
+    {
+      "id": "P-009",
+      "num": 9,
+      "title": "Synthetic EHR analysis",
+      "category": "rwd-evidence",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What does an EHR-shaped dataset actually support — and what does its provenance limit?",
+      "relies": [
+        "CM-03",
+        "FDA-42/50",
+        "DS-SYNTHEA"
+      ],
+      "one_liner": "a synthetic EHR-shaped world analyzed with cohort clauses; the provenance paragraph decides what claims survive",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p009.py; seed 931",
+      "artifacts": {
+        "readme": "projects/project-009/README.md",
+        "runner": "scripts/run_p009.py",
+        "results": "projects/project-009/results.json",
+        "reproduction": "projects/project-009/reproduction.json"
+      }
+    },
+    {
+      "id": "P-010",
+      "num": 10,
+      "title": "Missing clinical data",
+      "category": "clinical-biostatistics",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "Why data are missing — the mechanism — decides what any treatment of it does to the estimate.",
+      "relies": [
+        "CM-04",
+        "FDA-72"
+      ],
+      "one_liner": "the MCAR/MAR/MNAR sandbox as a project: nine corners executed, the missingness table written",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p010.py; seed 1010",
+      "artifacts": {
+        "readme": "projects/project-010/README.md",
+        "runner": "scripts/run_p010.py",
+        "results": "projects/project-010/results.json",
+        "reproduction": "projects/project-010/reproduction.json"
+      }
+    },
+    {
+      "id": "P-011",
+      "num": 11,
+      "title": "Survival analysis",
+      "category": "clinical-biostatistics",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "How do you compare time-to-event under censoring — and keep the tail honest?",
+      "relies": [
+        "CM-06",
+        "FDA-61 (SEER context)"
+      ],
+      "one_liner": "KM curves, medians, numbers-at-risk, and the proportional-hazards caveat, executed on synthetic times",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p011.py; seed 1111",
+      "artifacts": {
+        "readme": "projects/project-011/README.md",
+        "runner": "scripts/run_p011.py",
+        "results": "projects/project-011/results.json",
+        "reproduction": "projects/project-011/reproduction.json"
+      }
+    },
+    {
+      "id": "P-012",
+      "num": 12,
+      "title": "Confounding and Simpson's paradox",
+      "category": "causal-inference",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "How does a third variable manufacture and destroy associations — and when does aggregation reverse them?",
+      "relies": [
+        "Lab 04",
+        "CM-02/08"
+      ],
+      "one_liner": "the ghost effect measured (0.509→0.070) plus the Simpson reversal constructed from scratch",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p012.py; seed 2026",
+      "artifacts": {
+        "readme": "projects/project-012/README.md",
+        "runner": "scripts/run_p012.py",
+        "results": "projects/project-012/results.json",
+        "reproduction": "projects/project-012/reproduction.json"
+      }
+    },
+    {
+      "id": "P-013",
+      "num": 13,
+      "title": "Interactive causal graphs",
+      "category": "causal-inference",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "Why does drawing your assumptions beat adjusting by convention?",
+      "relies": [
+        "CM-08",
+        "B03"
+      ],
+      "one_liner": "the adjustment-set sandbox as a project: confounder/mediator/collider corners with the DAG predicting every number",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p013.py; seed 1313",
+      "artifacts": {
+        "readme": "projects/project-013/README.md",
+        "runner": "scripts/run_p013.py",
+        "results": "projects/project-013/results.json",
+        "reproduction": "projects/project-013/reproduction.json"
+      }
+    },
+    {
+      "id": "P-014",
+      "num": 14,
+      "title": "Propensity score matching",
+      "category": "causal-inference",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "How does one score per person buy balance — and what does it never see?",
+      "relies": [
+        "CM-09",
+        "FDA-73"
+      ],
+      "one_liner": "the PS machinery executed: naive vs matched, the balance table before outcomes, overlap declared",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p014.py; seed 31415",
+      "artifacts": {
+        "readme": "projects/project-014/README.md",
+        "runner": "scripts/run_p014.py",
+        "results": "projects/project-014/results.json",
+        "reproduction": "projects/project-014/reproduction.json"
+      }
+    },
+    {
+      "id": "P-015",
+      "num": 15,
+      "title": "Treatment-effect estimation",
+      "category": "causal-inference",
+      "level": "advanced",
+      "duration": "~4h",
+      "question": "What do the three machines (matching/weighting/DR) recover on the same world — and when do they disagree honestly?",
+      "relies": [
+        "CM-09",
+        "CM-07"
+      ],
+      "one_liner": "all three estimators on one seeded world + the estimand table (ATE/ATT/ATU) written",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p015.py; seed 1515",
+      "artifacts": {
+        "readme": "projects/project-015/README.md",
+        "runner": "scripts/run_p015.py",
+        "results": "projects/project-015/results.json",
+        "reproduction": "projects/project-015/reproduction.json"
+      }
+    },
+    {
+      "id": "P-016",
+      "num": 16,
+      "title": "Research-data privacy audit",
+      "category": "privacy-regulatory",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "Where does a dataset's identifiability actually live — beyond name removal?",
+      "relies": [
+        "FDA-51/52/65",
+        "B04",
+        "CM-04"
+      ],
+      "one_liner": "quasi-identifier combinations demonstrated on synthetic records; Safe Harbor vs Expert Determination routed; 'removing names ≠ anonymous' measured",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p016.py; seed 4242",
+      "artifacts": {
+        "readme": "projects/project-016/README.md",
+        "runner": "scripts/run_p016.py",
+        "results": "projects/project-016/results.json",
+        "reproduction": "projects/project-016/reproduction.json"
+      }
+    },
+    {
+      "id": "P-017",
+      "num": 17,
+      "title": "FDA RWE evidence assessment",
+      "category": "privacy-regulatory",
+      "level": "intermediate",
+      "duration": "~4h",
+      "question": "Does an RWE claim's evidence chain meet the guidance set's fitness-for-use bar?",
+      "relies": [
+        "FDA-37-50",
+        "CM-03/09"
+      ],
+      "one_liner": "the RWE assessment protocol: data-source fitness, definitions, bias handling, and the regulatory paragraph",
+      "catalog_status": "template-complete",
+      "maturity": 2,
+      "maturity_label": "protocol-documented",
+      "implemented": false,
+      "executed": false,
+      "data_kind": null,
+      "recorded": null,
+      "reproduction": null,
+      "artifacts": {
+        "readme": "projects/project-017/README.md",
+        "runner": null,
+        "results": null,
+        "reproduction": null
+      }
+    },
+    {
+      "id": "P-018",
+      "num": 18,
+      "title": "Small transformer implementation",
+      "category": "ai-research-engineering",
+      "level": "advanced",
+      "duration": "~6h",
+      "question": "What does building attention from matrices teach that reading about it cannot?",
+      "relies": [
+        "B09 (registry)",
+        "Academy D44"
+      ],
+      "one_liner": "an original CPU-scale implementation: tokenization by character, scaled dot-product attention, one-layer transformer, trained a few steps — executed with recorded loss curves",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p018.py; seeds fixed (7, 11)",
+      "artifacts": {
+        "readme": "projects/project-018/README.md",
+        "runner": "scripts/run_p018.py",
+        "results": "projects/project-018/results.json",
+        "reproduction": "projects/project-018/reproduction.json"
+      }
+    },
+    {
+      "id": "P-019",
+      "num": 19,
+      "title": "Research-agent evaluation harness",
+      "category": "research-agents-evals",
+      "level": "intermediate",
+      "duration": "~4h",
+      "question": "How do you measure an agent's research capability without pretending it's a real model benchmark?",
+      "relies": [
+        "Lab 05",
+        "B11/B10 (registry)",
+        "Academy D41-46"
+      ],
+      "one_liner": "a deterministic evaluation harness for rule-based research agents on synthetic tasks — dual denominators, paired comparison, agreement; results recorded",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-17",
+      "reproduction": "python3 scripts/run_p019.py; seed 424242",
+      "artifacts": {
+        "readme": "projects/project-019/README.md",
+        "runner": "scripts/run_p019.py",
+        "results": "projects/project-019/results.json",
+        "reproduction": "projects/project-019/reproduction.json"
+      }
+    },
+    {
+      "id": "P-020",
+      "num": 20,
+      "title": "Reproducible scientific manuscript",
+      "category": "writing-capstone",
+      "level": "capstone",
+      "duration": "~8h",
+      "question": "Can one artifact carry question-to-manuscript with every link checkable?",
+      "relies": [
+        "Academy D19-30",
+        "Portfolio"
+      ],
+      "one_liner": "the manuscript skeleton as a reproducible package: the five chains, the honesty labels, the reproduction path",
+      "catalog_status": "template-complete",
+      "maturity": 2,
+      "maturity_label": "protocol-documented",
+      "implemented": false,
+      "executed": false,
+      "data_kind": null,
+      "recorded": null,
+      "reproduction": null,
+      "artifacts": {
+        "readme": "projects/project-020/README.md",
+        "runner": null,
+        "results": null,
+        "reproduction": null
+      }
+    },
+    {
+      "id": "P-021",
+      "num": 21,
+      "title": "Model calibration",
+      "category": "ai-research-engineering",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "When can a model's probabilities be trusted as probabilities?",
+      "relies": [
+        "Academy D44",
+        "P-005"
+      ],
+      "one_liner": "ECE and reliability rows: accuracy 0.695 vs 0.693 but ECE 0.156 vs 0.022 — accuracy never licenses probability use",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-20",
+      "reproduction": "python3 scripts/run_p021.py; seeds 2121, 2156",
+      "artifacts": {
+        "readme": "projects/project-021/README.md",
+        "runner": "scripts/run_p021.py",
+        "results": "projects/project-021/results.json",
+        "reproduction": "projects/project-021/reproduction.json"
+      }
+    },
+    {
+      "id": "P-022",
+      "num": 22,
+      "title": "Distribution shift",
+      "category": "ai-research-engineering",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What happens when the world under the classifier moves — and why doesn't the test set tell you?",
+      "relies": [
+        "Academy D22",
+        "P-021"
+      ],
+      "one_liner": "covariate shift RAISED accuracy to 0.815 while confidence became extrapolation — shift is invisible to threshold metrics",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-20",
+      "reproduction": "python3 scripts/run_p022.py; seed 2222",
+      "artifacts": {
+        "readme": "projects/project-022/README.md",
+        "runner": "scripts/run_p022.py",
+        "results": "projects/project-022/results.json",
+        "reproduction": "projects/project-022/reproduction.json"
+      }
+    },
+    {
+      "id": "P-023",
+      "num": 23,
+      "title": "Shortcut learning",
+      "category": "ai-research-engineering",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What does a model learn when a spurious feature is more reliable than the real one?",
+      "relies": [
+        "Academy D22",
+        "P-025"
+      ],
+      "one_liner": "the watermark model: 0.992 in-world, 0.735 deployed — 25.7pp drop with the confession in the weight vector (10.77 vs 4.73)",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-20",
+      "reproduction": "python3 scripts/run_p023.py; seeds 2323-2344",
+      "artifacts": {
+        "readme": "projects/project-023/README.md",
+        "runner": "scripts/run_p023.py",
+        "results": "projects/project-023/results.json",
+        "reproduction": "projects/project-023/reproduction.json"
+      }
+    },
+    {
+      "id": "P-024",
+      "num": 24,
+      "title": "Multiple-testing correction",
+      "category": "statistics-probability",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "How bad is family-wise inflation, and what does fixing it cost?",
+      "relies": [
+        "P-002",
+        "CM-06"
+      ],
+      "one_liner": "FWER measured 0.051 to 0.931 across m=1-50; Bonferroni/Holm hold alpha; the power price 0.684 to 0.303",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-20",
+      "reproduction": "python3 scripts/run_p024.py; seeds derived from 2424",
+      "artifacts": {
+        "readme": "projects/project-024/README.md",
+        "runner": "scripts/run_p024.py",
+        "results": "projects/project-024/results.json",
+        "reproduction": "projects/project-024/reproduction.json"
+      }
+    },
+    {
+      "id": "P-025",
+      "num": 25,
+      "title": "Dataset contamination detection",
+      "category": "ai-research-engineering",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "Can train-test leakage be detected from the data's own geometry?",
+      "relies": [
+        "Lab 06",
+        "P-004"
+      ],
+      "one_liner": "near-duplicates sit 4.0x closer to train; self-calibrated detector: precision 0.917, recall 1.0",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-20",
+      "reproduction": "python3 scripts/run_p025.py; seed 2525",
+      "artifacts": {
+        "readme": "projects/project-025/README.md",
+        "runner": "scripts/run_p025.py",
+        "results": "projects/project-025/results.json",
+        "reproduction": "projects/project-025/reproduction.json"
+      }
+    },
+    {
+      "id": "P-026",
+      "num": 26,
+      "title": "Baseline comparison",
+      "category": "ai-research-engineering",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "Is the model better than the trivial baseline — tested the way it must be asked?",
+      "relies": [
+        "CM-06",
+        "P-021"
+      ],
+      "one_liner": "the paired test on the same items: a 0.1pp 'win' demolished at p=0.8776 beside a real 10.4pp gain at p<1e-6",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-20",
+      "reproduction": "python3 scripts/run_p026.py; seed 2626",
+      "artifacts": {
+        "readme": "projects/project-026/README.md",
+        "runner": "scripts/run_p026.py",
+        "results": "projects/project-026/results.json",
+        "reproduction": "projects/project-026/reproduction.json"
+      }
+    },
+    {
+      "id": "P-027",
+      "num": 27,
+      "title": "Reasoning evaluation",
+      "category": "ai-research-engineering",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What does inference-time computation buy on a reasoning task — and what does an accuracy score hide?",
+      "relies": [
+        "P-026",
+        "P-024"
+      ],
+      "one_liner": "self-consistency voting lifted a sloppy solver 0.792 to 1.000 (+20.8pp) with zero solver change; chain agreement and correctness are DIFFERENT axes",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-21",
+      "reproduction": "python3 scripts/run_p027.py; seeds 2727-derived, process-independent",
+      "artifacts": {
+        "readme": "projects/project-027/README.md",
+        "runner": "scripts/run_p027.py",
+        "results": "projects/project-027/results.json",
+        "reproduction": "projects/project-027/reproduction.json"
+      }
+    },
+    {
+      "id": "P-028",
+      "num": 28,
+      "title": "Low-resource language modeling",
+      "category": "ai-research-engineering",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What is the right model-order default when the corpus is small?",
+      "relies": [
+        "P-018",
+        "P-025"
+      ],
+      "one_liner": "the 400-word corpus double-cross: order-2 beats order-3 — in the small-data regime model choice is a bias-variance trade, not a scale ladder",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-21",
+      "reproduction": "python3 scripts/run_p028.py; seeds 2828/2929/2930",
+      "artifacts": {
+        "readme": "projects/project-028/README.md",
+        "runner": "scripts/run_p028.py",
+        "results": "projects/project-028/results.json",
+        "reproduction": "projects/project-028/reproduction.json"
+      }
+    },
+    {
+      "id": "P-029",
+      "num": 29,
+      "title": "Exploration vs exploitation (bandit)",
+      "category": "ai-research-engineering",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "What is the price of not exploring — and of never stopping?",
+      "relies": [
+        "Academy D19-21"
+      ],
+      "one_liner": "greedy pays 18.1% regret; epsilon-decay identified the best arm only 43.7% of the time yet still earned 949 of 954 — identification and exploitation are different objectives",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-21",
+      "reproduction": "python3 scripts/run_p029.py; seeds 2929-derived, process-independent",
+      "artifacts": {
+        "readme": "projects/project-029/README.md",
+        "runner": "scripts/run_p029.py",
+        "results": "projects/project-029/results.json",
+        "reproduction": "projects/project-029/reproduction.json"
+      }
+    },
+    {
+      "id": "P-030",
+      "num": 30,
+      "title": "Bootstrap confidence intervals",
+      "category": "statistics-probability",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "When does the bootstrap's interval actually cover?",
+      "relies": [
+        "P-005",
+        "P-006"
+      ],
+      "one_liner": "coverage is a property of the world hitting the method: normal cells at 0.95, skewed-mean n=30 at 0.920; impossible coverage (0.002) is a broken-harness diagnostic",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-21",
+      "reproduction": "python3 scripts/run_p030.py; seeds 3030-derived, process-independent",
+      "artifacts": {
+        "readme": "projects/project-030/README.md",
+        "runner": "scripts/run_p030.py",
+        "results": "projects/project-030/results.json",
+        "reproduction": "projects/project-030/reproduction.json"
+      }
+    },
+    {
+      "id": "P-031",
+      "num": 31,
+      "title": "Ablation studies",
+      "category": "ai-research-engineering",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What does an ablation table actually measure?",
+      "relies": [
+        "P-023",
+        "P-026"
+      ],
+      "one_liner": "leave-one-out delta 0.247 vs solo gain 0.329 vs share-of-full 0.316 with interaction -0.094 — attribution is a choice, not a decomposition of truth",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-21",
+      "reproduction": "python3 scripts/run_p031.py; seeds 3131-derived per cell",
+      "artifacts": {
+        "readme": "projects/project-031/README.md",
+        "runner": "scripts/run_p031.py",
+        "results": "projects/project-031/results.json",
+        "reproduction": "projects/project-031/reproduction.json"
+      }
+    },
+    {
+      "id": "P-032",
+      "num": 32,
+      "title": "Retrieval evaluation",
+      "category": "ai-research-engineering",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "What does each retrieval metric see — and what does a single-number benchmark hide?",
+      "relies": [
+        "P-003",
+        "P-025"
+      ],
+      "one_liner": "precision@5 0.213 while recall AND MRR are 1.000; the synonym trap drops recall 1.0 to 0.714 — evaluation must be adversarial by design",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-21",
+      "reproduction": "python3 scripts/run_p032.py; seeds 3232-derived",
+      "artifacts": {
+        "readme": "projects/project-032/README.md",
+        "runner": "scripts/run_p032.py",
+        "results": "projects/project-032/results.json",
+        "reproduction": "projects/project-032/reproduction.json"
+      }
+    },
+    {
+      "id": "P-033",
+      "num": 33,
+      "title": "Evaluator agreement",
+      "category": "statistics-probability",
+      "level": "intermediate",
+      "duration": "~3h",
+      "question": "When two adjudicators agree, what is being measured?",
+      "relies": [
+        "Lab 05",
+        "P-019"
+      ],
+      "one_liner": "58% raw agreement with kappa 0.052; error-echo pair at 0.863/0.722 — correlated errors manufacture agreement without correctness, and kappa cannot see it",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-21",
+      "reproduction": "python3 scripts/run_p033.py; seeds 3333-derived",
+      "artifacts": {
+        "readme": "projects/project-033/README.md",
+        "runner": "scripts/run_p033.py",
+        "results": "projects/project-033/results.json",
+        "reproduction": "projects/project-033/reproduction.json"
+      }
+    },
+    {
+      "id": "P-034",
+      "num": 34,
+      "title": "Citation verification",
+      "category": "research-agents-evals",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "What does an automated citation verifier catch, and what does auditing a fraction cost?",
+      "relies": [
+        "09_SOURCE_VERIFICATION",
+        "P-033"
+      ],
+      "one_liner": "25% audit coverage lets 71.4% of corrupt claims escape; even 100% leaves a 1.6% abstention residue — verification is an economic question, not a checkbox",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-21",
+      "reproduction": "python3 scripts/run_p034.py; seed 3434",
+      "artifacts": {
+        "readme": "projects/project-034/README.md",
+        "runner": "scripts/run_p034.py",
+        "results": "projects/project-034/results.json",
+        "reproduction": "projects/project-034/reproduction.json"
+      }
+    },
+    {
+      "id": "P-035",
+      "num": 35,
+      "title": "Benchmark claim audit (PeerRead ICLR 2017)",
+      "category": "research-agents-evals",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "What does a reported 83.8% pairwise ranking accuracy mean once trivial baselines are measured on the same real corpus?",
+      "relies": [
+        "Academy D18",
+        "Lab 02",
+        "P-026",
+        "P-033"
+      ],
+      "one_liner": "the repository's first real-data experiment: the mean reviewer recommendation alone orders ICLR 2017 accept/reject decisions at 97.8% — the audited 83.8% claim sits below a one-line baseline",
+      "catalog_status": "executed-and-verified",
+      "maturity": 5,
+      "maturity_label": "executed-real",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "real",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/fetch_peerread_iclr2017.py && python3 scripts/run_p035.py",
+      "artifacts": {
+        "readme": "projects/project-035/README.md",
+        "runner": "scripts/run_p035.py",
+        "results": "projects/project-035/results.json",
+        "reproduction": null
+      }
+    },
+    {
+      "id": "P-036",
+      "num": 36,
+      "title": "Missing data mechanisms (MCAR, MAR, MNAR)",
+      "category": "rwd-evidence",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "When is analysing only the complete cases honest, and what does each missingness mechanism do to the estimate and its interval?",
+      "relies": [
+        "Academy D20",
+        "CM-04",
+        "FDA-72"
+      ],
+      "one_liner": "the same 30% of outcomes goes missing three ways: complete-case analysis is honest only under MCAR (bias −0.40 under MAR), and imputation gives the right mean with a too-narrow interval",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p036.py",
+      "artifacts": {
+        "readme": "projects/project-036/README.md",
+        "runner": "scripts/run_p036.py",
+        "results": "projects/project-036/results.json",
+        "reproduction": "projects/project-036/reproduction.json"
+      }
+    },
+    {
+      "id": "P-037",
+      "num": 37,
+      "title": "Regression to the mean",
+      "category": "statistics-probability",
+      "level": "beginner",
+      "duration": "~1.5h",
+      "question": "How much 'improvement' appears in units selected for poor performance when nothing has changed, and which comparison removes it?",
+      "relies": [
+        "Academy D19",
+        "Lab 03"
+      ],
+      "one_liner": "the worst 20% improve by (1−ρ)·1.40 sd with no intervention; a random control removes none of it, a control selected the same way removes all of it",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p037.py",
+      "artifacts": {
+        "readme": "projects/project-037/README.md",
+        "runner": "scripts/run_p037.py",
+        "results": "projects/project-037/results.json",
+        "reproduction": "projects/project-037/reproduction.json"
+      }
+    },
+    {
+      "id": "P-038",
+      "num": 38,
+      "title": "The winner's curse and publication bias",
+      "category": "statistics-probability",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "How large are the effects a literature reports when only p < 0.05 gets published, and what does the funnel plot show?",
+      "relies": [
+        "Academy D18",
+        "Lab 03",
+        "P-024"
+      ],
+      "one_liner": "a true effect of 0.2 studied at n=20 is published 9% of the time as 0.64 (+218%); with a true null the intercept of Egger's test is meaningless because published signs are random",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p038.py",
+      "artifacts": {
+        "readme": "projects/project-038/README.md",
+        "runner": "scripts/run_p038.py",
+        "results": "projects/project-038/results.json",
+        "reproduction": "projects/project-038/reproduction.json"
+      }
+    },
+    {
+      "id": "P-039",
+      "num": 39,
+      "title": "Selective prediction and abstention",
+      "category": "research-agents-evals",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "Does abstaining below a confidence threshold remove harmful errors, and what does calibration have to do with it?",
+      "relies": [
+        "Academy D21",
+        "P-021"
+      ],
+      "one_liner": "same model, same 0.80 threshold: a calibrated confidence leaves 10 confident errors per 1,000, an overconfident one leaves 27 and answers more items",
+      "catalog_status": "executed-and-verified",
+      "maturity": 4,
+      "maturity_label": "executed-synthetic",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p039.py",
+      "artifacts": {
+        "readme": "projects/project-039/README.md",
+        "runner": "scripts/run_p039.py",
+        "results": "projects/project-039/results.json",
+        "reproduction": null
+      }
+    },
+    {
+      "id": "P-040",
+      "num": 40,
+      "title": "Evaluation reliability: position and verbosity bias",
+      "category": "research-agents-evals",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "How much of a measured 'improvement' can a judge's position and verbosity biases manufacture alone, and how many comparisons does a verdict need?",
+      "relies": [
+        "Academy D21",
+        "P-033"
+      ],
+      "one_liner": "a position-biased judge picks the first-listed candidate 72% of the time on exact ties (29% when second) and erases a real 0.3 advantage; a verbosity-biased judge certifies a length-only change 72% of the time",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p040.py",
+      "artifacts": {
+        "readme": "projects/project-040/README.md",
+        "runner": "scripts/run_p040.py",
+        "results": "projects/project-040/results.json",
+        "reproduction": "projects/project-040/reproduction.json"
+      }
+    },
+    {
+      "id": "P-041",
+      "num": 41,
+      "title": "Registry audit: ClinicalTrials.gov phases, enrollment, results reporting",
+      "category": "clinical-biostatistics",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "What does a trial registry reveal about the shape of the evidence pipeline and where accountability ends?",
+      "relies": [
+        "Academy D30",
+        "CM-01",
+        "FDA-30"
+      ],
+      "one_liner": "2,000 real registered breast-cancer trials: median enrollment climbs 35 → 55 → 360 from Phase 1 to 3, and only ~43% of completed Phase 2–3 trials show results in the registry",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "real",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p041.py",
+      "artifacts": {
+        "readme": "projects/project-041/README.md",
+        "runner": "scripts/run_p041.py",
+        "results": "projects/project-041/results.json",
+        "reproduction": "projects/project-041/reproduction.json"
+      }
+    }
+  ]
+}

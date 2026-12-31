@@ -69,6 +69,8 @@ att_pop = f"{T.sum()} treated units"
 atu_pop = f"{(1-T).sum()} untreated units"
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-015 — treatment-effect estimation",
     "declared_design": {
         "world": "synthetic observational study (labeled educational): n=2000, measured confounders X1+X2, TRUE constant effect 0.80 (so ATE=ATT=ATU by construction — the estimand table's coincidence is itself noted)",

@@ -51,7 +51,7 @@
         <button class="btn btn-primary" id="draw-once">Draw one study</button>
         <button class="btn" id="draw-once-newseed">Random seed &amp; draw</button>
       </div>
-      <div class="tbl-scroll"><table class="tbl" id="trial-table">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="trial-table">
         <thead><tr><th>#</th><th>Group 1 mean (sd)</th><th>Group 2 mean (sd)</th><th>t</th><th>p (two-sided)</th><th>Significant at 0.05?</th></tr></thead>
         <tbody></tbody>
       </table></div>
@@ -69,7 +69,7 @@
         <button class="btn btn-primary" id="draw-200">Run 200 studies</button>
       </div>
       <svg id="cloud-svg" viewBox="0 0 640 200" role="img" aria-label="Histogram of 200 simulated mean differences" style="background: var(--paper-raise); border: 1px solid var(--line); border-radius: var(--radius-sm); margin-top: var(--sp-3);"></svg>
-      <div class="tbl-scroll"><table class="tbl" id="cloud-stats">
+      <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl" id="cloud-stats">
         <thead><tr><th>Statistic across 200 studies</th><th>Value (computed)</th></tr></thead>
         <tbody>
           <tr><td>Mean of mean-differences</td><td id="cs-mean">—</td></tr>
@@ -100,7 +100,7 @@
 
   <section aria-labelledby="lab-refs">
     <h2 id="lab-refs">Reproducibility record</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Artefact</th><th>Where</th><th>Type</th></tr></thead>
       <tbody>
         <tr><td>Reference implementation (Node)</td><td><code>scripts/lab_check_lab01.js</code></td><td>Same seed → same numbers, verified</td></tr>

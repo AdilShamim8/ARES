@@ -39,6 +39,8 @@ for _ in range(20):
 family_error_if_all_reported = 1 - 0.95 ** 20
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-002 — scientific hypothesis testing",
     "declared_design": {
         "hypothesis": hypothesis,

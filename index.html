@@ -417,7 +417,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
     <div class="facts">
       <span>Lessons <b>50 + 100</b></span><span class="m">·</span>
       <span>Laboratories <b>6</b></span><span class="m">·</span>
-      <span>Projects <b>20 · 17 executed</b></span><span class="m">·</span>
+      <span>Projects <b>41 documented · 38 executed</b></span><span class="m">·</span>
       <span>License <b>MIT</b></span><span class="m">·</span>
       <span>No build step, no tracking</span>
     </div>
@@ -439,7 +439,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
         <tr><td><b>FDA Academy</b></td><td>All 100 lessons of the FDA &amp; real-world-data library, with practice blocks and the regulatory-hierarchy warnings.</td><td><a href="website/pages/fda.html">FDA</a></td></tr>
         <tr><td><b>Clinical Knowledge System</b></td><td>Nine modules across epidemiology, real-world evidence, biostatistics and causal inference — each with a live seeded experiment.</td><td><a href="website/pages/clinical.html">Clinical</a></td></tr>
         <tr><td><b>Research Laboratory</b></td><td>Six executed experiments with independent reference implementations reproducing every number.</td><td><a href="website/pages/labs/lab-index.html">Laboratory</a></td></tr>
-        <tr><td><b>Project Laboratory</b></td><td>The 100-project catalog: the first 20 built — 17 executed and verified with recorded results, 3 honest learner-executed protocols.</td><td><a href="website/pages/projects.html">Projects</a></td></tr>
+        <tr><td><b>Project Laboratory</b></td><td>The 100-project catalog: 41 documented — 38 executed with recorded results, 3 honest learner-executed protocols.</td><td><a href="website/pages/projects.html">Projects</a></td></tr>
         <tr><td><b>Research Portfolio</b></td><td>Your cumulative work assembled from device-local deliverables, with export.</td><td><a href="website/pages/portfolio.html">Portfolio</a></td></tr>
         <tr><td><b>Skills Registry</b></td><td>The eleven ARES skills mapped as a journey — role, timing, outputs, gates.</td><td><a href="website/pages/skills.html">Skills</a></td></tr>
       </tbody>
@@ -499,11 +499,11 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
     <div class="cell"><div class="v">5</div><div class="l">Worked exemplar papers</div></div>
     <div class="cell accent"><div class="v">11</div><div class="l">Audit dimensions (Skill 06)</div></div>
     <div class="cell"><div class="v">12</div><div class="l">Roadmap steps (v3.3+)</div></div>
-    <div class="cell"><div class="v">249</div><div class="l">Learning library files</div></div>
+    <div class="cell"><div class="v">248</div><div class="l">Learning library content files</div></div>
     <div class="cell"><div class="v">14,784</div><div class="l">PeerRead paper drafts</div></div>
-    <div class="cell"><div class="v">83.8<small>%</small></div><div class="l">Pairwise rank accuracy</div></div>
+    <div class="cell"><div class="v">97.8<small>%</small></div><div class="l">Reviewer-score baseline on PeerRead ICLR 2017 (executed, P-035)</div></div>
   </div>
-  <p class="note">PeerRead figures per Kang et al., NAACL 2018 (<code>arXiv:1804.09635</code>): 14,784 paper drafts with accept/reject decisions, of which 10.7K include full textual expert reviews. The 83.8% figure is the relative-rank engine's validated pairwise accuracy on a 100-pool ICLR 2017 benchmark.</p>
+  <p class="note">PeerRead figures per Kang et al., NAACL 2018 (<code>arXiv:1804.09635</code>): 14,784 paper drafts with accept/reject decisions, of which 10.7K include full textual expert reviews. The 97.8% figure is ARES's own executed measurement (project P-035): the mean reviewer recommendation alone orders accepted over rejected ICLR 2017 papers at 97.8% pairwise accuracy in pools of ten. Skill 06's earlier claim of 83.8% for a relative-rank engine is a reported figure with no reproduction artifacts in this repository; it sits below this one-line baseline and is labeled unreproduced wherever it appears.</p>
 </section>
 
 <!-- ==================== 03 · QUICK START ==================== -->
@@ -555,7 +555,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
   </div>
   <div class="map">
     <span class="map-label">System flow — install once, execute on demand, gate before submission</span>
-<pre>                ┌──────────────────────────────────────────────────┐
+<pre tabindex="0">                ┌──────────────────────────────────────────────────┐
                 │        YOUR IDEA  /  EXISTING DRAFT               │
                 └────────────────────────┬─────────────────────────┘
                                          │
@@ -584,7 +584,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
                                ▼
 ┌──────────────────────────────────────────────────────────────┐
 │        QUALITY FORTRESS  ·  11-dim audit + VLM + 5-panel      │
-│      adversarial review, calibrated on PeerRead (83.8%)       │
+│      adversarial review; PeerRead claim audited (P-035)       │
 └──────────────────────────────┬───────────────────────────────┘
                                ▼
                  ┌─────────────────────────────────┐
@@ -661,12 +661,12 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
     <div class="tag">Accepts LaTeX, PDF, Word, and Markdown. Calibrated on real conference review corpora.</div>
   </div>
   <p class="lede">Skill 06 simulates a senior area chair's board: a security scan (prompt-injection defense, double-blind leaks, unicode obfuscation), an <b>11-dimension technical audit</b> with VLM figure inspection, and a five-persona adversarial panel whose concerns consolidate into one meta-review with a priority-ordered fix list.</p>
-  <div class="tbl-scroll">
+  <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table">
     <table class="tbl">
       <thead><tr><th>Empirical grounding</th><th>What it is</th><th>Role in the system</th><th>Verified via</th></tr></thead>
       <tbody>
         <tr><td data-label="Empirical grounding"><b>PeerRead</b> (Kang et al., NAACL 2018)</td><td data-label="What it is">14,784 paper drafts with accept/reject decisions from ICLR 2017, NeurIPS 2013–2017, ACL 2017; 10.7K with full expert reviews</td><td data-label="Role in the system">Empirical thresholds for acceptance probability and rejection triggers</td><td data-label="Verified via"><code>arXiv:1804.09635</code></td></tr>
-        <tr><td data-label="Empirical grounding"><b>PeerRead 100-pool benchmark</b></td><td data-label="What it is">100 sampled ICLR 2017 pools</td><td data-label="Role in the system">Validates the relative-rank engine: <b>83.8% pairwise ordering accuracy</b></td><td data-label="Verified via">skills/06 docs</td></tr>
+        <tr><td data-label="Empirical grounding"><b>PeerRead claim audit (P-035)</b></td><td data-label="What it is">427 real ICLR 2017 submissions with decisions, pinned and hashed</td><td data-label="Role in the system">Measures the task itself: a reviewer-score heuristic reaches <b>97.8%</b>; the earlier 83.8% engine figure is <b>unreproduced</b> and below this baseline</td><td data-label="Verified via">projects/project-035/results.json (rerun matches)</td></tr>
         <tr><td data-label="Empirical grounding"><b>AAAI 2026 calibration</b></td><td data-label="What it is">Reviewer guidelines &amp; decision boundaries, 40th AAAI (Singapore, Jan 20–27, 2026)</td><td data-label="Role in the system">Reverse-engineered reviewer decision probes</td><td data-label="Verified via"><code>aaai.org/conference/aaai/aaai-26</code></td></tr>
         <tr><td data-label="Empirical grounding"><b>OpenReview venue pools</b></td><td data-label="What it is">Public review archives, ICLR / NeurIPS / ICML / CoRL, 2020–2026</td><td data-label="Role in the system">Relative rank against the live accepted-paper distribution</td><td data-label="Verified via"><code>openreview.net</code></td></tr>
         <tr><td data-label="Empirical grounding"><b>NeurIPS reproducibility checklist</b> (Pineau et al., JMLR 2021)</td><td data-label="What it is">The standardized 21-point artifact audit</td><td data-label="Role in the system">Reproducibility &amp; open-science scoring</td><td data-label="Verified via">JMLR 22 (164)</td></tr>
@@ -687,7 +687,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
     <h2>Real-world datasets, collected and re-verified</h2>
     <div class="tag">Every exemplar paper is grounded in public data you can download today. All identifiers below were re-resolved on 30 October 2026.</div>
   </div>
-  <div class="tbl-scroll">
+  <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table">
     <table class="tbl">
       <thead><tr><th>Domain</th><th>Exemplar study</th><th>Verified datasets &amp; registries</th><th>Primary sources (resolvable)</th></tr></thead>
       <tbody>
@@ -739,10 +739,10 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
   </div>
   <div class="judgebox" style="margin-bottom: 18px;">
     <div class="jb-k">New · AI Research Universe — the interactive Academy</div>
-    <p><b><a href="website/pages/academy.html">Start Learning →</a></b> Four environments, one universe. The <a href="website/pages/academy.html">Academy</a>: the complete 50-day curriculum — <b>all eight groups, all 50 lessons implemented interactively</b> with mastery assessments, cumulative-project deliverables, and device-local progress, closing with the capstone and the <a href="website/pages/portfolio.html">Research Portfolio</a>. The <a href="website/pages/fda.html">FDA Academy</a> puts the 100-lesson regulatory library on the site with its hierarchy warnings; the <a href="website/pages/clinical.html">Clinical Knowledge System</a> adds the methodological layer (epidemiology, RWE, biostatistics, causal inference) with live experiments; the <a href="website/pages/projects.html">Project Laboratory</a> holds the first 20 of 100 projects with executed results. The <a href="website/pages/skills.html">Skills Registry</a>: the eleven ARES skills mapped as a journey with their gates. The <a href="website/pages/labs/lab-index.html">Research Laboratory</a>: six seeded, reproducible experiments (sampling noise, optional stopping's 4.6× false-positive inflation, the power curve, confounding's ghost effect, the dual-dial evaluation machine, and the executed data-leakage experiment) — every number computed live and independently verified. The <a href="website/pages/frontier.html">Frontier</a>: the whole universe as one validated knowledge graph. The seven later curriculum groups are bridged by honest reference-only <a href="research_academy/guides/README.md">group guides</a> into the library below. Same editorial identity as this page; no framework, no build step, no tracking.</p>
+    <p><b><a href="website/pages/academy.html">Start Learning →</a></b> Four environments, one universe. The <a href="website/pages/academy.html">Academy</a>: the complete 50-day curriculum — <b>all eight groups, all 50 lessons implemented interactively</b> with mastery assessments, cumulative-project deliverables, and device-local progress, closing with the capstone and the <a href="website/pages/portfolio.html">Research Portfolio</a>. The <a href="website/pages/fda.html">FDA Academy</a> puts the 100-lesson regulatory library on the site with its hierarchy warnings; the <a href="website/pages/clinical.html">Clinical Knowledge System</a> adds the methodological layer (epidemiology, RWE, biostatistics, causal inference) with live experiments; the <a href="website/pages/projects.html">Project Laboratory</a> documents 41 of 100 projects — 31 with executed, recorded results. The <a href="website/pages/skills.html">Skills Registry</a>: the eleven ARES skills mapped as a journey with their gates. The <a href="website/pages/labs/lab-index.html">Research Laboratory</a>: six seeded, reproducible experiments (sampling noise, optional stopping's 4.6× false-positive inflation, the power curve, confounding's ghost effect, the dual-dial evaluation machine, and the executed data-leakage experiment) — every number computed live and independently verified. The <a href="website/pages/frontier.html">Frontier</a>: the whole universe as one validated knowledge graph. The seven later curriculum groups are bridged by honest reference-only <a href="research_academy/guides/README.md">group guides</a> into the library below. Same editorial identity as this page; no framework, no build step, no tracking.</p>
   </div>
   <p class="note">The library runs on two documents (plus, from v3.3, a qualitative route: the Amsterdam course, Gibbs interview lectures, two interview-method books, and the 2026 QDA tool matrix). <a href="https://github.com/AdilShamim8/ARES/blob/main/research_paper_writing/THE_WRITING_ROADMAP.md" target="_blank" rel="noopener"><b>THE WRITING ROADMAP</b></a> is the <b>manual</b> — how to actually write each part of the paper, with every rule traced to the course, video, or book it comes from. The <a href="https://github.com/AdilShamim8/ARES/blob/main/research_paper_writing/00_GETTING_STARTED/00_START_HERE.md" target="_blank" rel="noopener"><b>12-step program</b></a> (below) is the <b>schedule</b> — eight weeks part-time, one exit test per step.</p>
-  <div class="tbl-scroll">
+  <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table">
     <table class="tbl">
       <thead><tr><th>The manual — five parts</th><th>What it teaches</th><th>Its sources</th></tr></thead>
       <tbody>
@@ -901,7 +901,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
     <div class="jb-k">How the roadmap was built — and how to trust it</div>
     <p>Every course, video, book, and tool the steps point to lives in the <b>249-file reference library</b> behind the roadmap (<code>research_paper_writing/</code>), and every external fact — ratings, module counts, prices, channel statistics — was read from the live web (5 November 2026; the v3.3 additions verified 9 December 2026) and is documented in the library's verification audit trail (<code>09_SOURCE_VERIFICATION/</code>). Practice examples inside the steps are labeled hypothetical: they demonstrate craft, never report findings.</p>
   </div>
-  <div class="tbl-scroll">
+  <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table">
     <table class="tbl">
       <thead><tr><th>Reference shelf</th><th>Files</th><th>Open it when you need…</th></tr></thead>
       <tbody>
@@ -926,7 +926,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
     <h2>Workflows and venue templates</h2>
     <div class="tag">Five pipelines for five ambitions; seven blueprints for seven publishing houses.</div>
   </div>
-  <div class="tbl-scroll">
+  <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table">
     <table class="tbl">
       <thead><tr><th>Workflow</th><th>Timeline</th><th>Use when</th><th></th></tr></thead>
       <tbody>
@@ -938,7 +938,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
       </tbody>
     </table>
   </div>
-  <div class="tbl-scroll">
+  <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table">
     <table class="tbl">
       <thead><tr><th>Template</th><th>Venue</th><th>Current limit (checked Oct 2026)</th></tr></thead>
       <tbody>
@@ -1021,7 +1021,7 @@ footer .fine{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--
   </div>
   <div class="cite">
     <span class="cite-label">If ARES advanced your research, cite it</span>
-<pre>@software{shamim2026ares,
+<pre tabindex="0">@software{shamim2026ares,
   author    = {Shamim, Adil},
   title     = {AI Research Excellence System (ARES): An Advanced AI Framework
                for High-Impact Scientific Publishing},

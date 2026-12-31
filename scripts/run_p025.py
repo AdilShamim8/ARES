@@ -60,6 +60,8 @@ rec = tp / (tp + fn) if tp + fn else 0.0
 auc_like = (dists[is_contam == 1].mean(), dists[is_contam == 0].mean())
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-025 — Dataset contamination detection",
     "declared_design": {
         "world": "synthetic topic-cluster items (labeled educational): 1500 train, 600 clean test, 200 test items constructed as near-duplicates of train rows (perturbation 0.08) — ground truth known by construction",

@@ -125,7 +125,7 @@ def render(rec):
 
 {f'''  <section aria-labelledby="skills">
     <h2 id="skills">ARES skills for this stage</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Skill</th><th>Use it to…</th></tr></thead>
       <tbody>
 {skills_rows}
@@ -135,7 +135,7 @@ def render(rec):
 
   <section aria-labelledby="refs">
     <h2 id="refs">References and status</h2>
-    <div class="tbl-scroll"><table class="tbl">
+    <div class="tbl-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
       <thead><tr><th>Source</th><th>Role</th><th>Type</th></tr></thead>
       <tbody>
 {refs_rows}

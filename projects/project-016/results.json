@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-016 \u2014 research-data privacy audit",
   "declared_design": {
     "data": "5,000 synthetic clinical-style records (labeled educational): age, 3-digit zip prefix, gender, admit month, length of stay, coarse diagnosis code; direct identifiers never present",

@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "defects_injected": {
     "lab_missingness": "MNAR by design: missingness rises with severity and outcome (sicker patients lack the lab)",
     "coding_drift": "5% of diagnosis codes off-by-one",

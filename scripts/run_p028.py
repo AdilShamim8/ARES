@@ -66,6 +66,8 @@ for order in (0, 1, 2, 3):
 best = min(res.items(), key=lambda kv: kv[1]["test_logprob_per_char"])
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-028 — Low-resource language modeling",
     "declared_design": {
         "language": "synthetic 2-symbol Markov 'language' (labeled educational): 400 training words, 200 dev, 200 test — small BY DESIGN (the low-resource regime)",

@@ -36,6 +36,7 @@ prov_gap = int(source_missing.sum())
 
 # fitness verdict per FDA lesson 72 axes (relevance, reliability)
 audit = {
+    "data_kind": "synthetic",
     "defects_injected": {
         "lab_missingness": "MNAR by design: missingness rises with severity and outcome (sicker patients lack the lab)",
         "coding_drift": "5% of diagnosis codes off-by-one",

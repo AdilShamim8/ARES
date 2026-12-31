@@ -72,6 +72,8 @@ res = {
 }
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-033 — Evaluator agreement",
     "declared_design": {
         "world": "300 items, true prevalence 0.6; adjudicator A honest-accurate (0.85 both classes); B lazy-biased (says positive at 0.96/0.08 — an accuracy-maximizing sycophant); C = A's accuracy with A-correlated errors (shared training flaw)",

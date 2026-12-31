@@ -80,9 +80,9 @@
     "60x12 rows keeps runtime trivial; larger worlds show the same effect with tighter intervals"
   ],
   "compute": {
-    "runtime_seconds_total": 0.69,
     "cpu_friendly": "pure NumPy, no frameworks, sub-second per run"
   },
   "reproduction": "python3 scripts/lab06_experiment.py; seeds recorded; deterministic",
-  "recorded": "2026-12-16"
+  "recorded": "2026-12-16",
+  "runtime_seconds": 0.67
 }

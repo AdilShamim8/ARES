@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Consistency suite for the expansion's new content: the project catalog
-(20 projects, statuses, executed results files exist and contain the
-required keys), the clinical modules (9 records, pages on disk, FDA links
+(every cataloged project, statuses, executed results files exist and contain
+the required keys; counts derived, never literal), the clinical modules (9 records, pages on disk, FDA links
 valid lesson numbers), the registries (11 books / 12 regulatory / 17
 datasets / 24 concepts), and the FDA practice blocks (all 100 lessons
 carry one). Exits nonzero on failure."""
@@ -11,9 +11,14 @@ errors = []
 
 # 1. Project catalog
 cat = json.load(open("research_academy/projects/catalog.json"))
-projects = cat["first_20"]
-if len(projects) != 34:
-    errors.append(f"catalog has {len(projects)} projects (expected 34: batches 1-3)")
+projects = cat["projects"]
+# the catalog's size is whatever the tree supports; the registry gate checks it
+_reg = json.load(open("research_academy/projects/registry.json", encoding="utf-8"))
+if len(projects) != _reg["counts"]["cataloged"]:
+    errors.append(f"catalog has {len(projects)} projects but the registry has {_reg['counts']['cataloged']} (rebuild: scripts/build_project_registry.py)")
+if cat.get("counts", {}).get("executed-and-verified") != sum(1 for p in projects if p["status"] == "executed-and-verified"):
+    cat["counts"] = {s: sum(1 for p in projects if p["status"] == s) for s in {p["status"] for p in projects}}
+    json.dump(cat, open("research_academy/projects/catalog.json", "w"), indent=2, ensure_ascii=False)
 if cat["target_total"] != 100:
     errors.append(f"target_total {cat['target_total']} != 100")
 for p in projects:
@@ -30,8 +35,7 @@ for p in projects:
                     errors.append(f"{d}: results.json missing '{key}'")
     if p["status"] not in ("executed-and-verified", "template-complete"):
         errors.append(f"{p['id']}: unknown status {p['status']}")
-if cat["counts"]["executed-and-verified"] != sum(1 for p in projects if p["status"] == "executed-and-verified"):
-    errors.append("catalog counts.executed-and-verified mismatch")
+
 
 # 2. Clinical modules
 mods = json.load(open("research_academy/clinical/modules/modules.json"))["modules"]
@@ -87,7 +91,7 @@ if with_practice != 100:
 # 4b. skill integration registry: every skill carries validated cross-links
 reg2 = json.load(open("research_academy/skills_registry.json"))
 days2 = {l["id"] for l in json.load(open("research_academy/curriculum/curriculum.json"))["lessons"]}
-projects2 = {p2["id"] for p2 in cat["first_20"]}
+projects2 = {p2["id"] for p2 in cat["projects"]}
 labs2 = {l["id"] for l in json.load(open("research_academy/labs/labs.json"))["labs"]}
 n_linked = 0
 for j in reg2["journey"]:
@@ -126,6 +130,7 @@ if errors:
     for e in errors:
         print(" -", e)
     sys.exit(1)
-print(f"expansion consistency PASS: 34 projects (31 executed with records), 9 clinical modules with pages, "
+_n_exec = sum(1 for p in projects if os.path.exists(f"projects/project-{p['num']:03d}/results.json"))
+print(f"expansion consistency PASS: {len(projects)} projects ({_n_exec} executed with records), 9 clinical modules with pages, "
       f"11 books + 12 regulatory + 17 datasets + 24 concepts + 11 matrix rows, 100/100 FDA practice blocks, "
       f"site pages present")

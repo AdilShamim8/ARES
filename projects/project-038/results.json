@@ -1,0 +1,138 @@
+{
+  "schema_version": "2.0",
+  "experiment_id": "P-038",
+  "data_kind": "synthetic",
+  "recorded": "2026-12-31",
+  "seeds": [
+    3838
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-5.10.134-013.16.2.kangaroo.al8.x86_64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cpu_count": 2,
+    "numpy": "2.1.3"
+  },
+  "dataset": null,
+  "declared_design": {
+    "true_effects": [
+      0.0,
+      0.2,
+      0.5
+    ],
+    "n_per_arm": [
+      20,
+      50,
+      200
+    ],
+    "studies_per_cell": 2000,
+    "test": "two-sample normal-approximation test",
+    "publication_rule": "p < 0.05",
+    "alpha": 0.05
+  },
+  "config_sha256": "edfe106229b0a95becc41d1d46aa6aa098e8eb321bf3be4e12e5f3974067172b",
+  "executed_results": {
+    "cells": {
+      "d0.0_n20": {
+        "published": 104,
+        "publication_rate": 0.052,
+        "published_mean_effect": 0.02802081189,
+        "true_effect": 0.0,
+        "inflation": 0.02802081189,
+        "published_effect_relative_error": null,
+        "funnel_asymmetry_intercept": -0.3691588556,
+        "published_sign_wrong_direction_fraction": null
+      },
+      "d0.0_n50": {
+        "published": 100,
+        "publication_rate": 0.05,
+        "published_mean_effect": 0.05674685996,
+        "true_effect": 0.0,
+        "inflation": 0.05674685996,
+        "published_effect_relative_error": null,
+        "funnel_asymmetry_intercept": -5.279993484,
+        "published_sign_wrong_direction_fraction": null
+      },
+      "d0.0_n200": {
+        "published": 98,
+        "publication_rate": 0.049,
+        "published_mean_effect": -0.01397976456,
+        "true_effect": 0.0,
+        "inflation": -0.01397976456,
+        "published_effect_relative_error": null,
+        "funnel_asymmetry_intercept": 8.999094391,
+        "published_sign_wrong_direction_fraction": null
+      },
+      "d0.2_n20": {
+        "published": 187,
+        "publication_rate": 0.0935,
+        "published_mean_effect": 0.6350479282,
+        "true_effect": 0.2,
+        "inflation": 0.4350479282,
+        "published_effect_relative_error": 2.175239641,
+        "funnel_asymmetry_intercept": 2.31641422,
+        "published_sign_wrong_direction_fraction": 0.08556149733
+      },
+      "d0.2_n50": {
+        "published": 334,
+        "publication_rate": 0.167,
+        "published_mean_effect": 0.4935739073,
+        "true_effect": 0.2,
+        "inflation": 0.2935739073,
+        "published_effect_relative_error": 1.467869537,
+        "funnel_asymmetry_intercept": 2.348452456,
+        "published_sign_wrong_direction_fraction": 0.008982035928
+      },
+      "d0.2_n200": {
+        "published": 1048,
+        "publication_rate": 0.524,
+        "published_mean_effect": 0.2783132526,
+        "true_effect": 0.2,
+        "inflation": 0.07831325258,
+        "published_effect_relative_error": 0.3915662629,
+        "funnel_asymmetry_intercept": 0.8505593984,
+        "published_sign_wrong_direction_fraction": 0.0
+      },
+      "d0.5_n20": {
+        "published": 742,
+        "publication_rate": 0.371,
+        "published_mean_effect": 0.8114168438,
+        "true_effect": 0.5,
+        "inflation": 0.3114168438,
+        "published_effect_relative_error": 0.6228336876,
+        "funnel_asymmetry_intercept": 1.589201176,
+        "published_sign_wrong_direction_fraction": 0.0
+      },
+      "d0.5_n50": {
+        "published": 1419,
+        "publication_rate": 0.7095,
+        "published_mean_effect": 0.594513768,
+        "true_effect": 0.5,
+        "inflation": 0.09451376796,
+        "published_effect_relative_error": 0.1890275359,
+        "funnel_asymmetry_intercept": 1.036270617,
+        "published_sign_wrong_direction_fraction": 0.0
+      },
+      "d0.5_n200": {
+        "published": 1999,
+        "publication_rate": 0.9995,
+        "published_mean_effect": 0.4991718907,
+        "true_effect": 0.5,
+        "inflation": -0.0008281092619,
+        "published_effect_relative_error": -0.001656218524,
+        "funnel_asymmetry_intercept": 0.4078671396,
+        "published_sign_wrong_direction_fraction": 0.0
+      }
+    }
+  },
+  "interpretation": "With a true effect of zero, exactly the nominal 5% of studies pass the filter in every cell and their mean reported effect is +0.03 / +0.06 / -0.01 — noise with a random sign. For a true effect of 0.2 at n=20 only 9% of studies are published and the published mean is 0.64 (+218% of the truth); at n=200 the same effect appears in 52% of studies at 0.28. Among published studies with a real effect the funnel intercept is positive in every cell (verified) and shrinks as power rises (2.32 at n=20 to 0.85 at n=200 for d=0.2); in the true-null cells the intercept is meaningless because the published signs are random (verified) — Egger's test presupposes a non-null effect. The winner's curse is not misconduct: it is what a threshold does to a noisy literature.",
+  "limitations": [
+    "Normal approximation instead of the t distribution (n >= 20 keeps the error small).",
+    "Publication bias is modelled as a pure p < 0.05 filter; real filters also favor 'positive' direction, large effects and novelty, which would amplify the distortion.",
+    "Standardised effects only; the inflation in raw units depends on the outcome scale."
+  ],
+  "deterministic": true,
+  "reproduction": "python3 scripts/run_p038.py",
+  "implementation": "scripts/run_p038.py (NumPy only)",
+  "runtime_seconds": 0.074
+}
