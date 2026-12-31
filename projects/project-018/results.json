@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-018 \u2014 small transformer implementation",
   "implementation": "original pure-NumPy one-layer character transformer: embeddings + positional + single-head scaled dot-product attention + MLP + residual, hand-rolled SGD on the LM head; NOT the book's code (B09 is a further-reading pointer at metadata access level)",
   "executed_results": {

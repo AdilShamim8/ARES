@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-019 \u2014 research-agent evaluation harness",
   "declared_design": {
     "agents": "two DETERMINISTIC-rule agents with injected stochastic tendencies (seeded): A cautious (over-refuses), B reckless (over-answers) \u2014 educational stand-ins, explicitly NOT real model performance",

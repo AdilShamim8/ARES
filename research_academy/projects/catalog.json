@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "review_date": "2026-12-17",
+  "version": "1.1.0",
+  "review_date": "2026-12-31",
   "target_distribution": {
     "scientific-research-foundation": {
       "name": "Scientific research foundation",
@@ -40,7 +40,13 @@
     }
   },
   "target_total": 100,
-  "first_20": [
+  "counts": {
+    "executed-and-verified": 31,
+    "template-complete": 3
+  },
+  "honesty": "status is per-project; 'executed-and-verified' means results recorded this session; 'template-complete' means the protocol exists and the learner executes it",
+  "batch_note": "batch 1 (P-001..020, 2026-12-17) + batch 2 (P-021..026, 2026-12-20: the ML-evaluation core) + batch 3 (P-027..034, 2026-12-21: reasoning/inference-compute, low-resource LM, bandits, bootstrap coverage, ablation attribution, retrieval, agreement, citation economics) Batch 3 (P-027..034, 2026-12-21). Key `first_20` renamed to `projects` on 2026-12-31 (it held 34 records); P-034 moved from the undeclared category 'research-infrastructure' to 'research-agents-evals'. Counts are derived — see scripts/build_project_registry.py.",
+  "projects": [
     {
       "id": "P-001",
       "num": 1,
@@ -544,7 +550,7 @@
       "id": "P-034",
       "num": 34,
       "title": "Citation verification",
-      "cat": "research-infrastructure",
+      "cat": "research-agents-evals",
       "status": "executed-and-verified",
       "level": "beginner",
       "duration": "~2h",
@@ -555,11 +561,5 @@
       ],
       "one_liner": "25% audit coverage lets 71.4% of corrupt claims escape; even 100% leaves a 1.6% abstention residue — verification is an economic question, not a checkbox"
     }
-  ],
-  "counts": {
-    "executed-and-verified": 31,
-    "template-complete": 3
-  },
-  "honesty": "status is per-project; 'executed-and-verified' means results recorded this session; 'template-complete' means the protocol exists and the learner executes it",
-  "batch_note": "batch 1 (P-001..020, 2026-12-17) + batch 2 (P-021..026, 2026-12-20: the ML-evaluation core) + batch 3 (P-027..034, 2026-12-21: reasoning/inference-compute, low-resource LM, bandits, bootstrap coverage, ablation attribution, retrieval, agreement, citation economics)"
+  ]
 }

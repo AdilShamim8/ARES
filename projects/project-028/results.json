@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-028 \u2014 Low-resource language modeling",
   "declared_design": {
     "language": "synthetic 2-symbol Markov 'language' (labeled educational): 400 training words, 200 dev, 200 test \u2014 small BY DESIGN (the low-resource regime)",

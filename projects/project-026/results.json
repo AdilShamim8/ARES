@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-026 \u2014 Baseline comparison",
   "declared_design": {
     "world": "synthetic imbalanced binary world (70/30, one predictor with modest 0.5-sd signal \u2014 labeled educational)",

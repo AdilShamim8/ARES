@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-007 \u2014 statistical power analysis",
   "declared_design": {
     "question": "what n does a question need before anyone recruits a single unit?",

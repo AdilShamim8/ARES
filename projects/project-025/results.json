@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-025 \u2014 Dataset contamination detection",
   "declared_design": {
     "world": "synthetic topic-cluster items (labeled educational): 1500 train, 600 clean test, 200 test items constructed as near-duplicates of train rows (perturbation 0.08) \u2014 ground truth known by construction",

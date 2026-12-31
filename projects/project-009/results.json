@@ -1,4 +1,5 @@
 {
+  "data_kind": "synthetic",
   "project": "P-009 \u2014 synthetic EHR analysis",
   "declared_design": {
     "world": "EHR-shaped synthetic records (labeled educational): N=8000; exposure assignment confounded by age and prior admissions; outcome logistic in exposure/age/prior/sex; TRUE marginal RR measured directly under randomized assignment (the conditional OR parameter exp(0.55)~1.73 does NOT equal the marginal RR \u2014 non-collapsibility, stated)",

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Consistency suite for the expansion's new content: the project catalog
-(20 projects, statuses, executed results files exist and contain the
-required keys), the clinical modules (9 records, pages on disk, FDA links
+(every cataloged project, statuses, executed results files exist and contain
+the required keys; counts derived, never literal), the clinical modules (9 records, pages on disk, FDA links
 valid lesson numbers), the registries (11 books / 12 regulatory / 17
 datasets / 24 concepts), and the FDA practice blocks (all 100 lessons
 carry one). Exits nonzero on failure."""
@@ -11,7 +11,7 @@ errors = []
 
 # 1. Project catalog
 cat = json.load(open("research_academy/projects/catalog.json"))
-projects = cat["first_20"]
+projects = cat["projects"]
 if len(projects) != 34:
     errors.append(f"catalog has {len(projects)} projects (expected 34: batches 1-3)")
 if cat["target_total"] != 100:
@@ -87,7 +87,7 @@ if with_practice != 100:
 # 4b. skill integration registry: every skill carries validated cross-links
 reg2 = json.load(open("research_academy/skills_registry.json"))
 days2 = {l["id"] for l in json.load(open("research_academy/curriculum/curriculum.json"))["lessons"]}
-projects2 = {p2["id"] for p2 in cat["first_20"]}
+projects2 = {p2["id"] for p2 in cat["projects"]}
 labs2 = {l["id"] for l in json.load(open("research_academy/labs/labs.json"))["labs"]}
 n_linked = 0
 for j in reg2["journey"]:
@@ -126,6 +126,7 @@ if errors:
     for e in errors:
         print(" -", e)
     sys.exit(1)
-print(f"expansion consistency PASS: 34 projects (31 executed with records), 9 clinical modules with pages, "
+_n_exec = sum(1 for p in projects if os.path.exists(f"projects/project-{p['num']:03d}/results.json"))
+print(f"expansion consistency PASS: {len(projects)} projects ({_n_exec} executed with records), 9 clinical modules with pages, "
       f"11 books + 12 regulatory + 17 datasets + 24 concepts + 11 matrix rows, 100/100 FDA practice blocks, "
       f"site pages present")
