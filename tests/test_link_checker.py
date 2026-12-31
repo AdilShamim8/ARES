@@ -83,6 +83,12 @@ def main():
            run((404, "Not Found"), "https://www.fda.gov/never-existed", wayback=False), 1)
     expect("403 bot-wall => blocked, not a failure",
            run((403, "Forbidden"), "https://example.org/walled"), 0, "bot-wall")
+    expect("timeout + Wayback snapshot => blocked, not a failure",
+           run((None, "timed out"), "https://example.org/slow", wayback=True), 0, "not evidence of death")
+    expect("timeout + no Wayback snapshot => FAIL",
+           run((None, "timed out"), "https://example.org/slow", wayback=False), 1)
+    expect("timeout + Wayback unreachable => FAIL",
+           run((None, "timed out"), "https://example.org/slow", wayback=None), 1)
     expect("200 => nothing reported", run((200, None), "https://example.org/ok"), 0)
 
     # retry policy: transient statuses retried 3 times; a 404 never is.

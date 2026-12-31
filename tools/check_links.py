@@ -165,6 +165,18 @@ def check_remote(urls):
                     bad.append(f"REMOTE FAIL {url} (404; cloak-domain with no Wayback snapshot)")
                 else:
                     blocked.append(f"BLOCKED (cloak-domain 404; Wayback unreachable — inconclusive, treated as live) {url}")
+            elif code is None and "timed out" in str(reason).lower():
+                # The runner could not reach the host at all (2026-12-31: physionet.org
+                # timed out from GitHub's network while live elsewhere). A timeout is
+                # not evidence of death; corroborate out-of-band like the cloak policy.
+                if url not in cloak_cache:
+                    cloak_cache[url] = wayback_has_snapshot(url)
+                if cloak_cache[url] is True:
+                    blocked.append(f"BLOCKED (timed out after retries; Wayback has a snapshot — not evidence of death) {url}")
+                elif cloak_cache[url] is False:
+                    bad.append(f"REMOTE FAIL {url} (timed out after retries; no Wayback snapshot)")
+                else:
+                    bad.append(f"REMOTE FAIL {url} (timed out after retries; Wayback unreachable)")
             elif "doi.org/" in url and (code is None or code >= 500 or code == 429
                                         or any(t in str(reason).lower() for t in TRANSIENT_REASONS)):
                 # The DOI resolver itself is failing (not the DOI). Corroborate
