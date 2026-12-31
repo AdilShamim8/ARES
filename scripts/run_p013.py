@@ -26,6 +26,8 @@ for name, cols in [("none", [T]), ("Z", [T, Z]), ("C", [T, C]), ("ZM", [T, Z, M]
     res[name] = round(float(w[1]), 3)
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-013 — interactive causal graphs",
     "declared_design": {
         "dag": "Z->T, Z->Y (confounder); T->M->Y (mediator); T->C<-Y (collider); true total effect = 0.70 (0.50 direct + 0.20 mediated), direct = 0.50",

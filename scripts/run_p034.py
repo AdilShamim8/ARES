@@ -102,6 +102,8 @@ for q in (0.25, 0.50, 1.0):
     }
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-034 — Citation verification",
     "declared_design": {
         "world": "synthetic registry of 120 papers (labeled educational) with known truth; 120 claimed citations corrupted at known rates (20% wrong-year, 15% venue-swap, 10% author-swap, 10% fabrication, 45% clean)",

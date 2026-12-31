@@ -38,6 +38,8 @@ for outc in ("code", "hard"):
         }
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-008 — clinical cohort construction",
     "declared_design": {
         "world": "synthetic records (labeled educational): N=5000, ground-truth RR 1.30; phenotype detection and immortal-time structure per corner",

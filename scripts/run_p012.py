@@ -55,6 +55,8 @@ simpson = {
 }
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-012 — confounding and Simpson's paradox",
     "declared_design": {
         "world": "synthetic (labeled educational): Part A — Z confounds T and Y with true effect 0; Part B — two hospitals with severity-confounded treatment and severity-driven survival",

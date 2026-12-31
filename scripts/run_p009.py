@@ -35,6 +35,8 @@ out_rand = rng2.random(N) < 1 / (1 + np.exp(-(0.55 * exp_rand + 0.04 * (age - 55
 truth_rr = out_rand[exp_rand == 1].mean() / out_rand[exp_rand == 0].mean()
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-009 — synthetic EHR analysis",
     "declared_design": {
         "world": "EHR-shaped synthetic records (labeled educational): N=8000; exposure assignment confounded by age and prior admissions; outcome logistic in exposure/age/prior/sex; TRUE marginal RR measured directly under randomized assignment (the conditional OR parameter exp(0.55)~1.73 does NOT equal the marginal RR — non-collapsibility, stated)",

@@ -79,6 +79,8 @@ chi_v, z_v = logrank(obs0, ev0, obsV2, evV2)
 p_v = 2 * (1 - 0.5 * (1 + math.erf(abs(z_v) / math.sqrt(2))))
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-011 — survival analysis",
     "declared_design": {
         "world": "synthetic two-arm time-to-event (labeled educational): exponential medians 11 vs 8 months, n=250/arm, administrative censoring 6-24 months + 30% extra loss-to-follow-up",

@@ -41,6 +41,8 @@ worst3 = max([r for r in results if len(r["qi_set"]) == 3], key=lambda r: r["rat
 full = uniqueness(list(range(6)))
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-016 — research-data privacy audit",
     "declared_design": {
         "data": "5,000 synthetic clinical-style records (labeled educational): age, 3-digit zip prefix, gender, admit month, length of stay, coarse diagnosis code; direct identifiers never present",

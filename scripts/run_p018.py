@@ -111,6 +111,7 @@ def main():
     first, last = losses[0], losses[-1]
     n_params = sum(p.size for p in (m.emb, m.pos, m.Wq, m.Wk, m.Wv, m.Wo, m.W1, m.b1, m.W2, m.b2, m.lm))
     out = {
+        "data_kind": "synthetic",
         "project": "P-018 — small transformer implementation",
         "implementation": "original pure-NumPy one-layer character transformer: embeddings + positional + single-head scaled dot-product attention + MLP + residual, hand-rolled SGD on the LM head; NOT the book's code (B09 is a further-reading pointer at metadata access level)",
         "executed_results": {

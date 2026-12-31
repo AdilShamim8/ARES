@@ -70,6 +70,8 @@ n_db = n01b + n10b
 p_sign_b = sum(comb(n_db, k) for k in range(min(n01b, n10b) + 1)) / 2 ** n_db * 2 if n_db else 1.0
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-026 — Baseline comparison",
     "declared_design": {
         "world": "synthetic imbalanced binary world (70/30, one predictor with modest 0.5-sd signal — labeled educational)",

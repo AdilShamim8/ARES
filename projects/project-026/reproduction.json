@@ -1,0 +1,9 @@
+{
+  "experiment_id": "P-026",
+  "matched": true,
+  "checked": "2026-12-31",
+  "reproducible_view_sha256": "cb6f6eea9aca5e03f850f33e08dedf1d286ea5790e7e893e447bb385765152bf",
+  "diffs": [],
+  "external_evidence_url": null,
+  "note": "reproducible view compared after rerunning: python3 scripts/run_p026.py"
+}

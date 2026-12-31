@@ -39,6 +39,8 @@ under = power_mc(0.5, 16)
 interpretation_num = {"underpowered_n16": mc[16], "powered_n63": mc[63]}
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-007 — statistical power analysis",
     "declared_design": {
         "question": "what n does a question need before anyone recruits a single unit?",

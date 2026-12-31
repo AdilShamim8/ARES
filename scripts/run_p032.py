@@ -111,6 +111,8 @@ def eval_trap(method, k=5):
 res["synonym_trap"] = eval_trap(vec_score)
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-032 — Retrieval evaluation",
     "declared_design": {
         "corpus": "synthetic term-bag world (labeled educational): 60 docs, 3 terms each from a 30-term vocabulary; 40 queries each requiring a term PAIR; relevance known by construction",

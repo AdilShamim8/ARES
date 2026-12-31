@@ -66,6 +66,8 @@ for label, STEP_ERR in [("sloppy", 0.12), ("careful", 0.04)]:
     }
 
 out = {
+
+    "data_kind": "synthetic",
     "project": "P-027 — Reasoning evaluation",
     "declared_design": {
         "task": "synthetic modular arithmetic with distractor rules (labeled educational): (a+b+maybe-a) mod 7, N=600; the correct answer is checkable BY CONSTRUCTION (no human grading, no benchmark leakage)",
