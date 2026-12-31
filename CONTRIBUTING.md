@@ -13,9 +13,10 @@
 
 ```bash
 python3 scripts/validate_html.py          # HTML tag balance (site + academy pages)
-python3 tests/test_links.py               # 704+ Markdown links, 114+ HTML links
+python3 tests/test_links.py               # 1,400+ HTML links, 1,200+ Markdown links
+python3 tests/test_registry.py            # project registry fresh; README/homepage/projects-page counts agree
 python3 tests/test_academy.py             # curriculum ↔ pages ↔ records consistency
-python3 scripts/audit_counts.py           # verified asset counts (single source of truth)
+python3 scripts/audit_counts.py           # verified asset counts incl. the platform (single source of truth)
 ```
 
 3. Branch from `main` for anything larger than a typo fix. Never force-push, never rewrite history others may have built on, never use destructive Git commands on shared branches.

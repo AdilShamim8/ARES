@@ -1,14 +1,14 @@
 # ARES — AI Research Universe
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Release-v4.2--dev%20(research--universe%20branch)-0052CC?style=for-the-badge&logo=git&logoColor=white" alt="Release Version" />
+  <img src="https://img.shields.io/badge/Release-v4.5%20(year--end%202026)-0052CC?style=for-the-badge&logo=git&logoColor=white" alt="Release Version" />
   <img src="https://img.shields.io/badge/License-MIT-28A745?style=for-the-badge&logo=open-source-initiative&logoColor=white" alt="MIT License" />
   <img src="https://img.shields.io/badge/Website-adilshamim8.github.io%2FARES-1B4332?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" />
 </p>
 
 > **An open-source learning and research environment** for understanding scientific research, AI engineering, clinical research, real-world evidence and regulatory science through practical experiments — a 50-day Research Academy, a 100-lesson FDA library, a clinical knowledge system with live experiments, six verified laboratories, and a 100-project laboratory (first 34 built, 31 executed with recorded results). Learn by doing: every experiment is seeded, every number is recorded, every claim is labeled for what it is.
 
-**[→ Open the website](https://adilshamim8.github.io/ARES/)** · **[→ Start Day 1](https://adilshamim8.github.io/ARES/website/pages/day-01.html)** · **[→ The FDA Academy](https://adilshamim8.github.io/ARES/website/pages/fda.html)** *(PR #1 merged 2026-12-17: the full platform is deployed and verified live — homepage, Academy, FDA, Clinical, Projects pages all serving HTTP 200; see [Current status](#current-implementation-status))*
+**[→ Open the website](https://adilshamim8.github.io/ARES/)** · **[→ Start Day 1](https://adilshamim8.github.io/ARES/website/pages/day-01.html)** · **[→ The FDA Academy](https://adilshamim8.github.io/ARES/website/pages/fda.html)** *(PRs #1–#3 merged 2026-12-17 → 12-21: the full platform is deployed and verified live — every page checked in a real browser, not just HTTP 200; see [Current status](#current-implementation-status))*
 
 > **FDA & real-world-data library:** 100 beginner-first lessons with primary-source references and practice blocks. A scheduled [link checker](tools/check_links.py) checks repository links weekly.
 
@@ -178,7 +178,7 @@ ARES/
 ├── SETUP.md                               ← Installation, best practices & verified journal data
 ├── ARES_MASTER_REPO.md                    ← Consolidated single-file reference manual
 │
-├── skills/                                ← 10 core research mastery engines
+├── skills/                                ← 11 research mastery engines (10 research + interview excellence)
 │   ├── 01_ideation/                       ← Breakthrough question & gap discovery
 │   ├── 02_literature_command/             ← Systematic review & citation synthesis
 │   ├── 03_methodology_architect/          ← Experimental design & threat modeling
@@ -188,15 +188,15 @@ ARES/
 │   ├── 07_journal_strategy/               ← Venue selection & cover letter strategy
 │   ├── 08_ethics_compliance/              ← Research integrity, IRB & compliance
 │   ├── 09_citation_mastery/              ← Citation cartography & balance
-│   ├── 10_impact_amplifier/
-│   └── 11_interview_excellence/         ← Skill 11 (v3.3): qualitative & mixed methods               ← Post-publication dissemination & policy
+│   ├── 10_impact_amplifier/              ← Post-publication dissemination & policy
+│   └── 11_interview_excellence/         ← Skill 11 (v3.3): qualitative & mixed methods
 │
-├── evaluators/                            ← 4 quantitative manuscript assessment engines
+├── evaluators/                            ← 5 evaluator rubrics (4 quantitative + 1 qualitative)
 │   ├── NOVELTY_SCORE_RUBRIC.md            ← 5-axis 0–100 novelty rubric   (gate: ≥70)
 │   ├── RIGOR_RUBRIC.md                    ← 5-axis 0–100 rigor rubric     (gate: ≥75)
 │   ├── CLARITY_ANALYZER.md                ← 6-axis 0–100 clarity rubric   (gate: ≥80)
-│   ├── IMPACT_PREDICTOR.md
-│   └── QUALITATIVE_RIGOR_RUBRIC.md       ← (v3.3) Gate ≥75 for qual strands                ← 5-axis 0–100 impact predictor (gate: ≥75)
+│   ├── IMPACT_PREDICTOR.md                ← 5-axis 0–100 impact predictor (gate: ≥75)
+│   └── QUALITATIVE_RIGOR_RUBRIC.md       ← (v3.3) gate ≥75 for qualitative strands
 │
 ├── workflows/                             ← End-to-end execution pipelines
 │   ├── FULL_PAPER_WORKFLOW.md             ← 28-week A-to-Z manuscript lifecycle
@@ -231,7 +231,8 @@ ARES/
     ├── 06_TOOLS/                          ←   14 software tools + comparison matrix
     ├── 07_SECTION_GUIDES/                 ←   14 manuscript-section guides
     ├── 08_LEARNING_PATHS/                 ←   8 career-stage learning paths
-    └── 09_SOURCE_VERIFICATION/            ←   audit trail: how every fact was verified
+    ├── 09_SOURCE_VERIFICATION/            ←   audit trail: how every fact was verified
+    └── 10_FDA_REGULATORY/                 ←   100 beginner-first FDA & real-world-data lessons
 ```
 
 ---
@@ -336,7 +337,7 @@ Full operational guide with before/after case studies: [`skills/06_quality_fortr
 
 ## Production Workflows
 
-Four battle-tested end-to-end pipelines in [`workflows/`](workflows/):
+Five end-to-end pipelines in [`workflows/`](workflows/):
 
 | Workflow | Timeline | Use When |
 |:---|:---|:---|
@@ -452,7 +453,7 @@ Combine skills sequentially to match your stage in the research lifecycle:
 | **Pre-submission audit** | `QUALITY` → `JOURNAL` → `CITATION` | 4-reviewer adversarial audit & formatted submission package |
 | **Addressing reviewer rejections / R&R** | `QUALITY (Revision Mode)` → `JOURNAL` | Point-by-point rebuttal matrices and revised text |
 | **Post-acceptance outreach** | `IMPACT` | Press releases, policy briefs, social threads |
-| **Full paper pipeline** | All 10 skills in sequence (01 → 10) | Comprehensive manuscript for top-0.0001% venues |
+| **Full paper pipeline** | All 11 skills in sequence (01 → 11) | Comprehensive manuscript for the target venue |
 
 ---
 
@@ -495,17 +496,17 @@ For API deployments, memory optimization, troubleshooting, and the verified jour
 
 ## Current implementation status
 
-**Where things stand (2026-12-17, verified from the repository tree):**
+**Where things stand (2026-12-31, verified from the repository tree by `scripts/audit_counts.py` and `tests/test_registry.py`):**
 
 - The 50-day Academy is **complete: all 50 lessons interactive** (honest label: `mission-spec-original` — the 50-day source PDF was never supplied to this repository; lessons are built to the mission specification, with a source-fidelity audit pending that PDF's arrival).
 - The FDA library's **100 lessons each carry a practice block** (retrieval questions, exercise, mastery criterion) — added 2026-12-17, grounded in each lesson's own content.
 - The clinical system's 9 modules are **interactive with live experiments**; every module's numbers were independently verified at construction.
 - The project laboratory: **34 of the staged 100** — 31 executed and verified (results in `projects/*/results.json`, seeds fixed, one-command reproduction), 3 honest learner-executed protocols. The 2026-12-20 batch (P-021..026) is the ML-evaluation core (calibration, distribution shift, shortcut learning, multiple-testing correction, contamination detection, baseline comparison); the 2026-12-21 batch (P-027..034) adds reasoning evaluation, low-resource LM, bandit exploration, bootstrap coverage, ablation attribution, retrieval evaluation, evaluator agreement, and citation-verification economics.
-- 6 laboratories, each with a reference implementation reproducing its numbers; CI runs the full stack (HTML validation, 1373+ HTML links, local+remote links, curriculum consistency, graph validation, lab references, browser smoke).
+- 6 laboratories, each with a reference implementation reproducing its numbers; CI runs the full stack on every push (HTML validation of all 75 site pages, 1,446 HTML + 1,200+ Markdown links locally, remote links with every verdict path force-tested, project-registry and count-consistency gates, curriculum consistency, graph validation, lab reference computations, evaluator regression, and a 78-check browser suite with axe WCAG audits).
 - **Deployed site**: the full platform (PR #1 merged into `main` on 2026-12-17; verified serving live on 2026-12-20; the homepage front door rewritten to the platform identity, and the deployed site passing an axe-core WCAG 2A/AA audit with 0 violations after two contrast fixes).
-- **Known limitations, stated**: the 50-day PDF absent (content honestly labeled); no O'Reilly full-text access in the development workspace (the book registry records honest access statuses); performance (Lighthouse) unmeasured until the platform is deployed.
+- **Known limitations, stated**: the 50-day PDF absent (content honestly labeled); no O'Reilly full-text access in the development workspace (the book registry records honest access statuses); **no project has been executed on real data or real models** — all 31 executed experiments run on synthetic data with declared assumptions (maturity level 4 of 7; level 5 is empty); the PeerRead "83.8%" figure quoted by Skill 06 is a reported number with no reproduction artifacts in this repository and is labeled as such; Lighthouse performance is unmeasured.
 
-**Counts (derived from the tree, not hand-maintained):** 502 Markdown documents · library 248 content files (148 writing + 100 FDA) · 11 skills (54 files, cross-linked in the integration registry) · 5 evaluators · 5 workflows · 7 templates · 5 examples · 50 lessons · 9 clinical modules · 6 labs · 34 projects (31 executed) · 16 frontier topics.
+**Counts (derived from the tree, not hand-maintained — rerun `python3 scripts/audit_counts.py`):** 503 Markdown documents · library 248 content files (148 writing + 100 FDA) · 11 skills (54 files, cross-linked in the integration registry) · 5 evaluators · 5 workflows · 7 templates · 5 examples · 50 lessons · 100 FDA lessons · 9 clinical modules · 6 labs · 75 site pages · 34 documented projects (31 executed, all synthetic; 3 protocols) · 16 frontier topics. The project numbers are enforced by `tests/test_registry.py`: README, homepage and projects pages must agree with the registry.
 
 ---
 
@@ -513,6 +514,7 @@ For API deployments, memory optimization, troubleshooting, and the verified jour
 
 | Version | Date | Highlights |
 |:---:|:---|:---|
+| **v4.4** | **December 21, 2026** | **Day-2 release hardening, merged as PR #3 (18 commits):** CI's link gate fixed for fda.gov's network-dependent 404s (Wayback corroboration); P-024's non-reproducible seed (`hash()`) found and fixed; experiments P-027…P-034 executed and recorded (reasoning evaluation, low-resource LM, bandits, bootstrap coverage, ablation attribution, retrieval evaluation, evaluator agreement, citation verification); frontier topics doubled to 16; device-local progress extended to the FDA, clinical and projects pages. | |
 | **v4.3-live** | **December 17–20, 2026** | **The platform release: PR #1 merged into `main` (433 commits) and deployed — GitHub Pages built at the merge commit; the Academy, FDA Academy, Clinical Knowledge System, Project Laboratory, laboratories and portfolio all verified serving live (HTTP 200) on 2026-12-20.** Day-1 P0 follow-up (Dec 20): the CI red gate fixed (fda.gov's new domain-wide 401 bot-wall — evidence-recorded, 404s still fail); the deployed homepage's front door rewritten from the retired v3.5 identity to the platform (entry grid, three paths, corrected counts); all deployment-state claims in docs corrected to the verified truth. | |
 | **v4.2-dev** | **December 16, 2026** | **Phase 2: completion, validation and release prep (development branch `research-universe` — NOT merged or deployed).** The curriculum is complete: **all 50 lessons interactive** across all eight groups — each with the 18-part architecture, criterion assessments, cumulative-project deliverables, and audit records — with the honest label `mission-spec-original` (the source PDF was never supplied; fidelity audit pending its arrival). The Laboratory grows to six executed-and-verified experiments: Lab 05, the capstone companion (false refusal 4.5% / unsafe compliance 4.0% with correct denominators, exact binomial tests, Clopper–Pearson intervals) and Lab 06, the executed data-leakage experiment (honest unit split vs leaking row split: kNN 0.528→0.647 = 11.9pp leakage delta; logistic 3.2pp — leakage severity is model-dependent; 30 seeds, record in `research_lab/results/`). The **Research Portfolio** assembles the five chains from device-local deliverables with export and the completion-vs-mastery distinction. The **accessibility audit ran and its findings were fixed** (axe-core WCAG 2A/AA passes: chips' ARIA, contrast 5.78:1/6.79:1, underlined nav links). The scheduled link-check failure was diagnosed (25 publisher bot-walls + one real truncated DOI) and fixed **without weakening tests** (404s still fail). CI runs the full stack: 23-page HTML validation, 1070+760 links (0 broken), academy consistency, frontier validation, six labs' reference computations, and the 63/63 full-course browser suite. 22 release screenshots (desktop + mobile). CHANGELOG.md opens. | |
 | **v4.0-dev** | **December 15, 2026** | **The AI Research Universe release (development branch `research-universe` — NOT yet merged to `main` or deployed).** The repository gains its learning platform: the Research Academy with Foundations Days 1–6 as fully interactive lessons (question-to-evidence pipeline, scientific-method cycle + variable sorter, approach chooser, research-gap explorer, data-leakage sandbox with independently verified arithmetic, integrity scenarios), each with a criterion-referenced mastery assessment and a cumulative-project deliverable, local progress storage (export/import/reset, device-local), and the curriculum content model (`research_academy/curriculum/curriculum.json`) as single source of truth. Beyond the Academy, the full four-environment platform: the **Skills Registry** (the eleven skills as a journey — role, timing, outputs, gates — rendered from a verified registry JSON), the **Research Laboratory** (four seeded, reproducible experiments with independent reference implementations: sampling distributions with empirical-vs-theoretical SE and 51.5% power at d=0.5/n=30; optional stopping's 18.0% vs 3.9% false-positive inflation — 4.6× the nominal alpha; the measured power curve sitting on the textbook formula with the n=63 planner; confounding's ghost effect 0.509→0.070 and Simpson's reversal), the **Frontier** knowledge graph (19 nodes / 19 edges over real repository artifacts, referential-integrity + connectivity validated, an explorer with a clickable map), and eight honest **group guides** bridging Days 7–50 into the existing library without inventing lesson content. Platform hygiene: a tests-only CI workflow (four suites + lab reference checks; deployment pipeline untouched), CODE_OF_CONDUCT, SECURITY, an honest 404, a no-binary inline-SVG favicon on all 16 pages, and a persisted auto/light/dark theme toggle. Also added: the docs tree (product audit, preservation inventory, gap analysis, design-and-learning research, ADR-001), the test layer (link checker, academy consistency suite, frontier validator, two Playwright smoke suites — results recorded in `docs/tests/`), CONTRIBUTING.md, and the count-derivation script that ends hand-maintained numbers. Everything prior is preserved untouched (11 skills, 5 evaluators, 5 workflows, 7 templates, 5 examples, the 148-file library). Known limitation stated in the gap analysis: the 50-day source PDF has not been supplied, so Days 1–6 are built to the mission specification and labeled `mission-spec-original`; Days 7–50 are recorded reference-only. |
@@ -591,6 +593,6 @@ If ARES enhances your research, methodology design, or publication workflow, ple
 
 ⭐ **If this repository helped you, consider giving it a star!** ⭐
 
-<sub>ARES v3.5 • Engineered for researchers who refuse to settle for "good enough." • Current as of December 11, 2026</sub>
+<sub>ARES v4.5 • Engineered for researchers who refuse to settle for "good enough." • Current as of December 31, 2026</sub>
 
 </div>
