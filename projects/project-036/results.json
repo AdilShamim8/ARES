@@ -1,0 +1,91 @@
+{
+  "schema_version": "2.0",
+  "experiment_id": "P-036",
+  "data_kind": "synthetic",
+  "recorded": "2026-12-31",
+  "seeds": [
+    3636
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-5.10.134-013.16.2.kangaroo.al8.x86_64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cpu_count": 2,
+    "numpy": "2.1.3"
+  },
+  "dataset": null,
+  "declared_design": {
+    "n": 2000,
+    "repetitions": 1000,
+    "missing_target": 0.3,
+    "true_mean": 1.0,
+    "slopes": {
+      "y_on_x": 0.8,
+      "drop_logistic": 1.2
+    },
+    "mechanisms": [
+      "MCAR",
+      "MAR",
+      "MNAR"
+    ],
+    "estimators": [
+      "complete-case mean",
+      "regression imputation on X"
+    ]
+  },
+  "config_sha256": "d486eda6ecac6570debba9534a48fa64c250368c5f97031288386ec8bc615b12",
+  "executed_results": {
+    "by_mechanism": {
+      "MCAR": {
+        "missing_rate": 0.300057,
+        "complete_case": {
+          "bias": -0.00160282223,
+          "empirical_se": 0.03438680771,
+          "ci95_coverage": 0.947
+        },
+        "regression_imputation": {
+          "bias": -0.001883019503,
+          "empirical_se": 0.03215781675,
+          "ci95_coverage": 0.822
+        }
+      },
+      "MAR": {
+        "missing_rate": 0.3,
+        "complete_case": {
+          "bias": -0.397468875,
+          "empirical_se": 0.03260556844,
+          "ci95_coverage": 0.0
+        },
+        "regression_imputation": {
+          "bias": -0.0001321990705,
+          "empirical_se": 0.03724376984,
+          "ci95_coverage": 0.751
+        }
+      },
+      "MNAR": {
+        "missing_rate": 0.3,
+        "complete_case": {
+          "bias": -0.6351171263,
+          "empirical_se": 0.03087156371,
+          "ci95_coverage": 0.0
+        },
+        "regression_imputation": {
+          "bias": -0.4830176053,
+          "empirical_se": 0.0309525596,
+          "ci95_coverage": 0.0
+        }
+      }
+    },
+    "naive_interval_warning": "intervals are the textbook xbar +/- 1.96*SE; coverage below 0.95 means the interval is overconfident in that world"
+  },
+  "interpretation": "With 30% of outcomes missing completely at random, both estimators are unbiased (complete-case bias -0.002, regression-imputation bias -0.002), but their naive intervals behave differently: the complete-case interval covers 94.7% while the imputation interval covers only 82.2%, because imputed values are treated as if they were observed data. When missingness depends on an observed variable (MAR), the complete-case mean is biased (-0.397; coverage 0.0%) while regression imputation on that variable stays unbiased (-0.000). When missingness depends on the missing value itself (MNAR), nothing observed repairs it: complete-case bias -0.635, imputation bias -0.483, both intervals at 0.0% coverage. The mechanism is a claim about the world, not a software option, and it cannot be tested from the observed data alone.",
+  "limitations": [
+    "Synthetic linear world with normal errors; the MNAR penalty's size depends on the chosen logistic slope (1.2), which is a design choice, not an estimate.",
+    "Regression imputation is the simplest MAR-valid estimator; proper multiple imputation would also restore interval width, which this experiment deliberately does not do.",
+    "The naive intervals shown are the ones commonly reported; a full missing-data analysis would model the missingness, which requires assumptions this experiment cannot test."
+  ],
+  "deterministic": true,
+  "reproduction": "python3 scripts/run_p036.py",
+  "implementation": "scripts/run_p036.py (NumPy only)",
+  "runtime_seconds": 0.898
+}

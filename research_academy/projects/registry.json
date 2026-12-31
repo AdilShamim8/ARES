@@ -13,22 +13,22 @@
   },
   "target_total": 100,
   "counts": {
-    "cataloged": 35,
-    "implemented": 32,
-    "executed": 32,
-    "executed_synthetic": 31,
+    "cataloged": 36,
+    "implemented": 33,
+    "executed": 33,
+    "executed_synthetic": 32,
     "executed_real": 1,
-    "internally_reproduced": 30,
+    "internally_reproduced": 31,
     "protocols": 3,
     "planned": 0,
-    "remaining_to_target": 68,
+    "remaining_to_target": 67,
     "by_maturity": {
       "planned": 0,
       "protocol-documented": 3,
       "implementation-available": 0,
       "executed-synthetic": 1,
       "executed-real": 1,
-      "internally-reproduced": 30,
+      "internally-reproduced": 31,
       "independently-reproduced": 0
     },
     "by_category": {
@@ -53,8 +53,8 @@
       "rwd-evidence": {
         "name": "Real-world data and evidence",
         "target": 15,
-        "built": 2,
-        "executed": 2
+        "built": 3,
+        "executed": 3
       },
       "causal-inference": {
         "name": "Causal inference",
@@ -1077,6 +1077,35 @@
         "runner": "scripts/run_p035.py",
         "results": "projects/project-035/results.json",
         "reproduction": null
+      }
+    },
+    {
+      "id": "P-036",
+      "num": 36,
+      "title": "Missing data mechanisms (MCAR, MAR, MNAR)",
+      "category": "rwd-evidence",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "When is analysing only the complete cases honest, and what does each missingness mechanism do to the estimate and its interval?",
+      "relies": [
+        "Academy D20",
+        "CM-04",
+        "FDA-72"
+      ],
+      "one_liner": "the same 30% of outcomes goes missing three ways: complete-case analysis is honest only under MCAR (bias −0.40 under MAR), and imputation gives the right mean with a too-narrow interval",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p036.py",
+      "artifacts": {
+        "readme": "projects/project-036/README.md",
+        "runner": "scripts/run_p036.py",
+        "results": "projects/project-036/results.json",
+        "reproduction": "projects/project-036/reproduction.json"
       }
     }
   ]
