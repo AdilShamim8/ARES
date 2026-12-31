@@ -3,6 +3,11 @@
 
 Ported from main's tools/check_links.py with two evidence-based fixes
 (investigation recorded in docs/audits/IMPLEMENTATION_STATUS.md §D):
+0. (2026-12-31) Transient server-side failures are retried with backoff, and a
+   doi.org link whose resolver stays unhealthy is corroborated against
+   Crossref before being believed dead — the 2026-12-28 scheduled run failed
+   on ten live DOIs because the resolver, not the links, was down. 404s and
+   unregistered DOIs still fail.
 1. A browser-like User-Agent on HEAD probes — publisher CDNs (doi.org,
    ACM, IEEE, ScienceDirect) return 403 to anonymous HEAD requests from
    CI runners while the URLs are live for browsers. This changes ONLY
@@ -54,24 +59,28 @@ def check_local(pairs):
             bad.append(f"LOCAL  FAIL {rel} -> {target} (missing file: {path})")
     return bad
 
-def probe(url, _retry=True):
+TRANSIENT_REASONS = ("unhealthy", "bad gateway", "gateway time-out", "service unavailable", "timed out")
+
+def probe(url, _attempt=0):
+    """HEAD, then (for anything not clearly live) a GET. Transient server-side
+    failures — 5xx, 429, timeouts, or doi.org's resolver answering 'Backend is
+    unhealthy' — are retried up to 3 times with backoff before being believed.
+    A 404 is never retried: it is not transient."""
     req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+    code, reason = None, None
     try:
         r = urllib.request.urlopen(req, timeout=30)
         return (r.status, None)
     except urllib.error.HTTPError as e:
-        # 429 (rate limit) is transient: retry once before believing it
-        if e.code == 429 and _retry:
-            import time; time.sleep(2)
-            return probe(url, _retry=False)
-        return (e.code, e.reason)
+        code, reason = e.code, e.reason
     except Exception as e:
-        # timeouts / connection resets are transient network failures, not
-        # dead URLs: one retry before declaring failure (404s never reach here)
-        if _retry:
-            import time; time.sleep(1)
-            return probe(url, _retry=False)
-        return (None, str(e)[:120])
+        code, reason = None, str(e)[:120]
+    transient = code == 429 or (code is not None and code >= 500) or (
+        code is None or any(t in str(reason).lower() for t in TRANSIENT_REASONS))
+    if transient and _attempt < 3:
+        import time; time.sleep(2 * (_attempt + 1))
+        return probe(url, _attempt + 1)
+    return (code, reason)
 
 # Domains whose edge serves status codes that VARY BY REQUESTER NETWORK as an
 # anti-script measure (documented in docs/audits/): fda.gov returns 401 with its
@@ -89,6 +98,25 @@ def wayback_has_snapshot(url):
     try:
         r = urllib.request.urlopen(urllib.request.Request(q, headers={"User-Agent": UA}), timeout=20)
         return bool(r.read().strip())
+    except Exception:
+        return None
+
+def crossref_registered(url):
+    """Second, independent arbiter for doi.org links. doi.org's resolver has
+    outages (2026-12-28: ten live DOIs answered 'Backend is unhealthy'); the
+    DOI is registered or not at Crossref regardless of the resolver's health.
+    Returns True (registered), False (not registered), None (Crossref
+    unreachable — inconclusive)."""
+    m = re.match(r"https?://doi\.org/(10\.\d{4,9}/\S+)", url)
+    if not m:
+        return None
+    q = "https://api.crossref.org/works/" + urllib.parse.quote(m.group(1), safe="/")
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(
+            q, headers={"User-Agent": UA, "Accept": "application/json"}), timeout=30)
+        return r.status == 200
+    except urllib.error.HTTPError as e:
+        return False if e.code == 404 else None
     except Exception:
         return None
 
@@ -137,6 +165,19 @@ def check_remote(urls):
                     bad.append(f"REMOTE FAIL {url} (404; cloak-domain with no Wayback snapshot)")
                 else:
                     blocked.append(f"BLOCKED (cloak-domain 404; Wayback unreachable — inconclusive, treated as live) {url}")
+            elif "doi.org/" in url and (code is None or code >= 500 or code == 429
+                                        or any(t in str(reason).lower() for t in TRANSIENT_REASONS)):
+                # The DOI resolver itself is failing (not the DOI). Corroborate
+                # against Crossref: registered => resolver outage, not a dead
+                # link (reported, not a failure); unregistered => FAIL;
+                # Crossref unreachable => the failure stands (nothing weakened).
+                registered = crossref_registered(url)
+                if registered is True:
+                    blocked.append(f"BLOCKED (doi.org resolver unhealthy after retries; Crossref confirms the DOI is registered) {url}")
+                elif registered is False:
+                    bad.append(f"REMOTE FAIL {url} (doi.org unhealthy and Crossref has no such DOI)")
+                else:
+                    bad.append(f"REMOTE FAIL {url} ({reason if reason else code}; doi.org and Crossref both unreachable)")
             else:
                 bad.append(f"REMOTE FAIL {url} ({reason if reason else code})")
     return bad, blocked
