@@ -21,7 +21,8 @@ class) — leakage severity is model-dependent, not a property of the data alone
 Results are recorded to research_lab/results/lab06_results.json.
 Educational measurement of a declared synthetic world — not a benchmark.
 """
-import json, time, math, os
+import json
+import sys, time, math, os
 import numpy as np
 
 D = 8
@@ -127,11 +128,27 @@ out = {
         "Accuracy as the single metric for readability; loss deltas show the same direction",
         "60x12 rows keeps runtime trivial; larger worlds show the same effect with tighter intervals"
     ],
-    "compute": {"runtime_seconds_total": round(elapsed, 2), "cpu_friendly": "pure NumPy, no frameworks, sub-second per run"},
+    "compute": {"cpu_friendly": "pure NumPy, no frameworks, sub-second per run"},
     "reproduction": "python3 scripts/lab06_experiment.py; seeds recorded; deterministic",
     "recorded": "2026-12-16"
 }
 os.makedirs("research_lab/results", exist_ok=True)
-json.dump(out, open("research_lab/results/lab06_results.json", "w"), indent=2)
-print(json.dumps(out["results"], indent=2))
+# Wall-clock time is a property of the machine, not of the science: it lives at the
+# top level and is excluded from the --check comparison, so a rerun on the same
+# platform is byte-identical in every recorded value (2026-12-31; previously the
+# timing sat inside the record and made every rerun differ).
+out["runtime_seconds"] = round(elapsed, 2)
+PATH = "research_lab/results/lab06_results.json"
+if "--check" in sys.argv:
+    committed = json.load(open(PATH))
+    a = {k: v for k, v in committed.items() if k != "runtime_seconds"}
+    b = {k: v for k, v in out.items() if k != "runtime_seconds"}
+    if a != b:
+        diff = [k for k in set(a) | set(b) if a.get(k) != b.get(k)]
+        print("LAB06 REPRODUCTION FAIL: differing keys:", diff)
+        sys.exit(1)
+    print("LAB06 REPRODUCTION OK: rerun matches the committed record in every recorded value")
+else:
+    json.dump(out, open(PATH, "w"), indent=2)
+    print(json.dumps(out["results"], indent=2))
 print("record -> research_lab/results/lab06_results.json")
