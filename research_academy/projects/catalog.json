@@ -42,7 +42,7 @@
   "target_total": 100,
   "counts": {
     "template-complete": 3,
-    "executed-and-verified": 34
+    "executed-and-verified": 35
   },
   "honesty": "status is per-project; 'executed-and-verified' means results recorded this session; 'template-complete' means the protocol exists and the learner executes it",
   "batch_note": "batch 1 (P-001..020, 2026-12-17) + batch 2 (P-021..026, 2026-12-20: the ML-evaluation core) + batch 3 (P-027..034, 2026-12-21: reasoning/inference-compute, low-resource LM, bandits, bootstrap coverage, ablation attribution, retrieval, agreement, citation economics) Batch 3 (P-027..034, 2026-12-21). Key `first_20` renamed to `projects` on 2026-12-31 (it held 34 records); P-034 moved from the undeclared category 'research-infrastructure' to 'research-agents-evals'. Counts are derived — see scripts/build_project_registry.py. Batch 4 (P-035, 2026-12-31: the first real-data project; PeerRead ICLR 2017, pinned and hashed).",
@@ -608,6 +608,22 @@
         "Lab 03"
       ],
       "one_liner": "the worst 20% improve by (1−ρ)·1.40 sd with no intervention; a random control removes none of it, a control selected the same way removes all of it"
+    },
+    {
+      "id": "P-038",
+      "num": 38,
+      "title": "The winner's curse and publication bias",
+      "cat": "statistics-probability",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "How large are the effects a literature reports when only p < 0.05 gets published, and what does the funnel plot show?",
+      "relies": [
+        "Academy D18",
+        "Lab 03",
+        "P-024"
+      ],
+      "one_liner": "a true effect of 0.2 studied at n=20 is published 9% of the time as 0.64 (+218%); with a true null the intercept of Egger's test is meaningless because published signs are random"
     }
   ]
 }

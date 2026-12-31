@@ -13,22 +13,22 @@
   },
   "target_total": 100,
   "counts": {
-    "cataloged": 36,
-    "implemented": 33,
-    "executed": 33,
-    "executed_synthetic": 32,
+    "cataloged": 38,
+    "implemented": 35,
+    "executed": 35,
+    "executed_synthetic": 34,
     "executed_real": 1,
-    "internally_reproduced": 31,
+    "internally_reproduced": 32,
     "protocols": 3,
     "planned": 0,
-    "remaining_to_target": 67,
+    "remaining_to_target": 65,
     "by_maturity": {
       "planned": 0,
       "protocol-documented": 3,
       "implementation-available": 0,
-      "executed-synthetic": 1,
+      "executed-synthetic": 2,
       "executed-real": 1,
-      "internally-reproduced": 31,
+      "internally-reproduced": 32,
       "independently-reproduced": 0
     },
     "by_category": {
@@ -41,8 +41,8 @@
       "statistics-probability": {
         "name": "Statistics and probability",
         "target": 15,
-        "built": 7,
-        "executed": 7
+        "built": 9,
+        "executed": 9
       },
       "clinical-biostatistics": {
         "name": "Clinical research and biostatistics",
@@ -88,9 +88,7 @@
       }
     },
     "data_kind_undeclared": [],
-    "reproduction_mismatches": [
-      "P-030"
-    ]
+    "reproduction_mismatches": []
   },
   "projects": [
     {
@@ -923,8 +921,8 @@
       ],
       "one_liner": "coverage is a property of the world hitting the method: normal cells at 0.95, skewed-mean n=30 at 0.920; impossible coverage (0.002) is a broken-harness diagnostic",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -1106,6 +1104,63 @@
         "runner": "scripts/run_p036.py",
         "results": "projects/project-036/results.json",
         "reproduction": "projects/project-036/reproduction.json"
+      }
+    },
+    {
+      "id": "P-037",
+      "num": 37,
+      "title": "Regression to the mean",
+      "category": "statistics-probability",
+      "level": "beginner",
+      "duration": "~1.5h",
+      "question": "How much 'improvement' appears in units selected for poor performance when nothing has changed, and which comparison removes it?",
+      "relies": [
+        "Academy D19",
+        "Lab 03"
+      ],
+      "one_liner": "the worst 20% improve by (1−ρ)·1.40 sd with no intervention; a random control removes none of it, a control selected the same way removes all of it",
+      "catalog_status": "executed-and-verified",
+      "maturity": 4,
+      "maturity_label": "executed-synthetic",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p037.py",
+      "artifacts": {
+        "readme": "projects/project-037/README.md",
+        "runner": "scripts/run_p037.py",
+        "results": "projects/project-037/results.json",
+        "reproduction": null
+      }
+    },
+    {
+      "id": "P-038",
+      "num": 38,
+      "title": "The winner's curse and publication bias",
+      "category": "statistics-probability",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "How large are the effects a literature reports when only p < 0.05 gets published, and what does the funnel plot show?",
+      "relies": [
+        "Academy D18",
+        "Lab 03",
+        "P-024"
+      ],
+      "one_liner": "a true effect of 0.2 studied at n=20 is published 9% of the time as 0.64 (+218%); with a true null the intercept of Egger's test is meaningless because published signs are random",
+      "catalog_status": "executed-and-verified",
+      "maturity": 4,
+      "maturity_label": "executed-synthetic",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p038.py",
+      "artifacts": {
+        "readme": "projects/project-038/README.md",
+        "runner": "scripts/run_p038.py",
+        "results": "projects/project-038/results.json",
+        "reproduction": null
       }
     }
   ]
