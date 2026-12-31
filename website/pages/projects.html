@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research Projects — AI Research Universe</title>
-<meta name="description" content="The ARES project laboratory: the 100-project catalog with 42 documented — 39 executed experiments with recorded results and 3 learner-executed protocols.">
+<meta name="description" content="The ARES project laboratory: the 100-project catalog with 43 documented — 40 executed experiments with recorded results and 3 learner-executed protocols.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231B4332%27%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 font-family=%27Georgia,serif%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FAF7F0%27%3E%CE%91%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../styles/academy.css">
 <script src="../components/theme.js" defer></script>
@@ -29,15 +29,15 @@
 <p class="breadcrumb"><a href="../../index.html">Home</a> › Research projects</p>
 
 <h1>The Project Laboratory</h1>
-<p>A structured catalog toward <b>100 verified projects</b> — built in stages, never as 100 superficial notebooks. <b>42 projects are documented</b>: <b>39 executed</b> with results recorded in a manifest per project (seeds fixed, one reproduction command, every run on <b>synthetic data with declared assumptions</b> — no project has yet been executed on real data or models), and <b>3 learner-executed protocols</b> (a literature search, an RWE assessment, and the manuscript capstone are the <i>learner's</i> artifacts — pre-run generics would simulate the work rather than perform it). 58 of the 100 are still to be built. Every number on this page is generated from the project registry, which is derived from the repository tree.</p>
+<p>A structured catalog toward <b>100 verified projects</b> — built in stages, never as 100 superficial notebooks. <b>43 projects are documented</b>: <b>40 executed</b> with results recorded in a manifest per project (seeds fixed, one reproduction command, every run on <b>synthetic data with declared assumptions</b> — no project has yet been executed on real data or models), and <b>3 learner-executed protocols</b> (a literature search, an RWE assessment, and the manuscript capstone are the <i>learner's</i> artifacts — pre-run generics would simulate the work rather than perform it). 57 of the 100 are still to be built. Every number on this page is generated from the project registry, which is derived from the repository tree.</p>
 
-<h2>The documented projects (42)</h2>
+<h2>The documented projects (43)</h2>
 <p class="meta-row" id="pj-filter-row">
   <span>Filter:
     <label for="pj-cat">category</label>
     <select id="pj-cat"><option value="all">all</option></select>
     <label for="pj-status">status</label>
-    <select id="pj-status"><option value="all">all</option><option value="executed">executed &amp; recorded (39)</option><option value="protocol">protocol or planned (3)</option></select>
+    <select id="pj-status"><option value="all">all</option><option value="executed">executed &amp; recorded (40)</option><option value="protocol">protocol or planned (3)</option></select>
   </span>
   <span>Your progress (device-local): <b id="pj-count">0</b> projects studied</span>
 </p>
@@ -86,6 +86,7 @@
       <tr data-cat="research-agents-evals" data-status="executed"><td><input type="checkbox" class="pj-studied" data-pj-lesson="P-040" aria-label="Mark project P-040 as studied" onchange="ARESProgress.setFlag('P-040','studied',this.checked); pjRefresh()"></td><td>040</td><td>research-agents-evals</td><td><a href="https://github.com/AdilShamim8/ARES/blob/main/projects/project-040/README.md" target="_blank" rel="noopener">Evaluation reliability: position and verbosity bias</a></td><td><b class="ok-text">✓ executed · reproduced internally</b></td><td>a position-biased judge picks the first-listed candidate 72% of the time on exact ties (29% when second) and erases a real 0.3 advantage; a verbosity-biased judge certifies a length-only change 72% of the time</td></tr>
       <tr data-cat="clinical-biostatistics" data-status="executed"><td><input type="checkbox" class="pj-studied" data-pj-lesson="P-041" aria-label="Mark project P-041 as studied" onchange="ARESProgress.setFlag('P-041','studied',this.checked); pjRefresh()"></td><td>041</td><td>clinical-biostatistics</td><td><a href="https://github.com/AdilShamim8/ARES/blob/main/projects/project-041/README.md" target="_blank" rel="noopener">Registry audit: ClinicalTrials.gov phases, enrollment, results reporting</a></td><td><b class="ok-text">✓ executed · reproduced internally</b></td><td>2,000 real registered breast-cancer trials: median enrollment climbs 35 → 55 → 360 from Phase 1 to 3, and only ~43% of completed Phase 2–3 trials show results in the registry</td></tr>
       <tr data-cat="clinical-biostatistics" data-status="executed"><td><input type="checkbox" class="pj-studied" data-pj-lesson="P-042" aria-label="Mark project P-042 as studied" onchange="ARESProgress.setFlag('P-042','studied',this.checked); pjRefresh()"></td><td>042</td><td>clinical-biostatistics</td><td><a href="https://github.com/AdilShamim8/ARES/blob/main/projects/project-042/README.md" target="_blank" rel="noopener">Temporal leakage in clinical prediction</a></td><td><b class="ok-text">✓ executed · reproduced internally</b></td><td>a lab-count feature that proxies calendar date buys 0.036 AUC under a random split and 0.019 under an honest temporal one; dropping it closes the optimism gap</td></tr>
+      <tr data-cat="research-agents-evals" data-status="executed"><td><input type="checkbox" class="pj-studied" data-pj-lesson="P-043" aria-label="Mark project P-043 as studied" onchange="ARESProgress.setFlag('P-043','studied',this.checked); pjRefresh()"></td><td>043</td><td>research-agents-evals</td><td><a href="https://github.com/AdilShamim8/ARES/blob/main/projects/project-043/README.md" target="_blank" rel="noopener">Label noise and the metric that hides it</a></td><td><b class="ok-text">✓ executed · reproduced internally</b></td><td>hiding 30% of positives moves a competent model&#x27;s accuracy by one point while F1 and kappa fall a quarter; for a conservative model accuracy rises</td></tr>
   </tbody>
 </table></div>
 
@@ -129,6 +130,7 @@
   <li><b>P-040 — Evaluation reliability: position and verbosity bias:</b> On pairs of exactly equal quality, a position-biased judge picks whichever candidate is listed first 72% of the time when A is first and 29% when B is first — an order swing of 43%; the faithful judge&#x27;s swing is -1%.</li>
   <li><b>P-041 — Registry audit: ClinicalTrials.gov phases, enrollment, results reporting:</b> Among 2000 registered interventional breast-cancer trials (the first 2000 in the registry&#x27;s relevance order, retrieved 2026-12-31; not a random sample), median enrollment rises monotonically from Phase 1 (35) through Phase 2 (55) to Phase 3 (360).</li>
   <li><b>P-042 — Temporal leakage in clinical prediction:</b> With the lab-count proxy as a feature, the model reaches AUC 0.638 under a random split but only 0.596 when trained on the past and tested on the future — an optimism gap of 0.042.</li>
+  <li><b>P-043 — Label noise and the metric that hides it:</b> With a competent model (sensitivity 0.80), hiding 30% of the positives in the test labels barely moves accuracy (0.895 → 0.886) while F1 falls from 0.432 to 0.330 and kappa from 0.388 to 0.290 — accuracy hides most of the damage.</li>
 </ul>
 
 <h2>The 100-project target distribution</h2>
@@ -142,7 +144,7 @@
       <tr><td>causal-inference</td><td>Causal inference</td><td>10</td><td>4</td><td>4</td></tr>
       <tr><td>privacy-regulatory</td><td>Privacy and regulatory science</td><td>10</td><td>1</td><td>1</td></tr>
       <tr><td>ai-research-engineering</td><td>AI research engineering</td><td>10</td><td>11</td><td>11</td></tr>
-      <tr><td>research-agents-evals</td><td>Research-agent and evaluation</td><td>10</td><td>5</td><td>5</td></tr>
+      <tr><td>research-agents-evals</td><td>Research-agent and evaluation</td><td>10</td><td>6</td><td>6</td></tr>
       <tr><td>writing-capstone</td><td>Scientific writing and capstone</td><td>5</td><td>0</td><td>0</td></tr>
   </tbody>
 </table></div>
@@ -150,7 +152,7 @@
 <h2>Where each project lives</h2>
 <p>Each project's folder under <code>projects/project-NNN/</code> carries its README (question, objectives, protocol, executed results with the honest table, interpretation, limitations, extensions, references) and — for executed projects — <code>results.json</code> (the recorded run: design declared before execution, seeds, numbers, reproduction command, and an explicit <code>data_kind</code>). The catalog record is <code>research_academy/projects/catalog.json</code>; the registry this page is rendered from is <code>research_academy/projects/registry.json</code>, generated by <code>scripts/build_project_registry.py</code> and checked for staleness in CI.</p>
 
-<p class="meta-row"><span>Registry derived from the tree · reviewed 2026-12-31</span><span>39 executed · 3 protocols · 58 to build</span><span>Synthetic data throughout, declared per manifest</span></p>
+<p class="meta-row"><span>Registry derived from the tree · reviewed 2026-12-31</span><span>40 executed · 3 protocols · 57 to build</span><span>Synthetic data throughout, declared per manifest</span></p>
 </main>
 <footer class="site-foot wrap"><p>Project Laboratory · AI Research Universe · executed results recorded; learner protocols honest</p></footer>
 <script>

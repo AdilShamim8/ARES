@@ -13,22 +13,22 @@
   },
   "target_total": 100,
   "counts": {
-    "cataloged": 42,
-    "implemented": 39,
-    "executed": 39,
-    "executed_synthetic": 37,
+    "cataloged": 43,
+    "implemented": 40,
+    "executed": 40,
+    "executed_synthetic": 38,
     "executed_real": 2,
-    "internally_reproduced": 37,
+    "internally_reproduced": 38,
     "protocols": 3,
     "planned": 0,
-    "remaining_to_target": 61,
+    "remaining_to_target": 60,
     "by_maturity": {
       "planned": 0,
       "protocol-documented": 3,
       "implementation-available": 0,
       "executed-synthetic": 1,
       "executed-real": 1,
-      "internally-reproduced": 37,
+      "internally-reproduced": 38,
       "independently-reproduced": 0
     },
     "by_category": {
@@ -77,8 +77,8 @@
       "research-agents-evals": {
         "name": "Research-agent and evaluation",
         "target": 10,
-        "built": 5,
-        "executed": 5
+        "built": 6,
+        "executed": 6
       },
       "writing-capstone": {
         "name": "Scientific writing and capstone",
@@ -1275,6 +1275,35 @@
         "runner": "scripts/run_p042.py",
         "results": "projects/project-042/results.json",
         "reproduction": "projects/project-042/reproduction.json"
+      }
+    },
+    {
+      "id": "P-043",
+      "num": 43,
+      "title": "Label noise and the metric that hides it",
+      "category": "research-agents-evals",
+      "level": "intermediate",
+      "duration": "~1.5h",
+      "question": "Which common classification metric reveals label noise, and which can reward a model for finding fewer positives as labels worsen?",
+      "relies": [
+        "Academy D21",
+        "P-033",
+        "CM-06"
+      ],
+      "one_liner": "hiding 30% of positives moves a competent model's accuracy by one point while F1 and kappa fall a quarter; for a conservative model accuracy rises",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p043.py",
+      "artifacts": {
+        "readme": "projects/project-043/README.md",
+        "runner": "scripts/run_p043.py",
+        "results": "projects/project-043/results.json",
+        "reproduction": "projects/project-043/reproduction.json"
       }
     }
   ]

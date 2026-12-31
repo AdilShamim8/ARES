@@ -1,0 +1,210 @@
+{
+  "schema_version": "2.0",
+  "experiment_id": "P-043",
+  "data_kind": "synthetic",
+  "recorded": "2026-12-31",
+  "seeds": [
+    4343
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-5.10.134-013.16.2.kangaroo.al8.x86_64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cpu_count": 2,
+    "numpy": "2.1.3"
+  },
+  "dataset": null,
+  "declared_design": {
+    "n": 10000,
+    "repetitions": 200,
+    "prevalence": 0.05,
+    "models": {
+      "competent": [
+        0.8,
+        0.9
+      ],
+      "conservative": [
+        0.4,
+        0.97
+      ]
+    },
+    "noise_rates": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "noise_kinds": [
+      "symmetric",
+      "asymmetric"
+    ],
+    "truth": {
+      "competent": {
+        "accuracy": 0.895,
+        "balanced_accuracy": 0.85
+      },
+      "conservative": {
+        "accuracy": 0.9415,
+        "balanced_accuracy": 0.685
+      }
+    }
+  },
+  "config_sha256": "8cb148d15e04842345e962371f9c10a1fc6f7e0f1bf5833021c5c34d3b816b08",
+  "executed_results": {
+    "metrics_against_corrupted_labels": {
+      "competent": {
+        "symmetric": {
+          "0.0": {
+            "accuracy": 0.8947685,
+            "balanced_accuracy": 0.8502752282,
+            "f1": 0.4315568272,
+            "kappa": 0.3868882088
+          },
+          "0.05": {
+            "accuracy": 0.8555585,
+            "balanced_accuracy": 0.673921693,
+            "f1": 0.372080492,
+            "kappa": 0.2932156416
+          },
+          "0.1": {
+            "accuracy": 0.816427,
+            "balanced_accuracy": 0.6108079249,
+            "f1": 0.3314914789,
+            "kappa": 0.2251663887
+          },
+          "0.2": {
+            "accuracy": 0.7368575,
+            "balanced_accuracy": 0.5560389407,
+            "f1": 0.2788195114,
+            "kappa": 0.1310231172
+          },
+          "0.3": {
+            "accuracy": 0.658263,
+            "balanced_accuracy": 0.5308811598,
+            "f1": 0.2487850018,
+            "kappa": 0.07292348755
+          }
+        },
+        "asymmetric": {
+          "0.0": {
+            "accuracy": 0.895207,
+            "balanced_accuracy": 0.849429836,
+            "f1": 0.4322029489,
+            "kappa": 0.3876006957
+          },
+          "0.05": {
+            "accuracy": 0.893346,
+            "balanced_accuracy": 0.849131845,
+            "f1": 0.4181393339,
+            "kappa": 0.3738551461
+          },
+          "0.1": {
+            "accuracy": 0.891945,
+            "balanced_accuracy": 0.8481201593,
+            "f1": 0.3993378963,
+            "kappa": 0.355958756
+          },
+          "0.2": {
+            "accuracy": 0.8889865,
+            "balanced_accuracy": 0.8467468604,
+            "f1": 0.3649633014,
+            "kappa": 0.3233627009
+          },
+          "0.3": {
+            "accuracy": 0.8861565,
+            "balanced_accuracy": 0.8447968517,
+            "f1": 0.3298694987,
+            "kappa": 0.2904443996
+          }
+        }
+      },
+      "conservative": {
+        "symmetric": {
+          "0.0": {
+            "accuracy": 0.9413715,
+            "balanced_accuracy": 0.6851261354,
+            "f1": 0.4054456614,
+            "kappa": 0.3746299913
+          },
+          "0.05": {
+            "accuracy": 0.897611,
+            "balanced_accuracy": 0.5918791436,
+            "f1": 0.2840778695,
+            "kappa": 0.2351189585
+          },
+          "0.1": {
+            "accuracy": 0.853148,
+            "balanced_accuracy": 0.5583239208,
+            "f1": 0.2209782827,
+            "kappa": 0.1606518446
+          },
+          "0.2": {
+            "accuracy": 0.7645755,
+            "balanced_accuracy": 0.529511657,
+            "f1": 0.1548969923,
+            "kappa": 0.08160734951
+          },
+          "0.3": {
+            "accuracy": 0.677031,
+            "balanced_accuracy": 0.5163160575,
+            "f1": 0.1226082845,
+            "kappa": 0.04209168324
+          }
+        },
+        "asymmetric": {
+          "0.0": {
+            "accuracy": 0.9413155,
+            "balanced_accuracy": 0.6843807031,
+            "f1": 0.4047653407,
+            "kappa": 0.3739234819
+          },
+          "0.05": {
+            "accuracy": 0.9420365,
+            "balanced_accuracy": 0.6844455697,
+            "f1": 0.3966161688,
+            "kappa": 0.3661951064
+          },
+          "0.1": {
+            "accuracy": 0.942542,
+            "balanced_accuracy": 0.684825754,
+            "f1": 0.3864597332,
+            "kappa": 0.3563824897
+          },
+          "0.2": {
+            "accuracy": 0.94348,
+            "balanced_accuracy": 0.6828167241,
+            "f1": 0.3612676295,
+            "kappa": 0.331999843
+          },
+          "0.3": {
+            "accuracy": 0.944458,
+            "balanced_accuracy": 0.6823466656,
+            "f1": 0.3354406259,
+            "kappa": 0.3072714997
+          }
+        }
+      }
+    },
+    "true_metrics_against_clean_labels": {
+      "competent": {
+        "accuracy": 0.895,
+        "balanced_accuracy": 0.85
+      },
+      "conservative": {
+        "accuracy": 0.9415,
+        "balanced_accuracy": 0.685
+      }
+    }
+  },
+  "interpretation": "With a competent model (sensitivity 0.80), hiding 30% of the positives in the test labels barely moves accuracy (0.895 → 0.886) while F1 falls from 0.432 to 0.330 and kappa from 0.388 to 0.290 — accuracy hides most of the damage. With a conservative model (sensitivity 0.40) the same corruption makes measured accuracy RISE from 0.941 to 0.944 while kappa falls from 0.374 to 0.307: hiding positives rewards a model that finds few of them. Symmetric 30% noise drags every metric toward chance (competent model: accuracy 0.658, kappa 0.073). Pre-registered expectation revised: accuracy rises only when sensitivity is below 0.5; the first draft assumed it always would.",
+  "limitations": [
+    "A fixed synthetic model and classifier-free labels; real label noise is correlated with features and with difficulty.",
+    "Metrics are computed against corrupted labels by construction — that is what a practitioner sees, not the model's true performance.",
+    "One prevalence (5%); the direction of the accuracy artefact depends on it."
+  ],
+  "deterministic": true,
+  "reproduction": "python3 scripts/run_p043.py",
+  "implementation": "scripts/run_p043.py (NumPy only)",
+  "runtime_seconds": 1.013
+}
