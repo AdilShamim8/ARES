@@ -62,15 +62,15 @@ Reproduction: `python3 tools/verify_reproduction.py --all` (38 of 38 executed ex
 | Local suites at handover | validate_html, test_links (1,446 HTML links), test_registry, test_academy, test_frontier, test_expansion, test_evaluators, test_link_checker (15 cases), scan_secrets (0 findings), lab checks 01–06 — all PASS |
 | Browser suite | 78/78 PASS, 0 console errors (after the markup changes) |
 | Mobile + accessibility sweep | 76/76 pages: 0 horizontal overflow at 375 px, 0 axe WCAG 2A/AA violations (from 26 failing pages) |
-| CI on `main` after PR #4 merge (`26eded7`) | Pages deployment **success**; `tests` workflow was still running at the time of writing |
-| CI on the release branch | the run at `d661dd2` **failed** (timeout to physionet.org) — fixed in the following commit; subsequent runs were in progress at the time of writing |
+| CI on `main` after PR #4 merge (`26eded7`) | `tests` **success**; Pages deployment **success** |
+| CI on the release branch | the run at `d661dd2` **failed** (timeout to physionet.org) — fixed in the following commit; every later run (`831a3bc`, `4e8e97b` = PR #5 head) **success** |
 | Deployed site (real browser, this session) | homepage facts row "41 documented · 38 executed", 41 project rows, 0 overflow, 0 console errors at 1280 px and 375 px |
 
 ## 6. GitHub delivery
 
 | Item | Value |
 |---|---|
-| Commits created this mission | 27 on `feat/ares-2026-year-end-research-release` (22 merged into `main` by the owner as PR #4, merge commit `26eded7`; 5 in the follow-up PR #5 including this report) |
+| Commits created this mission | 28 on `feat/ares-2026-year-end-research-release` (22 merged into `main` by the owner as PR #4, merge commit `26eded7`; 6 in the follow-up PR #5, https://github.com/AdilShamim8/ARES/pull/5) |
 | Previous commits recovered | 0 (none existed) |
 | Author identity on every commit | `AdilShamim8 <157037615+AdilShamim8@users.noreply.github.com>` |
 | `main` after PR #4 | 1,209 commits (1,186 + 22 + 1 merge) |
@@ -83,7 +83,7 @@ Reproduction: `python3 tools/verify_reproduction.py --all` (38 of 38 executed ex
 
 1. No experiment runs on a real model. Protocol to write: pin an openly licensed small model by revision, a held-out prompt set, a compute budget, a deterministic baseline, and separate development from held-out evaluation; if the workspace cannot reach a model hub, keep the protocol marked unexecuted.
 2. 60 of the 100 planned projects remain unbuilt; the catalog's nine categories have targets but P-044 onward have no records.
-3. The deployed-site CI run for `26eded7` and the branch runs after the timeout fix should be confirmed green (they were in progress at handover); the scheduled weekly link-check should be watched for one more cycle.
+3. The scheduled weekly link-check should be watched for one more cycle now that resolver outages and timeouts are corroborated rather than fatal.
 4. The token used for this mission was transmitted in plaintext in the mission brief and should be revoked and replaced now that the work is pushed.
 
 **Three highest-value research directions**
