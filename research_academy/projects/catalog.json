@@ -41,8 +41,8 @@
   },
   "target_total": 100,
   "counts": {
-    "template-complete": 3,
-    "executed-and-verified": 35
+    "executed-and-verified": 37,
+    "template-complete": 3
   },
   "honesty": "status is per-project; 'executed-and-verified' means results recorded this session; 'template-complete' means the protocol exists and the learner executes it",
   "batch_note": "batch 1 (P-001..020, 2026-12-17) + batch 2 (P-021..026, 2026-12-20: the ML-evaluation core) + batch 3 (P-027..034, 2026-12-21: reasoning/inference-compute, low-resource LM, bandits, bootstrap coverage, ablation attribution, retrieval, agreement, citation economics) Batch 3 (P-027..034, 2026-12-21). Key `first_20` renamed to `projects` on 2026-12-31 (it held 34 records); P-034 moved from the undeclared category 'research-infrastructure' to 'research-agents-evals'. Counts are derived — see scripts/build_project_registry.py. Batch 4 (P-035, 2026-12-31: the first real-data project; PeerRead ICLR 2017, pinned and hashed).",
@@ -624,6 +624,36 @@
         "P-024"
       ],
       "one_liner": "a true effect of 0.2 studied at n=20 is published 9% of the time as 0.64 (+218%); with a true null the intercept of Egger's test is meaningless because published signs are random"
+    },
+    {
+      "id": "P-039",
+      "num": 39,
+      "title": "Selective prediction and abstention",
+      "cat": "research-agents-evals",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "Does abstaining below a confidence threshold remove harmful errors, and what does calibration have to do with it?",
+      "relies": [
+        "Academy D21",
+        "P-021"
+      ],
+      "one_liner": "same model, same 0.80 threshold: a calibrated confidence leaves 10 confident errors per 1,000, an overconfident one leaves 27 and answers more items"
+    },
+    {
+      "id": "P-040",
+      "num": 40,
+      "title": "Evaluation reliability: position and verbosity bias",
+      "cat": "research-agents-evals",
+      "status": "executed-and-verified",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "How much of a measured 'improvement' can a judge's position and verbosity biases manufacture alone, and how many comparisons does a verdict need?",
+      "relies": [
+        "Academy D21",
+        "P-033"
+      ],
+      "one_liner": "a position-biased judge picks the first-listed candidate 72% of the time on exact ties (29% when second) and erases a real 0.3 advantage; a verbosity-biased judge certifies a length-only change 72% of the time"
     }
   ]
 }

@@ -1,0 +1,125 @@
+{
+  "schema_version": "2.0",
+  "experiment_id": "P-040",
+  "data_kind": "synthetic",
+  "recorded": "2026-12-31",
+  "seeds": [
+    4040
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-5.10.134-013.16.2.kangaroo.al8.x86_64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cpu_count": 2,
+    "numpy": "2.1.3"
+  },
+  "dataset": null,
+  "declared_design": {
+    "pairs": 4000,
+    "true_gap_delta": [
+      0.0,
+      0.1,
+      0.3
+    ],
+    "noise_sd": 0.2,
+    "judges": {
+      "faithful": {
+        "position": 0.0,
+        "verbosity": 0.0
+      },
+      "position_biased": {
+        "position": 0.3,
+        "verbosity": 0.0
+      },
+      "verbosity_biased": {
+        "position": 0.0,
+        "verbosity": 0.3
+      }
+    },
+    "length_only_change_sd": 1.0,
+    "repetitions": [
+      1,
+      3,
+      5,
+      10
+    ]
+  },
+  "config_sha256": "8ebe3f8e3d68c4c4ec4cbc18cc380562b8f91c4b9ca0b003d82c336503d20ee2",
+  "executed_results": {
+    "by_judge": {
+      "faithful": {
+        "tie_p_a_wins_when_a_listed_first": 0.5015,
+        "tie_p_a_wins_when_b_listed_first": 0.51575,
+        "tie_order_swing": -0.01425,
+        "true_gap_0.3_p_a_wins_by_order": [
+          0.72625,
+          0.724
+        ],
+        "fraction_certifying_length_only_change_as_improvement": 0.499,
+        "mean_score_gap_for_length_only_change": 0.003092244653,
+        "sign_agreement_with_truth": {
+          "delta0.1_R1": 0.5885,
+          "delta0.1_R3": 0.6436609152,
+          "delta0.1_R5": 0.69375,
+          "delta0.1_R10": 0.7575,
+          "delta0.3_R1": 0.73525,
+          "delta0.3_R3": 0.8582145536,
+          "delta0.3_R5": 0.925,
+          "delta0.3_R10": 0.97
+        }
+      },
+      "position_biased": {
+        "tie_p_a_wins_when_a_listed_first": 0.71875,
+        "tie_p_a_wins_when_b_listed_first": 0.286,
+        "tie_order_swing": 0.43275,
+        "true_gap_0.3_p_a_wins_by_order": [
+          0.88975,
+          0.4855
+        ],
+        "fraction_certifying_length_only_change_as_improvement": 0.725,
+        "mean_score_gap_for_length_only_change": 0.3067073736,
+        "sign_agreement_with_truth": {
+          "delta0.1_R1": 0.79,
+          "delta0.1_R3": 0.9234808702,
+          "delta0.1_R5": 0.9625,
+          "delta0.1_R10": 0.995,
+          "delta0.3_R1": 0.883,
+          "delta0.3_R3": 0.983495874,
+          "delta0.3_R5": 0.99625,
+          "delta0.3_R10": 1.0
+        }
+      },
+      "verbosity_biased": {
+        "tie_p_a_wins_when_a_listed_first": 0.50625,
+        "tie_p_a_wins_when_b_listed_first": 0.50375,
+        "tie_order_swing": 0.0025,
+        "true_gap_0.3_p_a_wins_by_order": [
+          0.72475,
+          0.72025
+        ],
+        "fraction_certifying_length_only_change_as_improvement": 0.7175,
+        "mean_score_gap_for_length_only_change": 0.2996065318,
+        "sign_agreement_with_truth": {
+          "delta0.1_R1": 0.57575,
+          "delta0.1_R3": 0.6249062266,
+          "delta0.1_R5": 0.675,
+          "delta0.1_R10": 0.7,
+          "delta0.3_R1": 0.7165,
+          "delta0.3_R3": 0.8492123031,
+          "delta0.3_R5": 0.905,
+          "delta0.3_R10": 0.965
+        }
+      }
+    }
+  },
+  "interpretation": "On pairs of exactly equal quality, a position-biased judge picks whichever candidate is listed first 72% of the time when A is first and 29% when B is first — an order swing of 43%; the faithful judge's swing is -1%. Even when A is truly better by 0.3, the biased judge's verdict follows the listing order (A wins 89% vs 49%). A change that only makes the answer longer is certified as an improvement 72% of the time by the verbosity-biased judge (mean gap +0.30) and 50% by the faithful one. For a true gap of 0.1 the faithful judge's single comparisons get the sign right 59% of the time; averaging 10 comparisons raises this to 76%. Note the trap: computed with A always listed first, the position-biased judge looks MORE reliable (100% at ten repetitions), because its bias happens to point the same way as the hypothesis. Randomising order, controlling length and repeating are not decorations: they are what turns a judgment into a measurement.",
+  "limitations": [
+    "A linear additive judge model; real judges' biases interact with content in ways this cannot represent.",
+    "Noise sd 0.25 is a design choice; the repetition numbers scale with it.",
+    "Sign agreement is computed for one ordering; averaging over both orderings would remove position bias entirely, which is the recommended practice rather than the measured one."
+  ],
+  "deterministic": true,
+  "reproduction": "python3 scripts/run_p040.py",
+  "implementation": "scripts/run_p040.py (NumPy only)",
+  "runtime_seconds": 0.011
+}

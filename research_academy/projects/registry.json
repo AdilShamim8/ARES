@@ -13,22 +13,22 @@
   },
   "target_total": 100,
   "counts": {
-    "cataloged": 38,
-    "implemented": 35,
-    "executed": 35,
-    "executed_synthetic": 34,
+    "cataloged": 40,
+    "implemented": 37,
+    "executed": 37,
+    "executed_synthetic": 36,
     "executed_real": 1,
-    "internally_reproduced": 34,
+    "internally_reproduced": 35,
     "protocols": 3,
     "planned": 0,
-    "remaining_to_target": 65,
+    "remaining_to_target": 63,
     "by_maturity": {
       "planned": 0,
       "protocol-documented": 3,
       "implementation-available": 0,
-      "executed-synthetic": 0,
+      "executed-synthetic": 1,
       "executed-real": 1,
-      "internally-reproduced": 34,
+      "internally-reproduced": 35,
       "independently-reproduced": 0
     },
     "by_category": {
@@ -77,8 +77,8 @@
       "research-agents-evals": {
         "name": "Research-agent and evaluation",
         "target": 10,
-        "built": 3,
-        "executed": 3
+        "built": 5,
+        "executed": 5
       },
       "writing-capstone": {
         "name": "Scientific writing and capstone",
@@ -1161,6 +1161,62 @@
         "runner": "scripts/run_p038.py",
         "results": "projects/project-038/results.json",
         "reproduction": "projects/project-038/reproduction.json"
+      }
+    },
+    {
+      "id": "P-039",
+      "num": 39,
+      "title": "Selective prediction and abstention",
+      "category": "research-agents-evals",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "Does abstaining below a confidence threshold remove harmful errors, and what does calibration have to do with it?",
+      "relies": [
+        "Academy D21",
+        "P-021"
+      ],
+      "one_liner": "same model, same 0.80 threshold: a calibrated confidence leaves 10 confident errors per 1,000, an overconfident one leaves 27 and answers more items",
+      "catalog_status": "executed-and-verified",
+      "maturity": 4,
+      "maturity_label": "executed-synthetic",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p039.py",
+      "artifacts": {
+        "readme": "projects/project-039/README.md",
+        "runner": "scripts/run_p039.py",
+        "results": "projects/project-039/results.json",
+        "reproduction": null
+      }
+    },
+    {
+      "id": "P-040",
+      "num": 40,
+      "title": "Evaluation reliability: position and verbosity bias",
+      "category": "research-agents-evals",
+      "level": "intermediate",
+      "duration": "~2h",
+      "question": "How much of a measured 'improvement' can a judge's position and verbosity biases manufacture alone, and how many comparisons does a verdict need?",
+      "relies": [
+        "Academy D21",
+        "P-033"
+      ],
+      "one_liner": "a position-biased judge picks the first-listed candidate 72% of the time on exact ties (29% when second) and erases a real 0.3 advantage; a verbosity-biased judge certifies a length-only change 72% of the time",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "synthetic",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p040.py",
+      "artifacts": {
+        "readme": "projects/project-040/README.md",
+        "runner": "scripts/run_p040.py",
+        "results": "projects/project-040/results.json",
+        "reproduction": "projects/project-040/reproduction.json"
       }
     }
   ]
