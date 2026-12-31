@@ -18,7 +18,7 @@
     "executed": 35,
     "executed_synthetic": 34,
     "executed_real": 1,
-    "internally_reproduced": 32,
+    "internally_reproduced": 34,
     "protocols": 3,
     "planned": 0,
     "remaining_to_target": 65,
@@ -26,9 +26,9 @@
       "planned": 0,
       "protocol-documented": 3,
       "implementation-available": 0,
-      "executed-synthetic": 2,
+      "executed-synthetic": 0,
       "executed-real": 1,
-      "internally-reproduced": 32,
+      "internally-reproduced": 34,
       "independently-reproduced": 0
     },
     "by_category": {
@@ -1120,8 +1120,8 @@
       ],
       "one_liner": "the worst 20% improve by (1−ρ)·1.40 sd with no intervention; a random control removes none of it, a control selected the same way removes all of it",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -1131,7 +1131,7 @@
         "readme": "projects/project-037/README.md",
         "runner": "scripts/run_p037.py",
         "results": "projects/project-037/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-037/reproduction.json"
       }
     },
     {
@@ -1149,8 +1149,8 @@
       ],
       "one_liner": "a true effect of 0.2 studied at n=20 is published 9% of the time as 0.64 (+218%); with a true null the intercept of Egger's test is meaningless because published signs are random",
       "catalog_status": "executed-and-verified",
-      "maturity": 4,
-      "maturity_label": "executed-synthetic",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
       "implemented": true,
       "executed": true,
       "data_kind": "synthetic",
@@ -1160,7 +1160,7 @@
         "readme": "projects/project-038/README.md",
         "runner": "scripts/run_p038.py",
         "results": "projects/project-038/results.json",
-        "reproduction": null
+        "reproduction": "projects/project-038/reproduction.json"
       }
     }
   ]
