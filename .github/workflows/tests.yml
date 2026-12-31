@@ -22,12 +22,14 @@ jobs:
           python-version: "3.12"
       - name: Install Playwright browsers (for browser suites)
         run: pip install playwright numpy && python -m playwright install --with-deps chromium
-      - name: HTML tag balance (all 23 pages + index)
+      - name: HTML tag balance (every site page + index)
         run: python3 scripts/validate_html.py
       - name: Link integrity — local (Markdown + HTML)
         run: python3 tests/test_links.py
       - name: Link integrity — remote (403-tolerant, 404s still fail)
         run: python3 tools/check_links.py
+      - name: Project registry gate (registry fresh; README, homepage and projects page counts agree with the tree)
+        run: python3 tests/test_registry.py
       - name: Academy consistency (curriculum ↔ pages ↔ records ↔ counts)
         run: python3 tests/test_academy.py
       - name: Frontier graph validation
