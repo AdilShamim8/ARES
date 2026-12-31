@@ -41,8 +41,8 @@
   },
   "target_total": 100,
   "counts": {
-    "executed-and-verified": 37,
-    "template-complete": 3
+    "template-complete": 3,
+    "executed-and-verified": 38
   },
   "honesty": "status is per-project; 'executed-and-verified' means results recorded this session; 'template-complete' means the protocol exists and the learner executes it",
   "batch_note": "batch 1 (P-001..020, 2026-12-17) + batch 2 (P-021..026, 2026-12-20: the ML-evaluation core) + batch 3 (P-027..034, 2026-12-21: reasoning/inference-compute, low-resource LM, bandits, bootstrap coverage, ablation attribution, retrieval, agreement, citation economics) Batch 3 (P-027..034, 2026-12-21). Key `first_20` renamed to `projects` on 2026-12-31 (it held 34 records); P-034 moved from the undeclared category 'research-infrastructure' to 'research-agents-evals'. Counts are derived — see scripts/build_project_registry.py. Batch 4 (P-035, 2026-12-31: the first real-data project; PeerRead ICLR 2017, pinned and hashed).",
@@ -654,6 +654,22 @@
         "P-033"
       ],
       "one_liner": "a position-biased judge picks the first-listed candidate 72% of the time on exact ties (29% when second) and erases a real 0.3 advantage; a verbosity-biased judge certifies a length-only change 72% of the time"
+    },
+    {
+      "id": "P-041",
+      "num": 41,
+      "title": "Registry audit: ClinicalTrials.gov phases, enrollment, results reporting",
+      "cat": "clinical-biostatistics",
+      "status": "executed-and-verified",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "What does a trial registry reveal about the shape of the evidence pipeline and where accountability ends?",
+      "relies": [
+        "Academy D30",
+        "CM-01",
+        "FDA-30"
+      ],
+      "one_liner": "2,000 real registered breast-cancer trials: median enrollment climbs 35 → 55 → 360 from Phase 1 to 3, and only ~43% of completed Phase 2–3 trials show results in the registry"
     }
   ]
 }

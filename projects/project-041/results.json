@@ -1,0 +1,134 @@
+{
+  "schema_version": "2.0",
+  "experiment_id": "P-041",
+  "data_kind": "real",
+  "recorded": "2026-12-31",
+  "seeds": [],
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-5.10.134-013.16.2.kangaroo.al8.x86_64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cpu_count": 2,
+    "numpy": "2.1.3"
+  },
+  "dataset": {
+    "dataset": "ClinicalTrials.gov API v2 — interventional studies, query.cond='breast cancer'",
+    "source": "https://clinicaltrials.gov/api/v2/studies",
+    "query": {
+      "query.cond": "breast cancer",
+      "filter.advanced": "AREA[StudyType]INTERVENTIONAL"
+    },
+    "retrieved": "2026-12-31",
+    "records": 2000,
+    "sha256_nct_ids": "5a66823c55801426ec382243b11719ac6f0830b688159f55620fd0d25c4e30cb",
+    "license": "public U.S. government registry data (NLM); no redistribution beyond the cached identifiers"
+  },
+  "declared_design": {
+    "query.cond": "breast cancer",
+    "filter.advanced": "AREA[StudyType]INTERVENTIONAL",
+    "n_records": 2000,
+    "fields": [
+      "NCTId",
+      "BriefTitle",
+      "Phase",
+      "EnrollmentCount",
+      "EnrollmentType",
+      "OverallStatus",
+      "ResultsFirstPostDate",
+      "StudyFirstPostDate",
+      "StartDate"
+    ],
+    "phase_rule": "max phase among listed phases"
+  },
+  "config_sha256": "ff0f158ac9686a2641636a317aa214715bf8c8aa879b9a1c2eac4f39e055f75b",
+  "executed_results": {
+    "by_max_phase": {
+      "NA": {
+        "trials": 765,
+        "share": 0.3825,
+        "median_enrollment": 77,
+        "enrollment_reported": 761,
+        "completed": 397,
+        "completed_with_results_posted": 66,
+        "results_posting_rate_completed": 0.1662468514
+      },
+      "Phase 2": {
+        "trials": 659,
+        "share": 0.3295,
+        "median_enrollment": 55,
+        "enrollment_reported": 645,
+        "completed": 259,
+        "completed_with_results_posted": 112,
+        "results_posting_rate_completed": 0.4324324324
+      },
+      "Phase 1": {
+        "trials": 252,
+        "share": 0.126,
+        "median_enrollment": 35,
+        "enrollment_reported": 248,
+        "completed": 132,
+        "completed_with_results_posted": 25,
+        "results_posting_rate_completed": 0.1893939394
+      },
+      "Phase 3": {
+        "trials": 240,
+        "share": 0.12,
+        "median_enrollment": 360,
+        "enrollment_reported": 233,
+        "completed": 105,
+        "completed_with_results_posted": 45,
+        "results_posting_rate_completed": 0.4285714286
+      },
+      "Phase 4": {
+        "trials": 50,
+        "share": 0.025,
+        "median_enrollment": 100,
+        "enrollment_reported": 50,
+        "completed": 17,
+        "completed_with_results_posted": 3,
+        "results_posting_rate_completed": 0.1764705882
+      },
+      "Early Phase 1": {
+        "trials": 34,
+        "share": 0.017,
+        "median_enrollment": 20,
+        "enrollment_reported": 34,
+        "completed": 20,
+        "completed_with_results_posted": 5,
+        "results_posting_rate_completed": 0.25
+      }
+    },
+    "sample": {
+      "records": 2000,
+      "distinct_nct_ids": 2000,
+      "sha256_nct_ids": "5a66823c55801426ec382243b11719ac6f0830b688159f55620fd0d25c4e30cb"
+    },
+    "enrollment_rises_with_phase": true,
+    "enrollment_type_counts": {
+      "ACTUAL": 1236,
+      "ESTIMATED": 714
+    },
+    "overall_status_counts": {
+      "COMPLETED": 930,
+      "RECRUITING": 281,
+      "ACTIVE_NOT_RECRUITING": 148,
+      "NOT_YET_RECRUITING": 100,
+      "TERMINATED": 213,
+      "WITHDRAWN": 62,
+      "SUSPENDED": 8,
+      "ENROLLING_BY_INVITATION": 7,
+      "UNKNOWN": 251
+    }
+  },
+  "interpretation": "Among 2000 registered interventional breast-cancer trials (the first 2000 in the registry's relevance order, retrieved 2026-12-31; not a random sample), median enrollment rises monotonically from Phase 1 (35) through Phase 2 (55) to Phase 3 (360). Of completed trials with actual enrollment, results are posted for 19% of Phase 1 and 43% of Phase 3 trials. The registry is a record of what sponsors entered: it shows the shape of the pipeline, and it shows where accountability ends — a trial can be completed with no results anywhere in it.",
+  "limitations": [
+    "Relevance-ordered, not random: shares by phase describe this page of the registry, not breast-cancer research as a whole.",
+    "Registry fields are sponsor-entered and unverified; 'completed with results posted' measures posting in this registry, not publication or quality.",
+    "Max-phase rule collapses combination phases (e.g. Phase 1/2) to the later phase.",
+    "The registry changes daily; reruns refetch only if the cache is deleted — the recorded hash identifies the exact sample."
+  ],
+  "deterministic": true,
+  "reproduction": "python3 scripts/run_p041.py",
+  "implementation": "scripts/run_p041.py (stdlib only)",
+  "runtime_seconds": 10.715
+}

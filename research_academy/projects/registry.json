@@ -13,22 +13,22 @@
   },
   "target_total": 100,
   "counts": {
-    "cataloged": 40,
-    "implemented": 37,
-    "executed": 37,
+    "cataloged": 41,
+    "implemented": 38,
+    "executed": 38,
     "executed_synthetic": 36,
-    "executed_real": 1,
-    "internally_reproduced": 35,
+    "executed_real": 2,
+    "internally_reproduced": 36,
     "protocols": 3,
     "planned": 0,
-    "remaining_to_target": 63,
+    "remaining_to_target": 62,
     "by_maturity": {
       "planned": 0,
       "protocol-documented": 3,
       "implementation-available": 0,
       "executed-synthetic": 1,
       "executed-real": 1,
-      "internally-reproduced": 35,
+      "internally-reproduced": 36,
       "independently-reproduced": 0
     },
     "by_category": {
@@ -47,8 +47,8 @@
       "clinical-biostatistics": {
         "name": "Clinical research and biostatistics",
         "target": 15,
-        "built": 3,
-        "executed": 3
+        "built": 4,
+        "executed": 4
       },
       "rwd-evidence": {
         "name": "Real-world data and evidence",
@@ -1217,6 +1217,35 @@
         "runner": "scripts/run_p040.py",
         "results": "projects/project-040/results.json",
         "reproduction": "projects/project-040/reproduction.json"
+      }
+    },
+    {
+      "id": "P-041",
+      "num": 41,
+      "title": "Registry audit: ClinicalTrials.gov phases, enrollment, results reporting",
+      "category": "clinical-biostatistics",
+      "level": "beginner",
+      "duration": "~2h",
+      "question": "What does a trial registry reveal about the shape of the evidence pipeline and where accountability ends?",
+      "relies": [
+        "Academy D30",
+        "CM-01",
+        "FDA-30"
+      ],
+      "one_liner": "2,000 real registered breast-cancer trials: median enrollment climbs 35 → 55 → 360 from Phase 1 to 3, and only ~43% of completed Phase 2–3 trials show results in the registry",
+      "catalog_status": "executed-and-verified",
+      "maturity": 6,
+      "maturity_label": "internally-reproduced",
+      "implemented": true,
+      "executed": true,
+      "data_kind": "real",
+      "recorded": "2026-12-31",
+      "reproduction": "python3 scripts/run_p041.py",
+      "artifacts": {
+        "readme": "projects/project-041/README.md",
+        "runner": "scripts/run_p041.py",
+        "results": "projects/project-041/results.json",
+        "reproduction": "projects/project-041/reproduction.json"
       }
     }
   ]

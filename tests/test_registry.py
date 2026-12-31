@@ -45,7 +45,7 @@ def main():
 
     # --- every displayed project-count claim must equal the registry -------
     claim = re.compile(
-        r"(\d+)\s+(documented|built|executed|learner-executed protocols|"
+        r"(\d+)\s+(documented|built|executed|learner-executed protocols|on real data|on synthetic data|"
         r"of the staged 100|of 100 projects|of the 100-project)|first (\d+)\s+(?:built|are|projects)", re.I)
     for rel in ("README.md", "index.html", "website/pages/projects.html"):
         with open(os.path.join(REPO, rel), encoding="utf-8") as fh:
@@ -62,6 +62,12 @@ def main():
             elif what == "learner-executed protocols":
                 if n != c["protocols"]:
                     fails.append(f"{rel}: claims {m.group(0)!r} but registry has {c['protocols']} protocols")
+            elif what == "on real data":
+                if n != c["executed_real"]:
+                    fails.append(f"{rel}: claims {m.group(0)!r} but registry has {c['executed_real']} real-data experiments")
+            elif what == "on synthetic data":
+                if n != c["executed_synthetic"]:
+                    fails.append(f"{rel}: claims {m.group(0)!r} but registry has {c['executed_synthetic']} synthetic experiments")
 
     # --- structural invariants --------------------------------------------
     if sum(v["target"] for v in c["by_category"].values()) != reg["target_total"]:
